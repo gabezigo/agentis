@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear-Style Isometric Concepts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    colors: {
+                        linear: {
+                            bg: '#08090A',
+                            stroke1: '#1C1C1F',
+                            stroke2: '#2E2E32',
+                            stroke3: '#3E3E44',
+                            stroke4: '#62666D',
+                            highlight: '#D0D6E0',
+                            white: '#FFFFFF'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #D0D6E0;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .svg-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+        }
+
+        .svg-canvas {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            overflow: visible;
+        }
+
+        @keyframes dataRipple {
+            0% { transform: scale(0.5); opacity: 1; stroke-width: 2px; }
+            100% { transform: scale(2.5); opacity: 0; stroke-width: 0.5px; }
+        }
+
+        .animate-ripple {
+            transform-origin: center;
+            animation: dataRipple 2.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+        }
+
+        .animate-ripple-delayed {
+            transform-origin: center;
+            animation: dataRipple 2.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+            animation-delay: 1.25s;
+        }
+
+        @keyframes subtlePulse {
+            0%, 100% { opacity: 0.8; filter: drop-shadow(0 0 4px rgba(208, 214, 224, 0.5)); }
+            50% { opacity: 1; filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9)); }
+        }
+
+        .animate-node-pulse {
+            animation: subtlePulse 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 md:p-12">
+
+    <div class="relative w-full max-w-5xl mx-auto bg-linear-bg border border-linear-stroke1 rounded-sm overflow-hidden">
+        
+        <!-- Inner cross borders for the quadrant look -->
+        <div class="absolute inset-y-0 left-1/2 w-[1px] bg-linear-stroke1 hidden md:block z-10 pointer-events-none"></div>
+        <div class="absolute inset-x-0 top-1/2 h-[1px] bg-linear-stroke1 hidden md:block z-10 pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2">
+
+            <!-- ========================================== -->
+            <!-- QUADRANT 1: INSTANT TRIAGE                 -->
+            <!-- ========================================== -->
+            <div class="relative p-10 md:p-14 flex flex-col items-start border-b border-linear-stroke1 md:border-b-0 h-full min-h-[420px]">
+                <span class="text-linear-stroke4 text-[10px] font-mono tracking-widest absolute top-10 left-10">FIG 1.1</span>
+                
+                <div class="svg-container flex-grow mt-4 mb-8">
+                    <svg class="svg-canvas" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <filter id="drop-shadow-1" x="-20%" y="-20%" width="140%" height="140%">
+                                <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.8"/>
+                            </filter>
+                        </defs>
+                        
+                        <!-- Dark Base Planes (10 layers) -->
+                        <path d="M 150 262 L 250 212 L 150 162 L 50 212 Z" fill="#08090A" stroke="#1C1C1F" stroke-width="0.5"/>
+                        <path d="M 150 254 L 250 204 L 150 154 L 50 204 Z" fill="#08090A" stroke="#1C1C1F" stroke-width="0.5"/>
+                        <path d="M 150 246 L 250 196 L 150 146 L 50 196 Z" fill="#08090A" stroke="#2E2E32" stroke-width="0.5"/>
+                        <path d="M 150 238 L 250 188 L 150 138 L 50 188 Z" fill="#08090A" stroke="#2E2E32" stroke-width="0.5"/>
+                        <path d="M 150 230 L 250 180 L 150 130 L 50 180 Z" fill="#08090A" stroke="#3E3E44" stroke-width="0.5"/>
+                        <path d="M 150 222 L 250 172 L 150 122 L 50 172 Z" fill="#08090A" stroke="#3E3E44" stroke-width="0.5"/>
+                        <path d="M 150 214 L 250 164 L 150 114 L 50 164 Z" fill="#08090A" stroke="#62666D" stroke-width="0.5"/>
+                        <path d="M 150 206 L 250 156 L 150 106 L 50 156 Z" fill="#08090A" stroke="#62666D" stroke-width="0.5"/>
+                        <path d="M 150 198 L 250 148 L 150 98 L 50 148 Z" fill="#08090A" stroke="#D0D6E0" stroke-width="0.5"/>
+                        
+                        <!-- Top Active Plane with Drop Shadow -->
+                        <path d="M 150 186 L 250 136 L 150 86 L 50 136 Z" fill="#08090A" stroke="#FFFFFF" stroke-width="0.75" filter="url(#drop-shadow-1)"/>
+                        
+                        <!-- Data Ripple mapped to isometric plane -->
+                        <g transform="translate(150, 136) scale(1, 0.5) rotate(45)">
+                            <!-- Static inner core -->
+                            <circle cx="0" cy="0" r="4" fill="#FFFFFF" />
+                            <circle cx="0" cy="0" r="10" fill="none" stroke="#D0D6E0" stroke-width="1" />
+                            <!-- Animated ripples -->
+                            <circle cx="0" cy="0" r="20" fill="none" stroke="#D0D6E0" class="animate-ripple" />
+                            <circle cx="0" cy="0" r="20" fill="none" stroke="#62666D" class="animate-ripple-delayed" />
+                            
+                            <!-- Static grid details on the top plate -->
+                            <path d="M -50 -50 L -50 50 L 50 50 L 50 -50 Z" fill="none" stroke="#3E3E44" stroke-width="0.5" stroke-dasharray="2 4"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="mt-auto w-full">
+                    <h3 class="text-linear-highlight font-medium text-[15px] mb-1">Instant Triage</h3>
+                    <p class="text-linear-stroke4 text-[13px] font-light leading-relaxed">Speed — Active top-layer processing with zero-latency handling.</p>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- QUADRANT 2: ONE-SCREEN CONTROL             -->
+            <!-- ========================================== -->
+            <div class="relative p-10 md:p-14 flex flex-col items-start border-b border-linear-stroke1 md:border-b-0 h-full min-h-[420px]">
+                <span class="text-linear-stroke4 text-[10px] font-mono tracking-widest absolute top-10 left-10">FIG 1.2</span>
+                
+                <div class="svg-container flex-grow mt-4 mb-8">
+                    <svg class="svg-canvas" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <filter id="inner-glow" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="3" result="blur" />
+                                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                            </filter>
+                        </defs>
+                        
+                        <!-- Block Left Face -->
+                        <path d="M 60 125 L 150 170 L 150 250 L 60 205 Z" fill="#08090A" stroke="#2E2E32" stroke-width="0.5" />
+                        
+                        <!-- Block Right Face -->
+                        <path d="M 240 125 L 150 170 L 150 250 L 240 205 Z" fill="#08090A" stroke="#1C1C1F" stroke-width="0.5" />
+                        
+                        <!-- Block Top Face -->
+                        <path d="M 150 80 L 240 125 L 150 170 L 60 125 Z" fill="#08090A" stroke="#62666D" stroke-width="0.5" />
+                        
+                        <!-- Surface detailing (subtle border inset) -->
+                        <g transform="translate(150, 125) scale(1, 0.5) rotate(45)">
+                            <rect x="-56" y="-56" width="112" height="112" fill="none" stroke="#3E3E44" stroke-width="0.5" stroke-dasharray="1 3"/>
+                        </g>
+
+                        <!-- Centered Aperture -->
+                        <!-- Outer lip -->
+                        <ellipse cx="150" cy="125" rx="16" ry="8" fill="#000000" stroke="#D0D6E0" stroke-width="0.75" />
+                        <!-- Inner cylinder wall mapping depth -->
+                        <path d="M 134 125 C 134 129.4 141.1 133 150 133 C 158.8 133 166 129.4 166 125 L 166 135 C 166 139.4 158.8 143 150 143 C 141.1 143 134 139.4 134 135 Z" fill="#08090A" />
+                        <ellipse cx="150" cy="135" rx="16" ry="8" fill="#08090A" stroke="#3E3E44" stroke-width="0.5" />
+                        <!-- Focal light at bottom -->
+                        <ellipse cx="150" cy="138" rx="5" ry="2.5" fill="#FFFFFF" filter="url(#inner-glow)" opacity="0.9" />
+                    </svg>
+                </div>
+
+                <div class="mt-auto w-full">
+                    <h3 class="text-linear-highlight font-medium text-[15px] mb-1">Simplicity</h3>
+                    <p class="text-linear-stroke4 text-[13px] font-light leading-relaxed">One-Screen Control — A solitary aperture in a unified architectural plane.</p>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- QUADRANT 3: THE EXCEPTION FILTER           -->
+            <!-- ========================================== -->
+            <div class="relative p-10 md:p-14 flex flex-col items-start h-full min-h-[420px]">
+                <span class="text-linear-stroke4 text-[10px] font-mono tracking-widest absolute top-10 left-10">FIG 1.3</span>
+                
+                <div class="svg-container flex-grow mt-4 mb-8">
+                    <svg class="svg-canvas" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- Grid Pattern scaled cleanly -->
+                            <pattern id="matrix-grid" width="8" height="8" patternUnits="userSpaceOnUse">
+                                <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#2E2E32" stroke-width="0.5"/>
+                            </pattern>
+                            <filter id="node-glow" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="2" result="blur" />
+                                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                            </filter>
+                        </defs>
+                        
+                        <!-- Isometric Grid Base mapped perfectly -->
+                        <g transform="translate(150, 180) scale(1, 0.5) rotate(45)">
+                            <!-- Base matrix -->
+                            <rect x="-96" y="-96" width="192" height="192" fill="url(#matrix-grid)" />
+                            <!-- Matrix bounds -->
+                            <rect x="-96" y="-96" width="192" height="192" fill="none" stroke="#62666D" stroke-width="0.5"/>
+                            
+                            <!-- Highlighted path flowing into the node -->
+                            <line x1="-96" y1="-16" x2="-16" y2="-16" stroke="#D0D6E0" stroke-width="1" stroke-dasharray="2 2" />
+                            <line x1="-16" y1="-96" x2="-16" y2="-16" stroke="#D0D6E0" stroke-width="1" stroke-dasharray="2 2" />
+                        </g>
+
+                        <!-- Elevated Coordinate Node (Center slightly offset visually to match grid intersection) -->
+                        <!-- Base intersection point in screen space is roughly (150, 180). We elevate to Y=80. -->
+                        
+                        <!-- Elevation Line -->
+                        <line x1="150" y1="180" x2="150" y2="80" stroke="#62666D" stroke-width="0.5" stroke-dasharray="2 4" />
+                        
+                        <!-- Elevation connecting dot -->
+                        <ellipse cx="150" cy="180" rx="3" ry="1.5" fill="#D0D6E0" />
+                        
+                        <!-- Top Node & Crosshairs -->
+                        <g class="animate-node-pulse">
+                            <!-- Iso-aligned Crosshairs -->
+                            <line x1="130" y1="70" x2="170" y2="90" stroke="#D0D6E0" stroke-width="0.5" />
+                            <line x1="170" y1="70" x2="130" y2="90" stroke="#D0D6E0" stroke-width="0.5" />
+                            <line x1="150" y1="65" x2="150" y2="95" stroke="#D0D6E0" stroke-width="0.5" />
+                            
+                            <!-- Glowing Node Marker -->
+                            <circle cx="150" cy="80" r="3" fill="#FFFFFF" filter="url(#node-glow)" />
+                            <ellipse cx="150" cy="80" rx="18" ry="9" fill="none" stroke="#D0D6E0" stroke-width="0.5" stroke-dasharray="1 3"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="mt-auto w-full">
+                    <h3 class="text-linear-highlight font-medium text-[15px] mb-1">Oversight Without Babysitting</h3>
+                    <p class="text-linear-stroke4 text-[13px] font-light leading-relaxed">The Exception Filter — Flow uninterrupted, identifying only coordinates needing judgment.</p>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- QUADRANT 4: GETS SHARPER OVER TIME         -->
+            <!-- ========================================== -->
+            <div class="relative p-10 md:p-14 flex flex-col items-start border-t border-linear-stroke1 h-full min-h-[420px]">
+                <!-- Outer borders for the 4th quadrant top edge for mobile/desktop overlap logic -->
+                <div class="absolute inset-x-0 top-0 h-[1px] bg-linear-stroke1 md:hidden"></div>
+                
+                <span class="text-linear-stroke4 text-[10px] font-mono tracking-widest absolute top-10 left-10">FIG 1.4</span>
+                
+                <div class="svg-container flex-grow mt-4 mb-8">
+                    <svg class="svg-canvas" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- Escaping Tolerances / Denser Grids -->
+                            <pattern id="t0" width="32" height="32" patternUnits="userSpaceOnUse">
+                                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2E2E32" stroke-width="1.5"/>
+                            </pattern>
+                            <pattern id="t1" width="16" height="16" patternUnits="userSpaceOnUse">
+                                <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#3E3E44" stroke-width="1"/>
+                            </pattern>
+                            <pattern id="t2" width="8" height="8" patternUnits="userSpaceOnUse">
+                                <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#62666D" stroke-width="0.75"/>
+                            </pattern>
+                            <pattern id="t3" width="4" height="4" patternUnits="userSpaceOnUse">
+                                <path d="M 4 0 L 0 0 0 4" fill="none" stroke="#D0D6E0" stroke-width="0.5"/>
+                            </pattern>
+                            <pattern id="t4" width="2" height="2" patternUnits="userSpaceOnUse">
+                                <path d="M 2 0 L 0 0 0 2" fill="none" stroke="#FFFFFF" stroke-width="0.3"/>
+                            </pattern>
+                        </defs>
+                        
+                        <!-- Terraced Array Ziggurat: Drawn back to front logically via overlapping -->
+
+                        <!-- Step 0 (Base - Widest, Lowest) -->
+                        <path d="M 60 215 L 150 260 L 150 275 L 60 230 Z" fill="#08090A" stroke="#1C1C1F" stroke-width="0.5"/>
+                        <path d="M 240 215 L 150 260 L 150 275 L 240 230 Z" fill="#08090A" stroke="#1C1C1F" stroke-width="0.5"/>
+                        <g transform="translate(150, 215) scale(1, 0.5) rotate(45)">
+                            <rect x="-63.6" y="-63.6" width="127.2" height="127.2" fill="#08090A" stroke="#1C1C1F" stroke-width="1"/>
+                            <rect x="-63.6" y="-63.6" width="127.2" height="127.2" fill="url(#t0)"/>
+                        </g>
+
+                        <!-- Step 1 -->
+                        <path d="M 75 195 L 150 232.5 L 150 247.5 L 75 210 Z" fill="#08090A" stroke="#2E2E32" stroke-width="0.5"/>
+                        <path d="M 225 195 L 150 232.5 L 150 247.5 L 225 210 Z" fill="#08090A" stroke="#2E2E32" stroke-width="0.5"/>
+                        <g transform="translate(150, 195) scale(1, 0.5) rotate(45)">
+                            <rect x="-53" y="-53" width="106" height="106" fill="#08090A" stroke="#2E2E32" stroke-width="0.75"/>
+                            <rect x="-53" y="-53" width="106" height="106" fill="url(#t1)"/>
+                        </g>
+
+                        <!-- Step 2 -->
+                        <path d="M 90 175 L 150 205 L 150 220 L 90 190 Z" fill="#08090A" stroke="#3E3E44" stroke-width="0.5"/>
+                        <path d="M 210 175 L 150 205 L 150 220 L 210 190 Z" fill="#08090A" stroke="#3E3E44" stroke-width="0.5"/>
+                        <g transform="translate(150, 175) scale(1, 0.5) rotate(45)">
+                            <rect x="-42.4" y="-42.4" width="84.8" height="84.8" fill="#08090A" stroke="#3E3E44" stroke-width="0.75"/>
+                            <rect x="-42.4" y="-42.4" width="84.8" height="84.8" fill="url(#t2)"/>
+                        </g>
+
+                        <!-- Step 3 -->
+                        <path d="M 105 155 L 150 177.5 L 150 192.5 L 105 170 Z" fill="#08090A" stroke="#62666D" stroke-width="0.5"/>
+                        <path d="M 195 155 L 150 177.5 L 150 192.5 L 195 170 Z" fill="#08090A" stroke="#62666D" stroke-width="0.5"/>
+                        <g transform="translate(150, 155) scale(1, 0.5) rotate(45)">
+                            <rect x="-31.8" y="-31.8" width="63.6" height="63.6" fill="#08090A" stroke="#62666D" stroke-width="0.5"/>
+                            <rect x="-31.8" y="-31.8" width="63.6" height="63.6" fill="url(#t3)"/>
+                        </g>
+
+                        <!-- Step 4 (Top - Smallest, Tightest) -->
+                        <path d="M 120 135 L 150 150 L 150 165 L 120 150 Z" fill="#08090A" stroke="#D0D6E0" stroke-width="0.5"/>
+                        <path d="M 180 135 L 150 150 L 150 165 L 180 150 Z" fill="#08090A" stroke="#D0D6E0" stroke-width="0.5"/>
+                        <g transform="translate(150, 135) scale(1, 0.5) rotate(45)">
+                            <rect x="-21.2" y="-21.2" width="42.4" height="42.4" fill="#08090A" stroke="#D0D6E0" stroke-width="0.5"/>
+                            <rect x="-21.2" y="-21.2" width="42.4" height="42.4" fill="url(#t4)"/>
+                            <!-- Subtly highlight the highest tolerance edge -->
+                            <rect x="-21.2" y="-21.2" width="42.4" height="42.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="2 4"/>
+                        </g>
+
+                        <!-- Feedback Growth Vector Loop arrow -->
+                        <!-- Starts from top tier, loops down and back to the base tier -->
+                        <path d="M 150 120 C 200 90, 260 140, 240 230" fill="none" stroke="#D0D6E0" stroke-width="0.5" stroke-dasharray="2 4"/>
+                        <!-- Arrowhead at base -->
+                        <polygon points="240,230 238,223 245,226" fill="#D0D6E0" />
+                    </svg>
+                </div>
+
+                <div class="mt-auto w-full">
+                    <h3 class="text-linear-highlight font-medium text-[15px] mb-1">Gets Sharper Over Time</h3>
+                    <p class="text-linear-stroke4 text-[13px] font-light leading-relaxed">The Growth Loop — Successive layers tightening tolerance via escalating planes.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

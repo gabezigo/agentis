@@ -1,0 +1,266 @@
+window.addEventListener("load", () => {
+    document.querySelectorAll(".faq-item").forEach((item) => {
+        const summary = item.querySelector(".faq-question");
+        summary.addEventListener("click", (e) => {
+            e.preventDefault();
+            const isOpening = !item.hasAttribute("open");
+            const startHeight = item.offsetHeight;
+            if (isOpening) {
+                item.setAttribute("open", "");
+                const endHeight = item.scrollHeight;
+                item.animate([{ height: `${startHeight}px` }, { height: `${endHeight}px` }], { duration: 1200, easing: "ease-out" });
+            } else {
+                const endHeight = summary.offsetHeight;
+                const anim = item.animate([{ height: `${startHeight}px` }, { height: `${endHeight}px` }], { duration: 1200, easing: "ease-out" });
+                item.style.height = `${endHeight}px`;
+                anim.onfinish = () => { item.removeAttribute("open"); item.style.height = ""; };
+            }
+        });
+    });
+});
+
+// ============ CHAT PANEL ============
+const content = document.querySelector('.chat-panel_content');
+const thinkingLine = document.getElementById('thinkingLine');
+const minBtn = document.querySelector('.min-btn');
+const chatPanel = document.querySelector('.chat-panel');
+const closeBtn = document.querySelector('.close-panel_btn');
+
+const delays = { '.chat-panel_line': 0, '.stagger-4': 150, '.chat-panel_summary': 300, '.chat-panel_handoff': 450 };
+
+function runSequence() {
+  content.classList.remove('is-resolved');
+  thinkingLine.style.display = '';
+  thinkingLine.classList.add('is-thinking');
+  thinkingLine.innerHTML = 'Thinking...';
+  for (const selector in delays) {
+    const el = content.querySelector(selector);
+    if (el) el.style.animationDelay = delays[selector] + 'ms';
+  }
+  setTimeout(() => {
+    thinkingLine.classList.remove('is-thinking');
+    thinkingLine.innerHTML = 'Worked for 6s <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" style="transform: rotate(90deg)"><path d="M7.00194 10.6239C6.66861 10.8183 6.25 10.5779 6.25 10.192V5.80802C6.25 5.42212 6.66861 5.18169 7.00194 5.37613L10.7596 7.56811C11.0904 7.76105 11.0904 8.23895 10.7596 8.43189L7.00194 10.6239Z"/></svg>';
+    content.classList.add('is-resolved');
+  }, 6200);
+}
+runSequence();
+
+minBtn.addEventListener('click', () => chatPanel.classList.toggle('is-minimized'));
+closeBtn.addEventListener('click', () => chatPanel.style.display = 'none');
+
+const originalPanelHTML = content.innerHTML; // save original queue panel markup
+
+const originalInputWrapHTML = `
+  <textarea class="chat-panel_input" placeholder="Reply or take over this ticket…"></textarea>
+  <div class="chat-panel_inputActions">
+    <button class="chat-panel_inputBtn" aria-label="Attach file"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.88889 2.55556C3.60022 2.55556 2.55556 3.60022 2.55556 4.88889V5.66667C2.55556 6.09622 2.20733 6.44444 1.77778 6.44444C1.34822 6.44444 1 6.09622 1 5.66667V4.88889C1 2.74111 2.74111 1 4.88889 1H5.66667C6.09622 1 6.44444 1.34822 6.44444 1.77778C6.44444 2.20733 6.09622 2.55556 5.66667 2.55556H4.88889ZM11.1111 2.55556H10.3333C9.90378 2.55556 9.55556 2.20733 9.55556 1.77778C9.55556 1.34822 9.90378 1 10.3333 1H11.1111C13.2589 1 15 2.74111 15 4.88889V5.66667C15 6.09622 14.6518 6.44444 14.2222 6.44444C13.7927 6.44444 13.4444 6.09622 13.4444 5.66667V4.88889C13.4444 3.60022 12.3998 2.55556 11.1111 2.55556ZM1.77778 9.55556C2.20733 9.55556 2.55556 9.90378 2.55556 10.3333V11.1111C2.55556 12.3998 3.60022 13.4444 4.88889 13.4444H5.66667C6.09622 13.4444 6.44444 13.7927 6.44444 14.2222C6.44444 14.6518 6.09622 15 5.66667 15H4.88889C2.74111 15 1 13.2589 1 11.1111V10.3333C1 9.90378 1.34822 9.55556 1.77778 9.55556ZM13.4444 11.1111V10.3333C13.4444 9.90378 13.7927 9.55556 14.2222 9.55556C14.6518 9.55556 15 9.90378 15 10.3333V11.1111C15 13.2589 13.2589 15 11.1111 15H10.3333C9.90378 15 9.55556 14.6518 9.55556 14.2222C9.55556 13.7927 9.90378 13.4444 10.3333 13.4444H11.1111C12.3998 13.4444 13.4444 12.3998 13.4444 11.1111Z"/></svg></button>
+    <button class="chat-panel_inputBtn" aria-label="Add mention"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M12.6429 7.69048L8.92925 11.4041C7.48164 12.8517 5.34347 13.0101 4.16667 11.8333C2.98733 10.654 3.14447 8.52219 4.59216 7.07451L8.00206 3.66461C8.93557 2.73109 10.2976 2.63095 11.0333 3.36667C11.7681 4.10139 11.6658 5.4675 10.7361 6.39727L7.32363 9.8097C6.90202 10.2313 6.32171 10.2741 6.02381 9.97619C5.72651 9.6789 5.76949 9.09718 6.1989 8.66776L9.29048 5.57619C9.56662 5.30005 9.56662 4.85233 9.29048 4.57619C9.01433 4.30005 8.56662 4.30005 8.29048 4.57619L5.1989 7.66776C4.24737 8.6193 4.13865 10.091 5.02381 10.9762C5.9095 11.8619 7.37984 11.7535 8.32363 10.8097L11.7361 7.39727C13.1876 5.94573 13.3564 3.68975 12.0333 2.36667C10.7099 1.04326 8.45782 1.20884 7.00206 2.66461L3.59216 6.07451C1.62229 8.04437 1.39955 11.0662 3.16667 12.8333C4.93146 14.5981 7.9596 14.3737 9.92925 12.4041L13.6429 8.69048C13.919 8.41433 13.919 7.96662 13.6429 7.69048C13.3667 7.41433 12.919 7.41433 12.6429 7.69048Z"/></svg></button>
+    <button class="chat-panel_sendBtn" aria-label="Send"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M11.48 5.674a.75.75 0 1 1-.96 1.152L8.75 5.351v6.899a.75.75 0 0 1-1.5 0V5.351L5.48 6.826a.75.75 0 0 1-.96-1.152l3-2.5a.75.75 0 0 1 .96 0l3 2.5Z"/></svg></button>
+  </div>
+`;
+
+// ============ REVIEW DATA ============
+const reviewTickets = [
+  {
+    id: 'TKT-1055',
+    connectedText: 'handled TKT-1055',
+    line: "Checked billing history and confirmed a duplicate charge on the renewal invoice. Steps taken:",
+    steps: [
+      { code: 'billing.history', text: 'pulled renewal invoice, found duplicate transaction' },
+      { code: 'refund.match_policy', text: 'confirmed $89.00 qualifies for refund under duplicate-charge policy' }
+    ],
+    summaryLabel: 'Held for review',
+    summaryValue: 'Duplicate charge',
+    summaryRefund: '$89.00',
+    summaryId: 'TKT-1055',
+    summaryPath: 'billing/refund-pending-1055',
+    handoffText: 'Exceeds auto-approval threshold. Waiting on <strong>Ava T.</strong> to sign off.'
+  }
+];
+
+let currentReviewIndex = 0;
+
+function buildReviewBlock(data) {
+  const wrap = document.createElement('div');
+  wrap.className = 'chat-panel_reviewBlock';
+  wrap.style.cssText = 'display: flex; flex-direction: column; gap: 1.2rem;';
+  wrap.innerHTML = `
+    <div class="chat-panel_connected">
+      <span class="chat-panel_connected-name">Agentis</span>
+      <span class="chat-panel_connected-text">${data.connectedText}</span>
+    </div>
+    <span class="chat-panel_line">${data.line}</span>
+    <div class="stagger-4">
+      ${data.steps.map(s => `<div class="chat-panel_listItem" style="margin-bottom:.6rem;"><span><code>${s.code}</code> ${s.text}</span></div>`).join('')}
+    </div>
+    <div class="chat-panel_summary">
+      <div class="chat-panel_summary-row">
+        <span class="chat-panel_summary-label">${data.summaryLabel}</span>
+        <span class="chat-panel_summary-value">${data.summaryValue}</span>
+        <span class="chat-panel_summary-refund">${data.summaryRefund}</span>
+      </div>
+      <div class="chat-panel_summary-row">
+        <span class="chat-panel_summary-mono">${data.summaryId}</span>
+        <span class="chat-panel_summary-mono">${data.summaryPath}</span>
+      </div>
+    </div>
+    <div class="chat-panel_handoff">
+      <span class="status status--resolved" style="height:1.2rem;width:1.2rem;"></span>
+      <span class="chat-panel_handoff-text">${data.handoffText}</span>
+    </div>
+  `;
+  return wrap;
+}
+
+function loadReviewPanel(index) {
+  content.innerHTML = ''; // wipe stale queue content completely
+  const data = reviewTickets[index];
+  if (!data) return;
+
+  document.querySelector('.chat-panel_badge').textContent = data.id;
+
+  const block = buildReviewBlock(data);
+  content.appendChild(block);
+  content.scrollTop = content.scrollHeight;
+  requestAnimationFrame(() => block.classList.add('is-resolved'));
+
+  const activeCounter = document.querySelector('.review-order .active');
+  if (activeCounter) activeCounter.textContent = String(index + 1).padStart(2, '0');
+
+  document.querySelector('.chat-panel_inputWrap').innerHTML = `
+    <div class="chat-panel_reviewActions">
+      <button class="chat-panel_correctBtn">Correct</button>
+      <button class="chat-panel_approveBtn">Approve</button>
+    </div>
+  `;
+  document.querySelector('.chat-panel_approveBtn').addEventListener('click', () => handleReviewAction('approve'));
+  document.querySelector('.chat-panel_correctBtn').addEventListener('click', () => handleReviewAction('correct'));
+}
+
+function handleReviewAction(actionType) {
+  const btns = document.querySelectorAll('.chat-panel_correctBtn, .chat-panel_approveBtn');
+  btns.forEach(b => b.disabled = true);
+
+  const currentData = reviewTickets[currentReviewIndex];
+  const startTime = Date.now();
+  const waitMs = 2000 + Math.random() * 1500;
+
+  const thinkBlock = document.createElement('div');
+  thinkBlock.className = 'chat-panel_worked chat-panel_thinking is-thinking review-update';
+  thinkBlock.textContent = actionType === 'approve' ? 'Approving...' : 'Sending back for correction...';
+  content.appendChild(thinkBlock);
+  content.scrollTop = content.scrollHeight;
+
+  // remove button container permanently, do NOT re-add it
+document.querySelector('.chat-panel_inputWrap').innerHTML = `
+  <textarea class="chat-panel_input" placeholder="Reply or take over this ticket…"></textarea>
+  <div class="chat-panel_inputActions">
+    <button class="chat-panel_inputBtn" aria-label="Attach file">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.88889 2.55556C3.60022 2.55556 2.55556 3.60022 2.55556 4.88889V5.66667C2.55556 6.09622 2.20733 6.44444 1.77778 6.44444C1.34822 6.44444 1 6.09622 1 5.66667V4.88889C1 2.74111 2.74111 1 4.88889 1H5.66667C6.09622 1 6.44444 1.34822 6.44444 1.77778C6.44444 2.20733 6.09622 2.55556 5.66667 2.55556H4.88889ZM11.1111 2.55556H10.3333C9.90378 2.55556 9.55556 2.20733 9.55556 1.77778C9.55556 1.34822 9.90378 1 10.3333 1H11.1111C13.2589 1 15 2.74111 15 4.88889V5.66667C15 6.09622 14.6518 6.44444 14.2222 6.44444C13.7927 6.44444 13.4444 6.09622 13.4444 5.66667V4.88889C13.4444 3.60022 12.3998 2.55556 11.1111 2.55556ZM1.77778 9.55556C2.20733 9.55556 2.55556 9.90378 2.55556 10.3333V11.1111C2.55556 12.3998 3.60022 13.4444 4.88889 13.4444H5.66667C6.09622 13.4444 6.44444 13.7927 6.44444 14.2222C6.44444 14.6518 6.09622 15 5.66667 15H4.88889C2.74111 15 1 13.2589 1 11.1111V10.3333C1 9.90378 1.34822 9.55556 1.77778 9.55556ZM13.4444 11.1111V10.3333C13.4444 9.90378 13.7927 9.55556 14.2222 9.55556C14.6518 9.55556 15 9.90378 15 10.3333V11.1111C15 13.2589 13.2589 15 11.1111 15H10.3333C9.90378 15 9.55556 14.6518 9.55556 14.2222C9.55556 13.7927 9.90378 13.4444 10.3333 13.4444H11.1111C12.3998 13.4444 13.4444 12.3998 13.4444 11.1111Z"></path></svg>
+    </button>
+    <button class="chat-panel_inputBtn" aria-label="Add mention">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M12.6429 7.69048L8.92925 11.4041C7.48164 12.8517 5.34347 13.0101 4.16667 11.8333C2.98733 10.654 3.14447 8.52219 4.59216 7.07451L8.00206 3.66461C8.93557 2.73109 10.2976 2.63095 11.0333 3.36667C11.7681 4.10139 11.6658 5.4675 10.7361 6.39727L7.32363 9.8097C6.90202 10.2313 6.32171 10.2741 6.02381 9.97619C5.72651 9.6789 5.76949 9.09718 6.1989 8.66776L9.29048 5.57619C9.56662 5.30005 9.56662 4.85233 9.29048 4.57619C9.01433 4.30005 8.56662 4.30005 8.29048 4.57619L5.1989 7.66776C4.24737 8.6193 4.13865 10.091 5.02381 10.9762C5.9095 11.8619 7.37984 11.7535 8.32363 10.8097L11.7361 7.39727C13.1876 5.94573 13.3564 3.68975 12.0333 2.36667C10.7099 1.04326 8.45782 1.20884 7.00206 2.66461L3.59216 6.07451C1.62229 8.04437 1.39955 11.0662 3.16667 12.8333C4.93146 14.5981 7.9596 14.3737 9.92925 12.4041L13.6429 8.69048C13.919 8.41433 13.919 7.96662 13.6429 7.69048C13.3667 7.41433 12.919 7.41433 12.6429 7.69048Z"></path></svg>
+    </button>
+    <button class="chat-panel_sendBtn" aria-label="Send">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M11.48 5.674a.75.75 0 1 1-.96 1.152L8.75 5.351v6.899a.75.75 0 0 1-1.5 0V5.351L5.48 6.826a.75.75 0 0 1-.96-1.152l3-2.5a.75.75 0 0 1 .96 0l3 2.5Z"></path></svg>
+    </button>
+  </div>
+`;
+
+setTimeout(() => {
+    const elapsed = Math.round((Date.now() - startTime) / 1000);
+    thinkBlock.classList.remove('is-thinking');
+    const actionWord = actionType === 'approve' ? 'Approved' : 'Sent back';
+    thinkBlock.innerHTML = `Worked for ${elapsed}s <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" style="transform: rotate(90deg)"><path d="M7.00194 10.6239C6.66861 10.8183 6.25 10.5779 6.25 10.192V5.80802C6.25 5.42212 6.66861 5.18169 7.00194 5.37613L10.7596 7.56811C11.0904 7.76105 11.0904 8.23895 10.7596 8.43189L7.00194 10.6239Z"/></svg>
+    ${actionWord} <span class="chat-panel_summary-mono">${currentData.id}</span>`;
+    // nothing else appended — no repeated ticket content, no new buttons
+  }, waitMs);
+}
+
+
+document.querySelectorAll('.app-header_actions[aria-label="previus issue"]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    currentReviewIndex = (currentReviewIndex - 1 + reviewTickets.length) % reviewTickets.length;
+    loadReviewPanel(currentReviewIndex);
+  });
+});
+
+document.querySelectorAll('.app-header_actions[aria-label="next issue"]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    currentReviewIndex = (currentReviewIndex + 1) % reviewTickets.length;
+    loadReviewPanel(currentReviewIndex);
+  });
+});
+
+// ============ NAV TABS ============
+const navButtons = document.querySelectorAll('.app-nav_link[data-view]');
+const views = document.querySelectorAll('.app-workspace [data-view]');
+
+navButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const target = btn.getAttribute('data-view');
+    navButtons.forEach(b => b.classList.toggle('active', b === btn));
+    views.forEach(view => {
+      view.style.display = view.getAttribute('data-view') === target ? 'block' : 'none';
+    });
+    chatPanel.style.display = (target === 'queue' || target === 'review') ? 'flex' : 'none';
+
+    if (target === 'review') {
+      loadReviewPanel(currentReviewIndex);
+    } else if (target === 'queue') {
+      content.innerHTML = originalPanelHTML;
+      document.querySelector('.chat-panel_inputWrap').innerHTML = originalInputWrapHTML;
+      runSequence();
+    }
+  });
+});
+
+// ============ AI ACTIONS VIEW MORE ============
+const aiActionsContainer = document.querySelector('.ai-actions_container');
+const aiActionsViewMoreBtn = document.querySelector('.view-more_btn');
+const aiActionsBtnText = aiActionsViewMoreBtn.querySelector('strong');
+const aiActionsBtnIcon = aiActionsViewMoreBtn.querySelector('svg');
+
+function aiActionsIsAtBottom() {
+  const hasOverflow = aiActionsContainer.scrollHeight > aiActionsContainer.clientHeight;
+  if (!hasOverflow) return false;
+  return aiActionsContainer.scrollTop + aiActionsContainer.clientHeight >= aiActionsContainer.scrollHeight - 5;
+}
+
+function aiActionsUpdateButtonState() {
+  if (aiActionsIsAtBottom()) {
+    aiActionsBtnText.textContent = 'Back to top';
+    aiActionsBtnIcon.style.transform = 'rotate(180deg)';
+  } else {
+    aiActionsBtnText.textContent = 'View more';
+    aiActionsBtnIcon.style.transform = 'rotate(0deg)';
+  }
+}
+
+aiActionsViewMoreBtn.addEventListener('click', () => {
+  if (aiActionsIsAtBottom()) {
+    aiActionsContainer.scrollTo({ top: 0, behavior: 'smooth' });
+  } else {
+    aiActionsContainer.scrollBy({ top: 300, behavior: 'smooth' });
+  }
+});
+
+aiActionsContainer.addEventListener('scroll', aiActionsUpdateButtonState);
+aiActionsUpdateButtonState();
+
+// HOW IT WORKS //
+const tabs = document.querySelectorAll('.wf-tab');
+const panels = document.querySelectorAll('.wf-panel');
+
+function show(i) {
+  tabs.forEach((t, n) => t.classList.toggle('is-active', n === i));
+  panels.forEach((p, n) => p.classList.toggle('is-active', n === i));
+}
+
+tabs.forEach((tab, i) => {
+  ['mouseenter', 'focus', 'click'].forEach(evt =>
+    tab.addEventListener(evt, () => show(i))
+  );
+});
+
+show(0); // default: visual 1 + tab 1
