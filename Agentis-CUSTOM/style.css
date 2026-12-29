@@ -4302,20 +4302,14 @@ font-size: 1.1rem;
 
 /* Agentis inset section experiment — a dark outer canvas, not a redesign of the app. */
 .agentis-marketing{
-  --section-gutter:10px;
+  --section-gutter:22px;
   --section-radius:12px;
   background:#202124;
 }
-.agentis-marketing main{padding:var(--section-gutter) var(--section-gutter) 0}
-.agentis-marketing main>section:not([hidden]){
-  margin:0 0 var(--section-gutter);
-  border-radius:var(--section-radius);
-  border-block:0;
-}
-.agentis-marketing .agentis-footer{
-  margin:0 var(--section-gutter) var(--section-gutter);
-  border-radius:var(--section-radius)
-}
+.agentis-marketing main{padding:14px var(--section-gutter) 0}
+.agentis-marketing main>section:not([hidden]){margin:0;border-radius:0}
+.agentis-marketing main>.product{border-radius:var(--section-radius) var(--section-radius) 0 0}
+.agentis-marketing .agentis-footer{margin:0 var(--section-gutter);border-radius:0}
 .agentis-marketing .agentis-close{
   background:#202124;
   border:0;
@@ -4331,5 +4325,6 @@ font-size: 1.1rem;
 }
 .agentis-marketing .agentis-close .nav-cta-btn:hover{background:#e8e5ff;border-color:#e8e5ff;color:#171717}
 @media(max-width:50em){
-  .agentis-marketing{--section-gutter:6px;--section-radius:9px}
+  .agentis-marketing{--section-gutter:9px;--section-radius:9px}
+  .agentis-marketing main{padding-top:8px}
 }
