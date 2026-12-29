@@ -4297,13 +4297,14 @@ font-size: 1.1rem;
 /* Pricing-only trial of Gabe's supplied text texture. */
 .agentis-marketing .plans-section{
   background:#f6f6f3 linear-gradient(#ffffff99,#ffffff99) center / cover no-repeat;
-  background-image:linear-gradient(#ffffff99,#ffffff99),url("agentis-text-texture.svg");
+  background-image:radial-gradient(ellipse 48% 45% at 50% 28%,#fff 0%,#fffffff5 34%,#ffffff99 100%),url("agentis-text-texture.svg");
 }
 .agentis-marketing .plans-section::before{content:none}
 @media(max-width:50em){
   .agentis-marketing .plans-section{
-    background-size:auto 680px;
+    background-image:radial-gradient(ellipse 95% 23% at 50% 12%,#fff 0%,#fffffff5 35%,#ffffff99 100%),url("agentis-text-texture.svg");
+    background-size:100% 100%,auto 680px;
     background-position:center top;
-    background-repeat:repeat-y;
+    background-repeat:no-repeat,repeat-y;
   }
 }
