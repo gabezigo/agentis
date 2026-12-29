@@ -4302,13 +4302,24 @@ font-size: 1.1rem;
 
 /* Agentis inset section experiment — a dark outer canvas, not a redesign of the app. */
 .agentis-marketing{
-  --section-gutter:22px;
+  --section-gutter:16px;
   --section-radius:12px;
-  background:#202124;
+  background:#202124 linear-gradient(#202124d1,#202124d1);
+  background-image:linear-gradient(#202124d1,#202124d1),url("agentis-text-texture.svg");
+  background-size:100% 100%,100% 714px;
+  background-repeat:no-repeat,repeat-y;
+  background-position:center top;
+  padding-top:10px;
 }
-.agentis-marketing main{padding:14px var(--section-gutter) 0}
+.agentis-marketing #desktop-header{
+  width:calc(100% - var(--section-gutter) - var(--section-gutter));
+  margin:0 auto;
+  border-radius:var(--section-radius) var(--section-radius) 0 0;
+  background:var(--paper);
+}
+.agentis-marketing main{padding:0 var(--section-gutter)}
 .agentis-marketing main>section:not([hidden]){margin:0;border-radius:0}
-.agentis-marketing main>.product{border-radius:var(--section-radius) var(--section-radius) 0 0}
+.agentis-marketing main>.product{border-radius:0}
 .agentis-marketing .agentis-footer{margin:0 var(--section-gutter);border-radius:0}
 .agentis-marketing .agentis-close{
   background:#202124;
@@ -4324,7 +4335,22 @@ font-size: 1.1rem;
   background:#fff;color:#161616;border-color:#fff;
 }
 .agentis-marketing .agentis-close .nav-cta-btn:hover{background:#e8e5ff;border-color:#e8e5ff;color:#171717}
+.agentis-marketing .testiomonials .tab-content-container{
+  background:#202124;
+  border-color:#38393d;
+}
+.agentis-marketing .testiomonials .tab-content-container::before{
+  background:url("agentis-text-texture.svg") center / 108% 119% no-repeat;
+  opacity:.19;mask-image:none;
+}
+.agentis-marketing .testiomonials .tab-content-container::after{content:none}
 @media(max-width:50em){
-  .agentis-marketing{--section-gutter:9px;--section-radius:9px}
-  .agentis-marketing main{padding-top:8px}
+  .agentis-marketing{--section-gutter:8px;--section-radius:9px;padding-top:8px}
+  .agentis-marketing #mobile-header{
+    top:8px;left:var(--section-gutter);
+    width:calc(100% - var(--section-gutter) - var(--section-gutter));
+    border-radius:var(--section-radius) var(--section-radius) 0 0;
+    background:var(--paper);
+  }
+  .agentis-marketing main>.product{border-radius:var(--section-radius) var(--section-radius) 0 0}
 }
