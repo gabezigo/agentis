@@ -4630,3 +4630,51 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .plans .plan-name{margin-bottom:1.8rem}
   .agentis-marketing .plans .price,.agentis-marketing .plans .plan-description{min-height:0}
 }
+
+/* Compact workflow viewport, without changing the app's type scale. */
+.agentis-marketing .workflow .wf-stage{--workflow-height:clamp(40rem,57svh,48rem);padding-block:2.6rem}
+.agentis-marketing .workflow .wf-panel>div:first-child{
+  height:var(--workflow-height)!important;
+  min-height:0;display:flex!important;flex-direction:column;
+}
+.agentis-marketing .workflow .wf-panel .app-header{flex:none}
+.agentis-marketing .workflow .wf-panel :is(.live-chat,.act-wrap,.ticket-queue,.rv-wrap,.ln-wrap){
+  flex:1 1 0;height:auto;min-height:0;overflow:auto;scrollbar-width:thin;
+}
+.agentis-marketing .workflow .wf-panel .live-chat{grid-template-rows:minmax(0,1fr)}
+.agentis-marketing .workflow .wf-panel .live-main{min-height:0}
+.agentis-marketing .workflow .wf-panel .live-title{padding-top:1.6rem}
+.agentis-marketing .workflow .wf-panel .live-thread{padding-top:1.6rem;gap:1.45rem;overflow-y:auto;scrollbar-width:thin}
+.agentis-marketing .workflow .wf-panel .live-thread::before{top:4.6rem}
+.agentis-marketing .workflow .wf-panel .live-composer{flex:none;margin-bottom:1.5rem}
+.agentis-marketing .workflow .wf-panel .live-props{overflow-y:auto;min-height:0}
+.agentis-marketing .workflow .wf-panel .ln-feed{height:auto;min-height:0;overflow-y:auto}
+@media(max-width:50em){
+  .agentis-marketing .workflow .wf-stage{--workflow-height:clamp(38rem,63svh,48rem);padding-block:1rem}
+  .agentis-marketing .workflow .wf-panel .live-chat{min-height:0}
+}
+
+/* Interior pricing composition: plan, audience, rate, inclusions. */
+.agentis-marketing .plans .plan-intro{
+  display:flex;flex-direction:column;gap:.9rem;min-height:9rem;
+}
+.agentis-marketing .plans .plan-name{
+  font-size:2.3rem;font-weight:500;letter-spacing:-.035em;
+  margin:0;line-height:1.2;text-transform:none;
+}
+.agentis-marketing .plans .plan-description{
+  min-height:0;margin:0;line-height:1.5;font-size:1.65rem;text-wrap:pretty;
+}
+.agentis-marketing .plans .price{
+  display:flex;align-items:baseline;gap:.75rem;min-height:6rem;
+  line-height:1.1;margin:2rem 0 0;
+}
+.agentis-marketing .plans .price-numb{font-size:clamp(4rem,4.8vw,5rem);letter-spacing:-.055em}
+.agentis-marketing .plans .price-unit{font-size:1.5rem;line-height:1.4}
+.agentis-marketing .plans .price-custom{font-size:3rem;align-items:center;letter-spacing:-.035em}
+.agentis-marketing .plans .plan-features{margin-top:1.6rem;padding-top:2.2rem;gap:1.7rem}
+.agentis-marketing .plans .plan-features li{padding-left:2.3rem;line-height:1.45}
+@media(max-width:50em){
+  .agentis-marketing .plans .plan-intro{min-height:0}
+  .agentis-marketing .plans .price{min-height:0;margin-top:2.4rem}
+}
