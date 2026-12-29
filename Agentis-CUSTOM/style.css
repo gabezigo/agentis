@@ -4296,7 +4296,8 @@ font-size: 1.1rem;
 
 /* Pricing-only trial of Gabe's supplied text texture. */
 .agentis-marketing .plans-section{
-  background:#f6f6f3 url("agentis-text-texture.svg") center center / cover no-repeat;
+  background:#f6f6f3 linear-gradient(#ffffff99,#ffffff99) center / cover no-repeat;
+  background-image:linear-gradient(#ffffff99,#ffffff99),url("agentis-text-texture.svg");
 }
 .agentis-marketing .plans-section::before{content:none}
 @media(max-width:50em){
