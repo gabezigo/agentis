@@ -4294,26 +4294,13 @@ font-size: 1.1rem;
 }
 @media(max-width:50em){.agentis-marketing .plan:nth-child(2){box-shadow:none;border-top-color:#d5d3ce!important}}
 
-/* Shared light section surface; artwork and app panels remain unchanged. */
-.agentis-marketing .plans-section{
-  background:#f6f6f3 linear-gradient(#f6f6f38c,#f6f6f38c);
-  background-image:linear-gradient(#f6f6f38c,#f6f6f38c),url("agentis-text-texture.svg");
+/* One subtle ivory texture, shared across the light marketing sections. */
+.agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials){
+  background-color:#f6f6f3;
+  background-image:linear-gradient(#f6f6f3cc,#f6f6f3cc),url("agentis-ivory-dots.svg");
   background-position:center;
-  background-size:100% 100%,108% 119%;
+  background-size:100% 100%,cover;
   background-repeat:no-repeat;
-}
-.agentis-marketing :is(.benefits,.workflow,.testiomonials){
-  background:#f6f6f3;
-}
-.agentis-marketing :is(.workflow,.testiomonials){
-  background:#f6f6f3 linear-gradient(#f6f6f333,#f6f6f333);
-  background-image:linear-gradient(#f6f6f333,#f6f6f333),url("agentis-ivory-dots.svg");
-  background-position:center;
-  background-size:cover;
-  background-repeat:no-repeat;
-}
-.agentis-marketing .workflow{
-  background-image:linear-gradient(#f6f6f3a6,#f6f6f3a6),url("agentis-ivory-dots.svg");
 }
 .agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials)::before{content:none}
 .agentis-marketing .benefits .grid-layout{background:#f6f6f3}
@@ -4526,3 +4513,6 @@ html[data-agentis-detail] .agentis-marketing .testiomonials .tab-content-contain
 .agentis-marketing .accent-preview-detail button{padding:0;font-size:18px;font-weight:400}
 .agentis-marketing .accent-preview :is(button,select):focus-visible{outline:2px solid #fff;outline-offset:2px}
 .agentis-marketing .accent-preview-detail button:hover{background:#393a3e}
+
+/* The dark customer story card does not need corner flags. */
+html[data-agentis-detail="flags"] .agentis-marketing .testiomonials .tab-content-container::after{content:none}
