@@ -4299,11 +4299,7 @@ font-size: 1.1rem;
   background:#f6f6f3 url("agentis-text-texture.svg") center / 108% 119% no-repeat;
 }
 .agentis-marketing :is(.benefits,.workflow,.testiomonials){
-  background:#f6f6f3 linear-gradient(#f6f6f399,#f6f6f399) center / cover no-repeat;
-  background-image:linear-gradient(#f6f6f399,#f6f6f399),url("agentis-text-texture.svg");
-  background-size:100% 100%,108% clamp(620px,45vw,790px);
-  background-position:center,center;
-  background-repeat:no-repeat,repeat-y;
+  background:#f6f6f3;
 }
 .agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials)::before{content:none}
 .agentis-marketing .benefits .grid-layout{background:#f6f6f3}
