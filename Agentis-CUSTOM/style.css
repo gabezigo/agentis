@@ -3889,14 +3889,14 @@ font-size: 1.1rem;
 .agentis-marketing .wf-tab.is-active span{color:var(--indigo--accent)}
 .agentis-marketing .workflow .act-card,.agentis-marketing .workflow .app-request{box-shadow:0 10px 25px -20px #24222338}
 .agentis-marketing .plans-section{border-top:1px solid var(--rule-soft);background:var(--paper-white)}
-.agentis-marketing .plans{border:1px solid var(--rule-soft);border-radius:.6rem;overflow:hidden;align-items:stretch;background:#fff}
+.agentis-marketing .plans{border:1px solid var(--rule-soft);border-radius:.6rem;overflow:hidden;align-items:stretch;}
 .agentis-marketing .plan{border:0!important;padding:2.8rem 2.4rem 2.6rem}
 .agentis-marketing .plan+.plan{border-left:1px solid var(--rule-soft)!important}
 .agentis-marketing .plan-name{margin-bottom:3rem;font-size:1.2rem;color:#55525a;letter-spacing:.04em}
 .agentis-marketing .price{font-size:2.45rem;letter-spacing:-.04em;line-height:1.25;margin-bottom:1.2rem;white-space:normal}
 .agentis-marketing .plan-description{font-size:1.5rem;line-height:1.55;min-height:6.2rem;color:var(--type-sub)}
 .agentis-marketing .plan .t-logos_cta{padding-top:2.8rem;font-size:1.35rem;letter-spacing:-.015em}
-.agentis-marketing .plan:nth-child(2){background:#f8f7ff}
+
 .agentis-marketing .testiomonials{border-top:1px solid var(--rule-soft);background:var(--paper)}
 .agentis-marketing .testiomonials .tab-content-container{background:#111117;box-shadow:0 12px 34px -22px #24203665;border-radius:.7rem;isolation:isolate}
 .agentis-marketing .testiomonials .tab-content-container::before{background-image:radial-gradient(#f1efff49 .65px,transparent 1px);background-size:7px 7px;mask-image:radial-gradient(ellipse 86% 85% at 94% 100%,#000 0%,transparent 85%)}
@@ -4051,16 +4051,10 @@ font-size: 1.1rem;
 }
 .agentis-marketing .plan{
   position:relative;isolation:isolate;min-width:0;padding:3rem 2.6rem 2.8rem;
-  background:linear-gradient(155deg,#f8f7f4 0%,#fff 58%,#f9f8f6 100%);
+  
 }
-.agentis-marketing .plan:nth-child(2){
-  background:linear-gradient(155deg,#efedf8 0%,#fcfbff 48%,#f8f7fa 100%)
-}
-.agentis-marketing .plan::before{
-  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
-  background-image:linear-gradient(#4d484f0a 1px,transparent 1px),linear-gradient(90deg,#4d484f0a 1px,transparent 1px);
-  background-size:8px 8px;mask-image:radial-gradient(ellipse 85% 70% at 100% 0%,#000,transparent 80%)
-}
+
+
 .agentis-marketing .plan+.plan{border-color:#d8d4ce!important}
 .agentis-marketing .plan-name{
   font-size:1.3rem;color:#24212a;letter-spacing:.04em;margin-bottom:2.6rem;
@@ -4211,15 +4205,12 @@ font-size: 1.1rem;
   position:relative;
 }
 .agentis-marketing .plan{
-  border-top:2px solid #282828;background:#f8f7f4;padding:3rem 2.6rem 2.7rem
+  border-top:2px solid #282828;padding:3rem 2.6rem 2.7rem
 }
 .agentis-marketing .plan:nth-child(2){
-  border-top-color:var(--draft-indigo)!important;background:#fff;box-shadow:inset 0 1px 0 var(--draft-indigo)
+  border-top-color:var(--draft-indigo)!important;box-shadow:inset 0 1px 0 var(--draft-indigo)
 }
-.agentis-marketing .plan::before{
-  background-image:linear-gradient(135deg,#2222220d 1px,transparent 1px);
-  background-size:7px 7px;mask-image:radial-gradient(ellipse 65% 47% at 100% 0%,#000 0%,transparent 88%)
-}
+
 .agentis-marketing .plan-name{color:#171717;border-color:#d7d5d0;font-size:1.2rem;letter-spacing:.045em}
 .agentis-marketing .plan:nth-child(2) .plan-name{color:var(--draft-indigo)}
 .agentis-marketing .plans .price,.agentis-marketing .price-numb{color:#141414}
@@ -4288,11 +4279,8 @@ font-size: 1.1rem;
 .agentis-marketing .workflow .wf-tab{padding-top:.5rem}
 .agentis-marketing .workflow .wf-tab::before,.agentis-marketing .workflow .wf-tab::after{content:none!important}
 .agentis-marketing .workflow .wf-tab.is-active{color:var(--draft-indigo)}
-.agentis-marketing .plan:nth-child(2)::before{
-  background-image:radial-gradient(#5148b848 .7px,transparent .95px);background-size:7px 7px;
-  mask-image:radial-gradient(ellipse 65% 65% at 100% 0%,#000 0%,transparent 85%)
-}
-@media(max-width:50em){.agentis-marketing .plan:nth-child(2){box-shadow:none;border-top-color:#d5d3ce!important}}
+
+@media(max-width:50em){.agentis-marketing .plan:nth-child(2){border-top-color:#d5d3ce!important}}
 
 /* One subtle ivory texture, shared across the light marketing sections. */
 .agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials){
@@ -4409,9 +4397,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plan-description{font-size:1.5rem;line-height:1.55;color:#625e58}
 .agentis-marketing .plan .t-logos_cta{font-size:1.25rem;font-weight:500}
 .agentis-marketing .plan .t-logos_cta:hover{color:color-mix(in srgb,var(--indigo--accent) 75%,black)}
-.agentis-marketing .plan:nth-child(2)::before{
-  background-image:radial-gradient(color-mix(in srgb,var(--indigo--accent) 20%,transparent) .7px,transparent .95px)
-}
+
 .agentis-marketing .testiomonials .tab-label{font-size:1.25rem;font-weight:500;color:#5c5954}
 .agentis-marketing .testiomonials input:checked+label{font-weight:500}
 .agentis-marketing .testiomonials .test-description{font-size:1.6rem;font-weight:400;line-height:1.6}
@@ -4464,21 +4450,24 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* Original card surfaces, with crisp white edge highlights. */
 .agentis-marketing .benefits .grid-layout,
 .agentis-marketing .plans{
-  background:#fff;border:1px solid #fff;border-radius:5px;
+  border:1px solid #fff;border-radius:5px;
   box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;
   overflow:hidden;
 }
+.agentis-marketing .benefits .grid-layout{background:#fff}
+.agentis-marketing .plans{background:#f8f7f4}
+
 .agentis-marketing .benefits .quadrant,
 .agentis-marketing .benefits .quadrant:nth-child(even){
   background:#f6f6f3;border-color:#eeedea;
 }
 .agentis-marketing .benefits .quadrant::before{content:none}
 .agentis-marketing .plans .plan{
-  background:#f8f7f4;box-shadow:none;border:0!important;
+ border:0!important;
 }
-.agentis-marketing .plans .plan:nth-child(2){background:#fff;box-shadow:none;border:0!important}
+.agentis-marketing .plans .plan:nth-child(2){border:0!important}
 .agentis-marketing .plans .plan+.plan{border-left:1px solid #eeedea!important}
-.agentis-marketing .plans .plan::before{content:none}
+
 .agentis-marketing .plans .plan-name{border-color:#eeedea}
 .agentis-marketing .plans .plan .t-logos_cta{border-color:#eeedea}
 
