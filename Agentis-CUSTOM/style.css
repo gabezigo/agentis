@@ -4475,15 +4475,17 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .plan-name{border-color:#eeedea}
 .agentis-marketing .plans .plan .t-logos_cta{border-color:#eeedea}
 
-/* Neutral showroom surface behind the original workflow panels. */
+/* Signature charcoal showcase behind the light workflow panels. */
 .agentis-marketing .workflow .wf-stage{
   --showcase-inset:clamp(2.8rem,4vw,5.6rem);
   padding:var(--showcase-inset);
   margin-inline:calc(-1 * var(--showcase-inset));
   border:1px solid #fff;border-radius:1.1rem;
-  background-color:#e4e3df;
-  background-image:radial-gradient(#33333215 .65px,transparent .85px),linear-gradient(125deg,#deddd9,#eeede9 90%);
-  background-size:7px 7px,100% 100%;
+  background-color:#202124;
+  background-image:linear-gradient(#202124cf,#202124cf),url("agentis-text-texture.svg");
+  background-position:center;
+  background-size:100% 100%,108% 119%;
+  background-repeat:no-repeat;
   box-shadow:none;
 }
 .agentis-marketing .workflow .wf-stage::before,
@@ -4587,44 +4589,44 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .plan:nth-child(2) .plan-features li::before{border-color:var(--accent-on-dark)}
 .agentis-marketing .plans .plan:nth-child(2) .t-logos_cta{color:var(--accent-on-dark);border-color:#ffffff26}
 
-/* Standalone pricing surfaces, aligned across the three plans. */
+/* Pricing: one connected surface with a consistent editorial type scale. */
 .agentis-marketing .plans{
-  background:none;border:0;box-shadow:none;overflow:visible;
-  gap:1.2rem;align-items:stretch;
+  background:#fff;border:1px solid #fff;border-radius:.7rem;
+  gap:0;align-items:stretch;overflow:hidden;
+  box-shadow:0 1px 0 #dedbd5,0 14px 32px -24px #22222248;
 }
-.agentis-marketing .plans .plan,
-.agentis-marketing .plans .plan+.plan{
-  border:1px solid #fff!important;border-radius:.65rem;
-  padding:3.2rem 2.7rem 3.4rem;
-  box-shadow:0 1px 2px #2222220d,0 12px 25px -21px #22222240;
+.agentis-marketing .plans .plan:not(:nth-child(2)){
+  background:#f8f7f4;
 }
-.agentis-marketing .plans .plan:not(:nth-child(2)){background:#fff}
-.agentis-marketing .plans .plan:nth-child(2){
-  border:1px solid #fff!important;
-  box-shadow:0 12px 25px -20px #22222255;
+.agentis-marketing .plans .plan{
+  padding:3.3rem 3rem 3.5rem;
 }
+.agentis-marketing .plans .plan+.plan{border-left:1px solid #fff!important}
 .agentis-marketing .plans .plan-name{
-  font-size:1.65rem;letter-spacing:.025em;margin:0 0 2.6rem;
+  font-family:inherit;text-transform:none;letter-spacing:-.02em;
+  font-size:2.15rem;line-height:1.2;font-weight:500;
+  margin:0 0 2.8rem;padding:0;border:0;
 }
 .agentis-marketing .plans .price{
-  min-height:5.5rem;margin:0 0 1.4rem;align-items:baseline;
-  font-size:2.9rem;font-weight:500;
+  min-height:5.7rem;margin:0 0 1.3rem;align-items:baseline;
+  font-size:2.8rem;font-weight:500;
 }
 .agentis-marketing .plans .price-numb{
-  font-size:clamp(3.8rem,4.1vw,4.8rem);font-weight:500;line-height:1.05;
+  font-size:clamp(3.6rem,4.4vw,4.7rem);font-weight:500;line-height:1.06;
 }
-.agentis-marketing .plans .price-unit{font-size:1.45rem}
-.agentis-marketing .plans .plan-description{
-  min-height:5.5rem;line-height:1.55;
-}
+.agentis-marketing .plans .plan:first-child .price-numb{color:var(--indigo--accent)}
+.agentis-marketing .plans .price-unit{font-size:1.5rem;letter-spacing:0}
+.agentis-marketing .plans .plan-description{min-height:6rem;line-height:1.55}
 .agentis-marketing .plans .plan-features{
-  margin-top:2.4rem;padding-top:2.2rem;gap:1.4rem;
+  margin-top:2.3rem;padding-top:2.1rem;gap:1.5rem;
+  font-size:1.6rem;line-height:1.45;
 }
 @media(max-width:56em){
-  .agentis-marketing .plans .plan,.agentis-marketing .plans .plan+.plan{padding:2.8rem 2.1rem}
+  .agentis-marketing .plans .plan{padding:2.8rem 2.2rem}
 }
 @media(max-width:50em){
-  .agentis-marketing .plans{gap:1rem}
-  .agentis-marketing .plans .plan,.agentis-marketing .plans .plan+.plan{padding:2.7rem}
+  .agentis-marketing .plans .plan{padding:2.8rem}
+  .agentis-marketing .plans .plan+.plan{border-left:0!important;border-top:1px solid #fff!important}
+  .agentis-marketing .plans .plan-name{margin-bottom:1.8rem}
   .agentis-marketing .plans .price,.agentis-marketing .plans .plan-description{min-height:0}
 }
