@@ -4475,14 +4475,37 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .plan-name{border-color:#eeedea}
 .agentis-marketing .plans .plan .t-logos_cta{border-color:#eeedea}
 
-/* Use the product panel itself, not an additional surrounding case. */
+/* Appixly perspective, adapted to Agentis's light canvas. */
 .agentis-marketing .workflow .wf-stage{
-  padding:0;border:0;background:transparent;border-radius:.8rem;
-  box-shadow:0 0 0 1px #fff,0 3px 7px #23211e10,0 20px 35px -20px #29262138;
+  padding:0;border:0;background:transparent;border-radius:0;
+  box-shadow:none;perspective:1500px;perspective-origin:50% 0;
 }
-.agentis-marketing .workflow .wf-stage::before{content:none}
+.agentis-marketing .workflow .wf-stage::before,
+.agentis-marketing .workflow .wf-stage::after{content:none;display:none}
+.agentis-marketing .workflow .wf-panel{
+  transform-origin:top center;
+  transform:translateY(10px) rotateX(24deg) scale(.90);
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 43%,#000d 63%,#0006 83%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 0%,#000 43%,#000d 63%,#0006 83%,transparent 100%);
+}
+.agentis-marketing .workflow .wf-panel.is-active{
+  transform:rotateX(24deg) scale(.92);
+}
 .agentis-marketing .workflow .wf-panel>div:first-child{
   border:1px solid #fff!important;border-radius:.8rem!important;
+  box-shadow:0 0 0 1px #d9d7d2,0 12px 24px -18px #34322c45;
+}
+@media(max-width:50em){
+  .agentis-marketing .workflow .wf-stage{perspective:1000px}
+  .agentis-marketing .workflow .wf-panel,
+  .agentis-marketing .workflow .wf-panel.is-active{
+    transform:rotateX(5deg) scale(.975);
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 76%,#000b 89%,transparent 100%);
+    mask-image:linear-gradient(to bottom,#000 0%,#000 76%,#000b 89%,transparent 100%);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .agentis-marketing .workflow .wf-panel{transition:none}
 }
 @media(max-width:50em){
   .agentis-marketing .plans .plan+.plan{border-left:0!important;border-top:1px solid #eeedea!important}
