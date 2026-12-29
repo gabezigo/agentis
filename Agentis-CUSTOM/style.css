@@ -4301,6 +4301,13 @@ font-size: 1.1rem;
 .agentis-marketing :is(.benefits,.workflow,.testiomonials){
   background:#f6f6f3;
 }
+.agentis-marketing :is(.workflow,.testiomonials){
+  background:#f6f6f3 linear-gradient(#f6f6f333,#f6f6f333);
+  background-image:linear-gradient(#f6f6f333,#f6f6f333),url("agentis-ivory-dots.svg");
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
 .agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials)::before{content:none}
 .agentis-marketing .benefits .grid-layout{background:#f6f6f3}
 .agentis-marketing .benefits .quadrant,
