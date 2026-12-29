@@ -4487,3 +4487,67 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:50em){
   .agentis-marketing .plans .plan+.plan{border-left:0!important;border-top:1px solid #eeedea!important}
 }
+
+/* Readable marketing labels and links; keep the existing heading weights. */
+.agentis-marketing .benefits .fig-label{font-size:1.4rem;letter-spacing:.055em}
+.agentis-marketing .workflow .wf-tab{font-size:1.45rem;letter-spacing:.015em}
+.agentis-marketing .workflow .wf-tabs{gap:1.4rem}
+.agentis-marketing .t-logos_text{font-size:1.45rem}
+.agentis-marketing .trust-logos .t-logos_cta{font-size:1.55rem}
+.agentis-marketing .testiomonials .tab-label{font-size:1.55rem;letter-spacing:.015em}
+.agentis-marketing .testiomonials .test-number{font-size:1.45rem}
+.agentis-marketing .testiomonials .test-customer span{font-size:1.4rem;letter-spacing:.12em}
+.agentis-marketing .testiomonials .story-link{font-size:1.6rem}
+.agentis-marketing .agentis-footer-grid nav h2{font-size:1.7rem}
+.agentis-marketing .agentis-footer-grid nav a,.agentis-marketing .agentis-footer-brand p{font-size:1.6rem}
+.agentis-marketing .agentis-footer-bottom,.agentis-marketing .agentis-footer-bottom a{font-size:1.5rem}
+
+/* Marketing action buttons — no arrow ornaments, just a crisp edge and tactile depth. */
+.agentis-marketing .nav-cta-btn{
+  justify-content:center;gap:0;white-space:nowrap;
+  padding:1.15rem 1.9rem;min-height:4.2rem;border-radius:.65rem;
+  font-size:1.5rem;font-weight:500;line-height:1.25;
+  background:linear-gradient(#29292d,#19191b);
+  border:1px solid #151516;color:#fff;
+  box-shadow:inset 0 1px 0 #ffffff25,0 2px 5px #11111125;
+}
+.agentis-marketing .nav-cta-btn:hover{background:#303035;transform:translateY(-1px)}
+.agentis-marketing .agentis-close .nav-cta-btn{
+  background:linear-gradient(#fff,#f3f2ef);color:#171717;border:1px solid #fff;
+  padding:1.35rem 2.3rem;min-height:4.6rem;font-size:1.6rem;
+  box-shadow:inset 0 1px 0 #fff,0 4px 10px #0003;
+}
+.agentis-marketing .agentis-close .nav-cta-btn:hover{background:#fff;border-color:#fff;color:#171717}
+
+/* Pricing includes the existing plan features directly, with one shared card surface. */
+.agentis-marketing .plans .plan{padding:3rem 2.8rem 3.2rem}
+.agentis-marketing .plans .plan-name{
+  font-size:1.5rem;letter-spacing:.04em;font-weight:500;
+  border:0;padding:0;margin-bottom:2rem;
+}
+.agentis-marketing .plans .price{min-height:4.4rem;margin-bottom:1.2rem}
+.agentis-marketing .plans .price-unit{font-size:1.5rem}
+.agentis-marketing .plans .plan-description{font-size:1.65rem;line-height:1.5;min-height:5rem;margin-bottom:0}
+.agentis-marketing .plan-features{
+  list-style:none;padding:1.9rem 0 0;margin:2.2rem 0 0;
+  border-top:1px solid #e2e0da;
+  display:grid;gap:1.3rem;
+  font-size:1.55rem;line-height:1.5;font-weight:400;color:#393733;
+}
+.agentis-marketing .plan-features li{position:relative;padding-left:2.1rem}
+.agentis-marketing .plan-features li::before{
+  content:"";position:absolute;left:.25rem;top:.45rem;width:.5rem;height:.9rem;
+  border:solid var(--indigo--accent);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)
+}
+@media(max-width:56em){
+  .agentis-marketing .plans .plan{padding:2.6rem 2.1rem}
+}
+@media(max-width:50em){
+  .agentis-marketing .plans .price,.agentis-marketing .plans .plan-description{min-height:0}
+  .agentis-marketing .plans .plan{padding:2.8rem 2.5rem}
+}
+@media(max-width:38em){
+  .agentis-marketing .workflow .wf-tab{font-size:1.35rem;white-space:normal;flex:1 1 42%}
+  .agentis-marketing .nav-cta-btn{font-size:1.4rem;min-height:3.8rem;padding:.95rem 1.3rem}
+  .agentis-marketing .agentis-close .nav-cta-btn{font-size:1.5rem}
+}
