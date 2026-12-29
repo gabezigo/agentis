@@ -4300,11 +4300,11 @@ font-size: 1.1rem;
 }
 .agentis-marketing .plans-section::before{content:none}
 
-/* Agentis inset section experiment — a white outer canvas, not a redesign of the app. */
+/* Agentis inset section experiment — a dark outer canvas, not a redesign of the app. */
 .agentis-marketing{
   --section-gutter:10px;
   --section-radius:12px;
-  background:#fff;
+  background:#202124;
 }
 .agentis-marketing main{padding:var(--section-gutter) var(--section-gutter) 0}
 .agentis-marketing main>section:not([hidden]){
@@ -4316,22 +4316,6 @@ font-size: 1.1rem;
   margin:0 var(--section-gutter) var(--section-gutter);
   border-radius:var(--section-radius)
 }
-.agentis-marketing .workflow{
-  background:#202124;
-}
-.agentis-marketing .workflow::before{
-  background:url("agentis-text-texture.svg") center / 108% 119% no-repeat;
-  opacity:.21;mask-image:none;
-}
-.agentis-marketing .workflow .section-head{color:#aaa2ff}
-.agentis-marketing .workflow .section-head span{color:#e5e5e8}
-.agentis-marketing .workflow .wf-stage{
-  border-color:#4e4e54;
-  box-shadow:0 1px 0 #fff inset,0 16px 40px -10px #0009,0 32px 48px -25px #000c;
-}
-.agentis-marketing .workflow .wf-stage::before{opacity:.38}
-.agentis-marketing .workflow .wf-tab{color:#d8d8dd}
-.agentis-marketing .workflow .wf-tab.is-active{color:#aaa2ff}
 .agentis-marketing .agentis-close{
   background:#202124;
   border:0;
