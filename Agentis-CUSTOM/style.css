@@ -4374,33 +4374,3 @@ font-size: 1.1rem;
 /* Hide the visible scrollbar on the marketing homepage, without disabling scrolling. */
 html:has(>body.agentis-marketing){scrollbar-width:none}
 html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
-
-
-/* Agentis registration marks — lightweight, static accents on existing frames. */
-.agentis-marketing :is(.benefits .grid-layout,.workflow .wf-stage,.plans,.testiomonials .tab-content-container){
-  --registration-ink:var(--indigo--accent);
-}
-.agentis-marketing .testiomonials .tab-content-container{--registration-ink:#9288ff}
-.agentis-marketing .benefits .grid-layout::after{content:none}
-.agentis-marketing .benefits .grid-layout::before,
-.agentis-marketing .workflow .wf-stage::after,
-.agentis-marketing .plans::before,
-.agentis-marketing .testiomonials .tab-content-container::after{
-  content:"";
-  display:block;
-  position:absolute;
-  inset:0;
-  width:auto;
-  height:auto;
-  transform:none;
-  border-radius:0;
-  filter:none;
-  opacity:.9;
-  z-index:5;
-  pointer-events:none;
-  background:
-    linear-gradient(var(--registration-ink),var(--registration-ink)) left 9px top 4px / 1px 11px no-repeat,
-    linear-gradient(var(--registration-ink),var(--registration-ink)) left 4px top 9px / 11px 1px no-repeat,
-    linear-gradient(var(--registration-ink),var(--registration-ink)) right 9px bottom 4px / 1px 11px no-repeat,
-    linear-gradient(var(--registration-ink),var(--registration-ink)) right 4px bottom 9px / 11px 1px no-repeat;
-}
