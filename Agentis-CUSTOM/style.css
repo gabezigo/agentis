@@ -4215,7 +4215,7 @@ font-size: 1.1rem;
   border-top:3px solid #27252e;background:#fbfaf8;padding:3rem 2.6rem 2.7rem
 }
 .agentis-marketing .plan:nth-child(2){
-  border-top-color:var(--draft-indigo);background:linear-gradient(155deg,#eae7fa 0%,#f6f4ff 52%,#faf9fd 100%)
+  border-top-color:var(--draft-indigo)!important;background:linear-gradient(155deg,#eae7fa 0%,#f6f4ff 52%,#faf9fd 100%)
 }
 .agentis-marketing .plan::before{
   background-image:linear-gradient(#544c8a15 1px,transparent 1px),linear-gradient(90deg,#544c8a15 1px,transparent 1px);
