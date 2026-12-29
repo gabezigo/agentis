@@ -2707,37 +2707,115 @@
 
 
 
+
 <details class="accent-preview" id="accent-preview">
-  <summary><span class="accent-preview-swatch" aria-hidden="true"></span>Accent color</summary>
-  <div class="accent-preview-options" role="group" aria-label="Preview accent colors">
-    <button type="button" data-accent="#513BF5" title="#513BF5" aria-pressed="true" style="--swatch:#513BF5"><span class="accent-preview-swatch" aria-hidden="true"></span>Indigo</button>
-    <button type="button" data-accent="#344BFF" title="#344BFF" aria-pressed="false" style="--swatch:#344BFF"><span class="accent-preview-swatch" aria-hidden="true"></span>Cobalt</button>
-    <button type="button" data-accent="#0073C9" title="#0073C9" aria-pressed="false" style="--swatch:#0073C9"><span class="accent-preview-swatch" aria-hidden="true"></span>Azure</button>
-    <button type="button" data-accent="#8733FF" title="#8733FF" aria-pressed="false" style="--swatch:#8733FF"><span class="accent-preview-swatch" aria-hidden="true"></span>Violet</button>
-    <button type="button" data-accent="#CC2372" title="#CC2372" aria-pressed="false" style="--swatch:#CC2372"><span class="accent-preview-swatch" aria-hidden="true"></span>Fuchsia</button>
-    <button type="button" data-accent="#D62839" title="#D62839" aria-pressed="false" style="--swatch:#D62839"><span class="accent-preview-swatch" aria-hidden="true"></span>Red</button>
-    <button type="button" data-accent="#CF3708" title="#CF3708" aria-pressed="false" style="--swatch:#CF3708"><span class="accent-preview-swatch" aria-hidden="true"></span>Orange</button>
-    <button type="button" data-accent="#007D59" title="#007D59" aria-pressed="false" style="--swatch:#007D59"><span class="accent-preview-swatch" aria-hidden="true"></span>Emerald</button>
+  <summary><span class="accent-preview-swatch" aria-hidden="true"></span>Accent &amp; detail</summary>
+  <div class="accent-preview-panel">
+    <div class="accent-preview-label">Accent color</div>
+    <div class="accent-preview-current" id="accent-preview-current" aria-live="polite">Indigo · #513BF5</div>
+    <div class="accent-preview-palette" role="group" aria-label="Preview accent colors">
+      <button type="button" data-accent="#513BF5" data-name="Indigo" aria-label="Indigo #513BF5" title="Indigo #513BF5" aria-pressed="true" style="--swatch:#513BF5"></button>
+      <button type="button" data-accent="#3030FF" data-name="Ultramarine" aria-label="Ultramarine #3030FF" title="Ultramarine #3030FF" aria-pressed="false" style="--swatch:#3030FF"></button>
+      <button type="button" data-accent="#3520FF" data-name="Electric indigo" aria-label="Electric indigo #3520FF" title="Electric indigo #3520FF" aria-pressed="false" style="--swatch:#3520FF"></button>
+      <button type="button" data-accent="#0045FF" data-name="Cobalt" aria-label="Cobalt #0045FF" title="Cobalt #0045FF" aria-pressed="false" style="--swatch:#0045FF"></button>
+      <button type="button" data-accent="#344BFF" data-name="Original cobalt" aria-label="Original cobalt #344BFF" title="Original cobalt #344BFF" aria-pressed="false" style="--swatch:#344BFF"></button>
+      <button type="button" data-accent="#0057FF" data-name="Signal blue" aria-label="Signal blue #0057FF" title="Signal blue #0057FF" aria-pressed="false" style="--swatch:#0057FF"></button>
+      <button type="button" data-accent="#006BDD" data-name="Azure" aria-label="Azure #006BDD" title="Azure #006BDD" aria-pressed="false" style="--swatch:#006BDD"></button>
+      <button type="button" data-accent="#0073C9" data-name="Cerulean" aria-label="Cerulean #0073C9" title="Cerulean #0073C9" aria-pressed="false" style="--swatch:#0073C9"></button>
+      <button type="button" data-accent="#7014FF" data-name="Electric violet" aria-label="Electric violet #7014FF" title="Electric violet #7014FF" aria-pressed="false" style="--swatch:#7014FF"></button>
+      <button type="button" data-accent="#8733FF" data-name="Violet" aria-label="Violet #8733FF" title="Violet #8733FF" aria-pressed="false" style="--swatch:#8733FF"></button>
+      <button type="button" data-accent="#9800DF" data-name="Purple" aria-label="Purple #9800DF" title="Purple #9800DF" aria-pressed="false" style="--swatch:#9800DF"></button>
+      <button type="button" data-accent="#AE00C7" data-name="Orchid" aria-label="Orchid #AE00C7" title="Orchid #AE00C7" aria-pressed="false" style="--swatch:#AE00C7"></button>
+      <button type="button" data-accent="#D00078" data-name="Hot pink" aria-label="Hot pink #D00078" title="Hot pink #D00078" aria-pressed="false" style="--swatch:#D00078"></button>
+      <button type="button" data-accent="#CC2372" data-name="Fuchsia" aria-label="Fuchsia #CC2372" title="Fuchsia #CC2372" aria-pressed="false" style="--swatch:#CC2372"></button>
+      <button type="button" data-accent="#C90054" data-name="Raspberry" aria-label="Raspberry #C90054" title="Raspberry #C90054" aria-pressed="false" style="--swatch:#C90054"></button>
+      <button type="button" data-accent="#D90032" data-name="Scarlet" aria-label="Scarlet #D90032" title="Scarlet #D90032" aria-pressed="false" style="--swatch:#D90032"></button>
+      <button type="button" data-accent="#D62839" data-name="Red" aria-label="Red #D62839" title="Red #D62839" aria-pressed="false" style="--swatch:#D62839"></button>
+      <button type="button" data-accent="#CF3708" data-name="Vermilion" aria-label="Vermilion #CF3708" title="Vermilion #CF3708" aria-pressed="false" style="--swatch:#CF3708"></button>
+      <button type="button" data-accent="#D83A00" data-name="Red orange" aria-label="Red orange #D83A00" title="Red orange #D83A00" aria-pressed="false" style="--swatch:#D83A00"></button>
+      <button type="button" data-accent="#C94E00" data-name="Tangerine" aria-label="Tangerine #C94E00" title="Tangerine #C94E00" aria-pressed="false" style="--swatch:#C94E00"></button>
+      <button type="button" data-accent="#AA6800" data-name="Amber" aria-label="Amber #AA6800" title="Amber #AA6800" aria-pressed="false" style="--swatch:#AA6800"></button>
+      <button type="button" data-accent="#9B7400" data-name="Gold" aria-label="Gold #9B7400" title="Gold #9B7400" aria-pressed="false" style="--swatch:#9B7400"></button>
+      <button type="button" data-accent="#5B8200" data-name="Lime" aria-label="Lime #5B8200" title="Lime #5B8200" aria-pressed="false" style="--swatch:#5B8200"></button>
+      <button type="button" data-accent="#008037" data-name="Green" aria-label="Green #008037" title="Green #008037" aria-pressed="false" style="--swatch:#008037"></button>
+      <button type="button" data-accent="#00804C" data-name="Jade" aria-label="Jade #00804C" title="Jade #00804C" aria-pressed="false" style="--swatch:#00804C"></button>
+      <button type="button" data-accent="#007D59" data-name="Emerald" aria-label="Emerald #007D59" title="Emerald #007D59" aria-pressed="false" style="--swatch:#007D59"></button>
+      <button type="button" data-accent="#007F7F" data-name="Teal" aria-label="Teal #007F7F" title="Teal #007F7F" aria-pressed="false" style="--swatch:#007F7F"></button>
+      <button type="button" data-accent="#007C99" data-name="Ocean" aria-label="Ocean #007C99" title="Ocean #007C99" aria-pressed="false" style="--swatch:#007C99"></button>
+      <button type="button" data-accent="#007AAB" data-name="Deep aqua" aria-label="Deep aqua #007AAB" title="Deep aqua #007AAB" aria-pressed="false" style="--swatch:#007AAB"></button>
+      <button type="button" data-accent="#BF0040" data-name="Wine" aria-label="Wine #BF0040" title="Wine #BF0040" aria-pressed="false" style="--swatch:#BF0040"></button>
+      <button type="button" data-accent="#E50065" data-name="Electric rose" aria-label="Electric rose #E50065" title="Electric rose #E50065" aria-pressed="false" style="--swatch:#E50065"></button>
+      <button type="button" data-accent="#4F46E5" data-name="Classic indigo" aria-label="Classic indigo #4F46E5" title="Classic indigo #4F46E5" aria-pressed="false" style="--swatch:#4F46E5"></button>
+      <button type="button" data-accent="#FF3A00" data-name="Flame" aria-label="Flame #FF3A00" title="Flame #FF3A00" aria-pressed="false" style="--swatch:#FF3A00"></button>
+      <button type="button" data-accent="#FF006E" data-name="Punch pink" aria-label="Punch pink #FF006E" title="Punch pink #FF006E" aria-pressed="false" style="--swatch:#FF006E"></button>
+      <button type="button" data-accent="#005AFF" data-name="Neon blue" aria-label="Neon blue #005AFF" title="Neon blue #005AFF" aria-pressed="false" style="--swatch:#005AFF"></button>
+      <button type="button" data-accent="#008BD1" data-name="Bright cyan" aria-label="Bright cyan #008BD1" title="Bright cyan #008BD1" aria-pressed="false" style="--swatch:#008BD1"></button>
+    </div>
+    <div class="accent-preview-detail">
+      <label class="accent-preview-label" for="micro-detail-preview">Micro detail</label>
+      <div class="accent-preview-detail-row">
+        <select id="micro-detail-preview" aria-label="Micro detail">
+          <option value="inlay">Edge inlays</option>
+          <option value="none">No detail</option>
+          <option value="brackets">Corner brackets</option>
+          <option value="fine-brackets">Fine corner brackets</option>
+          <option value="flags">Diagonal corner flags</option>
+          <option value="slits">Corner slits</option>
+          <option value="double">Double edge ticks</option>
+          <option value="side">Opposing side notches</option>
+          <option value="center-seam">Centered edge seams</option>
+          <option value="dot">Corner dots</option>
+          <option value="ring">Corner rings</option>
+          <option value="pins">Four corner pins</option>
+          <option value="stitches">Dashed edges</option>
+          <option value="perforation">Perforated corners</option>
+          <option value="ribbon">Tapered edge tabs</option>
+          <option value="top-rule">Single accent rule</option>
+          <option value="diagonal">Diagonal edge strokes</option>
+          <option value="steps">Stepped corner</option>
+          <option value="short-cuts">Offset accent cuts</option>
+        </select>
+        <button type="button" data-detail-step="-1" aria-label="Previous micro detail">‹</button>
+        <button type="button" data-detail-step="1" aria-label="Next micro detail">›</button>
+      </div>
+    </div>
   </div>
 </details>
 <script>
 (function(){
   const picker=document.getElementById('accent-preview');
+  if(!picker)return;
   const buttons=Array.from(picker.querySelectorAll('[data-accent]'));
-  const key='agentis-accent-preview';
+  const current=picker.querySelector('#accent-preview-current');
+  const detail=picker.querySelector('#micro-detail-preview');
+  const key='agentis-accent-preview',detailKey='agentis-micro-detail-preview';
   function apply(button){
     if(!button)return;
     document.documentElement.style.setProperty('--indigo--accent',button.dataset.accent);
+    current.textContent=button.dataset.name+' · '+button.dataset.accent;
     buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
     try{localStorage.setItem(key,button.dataset.accent)}catch(e){}
   }
-  try{apply(buttons.find(button=>button.dataset.accent===localStorage.getItem(key)))}catch(e){}
+  function applyDetail(){
+    document.documentElement.dataset.agentisDetail=detail.value;
+    try{localStorage.setItem(detailKey,detail.value)}catch(e){}
+  }
+  try{
+    apply(buttons.find(button=>button.dataset.accent===localStorage.getItem(key)));
+    const saved=localStorage.getItem(detailKey);
+    if(Array.from(detail.options).some(option=>option.value===saved))detail.value=saved;
+  }catch(e){}
+  applyDetail();
   buttons.forEach(button=>button.addEventListener('click',()=>apply(button)));
+  detail.addEventListener('change',applyDetail);
+  picker.querySelectorAll('[data-detail-step]').forEach(button=>button.addEventListener('click',()=>{
+    detail.selectedIndex=(detail.selectedIndex+Number(button.dataset.detailStep)+detail.options.length)%detail.options.length;
+    applyDetail();
+  }));
   document.addEventListener('pointerdown',event=>{if(picker.open&&!picker.contains(event.target))picker.open=false});
   picker.addEventListener('keydown',event=>{if(event.key==='Escape'){picker.open=false;picker.querySelector('summary').focus()}});
 })();
 </script>
-
  <script defer src="script.js"></script>
 </body>
 </html>
