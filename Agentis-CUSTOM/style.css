@@ -57,7 +57,7 @@ radial-gradient(at 100% 100%, var(--studio-light-cool) 0, transparent 55%);
 --black09: #0009;
 --mint: #22c55e;
 --sage: #15803d;
---indigo--accent: #4F46E5;
+--indigo--accent: #513BF5;
 --indigo-secoandary: rgba(99, 102, 241, 0.08);
 
 /* dark palette */
@@ -3900,7 +3900,7 @@ font-size: 1.1rem;
 .agentis-marketing .testiomonials{border-top:1px solid var(--rule-soft);background:var(--paper)}
 .agentis-marketing .testiomonials .tab-content-container{background:#111117;box-shadow:0 12px 34px -22px #24203665;border-radius:.7rem;isolation:isolate}
 .agentis-marketing .testiomonials .tab-content-container::before{background-image:radial-gradient(#f1efff49 .65px,transparent 1px);background-size:7px 7px;mask-image:radial-gradient(ellipse 86% 85% at 94% 100%,#000 0%,transparent 85%)}
-.agentis-marketing .testiomonials .tab-content-container::after{background:linear-gradient(135deg,#4f46e515,transparent 44%),linear-gradient(315deg,#4f46e522,transparent 38%);z-index:-1}
+.agentis-marketing .testiomonials .tab-content-container::after{background:linear-gradient(135deg,#513BF515,transparent 44%),linear-gradient(315deg,#513BF522,transparent 38%);z-index:-1}
 .agentis-marketing .testiomonials .tab-content{height:31rem;padding:3rem}
 .agentis-marketing .testiomonials .test-customer{right:3rem;bottom:2.7rem}
 .agentis-marketing .testiomonials .test-description{color:#f2f0f5;line-height:1.55;max-width:40ch}
@@ -3909,7 +3909,7 @@ font-size: 1.1rem;
 .agentis-marketing .testiomonials .tabs{gap:2.4rem}
 .agentis-marketing .testiomonials .tab-label{font-size:1.3rem;letter-spacing:.015em;font-weight:500}
 .agentis-marketing .agentis-close{isolation:isolate;background:#f0effa;border-block:1px solid #dcd8ed;padding:clamp(6rem,7vw,9rem) 4rem;position:relative}
-.agentis-marketing .agentis-close::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#4f46e50a 1px,transparent 1px),linear-gradient(90deg,#4f46e50a 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000)}
+.agentis-marketing .agentis-close::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#513BF50a 1px,transparent 1px),linear-gradient(90deg,#513BF50a 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000)}
 .agentis-marketing .agentis-close .agentis-container{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:3rem}
 .agentis-marketing .agentis-close h2{font-size:clamp(2.7rem,3.3vw,3.8rem);letter-spacing:-.035em;line-height:1.19;font-weight:500;color:var(--indigo--accent);max-width:19ch;text-wrap:pretty}
 .agentis-marketing .agentis-close h2 span{color:#504e57;font-weight:400}
@@ -3992,7 +3992,7 @@ font-size: 1.1rem;
 .story-page .story-brand{background:#111117;background-image:radial-gradient(#f1efff38 .7px,transparent 1px),linear-gradient(135deg,#1d1a26,#15151c);background-size:8px 8px,100% 100%;border:1px solid #1e1d28;box-shadow:0 10px 25px -18px #25213e39}
 .story-page .story-identity{color:#8c85f4}
 .story-page .story-article h2{letter-spacing:-.035em}
-.story-page .story-article h3{color:#4f46e5}
+.story-page .story-article h3{color:#513BF5}
 
 
 /* Finish the original architectural surfaces without changing the hero. */
@@ -4078,7 +4078,7 @@ font-size: 1.1rem;
 .agentis-marketing .testiomonials{background:linear-gradient(180deg,#fdfcfb,#f8f7f5 100%)}
 .agentis-marketing .testiomonials .tab-content-container{background:#0b0b10;border:1px solid #27262d;box-shadow:0 1px 1px #302c3812,0 12px 24px -14px #17151d59}
 .agentis-marketing .testiomonials .tab-content-container::before{background-image:radial-gradient(#d9d6eb5c .65px,transparent 1px);mask-image:radial-gradient(ellipse 85% 95% at 70% 110%,#000 0%,transparent 88%)}
-.agentis-marketing .testiomonials .tab-content-container::after{background:linear-gradient(140deg,#ffffff08,transparent 26%),linear-gradient(315deg,#4f46e530,transparent 40%);z-index:-1}
+.agentis-marketing .testiomonials .tab-content-container::after{background:linear-gradient(140deg,#ffffff08,transparent 26%),linear-gradient(315deg,#513BF530,transparent 40%);z-index:-1}
 .agentis-marketing .testiomonials .story-identity{color:#7568f2}
 .agentis-marketing .testiomonials .test-customer span{color:#d9d6df}
 .agentis-marketing .testiomonials .test-description{color:#f8f7fa}
@@ -4374,3 +4374,30 @@ font-size: 1.1rem;
 /* Hide the visible scrollbar on the marketing homepage, without disabling scrolling. */
 html:has(>body.agentis-marketing){scrollbar-width:none}
 html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
+
+/* Agentis — precision edge inlays, integrated into the existing frame. */
+.agentis-marketing :is(.benefits .grid-layout,.workflow .wf-stage,.plans,.testiomonials .tab-content-container){
+  --inlay-ink:var(--indigo--accent);
+}
+.agentis-marketing .testiomonials .tab-content-container{--inlay-ink:#8b7bff}
+.agentis-marketing .benefits .grid-layout::after{content:none}
+.agentis-marketing .benefits .grid-layout::before,
+.agentis-marketing .workflow .wf-stage::after,
+.agentis-marketing .plans::before,
+.agentis-marketing .testiomonials .tab-content-container::after{
+  content:"";
+  position:absolute;
+  display:block;
+  inset:0;
+  width:auto;
+  height:auto;
+  transform:none;
+  border-radius:inherit;
+  opacity:1;
+  filter:none;
+  z-index:5;
+  pointer-events:none;
+  background:
+    linear-gradient(135deg,var(--inlay-ink) 0 88%,transparent 90%) left top / 26px 3px no-repeat,
+    linear-gradient(315deg,var(--inlay-ink) 0 88%,transparent 90%) right bottom / 26px 3px no-repeat;
+}
