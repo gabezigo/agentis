@@ -4295,8 +4295,13 @@ font-size: 1.1rem;
 @media(max-width:50em){.agentis-marketing .plan:nth-child(2){box-shadow:none;border-top-color:#d5d3ce!important}}
 
 /* Shared light section surface; artwork and app panels remain unchanged. */
-.agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials){
+.agentis-marketing .plans-section{
   background:#f6f6f3 url("agentis-text-texture.svg") center / 108% 119% no-repeat;
+}
+.agentis-marketing :is(.benefits,.workflow,.testiomonials){
+  background:#f6f6f3 linear-gradient(#f6f6f399,#f6f6f399) center / cover no-repeat;
+  background-image:linear-gradient(#f6f6f399,#f6f6f399),url("agentis-text-texture.svg");
+  background-size:100% 100%,108% 119%;
 }
 .agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials)::before{content:none}
 .agentis-marketing .benefits .grid-layout{background:#f6f6f3}
