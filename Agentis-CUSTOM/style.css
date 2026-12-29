@@ -4303,16 +4303,17 @@ font-size: 1.1rem;
 /* Agentis inset section experiment — a dark outer canvas, not a redesign of the app. */
 .agentis-marketing{
   --section-gutter:20px;
+  --frame-top:24px;
   --section-radius:12px;
   background:#202124;
-  padding-top:var(--section-gutter);
+  padding-top:var(--frame-top);
 }
 .agentis-marketing::before{
-  content:"";position:fixed;inset:0 0 auto;height:calc(var(--section-gutter) + var(--section-radius));
+  content:"";position:fixed;inset:0 0 auto;height:calc(var(--frame-top) + var(--section-radius));
   background:#202124;z-index:99;pointer-events:none;
 }
 .agentis-marketing #desktop-header{
-  top:var(--section-gutter);
+  top:var(--frame-top);
   width:calc(100% - var(--section-gutter) - var(--section-gutter));
   margin:0 auto;
   border-radius:var(--section-radius) var(--section-radius) 0 0;
@@ -4346,9 +4347,9 @@ font-size: 1.1rem;
 }
 .agentis-marketing .testiomonials .tab-content-container::after{content:none}
 @media(max-width:50em){
-  .agentis-marketing{--section-gutter:10px;--section-radius:9px;padding-top:var(--section-gutter)}
+  .agentis-marketing{--section-gutter:10px;--frame-top:12px;--section-radius:9px;padding-top:var(--frame-top)}
   .agentis-marketing #mobile-header{
-    top:var(--section-gutter);left:var(--section-gutter);
+    top:var(--frame-top);left:var(--section-gutter);
     width:calc(100% - var(--section-gutter) - var(--section-gutter));
     border-radius:var(--section-radius) var(--section-radius) 0 0;
     background:var(--paper);
