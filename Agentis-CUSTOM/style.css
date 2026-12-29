@@ -4318,7 +4318,6 @@ font-size: 1.1rem;
 }
 .agentis-marketing .workflow{
   background:#202124;
-  color:#fff;
 }
 .agentis-marketing .workflow::before{
   background:url("agentis-text-texture.svg") center / 108% 119% no-repeat;
