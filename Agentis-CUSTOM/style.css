@@ -3954,8 +3954,8 @@ font-size: 1.1rem;
  .agentis-marketing .trust-logos .logo-mark{gap:.4rem;min-width:0}
  .agentis-marketing .trust-logos .svg-container_logomark{width:2rem;height:2rem;flex:0 0 2rem}
  .agentis-marketing .trust-logos .logotype-svg{width:calc(100% - 2.4rem);height:auto;min-width:0}
- .agentis-marketing .trust-logos .t-logos_cta{font-size:1.1rem;justify-self:start;line-height:1.45}
- .agentis-marketing .t-logos_text{font-size:1.2rem;text-align:center;line-height:1.5}
+ .agentis-marketing .trust-logos .t-logos_cta{font-size:1.4rem;justify-self:start;line-height:1.45}
+ .agentis-marketing .t-logos_text{font-size:1.35rem;text-align:center;line-height:1.5}
  .agentis-marketing .benefits .container{gap:3.4rem}
  .agentis-marketing .benefits .quadrant{padding:2.3rem 1.3rem}
  .agentis-marketing .benefits .fig-label{left:1.3rem;top:1.8rem}
@@ -3983,7 +3983,7 @@ font-size: 1.1rem;
  .agentis-marketing .trust-logos .logo-mark{gap:.8rem}
  .agentis-marketing .trust-logos .svg-container_logomark{width:2.7rem;height:2.7rem;flex-basis:2.7rem}
  .agentis-marketing .trust-logos .logotype-svg{width:auto;max-width:calc(100% - 3.5rem);height:3rem}
- .agentis-marketing .trust-logos .t-logos_cta{grid-column:1/-1;font-size:1.35rem;justify-self:start;margin-top:.5rem}
+ .agentis-marketing .trust-logos .t-logos_cta{grid-column:1/-1;font-size:1.4rem;justify-self:start;margin-top:.5rem}
  .agentis-marketing .workflow .wf-panel:not(.is-active){display:none}
 }
 .story-page{background:#F7F6F3}
@@ -4381,26 +4381,28 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .benefits .heading{
   font-size:clamp(3rem,3.5vw,3.8rem);font-weight:500;letter-spacing:-.04em;line-height:1.15;
 }
-.agentis-marketing .benefits .subheading{font-size:1.65rem;color:#625e58;line-height:1.55}
+.agentis-marketing .benefits .subheading{font-size:1.75rem;color:#625e58;line-height:1.55}
 .agentis-marketing .benefits .quadrant-title{
   font-size:clamp(1.95rem,2vw,2.2rem);font-weight:500;letter-spacing:-.028em;line-height:1.2;
   margin-bottom:.9rem;color:#171717;
 }
-.agentis-marketing .benefits .quadrant-desc{font-size:1.55rem;line-height:1.58;color:#625e58}
-.agentis-marketing .benefits .fig-label{font-size:1.05rem;font-weight:500;letter-spacing:.08em}
-.agentis-marketing .workflow .wf-tab{font-size:1.2rem;font-weight:500;color:#5c5954;letter-spacing:.025em}
+.agentis-marketing .benefits .quadrant-desc{font-size:1.65rem;line-height:1.58;color:#625e58}
+.agentis-marketing .benefits .fig-label{font-size:1.3rem;font-weight:500;letter-spacing:.08em}
+.agentis-marketing .workflow .wf-tab{font-size:1.4rem;font-weight:500;color:#5c5954;letter-spacing:.025em}
 .agentis-marketing .workflow .wf-tab.is-active{color:var(--indigo--accent);font-weight:500}
-.agentis-marketing .plan-name{font-size:1.15rem;font-weight:500;letter-spacing:.065em;margin-bottom:2.3rem}
+.agentis-marketing .plan-name{font-size:1.4rem;font-weight:500;letter-spacing:.065em;margin-bottom:2.3rem}
 .agentis-marketing .plans .price{font-size:2.4rem;font-weight:500;letter-spacing:-.035em;line-height:1.2}
 .agentis-marketing .price-numb{font-size:clamp(3.2rem,3.7vw,3.8rem);font-weight:500;letter-spacing:-.05em}
-.agentis-marketing .price-unit{font-size:1.3rem;line-height:1.4;font-weight:400;color:#625e58}
-.agentis-marketing .plan-description{font-size:1.5rem;line-height:1.55;color:#625e58}
-.agentis-marketing .plan .t-logos_cta{font-size:1.25rem;font-weight:500}
+.agentis-marketing .price-unit{font-size:1.5rem;line-height:1.4;font-weight:400;color:#625e58}
+.agentis-marketing .plan-description{font-size:1.65rem;line-height:1.55;color:#625e58}
+.agentis-marketing .plan .t-logos_cta{font-size:1.45rem;font-weight:500}
 .agentis-marketing .plan .t-logos_cta:hover{color:color-mix(in srgb,var(--indigo--accent) 75%,black)}
 
-.agentis-marketing .testiomonials .tab-label{font-size:1.25rem;font-weight:500;color:#5c5954}
+.agentis-marketing .testiomonials .tab-label{font-size:1.45rem;font-weight:500;color:#5c5954}
 .agentis-marketing .testiomonials input:checked+label{font-weight:500}
-.agentis-marketing .testiomonials .test-description{font-size:1.6rem;font-weight:400;line-height:1.6}
+.agentis-marketing .testiomonials .test-description{font-size:1.7rem;font-weight:400;line-height:1.6}
+.agentis-marketing .testiomonials .test-number{font-size:1.35rem}
+.agentis-marketing .testiomonials .test-customer span{font-size:1.3rem;letter-spacing:.17em}
 .agentis-marketing .testiomonials .story-identity{color:var(--accent-on-dark)}
 .agentis-marketing .tab-content .story-link:hover{color:var(--accent-on-dark)}
 .agentis-marketing .agentis-close h2{
@@ -4411,15 +4413,17 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   background:color-mix(in srgb,var(--indigo--accent) 12%,white);
   border-color:color-mix(in srgb,var(--indigo--accent) 12%,white)
 }
-.agentis-marketing .agentis-footer-grid nav h2{font-size:1.35rem;font-weight:500}
-.agentis-marketing .agentis-footer-grid nav a,.agentis-marketing .agentis-footer-bottom{font-size:1.3rem}
+.agentis-marketing .agentis-footer-brand p{font-size:1.55rem}
+.agentis-marketing .agentis-footer-bottom a{font-size:1.45rem}
+.agentis-marketing .agentis-footer-grid nav h2{font-size:1.55rem;font-weight:500}
+.agentis-marketing .agentis-footer-grid nav a,.agentis-marketing .agentis-footer-bottom{font-size:1.45rem}
 @media(max-width:38em){
   .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head,
   .agentis-marketing .benefits .heading,.agentis-marketing .agentis-close h2{font-size:2.75rem;line-height:1.24}
   .agentis-marketing .benefits .quadrant-title{font-size:2rem}
-  .agentis-marketing .benefits .quadrant-desc{font-size:1.45rem}
+  .agentis-marketing .benefits .quadrant-desc{font-size:1.6rem}
   .agentis-marketing .price-numb{font-size:3.5rem}
-  .agentis-marketing .workflow .wf-tab{font-size:1.15rem}
+  .agentis-marketing .workflow .wf-tab{font-size:1.35rem}
 }
 
 /* Full-width inverted heading bands; the content surfaces remain ivory. */
