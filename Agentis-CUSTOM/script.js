@@ -253,8 +253,8 @@ const tabs = document.querySelectorAll('.wf-tab');
 const panels = document.querySelectorAll('.wf-panel');
 
 function show(i) {
-  tabs.forEach((t, n) => t.classList.toggle('is-active', n === i));
-  panels.forEach((p, n) => p.classList.toggle('is-active', n === i));
+  tabs.forEach((t, n) => { t.classList.toggle('is-active', n === i); t.setAttribute('aria-pressed', String(n === i)); });
+  panels.forEach((p, n) => { p.classList.toggle('is-active', n === i); p.setAttribute('aria-hidden', String(n !== i)); if ('inert' in p) p.inert = n !== i; });
 }
 
 tabs.forEach((tab, i) => {

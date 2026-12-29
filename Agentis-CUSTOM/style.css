@@ -3750,3 +3750,97 @@ font-size: 1.4rem;
 font-size: 1.1rem;
 }
 }
+/* Homepage finish — keep the established centred editorial measure. */
+#features,#process,#pricing,#projects{scroll-margin-top:10rem}
+.benefits .quadrant-desc{min-height:4.8rem;text-wrap:pretty}
+.benefits .q1-quadrant:hover .fig-label{color:var(--indigo--accent)}
+.workflow .wf-tabs{display:flex;flex-wrap:wrap;gap:1.5rem clamp(2rem,4vw,5rem);align-items:center}
+.wf-tab:focus-visible,.story-link:focus-visible,.tabs-trigger label:focus-visible{outline:1px solid var(--indigo--accent);outline-offset:5px}
+.plans{align-items:stretch}
+.plan{display:flex;flex-direction:column;min-width:0}
+.plan-description{height:auto;min-height:6rem;text-wrap:pretty}
+.plan .t-logos_cta{height:auto;margin-top:auto;padding-top:4rem}
+.testiomonials .tabs-list{flex-wrap:wrap;justify-content:flex-start;gap:1.5rem clamp(2.5rem,4vw,5rem)}
+.testiomonials .trigger-container{flex-grow:0}
+.testiomonials .tab-label{cursor:pointer;display:block;padding-block:.4rem}
+#tab-1:checked ~ .tabs label[for="tab-1"],
+#tab-2:checked ~ .tabs label[for="tab-2"],
+#tab-3:checked ~ .tabs label[for="tab-3"],
+#tab-4:checked ~ .tabs label[for="tab-4"],
+#tab-5:checked ~ .tabs label[for="tab-5"]{color:var(--indigo--accent)}
+#tab-1:focus-visible ~ .tabs label[for="tab-1"],
+#tab-2:focus-visible ~ .tabs label[for="tab-2"],
+#tab-3:focus-visible ~ .tabs label[for="tab-3"],
+#tab-4:focus-visible ~ .tabs label[for="tab-4"],
+#tab-5:focus-visible ~ .tabs label[for="tab-5"]{outline:1px solid var(--indigo--accent);outline-offset:4px}
+.testiomonials .tab-content{height:30rem;padding:3rem;flex-direction:column;justify-content:space-between;position:relative}
+#tab-1:checked ~ .tabs .tab-content.one,
+#tab-2:checked ~ .tabs .tab-content.two,
+#tab-3:checked ~ .tabs .tab-content.three,
+#tab-4:checked ~ .tabs .tab-content.four,
+#tab-5:checked ~ .tabs .tab-content.five{display:flex!important}
+.testiomonials .testimonials-content{gap:1.5rem;position:relative;z-index:2}
+.testiomonials .test-left{min-width:0;max-width:44rem}
+.testiomonials .test-description{font-size:1.6rem;max-width:43ch;text-wrap:pretty;margin-top:1.8rem}
+.story-link{display:inline-flex;align-items:center;gap:.7rem;flex-shrink:0;color:#fff;font-size:1.6rem;font-weight:500;text-decoration:none;white-space:nowrap}
+.story-link:hover{text-decoration:underline;text-underline-offset:.25em}
+.testiomonials .test-customer{right:3rem;bottom:2.7rem;max-width:calc(100% - 6rem)}
+.testiomonials .test-customer span{right:0;top:0;margin-bottom:1rem;font-size:1.15rem}
+.story-identity{color:var(--indigo--accent);gap:1.2rem;cursor:default;justify-content:flex-end}
+.story-identity .svg-container_logomark{width:9rem;height:9rem;flex:0 0 9rem}
+.story-identity .svg-container_logomark svg{width:100%;height:100%}
+.story-identity .logotype-svg{width:auto;height:12.6rem;max-width:calc(100% - 10.2rem)}
+/* Lightweight story index and readable full stories. */
+.story-page{background:#faf9f7;color:var(--ink);min-height:100vh}
+.story-page .story-header{display:flex;align-items:center;justify-content:space-between;gap:2rem;max-width:120rem;margin:auto;padding:2rem 4rem;border-bottom:1px solid var(--border)}
+.story-page .story-header a{display:inline-flex;align-items:center;gap:.8rem;font-size:1.6rem;color:var(--ink);text-decoration:none}
+.story-page .story-header img{width:2.8rem;height:2.8rem}
+.story-page .story-index{max-width:80rem;margin:0 auto;padding:8rem 0 4rem}
+.story-page .story-index .section-head{margin-bottom:3.6rem}
+.story-page .story-index-nav{display:flex;flex-wrap:wrap;gap:1.4rem 3rem;font:600 1.4rem/1.5 monospace}
+.story-page .story-index-nav a{color:var(--indigo--accent);text-decoration:none}
+.story-page .story-article{padding:4rem 0!important;scroll-margin-top:2rem;border-top:1px solid var(--border)}
+.story-page .story-brand{background:#000;border-radius:.6rem;padding:2rem 3rem;display:flex;justify-content:flex-end;align-items:center;min-height:14rem;margin-bottom:3.6rem;background-image:radial-gradient(ellipse at 100% 100%,#34306a,transparent 45%)}
+.story-page .story-article h2{font-size:3rem;line-height:1.2;letter-spacing:-.025em;color:var(--indigo--accent);font-weight:500;margin:0 0 2rem}
+.story-page .story-article h3{font:600 1.3rem/1.45 monospace;text-transform:uppercase;color:var(--ink);margin:2.8rem 0 .8rem}
+.story-page .story-article p{font-size:1.7rem;line-height:1.65;max-width:65ch;color:#555}
+.story-page .story-end{display:block;margin:3rem auto 6rem;color:var(--indigo--accent);font:600 1.5rem/1.5 monospace}
+@media(max-width:70em){.plans .price{font-size:2.2rem}}
+@media(max-width:50em){
+ .agentis-section .section-head{font-size:clamp(2.5rem,4.5vw,3rem);margin-bottom:4rem}
+ .benefits .quadrant-desc{min-height:0}
+ .testiomonials .tab-content{height:30rem;padding:2.4rem}
+ .testiomonials .test-customer{right:2.4rem;bottom:2.4rem;max-width:calc(100% - 4.8rem)}
+ .story-identity .svg-container_logomark{width:6rem;height:6rem;flex-basis:6rem}
+ .story-identity .logotype-svg{height:7.5rem;max-width:calc(100% - 7.2rem)}
+ .story-page .story-header{padding:2rem 2.6rem}
+ .story-page .story-index{padding:5rem 2.6rem 3rem}
+}
+@media(max-width:38em){
+ .plans{flex-direction:column}
+ .plans .plan{border:1px solid rgba(0,0,0,.15);padding:2.5rem}
+ .plans .plan+.plan{border-top:0}
+ .plan-name{margin-bottom:2rem}
+ .plan-description{min-height:0}
+ .plan .t-logos_cta{padding-top:2.4rem}
+ .testiomonials .tab-content{height:31rem;padding:2rem}
+ .testiomonials .testimonials-content{flex-wrap:wrap;gap:1.4rem}
+ .testiomonials .test-description{margin-top:1rem;font-size:1.6rem}
+ .story-link{font-size:1.5rem}
+ .testiomonials .tabs-list{gap:.7rem 2.2rem}
+ .testiomonials .tabs-trigger{padding:0}
+ .testiomonials .test-customer{right:2rem;bottom:2rem;max-width:calc(100% - 4rem)}
+ .story-identity .svg-container_logomark{width:4.8rem;height:4.8rem;flex-basis:4.8rem}
+ .story-identity .logotype-svg{height:6rem;max-width:calc(100% - 6rem)}
+ .story-page .story-brand{padding:2rem}
+ .story-page .story-article{padding:4rem 0!important}
+}
+@media(prefers-reduced-motion:reduce){.benefits .svg-canvas *,.testiomonials .testimonials-content,.testiomonials .test-customer{animation:none!important;transition:none!important}}
+
+.testiomonials .trigger-container,.testiomonials .tabs-trigger{overflow:visible}
+.plan-breakdown{margin-top:auto}
+.plan-breakdown summary{list-style:none}
+.plan-breakdown summary::-webkit-details-marker{display:none}
+.plan-breakdown ul{margin-top:1.6rem;padding-left:1.7rem;font-size:1.45rem;color:#555;line-height:1.65}
+.plan-breakdown summary:focus-visible{outline:1px solid var(--indigo--accent);outline-offset:4px}
+@media(max-width:38em){.plan-breakdown{margin-top:0}}
