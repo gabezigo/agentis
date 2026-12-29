@@ -2706,6 +2706,38 @@
 </footer>
 
 
+
+<details class="accent-preview" id="accent-preview">
+  <summary><span class="accent-preview-swatch" aria-hidden="true"></span>Accent</summary>
+  <div class="accent-preview-options" role="group" aria-label="Preview accent colors">
+    <button type="button" data-accent="#513BF5" title="#513BF5" aria-pressed="true" style="--swatch:#513BF5"><span class="accent-preview-swatch" aria-hidden="true"></span>Indigo</button>
+    <button type="button" data-accent="#4F46E5" title="#4F46E5" aria-pressed="false" style="--swatch:#4F46E5"><span class="accent-preview-swatch" aria-hidden="true"></span>Classic</button>
+    <button type="button" data-accent="#2458DF" title="#2458DF" aria-pressed="false" style="--swatch:#2458DF"><span class="accent-preview-swatch" aria-hidden="true"></span>Blue</button>
+    <button type="button" data-accent="#763CDD" title="#763CDD" aria-pressed="false" style="--swatch:#763CDD"><span class="accent-preview-swatch" aria-hidden="true"></span>Violet</button>
+    <button type="button" data-accent="#087D7D" title="#087D7D" aria-pressed="false" style="--swatch:#087D7D"><span class="accent-preview-swatch" aria-hidden="true"></span>Teal</button>
+    <button type="button" data-accent="#217449" title="#217449" aria-pressed="false" style="--swatch:#217449"><span class="accent-preview-swatch" aria-hidden="true"></span>Green</button>
+    <button type="button" data-accent="#C3452D" title="#C3452D" aria-pressed="false" style="--swatch:#C3452D"><span class="accent-preview-swatch" aria-hidden="true"></span>Coral</button>
+    <button type="button" data-accent="#343944" title="#343944" aria-pressed="false" style="--swatch:#343944"><span class="accent-preview-swatch" aria-hidden="true"></span>Graphite</button>
+  </div>
+</details>
+<script>
+(function(){
+  const picker=document.getElementById('accent-preview');
+  const buttons=Array.from(picker.querySelectorAll('[data-accent]'));
+  const key='agentis-accent-preview';
+  function apply(button){
+    if(!button)return;
+    document.documentElement.style.setProperty('--indigo--accent',button.dataset.accent);
+    buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+    try{localStorage.setItem(key,button.dataset.accent)}catch(e){}
+  }
+  try{apply(buttons.find(button=>button.dataset.accent===localStorage.getItem(key)))}catch(e){}
+  buttons.forEach(button=>button.addEventListener('click',()=>apply(button)));
+  document.addEventListener('pointerdown',event=>{if(picker.open&&!picker.contains(event.target))picker.open=false});
+  picker.addEventListener('keydown',event=>{if(event.key==='Escape'){picker.open=false;picker.querySelector('summary').focus()}});
+})();
+</script>
+
  <script defer src="script.js"></script>
 </body>
 </html>
