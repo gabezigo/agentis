@@ -4369,18 +4369,12 @@ font-size: 1.1rem;
 html:has(>body.agentis-marketing){scrollbar-width:none}
 html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
-/* Agentis — small corner flags on the light frames only. */
-.agentis-marketing .benefits .grid-layout::after,
-.agentis-marketing .testiomonials .tab-content-container::after{content:none}
+/* Remove experimental frame marks. */
 .agentis-marketing .benefits .grid-layout::before,
+.agentis-marketing .benefits .grid-layout::after,
 .agentis-marketing .workflow .wf-stage::after,
-.agentis-marketing .plans::before{
-  content:"";position:absolute;display:block;inset:0;width:auto;height:auto;
-  transform:none;border-radius:inherit;opacity:1;filter:none;z-index:5;pointer-events:none;
-  background:
-    linear-gradient(135deg,var(--indigo--accent) 0 49%,transparent 51%) left top / 13px 13px no-repeat,
-    linear-gradient(315deg,var(--indigo--accent) 0 49%,transparent 51%) right bottom / 13px 13px no-repeat;
-}
+.agentis-marketing .plans::before,
+.agentis-marketing .testiomonials .tab-content-container::after{content:none;display:none}
 
 /* Marketing type scale: clear levels without changing the existing section composition. */
 .agentis-marketing{
@@ -4465,4 +4459,38 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:38em){
   .agentis-marketing .benefits .section-heading,
   .agentis-marketing :is(.workflow,.plans-section) .section-head{padding-block:3.2rem}
+}
+
+/* Light cards: white surfaces and highlights, soft separation on the ivory canvas. */
+.agentis-marketing .benefits .grid-layout,
+.agentis-marketing .plans{
+  background:#fff;border:1px solid #fff;border-radius:5px;
+  box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;
+  overflow:hidden;
+}
+.agentis-marketing .benefits .quadrant,
+.agentis-marketing .benefits .quadrant:nth-child(even){
+  background:#fff;border-color:#eeedea;
+}
+.agentis-marketing .benefits .quadrant::before{content:none}
+.agentis-marketing .plans .plan,
+.agentis-marketing .plans .plan:nth-child(2){
+  background:#fff;box-shadow:none;border:0!important;
+}
+.agentis-marketing .plans .plan+.plan{border-left:1px solid #eeedea!important}
+.agentis-marketing .plans .plan::before{content:none}
+.agentis-marketing .plans .plan-name{border-color:#eeedea}
+.agentis-marketing .plans .plan .t-logos_cta{border-color:#eeedea}
+
+/* Use the product panel itself, not an additional surrounding case. */
+.agentis-marketing .workflow .wf-stage{
+  padding:0;border:0;background:transparent;border-radius:.8rem;
+  box-shadow:0 0 0 1px #fff,0 3px 7px #23211e10,0 20px 35px -20px #29262138;
+}
+.agentis-marketing .workflow .wf-stage::before{content:none}
+.agentis-marketing .workflow .wf-panel>div:first-child{
+  border:1px solid #fff!important;border-radius:.8rem!important;
+}
+@media(max-width:50em){
+  .agentis-marketing .plans .plan+.plan{border-left:0!important;border-top:1px solid #eeedea!important}
 }
