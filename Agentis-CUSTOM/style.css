@@ -4294,11 +4294,15 @@ font-size: 1.1rem;
 }
 @media(max-width:50em){.agentis-marketing .plan:nth-child(2){box-shadow:none;border-top-color:#d5d3ce!important}}
 
-/* Pricing-only trial of supplied masked texture. */
-.agentis-marketing .plans-section{
+/* Shared light section surface; artwork and app panels remain unchanged. */
+.agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials){
   background:#f6f6f3 url("agentis-text-texture.svg") center / 108% 119% no-repeat;
 }
-.agentis-marketing .plans-section::before{content:none}
+.agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials)::before{content:none}
+.agentis-marketing .benefits .grid-layout{background:#f6f6f3}
+.agentis-marketing .benefits .quadrant,
+.agentis-marketing .benefits .quadrant:nth-child(even){background:#f6f6f3}
+.agentis-marketing .benefits .quadrant::before{content:none}
 
 /* Agentis inset section experiment — a dark outer canvas, not a redesign of the app. */
 .agentis-marketing{
