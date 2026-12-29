@@ -4475,14 +4475,28 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .plan-name{border-color:#eeedea}
 .agentis-marketing .plans .plan .t-logos_cta{border-color:#eeedea}
 
-/* Use the product panel itself, not an additional surrounding case. */
+/* A light indigo showcase behind the original workflow panels. */
 .agentis-marketing .workflow .wf-stage{
-  padding:0;border:0;background:transparent;border-radius:.8rem;
-  box-shadow:0 0 0 1px #fff,0 3px 7px #23211e10,0 20px 35px -20px #29262138;
+  --showcase-inset:clamp(2.8rem,4vw,5.6rem);
+  padding:var(--showcase-inset);
+  margin-inline:calc(-1 * var(--showcase-inset));
+  border:1px solid #fff;border-radius:1.1rem;
+  background-color:#e9e6f7;
+  background-image:radial-gradient(#513bf51c .65px,transparent .85px),linear-gradient(125deg,#e5e1f7,#f1eff8 90%);
+  background-size:7px 7px,100% 100%;
+  box-shadow:none;
 }
-.agentis-marketing .workflow .wf-stage::before{content:none}
+.agentis-marketing .workflow .wf-stage::before,
+.agentis-marketing .workflow .wf-stage::after{content:none;display:none}
 .agentis-marketing .workflow .wf-panel>div:first-child{
   border:1px solid #fff!important;border-radius:.8rem!important;
+  box-shadow:0 0 0 1px #30265019,0 3px 7px #30265013,0 18px 35px -19px #30265040;
+}
+@media(max-width:72em){
+  .agentis-marketing .workflow .wf-stage{margin-inline:0;padding:2.4rem}
+}
+@media(max-width:50em){
+  .agentis-marketing .workflow .wf-stage{padding:1rem;border-radius:.9rem}
 }
 @media(max-width:50em){
   .agentis-marketing .plans .plan+.plan{border-left:0!important;border-top:1px solid #eeedea!important}
