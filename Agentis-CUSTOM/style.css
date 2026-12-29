@@ -4308,8 +4308,8 @@ font-size: 1.1rem;
   background-image:linear-gradient(#202124b8,#202124b8),url("agentis-text-texture.svg");
   background-size:100% 100%,108% 714px;
   background-repeat:no-repeat,repeat-y;
-  background-position:center top;
-  padding-top:10px;
+  background-position:center top,center -56px;
+  padding-top:var(--section-gutter);
 }
 .agentis-marketing #desktop-header{
   width:calc(100% - var(--section-gutter) - var(--section-gutter));
@@ -4354,3 +4354,7 @@ font-size: 1.1rem;
   }
   .agentis-marketing main>.product{border-radius:var(--section-radius) var(--section-radius) 0 0}
 }
+
+/* Hide the visible scrollbar on the marketing homepage, without disabling scrolling. */
+html:has(>body.agentis-marketing){scrollbar-width:none}
+html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
