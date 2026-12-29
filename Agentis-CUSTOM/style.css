@@ -4121,9 +4121,9 @@ font-size: 1.1rem;
 
 /* Agentis — editorial architecture. All homepage changes begin below the trust strip. */
 .agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials,.agentis-close){
-  --draft-ink:#1b1a20;
+  --draft-ink:#141414;
   --draft-indigo:var(--indigo--accent);
-  --draft-rule:#cfccd3;
+  --draft-rule:#ceccc7;
 }
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head{
   color:var(--draft-indigo);font-weight:500;letter-spacing:-.035em;
@@ -4131,22 +4131,21 @@ font-size: 1.1rem;
   margin-bottom:clamp(4.5rem,5.3vw,6.6rem);
 }
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head span{
-  color:#414047;font-weight:400
+  color:#414141;font-weight:400
 }
 .agentis-marketing .benefits{
-  background-color:#f6f5f2;
-  background-image:linear-gradient(90deg,#f0eff700 48%,#eae8f14d 48%),
-    linear-gradient(#35334a08 1px,transparent 1px),linear-gradient(90deg,#35334a08 1px,transparent 1px);
-  background-size:100% 100%,48px 48px,48px 48px;
-  border-block:1px solid #dcd9d4
+  background-color:#f7f6f3;
+  background-image:linear-gradient(#15151509 1px,transparent 1px),linear-gradient(90deg,#15151509 1px,transparent 1px),linear-gradient(#15151504 1px,transparent 1px),linear-gradient(90deg,#15151504 1px,transparent 1px);
+  background-size:64px 64px,64px 64px,8px 8px,8px 8px;
+  border-block:1px solid #d7d5d0
 }
 .agentis-marketing .benefits .container{gap:5rem}
 .agentis-marketing .benefits .section-heading{gap:1rem}
 .agentis-marketing .benefits .heading{color:var(--draft-indigo);font-weight:500}
-.agentis-marketing .benefits .subheading{color:#59565e}
+.agentis-marketing .benefits .subheading{color:#555}
 .agentis-marketing .benefits .grid-layout{
-  width:100%;border:1px solid #cbc9d1;background:#fdfcfb96;
-  box-shadow:0 1px 0 #fff;position:relative;max-width:100rem
+  width:100%;border:1px solid #c9c7c1;background:#fff;
+  box-shadow:0 2px 0 #fff,0 20px 40px -35px #0005;position:relative;max-width:100rem
 }
 .agentis-marketing .benefits .grid-layout::before,
 .agentis-marketing .benefits .grid-layout::after{
@@ -4157,118 +4156,118 @@ font-size: 1.1rem;
 .agentis-marketing .benefits .grid-layout::before{top:0;left:0;transform:translate(-50%,-50%)}
 .agentis-marketing .benefits .grid-layout::after{bottom:0;right:0;transform:translate(50%,50%)}
 .agentis-marketing .benefits .quadrant{
-  border-color:#d4d1d8;
+  border-color:#d5d3ce;
   padding:2.7rem 3.5rem 3.3rem;isolation:isolate;
-  background:linear-gradient(155deg,#fdfcfb 5%,#f6f5f2 100%);
+  background:linear-gradient(170deg,#fff 24%,#f9f8f6 100%);
 }
 .agentis-marketing .benefits .quadrant:nth-child(even){
-  background:linear-gradient(155deg,#faf9fd 0%,#f2f0f7 100%)
+  background:linear-gradient(170deg,#f5f4f1 0%,#fff 100%)
 }
 .agentis-marketing .benefits .quadrant::before{
   z-index:-1;pointer-events:none;
-  background-image:linear-gradient(#4b456b0c 1px,transparent 1px),linear-gradient(90deg,#4b456b0c 1px,transparent 1px);
+  background-image:linear-gradient(#1515150e 1px,transparent 1px),linear-gradient(90deg,#1515150e 1px,transparent 1px);
   background-size:40px 40px;mask-image:linear-gradient(180deg,#000 0%,#000 42%,transparent 88%);
 }
 .agentis-marketing .benefits .fig-label{left:3.5rem;top:2.7rem;color:var(--draft-indigo);font-size:1.15rem}
 .agentis-marketing .benefits .quadrant .svg-container{margin:1.2rem 0 1.8rem;min-height:0}
 .agentis-marketing .benefits .quadrant .svg-canvas{max-width:300px}
-.agentis-marketing .benefits .quadrant-info{border-top:1px solid #d9d6de;padding-top:2.1rem}
+.agentis-marketing .benefits .quadrant-info{border-top:0;padding-top:.8rem}
 .agentis-marketing .benefits .quadrant-title{color:var(--draft-ink);font-size:clamp(2rem,2.15vw,2.65rem);font-weight:500;letter-spacing:-.033em}
-.agentis-marketing .benefits .quadrant-desc{color:#55525d;max-width:35ch;text-wrap:pretty}
+.agentis-marketing .benefits .quadrant-desc{color:#555;max-width:35ch;text-wrap:pretty}
 .agentis-marketing .workflow{
-  background:linear-gradient(180deg,#fdfcfb 0%,#fdfcfb 25%,#efedf4 25%,#f5f4f2 100%);
-  overflow:hidden;border-bottom:1px solid #d9d6dc;
+  background:linear-gradient(180deg,#fff 0%,#fff 31%,#eae9e6 31%,#f7f6f3 100%);
+  overflow:hidden;border-bottom:1px solid #d4d2cd;
 }
 .agentis-marketing .workflow::before{
-  background-image:linear-gradient(#4e477112 1px,transparent 1px),linear-gradient(90deg,#4e477112 1px,transparent 1px);
-  background-size:48px 48px;mask-image:linear-gradient(180deg,transparent 23%,#000 32%,#000 64%,transparent 98%)
+  background-image:linear-gradient(#18181810 1px,transparent 1px),linear-gradient(90deg,#18181810 1px,transparent 1px);
+  background-size:48px 48px;mask-image:linear-gradient(180deg,transparent 30%,#000 37%,#000 64%,transparent 98%)
 }
 .agentis-marketing .workflow .wf-stage{
-  padding:.55rem;border:1px solid #bdbac4;border-radius:.85rem;
-  background:linear-gradient(#fefefe,#e9e7eb);
-  box-shadow:0 1px 0 #fff inset,0 3px 6px #29233214,0 20px 36px -25px #201b3a65;
+  padding:.55rem;border:1px solid #c4c2bd;border-radius:.85rem;
+  background:linear-gradient(#fff,#eeece8);
+  box-shadow:0 1px 0 #fff inset,0 3px 8px #00000014,0 26px 34px -19px #2222224a,0 8px 14px -9px #22222232;
   margin-bottom:3.3rem
 }
 .agentis-marketing .workflow .wf-stage::before,.agentis-marketing .workflow .wf-stage::after{
-  width:45%;height:2.4rem;bottom:-1.15rem;left:27.5%;right:auto;opacity:.15;filter:blur(10px)
+  width:92%;height:3.2rem;bottom:-1.5rem;left:4%;right:auto;opacity:.18;filter:blur(11px)
 }
 .agentis-marketing .workflow .wf-stage::after{display:none}
-.agentis-marketing .workflow .wf-panel>div:first-child{border-color:#dad7df!important;border-radius:.45rem!important;box-shadow:none}
-.agentis-marketing .workflow .wf-tabs{gap:0;border-top:1px solid #c5c1cc;justify-content:space-between}
+.agentis-marketing .workflow .wf-panel>div:first-child{border-color:#d9d7d2!important;border-radius:.45rem!important;box-shadow:none}
+.agentis-marketing .workflow .wf-tabs{gap:1.4rem;border:0;justify-content:space-between}
 .agentis-marketing .workflow .wf-tab{
-  flex:1 1 0;text-align:left;border:0;border-top:2px solid transparent;margin-top:-1px;padding:1.55rem 1rem .3rem 0;color:#4c4953;line-height:1.5
+  flex:1 1 0;text-align:left;border:0;margin-top:0;padding:.8rem .4rem .3rem 0;color:#181818;line-height:1.5
 }
-.agentis-marketing .workflow .wf-tab.is-active{border-top-color:var(--draft-indigo);color:var(--draft-indigo);font-weight:600}
+.agentis-marketing .workflow .wf-tab.is-active{border:0;color:var(--draft-indigo);font-weight:600}
 .agentis-marketing .plans-section{
-  background:#f9f8f6;border-bottom:1px solid #d9d6d4
+  background:#fff;border-bottom:1px solid #d8d6d1
 }
 .agentis-marketing .plans-section::before{
-  background-image:linear-gradient(#4b456913 1px,transparent 1px),linear-gradient(90deg,#4b456913 1px,transparent 1px);
-  background-size:48px 48px;mask-image:linear-gradient(125deg,transparent 30%,#000 75%,transparent 100%)
+  background-image:radial-gradient(#22222222 .8px,transparent 1px);
+  background-size:8px 8px;mask-image:radial-gradient(ellipse 58% 85% at 100% 0%,#000 0%,transparent 75%)
 }
 .agentis-marketing .plans{
-  border:1px solid #c9c5d0;border-radius:.25rem;overflow:visible;
-  box-shadow:0 1px 0 #fff,0 16px 26px -25px #29233255;
+  border:1px solid #c9c7c1;border-radius:.25rem;overflow:visible;
+  box-shadow:0 1px 0 #fff,0 18px 30px -24px #0004;
   position:relative;
 }
 .agentis-marketing .plan{
-  border-top:3px solid #27252e;background:#fbfaf8;padding:3rem 2.6rem 2.7rem
+  border-top:2px solid #282828;background:#f8f7f4;padding:3rem 2.6rem 2.7rem
 }
 .agentis-marketing .plan:nth-child(2){
-  border-top-color:var(--draft-indigo)!important;background:linear-gradient(155deg,#eae7fa 0%,#f6f4ff 52%,#faf9fd 100%)
+  border-top-color:var(--draft-indigo)!important;background:#fff;box-shadow:inset 0 1px 0 var(--draft-indigo)
 }
 .agentis-marketing .plan::before{
-  background-image:linear-gradient(#544c8a15 1px,transparent 1px),linear-gradient(90deg,#544c8a15 1px,transparent 1px);
-  background-size:16px 16px;mask-image:linear-gradient(140deg,transparent 30%,#000 65%,transparent 90%)
+  background-image:linear-gradient(135deg,#2222220d 1px,transparent 1px);
+  background-size:7px 7px;mask-image:radial-gradient(ellipse 65% 47% at 100% 0%,#000 0%,transparent 88%)
 }
-.agentis-marketing .plan-name{color:#1e1b26;border-color:#d4d0db;font-size:1.2rem;letter-spacing:.045em}
+.agentis-marketing .plan-name{color:#171717;border-color:#d7d5d0;font-size:1.2rem;letter-spacing:.045em}
 .agentis-marketing .plan:nth-child(2) .plan-name{color:var(--draft-indigo)}
-.agentis-marketing .plans .price,.agentis-marketing .price-numb{color:#211f27}
+.agentis-marketing .plans .price,.agentis-marketing .price-numb{color:#141414}
 .agentis-marketing .plan:nth-child(2) .price-numb{color:var(--draft-indigo)}
 .agentis-marketing .price-numb{font-size:3.8rem;font-weight:500}
-.agentis-marketing .plan-description{color:#514e58}
+.agentis-marketing .plan-description{color:#555}
 .agentis-marketing .plan .t-logos_cta{color:var(--draft-indigo);text-decoration:none}
 .agentis-marketing .plan .t-logos_cta:hover{text-decoration:none;color:#2720a8}
 .agentis-marketing .testiomonials{
-  background:linear-gradient(180deg,#fefdfc 0%,#fefdfc 31%,#f1f0f3 31%,#f6f5f3 100%);
+  background:#f7f6f3;
 }
 .agentis-marketing .testiomonials .tab-content-container{
-  border-radius:.4rem;box-shadow:0 14px 28px -18px #17132280
+  border-radius:.4rem;box-shadow:0 20px 36px -19px #15151555
 }
-.agentis-marketing .testiomonials .tabs-list{border-color:#c9c5d0;padding-top:1.4rem}
-.agentis-marketing .testiomonials .tab-label{color:#4d4954}
+.agentis-marketing .testiomonials .tabs-list{border-color:#ceccc7;padding-top:1.4rem}
+.agentis-marketing .testiomonials .tab-label{color:#444}
 .agentis-marketing .testiomonials input:checked+label{color:var(--draft-indigo)}
 .agentis-marketing .agentis-close{
-  background:#ece9f8;border-color:#cbc6de;overflow:hidden
+  background:#fdfcfb;border-color:#d1cfc9;overflow:hidden
 }
 .agentis-marketing .agentis-close::before{
-  background-image:linear-gradient(#5148b820 1px,transparent 1px),linear-gradient(90deg,#5148b820 1px,transparent 1px);
-  background-size:32px 32px;mask-image:linear-gradient(90deg,transparent 12%,#000 100%)
+  background-image:radial-gradient(#5148b85c .9px,transparent 1.05px);
+  background-size:8px 8px;mask-image:radial-gradient(ellipse 65% 120% at 100% 100%,#000 0%,transparent 85%)
 }
 .agentis-marketing .agentis-close .agentis-container{position:relative}
 .agentis-marketing .agentis-close h2{max-width:23ch;font-weight:500;color:var(--draft-indigo)}
-.agentis-marketing .agentis-close h2 span{color:#282532}
-.agentis-marketing .agentis-close .nav-cta-btn{background:#17151e;border:1px solid #17151e;box-shadow:0 2px 5px #29203c28;color:white}
+.agentis-marketing .agentis-close h2 span{color:#181818}
+.agentis-marketing .agentis-close .nav-cta-btn{background:#171717;border:1px solid #171717;box-shadow:0 3px 8px #0003;color:white}
 .agentis-marketing .agentis-close .nav-cta-btn:hover{background:var(--draft-indigo);border-color:var(--draft-indigo)}
 .agentis-marketing .agentis-footer{background:#f7f6f3}
-.agentis-marketing .agentis-footer-grid nav h2{font-weight:600;color:#211f26}
+.agentis-marketing .agentis-footer-grid nav h2{font-weight:600;color:#171717}
 @media(max-width:56em){
   .agentis-marketing .benefits .quadrant{padding:2.5rem 2.3rem}
   .agentis-marketing .benefits .fig-label{left:2.3rem;top:2.3rem}
-  .agentis-marketing .workflow{background:linear-gradient(180deg,#fdfcfb 0%,#fdfcfb 19%,#efedf4 19%,#f5f4f2 100%)}
+  .agentis-marketing .workflow{background:linear-gradient(180deg,#fff 0%,#fff 21%,#eae9e6 21%,#f7f6f3 100%)}
   .agentis-marketing .workflow .wf-tab{flex:1 1 28%;padding:1.1rem .9rem .35rem 0}
   .agentis-marketing .plan{padding:2.5rem 2rem}
 }
 @media(max-width:50em){
   .agentis-marketing .plans{overflow:hidden}
-  .agentis-marketing .plan+.plan{border-top:1px solid #cfccd3!important}
+  .agentis-marketing .plan+.plan{border-top:1px solid #d5d3ce!important}
   .agentis-marketing .plan{border-left:3px solid #27252e!important;border-top:0}
   .agentis-marketing .plan:nth-child(2){border-left:3px solid var(--draft-indigo)!important}
 }
 @media(max-width:38em){
   .agentis-marketing .benefits .container{gap:3.5rem}
   .agentis-marketing .benefits .grid-layout{grid-template-columns:minmax(0,1fr)}
-  .agentis-marketing .benefits .quadrant{border-right:0;border-bottom:1px solid #d4d1d8;padding:2.3rem 2rem}
+  .agentis-marketing .benefits .quadrant{border-right:0;border-bottom:1px solid #d5d3ce;padding:2.3rem 2rem}
   .agentis-marketing .benefits .quadrant:last-child{border-bottom:0}
   .agentis-marketing .benefits .fig-label{left:2rem;top:1.8rem}
   .agentis-marketing .benefits .quadrant .svg-canvas{max-width:240px}
@@ -4281,3 +4280,16 @@ font-size: 1.1rem;
   .agentis-marketing .price-numb{font-size:3.3rem}
   .agentis-marketing .agentis-close h2{font-size:3rem}
 }
+
+/* Keep product steps as the original freestanding number labels. */
+.agentis-marketing .workflow .wf-tabs,
+.agentis-marketing .workflow .wf-tab,
+.agentis-marketing .workflow .wf-tab.is-active{border-top:0!important}
+.agentis-marketing .workflow .wf-tab{padding-top:.5rem}
+.agentis-marketing .workflow .wf-tab::before,.agentis-marketing .workflow .wf-tab::after{content:none!important}
+.agentis-marketing .workflow .wf-tab.is-active{color:var(--draft-indigo)}
+.agentis-marketing .plan:nth-child(2)::before{
+  background-image:radial-gradient(#5148b848 .7px,transparent .95px);background-size:7px 7px;
+  mask-image:radial-gradient(ellipse 65% 65% at 100% 0%,#000 0%,transparent 85%)
+}
+@media(max-width:50em){.agentis-marketing .plan:nth-child(2){box-shadow:none;border-top-color:#d5d3ce!important}}
