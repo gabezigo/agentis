@@ -6368,3 +6368,71 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .app-queue .tags.bug svg.wf-glyph{color:#dc2626}
 #process .app-queue .tags.feature svg.wf-glyph{color:#16a34a}
 #process .wf-sheet .wf-inline-meta .wf-mention{color:#513bf5}
+
+/* Responsive homepage: retain the hero's original desktop workspace construction,
+   and contain the horizontal preview viewport instead of stretching the page. */
+@media(max-width:62em){
+ .agentis-marketing main>.product>.container,.agentis-marketing .agentis-container{min-width:0;max-width:100%}
+ .agentis-marketing .product .shadows{max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior-inline:contain;scrollbar-width:thin;border-radius:.8rem}
+ .agentis-marketing .product .agentis-app{width:100%;min-width:83rem;grid-template-columns:22rem minmax(0,1fr);height:61rem;flex:none}
+ .agentis-marketing .product .app-workspace{min-width:0}
+ .agentis-marketing .product .shadows::before,.agentis-marketing .product .shadows::after{display:none}
+ #process .wf-stage{margin-inline:0;max-width:100%;min-width:0;padding:1.2rem}
+ #process .wf-panel{zoom:1;min-width:0;max-width:100%}
+ #process .wf-panel>div:first-child{overflow-y:auto!important;overflow-x:hidden!important}
+ #process .wf-sheet .wf-sheet-body{height:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;padding:.8rem}
+ #process .wf-sheet .wf-doc,#process .wf-rf-agent,#process .request-rail,#process .wf-sheet .ln-rail,#process .wf-sheet-review .wf-approval-wrap{margin:0;min-width:0}
+ #process .wf-sheet .wf-doc{padding:1.8rem 1.5rem;overflow:visible}
+ #process .wf-sheet .wf-stream{overflow:visible}
+ #process .wf-sheet .wf-approval-wrap,#process .wf-sheet .wf-approval-content{overflow:visible}
+ #process .wf-sheet .wf-approval{height:auto}
+ #process .wf-rf-agent{min-height:36rem}
+ #process .request-rail{grid-template-rows:auto auto auto auto}
+ #process .app-queue .ticket-queue{min-width:74rem}
+ #process .wf-panel>.app-queue{overflow:auto!important}
+ #process .app-queue .app-header{min-width:56rem}
+ #process .wf-sheet .app-header{padding-inline:1.2rem;gap:.45rem;overflow-x:auto;scrollbar-width:none}
+ #process .wf-sheet .app-header_left{gap:.7rem;flex:none}
+ #process .wf-sheet .app-header_right{flex:none}
+ #process .wf-sheet .queue-tab{padding-inline:.5rem}
+ #process .wf-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem 1.5rem;padding-inline:0}
+ #process .wf-tab{min-width:0;width:100%;text-align:left;white-space:normal;padding-block:1.2rem}
+}
+@media(max-width:50em){
+ .agentis-marketing .agentis-site-header{padding-inline:1.5rem}
+ .agentis-marketing .site-header-inner{grid-template-columns:1fr auto 1fr;gap:.6rem;min-height:5.8rem}
+ .agentis-marketing .site-menu-toggle{grid-column:1;justify-self:start;font-size:1.45rem;gap:.5rem}
+ .agentis-marketing .site-brand{grid-column:2;justify-self:center;font-size:1.75rem}
+ .agentis-marketing .site-navigation{padding-inline:1.8rem}
+ .agentis-marketing main>.product{padding-top:6.5rem!important}
+ .agentis-marketing .hero-copy{gap:2.4rem;margin-bottom:3.5rem}
+ .agentis-marketing .hero-copy h1{font-size:clamp(2.7rem,6.8vw,3.7rem);line-height:1.17;text-wrap:pretty}
+ .agentis-marketing .hero-copy h1 span{font-size:inherit;line-height:inherit;text-wrap:pretty}
+ .agentis-marketing .hero-actions{gap:1rem;flex-wrap:wrap;justify-content:flex-start}
+ .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{min-height:4.5rem;font-size:1.45rem;padding-inline:1.2rem}
+ .agentis-marketing .hero-friction{font-size:1.4rem;line-height:1.4;margin-top:1.2rem}
+ .agentis-marketing .product .agentis-app{zoom:.68}
+ .agentis-marketing .hero-conversion{max-width:100%;width:auto}
+ #process .wf-stage{padding:.8rem;--workflow-panel-height:clamp(47rem,70svh,54rem)}
+ #process .wf-sheet .wf-document-title h3{font-size:2.2rem;line-height:1.2}
+ #process .wf-sheet .wf-document-title p{font-size:1.3rem}
+ #process .wf-sheet .wf-event{font-size:1.3rem;grid-template-columns:1.8rem minmax(0,1fr) auto;gap:.65rem}
+ #process .wf-sheet .wf-note,#process .wf-sheet .wf-message p,#process .wf-sheet .wf-review-note p{font-size:1.4rem;line-height:1.5}
+ #process .wf-sheet .wf-inline-meta{gap:.7rem;font-size:1.3rem}
+ #process .wf-sheet .wf-rule-diff{grid-template-columns:minmax(0,1fr) 2.6rem minmax(0,1fr)}
+ #process .wf-sheet .wf-rule-diff>div:first-child,#process .wf-sheet .wf-rule-diff>div:last-child{padding:.8rem}
+ #process .wf-sheet .wf-rule-diff>div strong{font-size:2rem}
+ #process .wf-payment-line{grid-template-columns:1.7rem minmax(0,1fr) auto 5.4rem;gap:.6rem;padding:.8rem;font-size:1.25rem}
+ #process .wf-payment-line>span:last-child{font-size:1.15rem}
+}
+@media(max-width:36em){
+ .agentis-marketing .product .agentis-app{zoom:.62}
+ .agentis-marketing .hero-copy h1{font-size:clamp(2.6rem,7.5vw,3.2rem)}
+ .agentis-marketing .hero-actions{gap:.8rem}
+ .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{font-size:1.4rem;padding-inline:1rem}
+ #process .wf-sheet .wf-message{grid-template-columns:2.5rem minmax(0,1fr);gap:.65rem}
+ #process .wf-sheet-conversation .wf-event,#process .wf-sheet-conversation .wf-running{margin-left:0}
+ #process .wf-sheet-learning .wf-recent{grid-template-columns:1.8rem minmax(0,1fr);gap:.6rem}
+ #process .wf-sheet-learning .wf-recent time{grid-column:2}
+ .agentis-marketing .agentis-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
