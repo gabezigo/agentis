@@ -7536,3 +7536,39 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-context,.agentis-marketing #process .review-agent .ra-context{background:#fff;border-bottom:1px solid #e7e7e7}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r.is-current{background:#f1f1f1}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r.is-current :is(svg,.ln-r_t){color:var(--black)!important}
+
+/* Restore the Agentis activity timeline. A small number of distinct events,
+   one meaningful comment and generous whitespace; no redundant evidence. */
+.agentis-marketing #process .wf-mixed-feed{
+ position:relative;display:flex;flex-direction:column;gap:1.18rem;isolation:isolate;
+}
+.agentis-marketing #process .wf-mixed-feed::before{
+ content:"";position:absolute;z-index:-1;left:.925rem;top:1rem;bottom:1rem;width:1px;background:#d7d7d9;
+}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-event{
+ grid-template-columns:1.85rem minmax(0,1fr);gap:1rem;min-height:2.3rem;align-items:start;
+ font-size:1.45rem;line-height:1.5;
+}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker{
+ position:relative;z-index:1;background:#fff;margin-top:.1rem;
+}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker svg{width:1.7rem;height:1.7rem;min-width:1.7rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-line{min-width:0;color:var(--ink);font-weight:500}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-line time{display:inline;font-size:1.3rem;font-weight:500;color:#666;margin-left:.65rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-line time::before{content:"·";margin-right:.65rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-card{
+ margin:.15rem 0 .15rem 2.85rem;overflow:visible;position:relative;
+}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-card::before{
+ content:"";position:absolute;left:-2.35rem;top:1.65rem;width:.85rem;height:.85rem;border:1px solid #b9b9bd;border-radius:50%;background:#fff;
+}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment{padding:1.15rem 1.25rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head{gap:.75rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head strong{font-size:1.45rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head time{font-size:1.3rem;color:#666;margin-left:0}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment p{font-size:1.45rem;line-height:1.5;margin:.7rem 0 0}
+.agentis-marketing #process .wf-sheet-investigation .ai-review_activity{margin:1.6rem 0 1.15rem}
+.agentis-marketing #process .wf-sheet-review .review-list{gap:1.6rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed{gap:1.4rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed .wf-feed-comment{padding:1.3rem 1.35rem}
+.agentis-marketing #process .wf-sheet-review .review-list>.flex-stats{margin-top:.45rem}
