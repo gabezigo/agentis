@@ -7,8 +7,8 @@
     <link rel="icon" href="assets/agentis-favicon.png" type="image/png">
     <meta name="robots" content="index, follow">
     <title>Agentis | AI Customer Support</title>
-    <link rel="preload" href="style.css?v=agentis-workflow-11" as="style">
-    <link rel="stylesheet" href="style.css?v=agentis-workflow-11">
+    <link rel="preload" href="style.css?v=agentis-workflow-12" as="style">
+    <link rel="stylesheet" href="style.css?v=agentis-workflow-12">
     <link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -1227,7 +1227,7 @@
 
       <!-- ===== PANEL 1: INCOMING REQUEST ===== -->
       <div class="wf-panel">
-        <div class="app-queue app-request" data-view="queue" style="display:block;height: 61rem;">
+        <div class="wf-sheet wf-sheet-conversation">
           <header class="app-header queue-header">
             <div class="app-header_left">
               <span class="queue-current">Queue</span>
@@ -1248,42 +1248,16 @@
             </div>
           </header>
 
-          <div class="live-chat">
-
-            <!-- thread -->
-            <div class="live-main">
-              <div class="live-title">
-                <h3 class="review-name"><strong>Annual plan charged twice</strong></h3>
-                <span class="live-sub"><span class="live-id">CHT-4821</span> · Opened just now via web chat</span>
+          <div class="wf-sheet-body">
+            <div class="wf-doc wf-conversation">
+              <div class="wf-document-title"><h3>Annual plan charged twice</h3><p>CHT-4821 · Web chat</p></div>
+              <div class="wf-stream">
+                <div class="wf-day"><span>Today</span></div>
+                <article class="wf-message"><span class="customer-avatar">DR</span><div><div class="wf-message-head"><strong>Daniel Reyes</strong><time>2:08 PM</time></div><p>Hi, I was just charged twice for my annual plan renewal. Can someone look at this?<br>I see two charges of $89.00 on my card.</p></div></article>
+                <div class="wf-event"><span class="status status--open" aria-hidden="true"></span><span>Chat assigned to Agentis</span><time>2:08 PM</time></div>
+                <article class="wf-message"><span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span><div><div class="wf-message-head"><strong>Agentis</strong><time>2:08 PM</time></div><p>Hi Daniel, I’m sorry about the double charge. I’m pulling up your billing history now.</p></div></article>
+                <div class="wf-running"><span class="wf-pulse"></span>Checking billing history…</div>
               </div>
-
-              <div class="live-thread">
-                <span class="live-day">Today</span>
-
-                <div class="live-entry" style="animation-delay:.1s">
-                  <span class="customer-avatar">DR</span>
-                  <div class="live-body">
-                    <div class="live-head"><span class="live-name">Daniel Reyes</span><span class="live-time">2:08 PM</span></div>
-                    <p class="live-text">Hi, I was just charged twice for my annual plan renewal. Can someone look at this?</p>
-                    <p class="live-text">I see two charges of $89.00 on my card.</p>
-                  </div>
-                </div>
-
-                <div class="live-event" style="animation-delay:.5s">
-                  <span class="live-dot"><span class="status status--open"></span></span>
-                  <span>Chat routed to <strong>Agentis</strong> · 2s</span>
-                </div>
-
-                <div class="live-entry" style="animation-delay:.9s">
-                  <span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <div class="live-body">
-                    <div class="live-head"><span class="live-name">Agentis</span><span class="live-ai">AI</span><span class="live-time">2:08 PM</span></div>
-                    <p class="live-text">Hi Daniel, I’m sorry about the double charge. I’m pulling up your billing history now.</p>
-                    <span class="chat-panel_worked chat-panel_thinking is-thinking live-typing">Checking billing history...</span>
-                  </div>
-                </div>
-              </div>
-
               <div class="live-composer">
                 <textarea class="live-input" placeholder="Reply or take over this chat…"></textarea>
                 <div class="live-composer_bar">
@@ -1306,8 +1280,6 @@
                 </div>
               </div>
             </div>
-
-            <!-- properties -->
             <aside class="live-props">
               <span class="live-props_title">Properties</span>
 
@@ -1375,16 +1347,12 @@
                 <span class="live-prop_value">2:08 PM</span>
               </div>
             </aside>
-
           </div>
         </div>
       </div>
 
-      <!-- <p class="workflow-step">1.0 Incoming Request</p> -->
-
-      <!-- ===== PANEL 2: WORKING ===== -->
       <div class="wf-panel">
-        <div class="act-card" style="height: 61rem;">
+        <div class="wf-sheet wf-sheet-investigation">
           <header class="app-header queue-header">
             <div class="app-header_left">
               <span class="queue-current">CHT-4821</span>
@@ -1400,132 +1368,37 @@
             </div>
           </header>
 
-          <div class="act-wrap">
-            <div class="act-main">
-              <h3 class="review-name"><strong>Annual plan charged twice</strong></h3>
-              <p class="review-description">Investigating two payments of $89.00 on the same invoice.</p>
-              <div style="height:2.8rem"></div>
-              <h4 class="ai-review_activity"><strong>Activity</strong></h4>
-
-              <div class="act-list">
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Read the conversation</span>
-                  <span class="time-updated act-t">0.4s</span>
-                </div>
-                <div class="connector"></div>
-
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Identified customer Daniel Reyes</span>
-                  <span class="time-updated act-t">0.8s</span>
-                </div>
-                <div class="connector"></div>
-
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Found two matching payments</span>
-                  <span class="time-updated act-t">1.9s</span>
-                </div>
-
-                <div class="act-line">
-                  <div class="act-inv">
-                    <div class="act-inv_bar"><span>Invoice #4471</span><span>Annual plan renewal</span></div>
-                    <div class="act-inv_row">
-                      <span>Visa ···· 4417</span><span>2:04 PM</span><span class="r">$89.00</span>
-                      <span>
-                        <span class="tags" style="margin-right:0;">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="circle-check" style="color:#16A34A">
-  <path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2Z"/>
-  <path d="M8 12L10.6667 15L16 9"/>
-</svg>Paid</span>
-                      </span>
-                    </div>
-                    <div class="act-inv_row">
-                      <span>Visa ···· 4417</span><span>2:04 PM</span><span class="r">$89.00</span>
-                      <span>
-                        <span class="tags" style="margin-right:0;">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="circle-alert" style="color:#DC2626">
-  <path d="M22 12C22 17.52285 17.52285 22 12 22C6.47715 22 2 17.52285 2 12C2 6.47715 6.47715 2 12 2C17.52285 2 22 6.47715 22 12Z"/>
-  <path d="M12 7V13"/>
-  <path d="M13 17C13 17.55228 12.55228 18 12 18C11.44772 18 11 17.55228 11 17C11 16.44772 11.44772 16 12 16C12.55228 16 13 16.44772 13 17Z" fill="currentColor" stroke="none"/>
-</svg>Double charge</span>
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Checked the refund policy</span>
-                  <span class="time-updated act-t">0.6s</span>
-                </div>
-
-                <div style="height:2.4rem"></div>
-
-                <div class="ai-thinking act-decide">
-                  <div class="act-decide_top">
-                    <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                    <span class="time-updated">Now</span>
-                  </div>
-                  <span class="chat-panel_worked chat-panel_thinking is-thinking" style="display:block;">The refund is over my limit, so I’m passing this to Ava.</span>
-                </div>
+          <div class="wf-sheet-body">
+            <div class="wf-doc">
+              <div class="wf-document-title"><h3>Annual plan charged twice</h3><p>CHT-4821 · Billing investigation</p></div>
+              <div class="wf-agent-line"><span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span><strong>Agentis</strong><span>Worked for 11s</span></div>
+              <p class="wf-note">Daniel has two payments for the same annual renewal. I'm checking the invoice against the refund policy.</p>
+              <h4 class="wf-caption-title">Activity</h4>
+              <div class="wf-history">
+                <div class="wf-event"><span class="status status--resolved" aria-hidden="true"></span><span>Read customer conversation</span><time>0.4s</time></div>
+                <div class="wf-event"><span class="status status--resolved" aria-hidden="true"></span><span>Identified Daniel Reyes</span><time>0.8s</time></div>
+                <div class="wf-event"><span class="status status--resolved" aria-hidden="true"></span><span>Found two matching payments</span><time>1.9s</time></div>
+                <div class="wf-event"><span class="status status--resolved" aria-hidden="true"></span><span>Checked refund policy</span><time>0.6s</time></div>
               </div>
+              <div class="wf-handoff"><span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span><div><strong>Handed off to Ava T.</strong><p>This refund is over my $50.00 approval limit.</p></div></div>
             </div>
-
-            <aside class="act-rail">
-              <div class="act-sec">
-                <span class="act-h">Next step</span>
-
-                <button class="app-nav_link">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="circle-check">
-  <path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2Z"/>
-  <path d="M8 12L10.6667 15L16 9"/>
-</svg>
-                  <span>Resolve</span>
-                </button>
-
-                <button class="app-nav_link active">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="arrow-right">
-  <path d="M5 12H18.0587M12.1229 5L18.8261 11.5875C19.058 11.8153 19.058 12.1847 18.8261 12.4125L12.1229 19"/>
-</svg>
-                  <div class="act-opt_main">
-                    <span>Hand off to a teammate</span>
-                    <span class="assignee">
-                      <span class="agentis-assigned human"><img src="assets/team-member2.webp" alt="assigned user" loading="lazy"></span>
-                      <span class="assigned-name">Ava T. · Billing</span>
-                    </span>
-                  </div>
-                </button>
-
-                <button class="app-nav_link">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="bug">
-  <path d="M6.8 9.4C6.59 9.925 6.5 10.45 6.5 10.9L6.5 14.6C6.5 17.68 8.975 20.2 12 20.2C15.025 20.2 17.5 17.68 17.5 14.6L17.5 10.9C17.5 10.45 17.41 9.925 17.2 9.4C15.902 7.877 14.001 7 12 7C9.999 7 8.098 7.877 6.8 9.4ZM9 7.694L9 5.695C9 4.972 9.317 4.316 9.832 3.832C10.378 3.319 11.148 3 12 3C12.852 3 13.622 3.319 14.168 3.832C14.683 4.316 15 4.972 15 5.695L15 7.694M8 2L9.832 3.832M16 2L14.168 3.832M20 4.6L20 5.57C20 7.485 18.796 9.055 17.2 9.4M4 4.6L4 5.57C4 7.485 5.204 9.055 6.8 9.4M21 13.4L17.5 13.4M3 13.4L6.5 13.4M20.5 22L20.5 21.03C20.5 19.215 18.931 17.727 16.85 17.4M3.5 22L3.5 21.03C3.5 19.215 5.07 17.727 7.15 17.4M12 12L12 15.6"/>
-</svg>
-                  <span>Fix the bug</span>
-                </button>
-
-                <button class="app-nav_link">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="database">
-  <path d="M20 4C20 5.1046 16.4184 6 12 6C7.5816 6 4 5.1046 4 4C4 2.8954 7.5816 2 12 2C16.4184 2 20 2.8954 20 4ZM4 4L4 20C4 21.1046 7.5816 22 12 22C16.4184 22 20 21.1046 20 20L20 4M4 12C4 13.1046 7.5816 14 12 14C16.4184 14 20 13.1046 20 12"/>
-</svg>
-                  <span>Fix the data</span>
-                </button>
+            <aside class="wf-inspector">
+              <h4>Billing history</h4>
+              <div class="wf-invoice-meta"><strong>Invoice #4471</strong><span>Annual plan renewal</span></div>
+              <div class="wf-ledger">
+                <div><span>Visa ···· 4417 <small>2:04 PM</small></span><strong>$89.00</strong><span class="wf-success">Paid</span></div>
+                <div><span>Visa ···· 4417 <small>2:04 PM</small></span><strong>$89.00</strong><span class="wf-warning">Duplicate</span></div>
               </div>
-
-              <div class="act-sec">
-                <span class="act-h">Refund</span>
-                <div class="act-kv"><span>Amount</span><b>$89.00</b></div>
-                <div class="act-kv"><span>Approval limit</span><b>$50.00</b></div>
-                <div class="act-meter"><i></i><i></i></div>
-                <div class="act-cap"><span class="d"></span>$39.00 over the limit</div>
+              <div class="wf-inspector-section">
+                <h4>Refund</h4>
+                <dl class="wf-properties"><div><dt>Amount</dt><dd>$89.00</dd></div><div><dt>Approval limit</dt><dd>$50.00</dd></div><div><dt>Review</dt><dd class="wf-warning">Required</dd></div></dl>
               </div>
+              <div class="wf-inspector-section"><h4>Assigned to</h4><div class="wf-person"><span class="agentis-assigned human"><img src="assets/team-member2.webp" alt="assigned user" loading="lazy"></span><span>Ava T.</span><small>Billing</small></div></div>
             </aside>
           </div>
         </div>
       </div>
 
-      <!-- ===== PANEL 3: QUEUE ===== -->
       <div class="wf-panel">
         <div class="app-queue" data-view="queue" style="display:block;border: solid 1px rgba(0,0,0,.1);border-radius: 6px;height: 61rem;">
           <header class="app-header queue-header">
@@ -1757,7 +1630,7 @@
 
       <!-- ===== PANEL 4: REVIEW ===== -->
       <div class="wf-panel">
-        <div class="app-queue" data-view="queue" style="display:block;border: solid 1px rgba(0,0,0,.1);border-radius: 6px;height: 61rem;">
+        <div class="wf-sheet wf-sheet-review">
           <header class="app-header queue-header">
             <div class="app-header_left">
               <span class="queue-current">CHT-4821</span>
@@ -1781,156 +1654,39 @@
             </div>
           </header>
 
-          <div class="rv-wrap">
-
-            <div class="review-list">
-              <div class="review-header">
-                <div>
-                  <h3 class="review-name"><strong>Annual plan charged twice</strong></h3>
-                  <p class="review-description">The duplicate $89.00 payment qualifies for a refund. Approval is required because it exceeds the $50.00 limit.</p>
-                </div>
-                <div class="flex-stats" style="gap: 4px;">
-                  <button class="review-btns" aria-label="Copy chat link">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="link" style="color:#555">
-  <path d="M8.1883 18.4383C7.5084 19.1181 6.5864 19.5 5.625 19.5C4.6636 19.5 3.7416 19.1181 3.0617 18.4383C2.3819 17.7584 2 16.8364 2 15.875C2 14.9136 2.3819 13.9916 3.0617 13.3117L8.1867 8.1867C8.8666 7.5069 9.7886 7.125 10.75 7.125C11.7114 7.125 12.6334 7.5069 13.3133 8.1867C13.9931 8.8666 14.375 9.7886 14.375 10.75C14.375 11.7114 13.9931 12.6334 13.3133 13.3133M15.8117 5.5617C16.4916 4.8819 17.4136 4.5 18.375 4.5C19.3364 4.5 20.2584 4.8819 20.9383 5.5617C21.6181 6.2416 22 7.1636 22 8.125C22 9.0864 21.6181 10.0084 20.9383 10.6883L15.8133 15.8133C15.1334 16.4931 14.2114 16.875 13.25 16.875C12.2886 16.875 11.3666 16.4931 10.6867 15.8133C10.0069 15.1334 9.625 14.2114 9.625 13.25C9.625 12.2886 10.0069 11.3666 10.6867 10.6867"/>
-</svg>
-                  </button>
-                  <button class="review-btns" aria-label="Copy chat ID">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="copy" style="color:#555">
-  <path d="M15.8284 4C15.4046 2.8015 14.2714 2 13 2H5C3.34315 2 2 3.34315 2 5V13C2 14.2714 2.8015 15.4046 4 15.8284M11 8H19C20.65684 8 22 9.34316 22 11V19C22 20.65684 20.65684 22 19 22H11C9.34316 22 8 20.65684 8 19V11C8 9.34316 9.34316 8 11 8Z"/>
-</svg>
-                  </button>
-                </div>
+          <div class="wf-sheet-body">
+            <div class="wf-doc">
+              <div class="wf-document-title"><h3>Annual plan charged twice</h3><p>CHT-4821 · Waiting for approval</p></div>
+              <div class="wf-inline-meta"><span><span class="status status--escalated" aria-hidden="true"></span> Waiting for a teammate</span><span><span class="agentis-assigned human"><img src="assets/team-member2.webp" alt="assigned user" loading="lazy"></span> Ava T.</span><span>Billing</span></div>
+              <p class="wf-note">Two payments of $89.00 were made for the same annual renewal. The refund qualifies under the double-charge policy, but is over the approval limit.</p>
+              <h4 class="wf-caption-title">Activity</h4>
+              <div class="wf-history">
+                <div class="wf-event"><span class="status status--resolved" aria-hidden="true"></span><span>Agentis found two identical payments</span><time>4 min ago</time></div>
+                <div class="wf-event"><span class="status status--resolved" aria-hidden="true"></span><span>Matched refund to billing policy</span><time>3 min ago</time></div>
+                <div class="wf-event"><span class="status status--in-progress" aria-hidden="true"></span><span>Assigned to Ava T. for approval</span><time>1 min ago</time></div>
               </div>
-
-              <div class="flex-stats review-meta" style="gap: 1.2rem">
-                <div class="flex-stats">
-                  <div class="ticket-priority high"><span></span><span></span><span></span></div>
-                  <span class="review-priority">High</span>
+              <article class="wf-review-note"><span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span><div><div class="wf-message-head"><strong>Agentis</strong><time>1 min ago</time></div><p>I've held the refund for review. The customer was charged twice on invoice #4471.</p></div></article>
+            </div>
+            <aside class="wf-approval-wrap">
+              <section class="wf-approval">
+                <header><span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span><strong>Refund approval</strong><span class="status status--in-progress" aria-hidden="true"></span></header>
+                <div class="wf-approval-content">
+                  <span class="wf-quiet">Refund amount</span><strong class="wf-amount">$89.00</strong>
+                  <dl class="wf-properties"><div><dt>Customer</dt><dd>Daniel Reyes</dd></div><div><dt>Invoice</dt><dd>#4471</dd></div><div><dt>Reason</dt><dd>Double charge</dd></div><div><dt>Payment</dt><dd>Visa ···· 4417</dd></div></dl>
+                  <div class="wf-approval-limit"><span class="wf-warning">Approval required</span><p>Exceeds the $50.00 limit by $39.00.</p></div>
                 </div>
-                <span class="tags billing" style="margin-right: 0;">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="credit-card" style="color:#D97706">
-  <path d="M2 9H22M2 7C2 5.3431 3.3431 4 5 4H19C20.6569 4 22 5.3431 22 7V17C22 18.6569 20.6569 20 19 20H5C3.3431 20 2 18.6569 2 17V7Z"/>
-</svg>Billing</span>
-                <div class="assignee">
-                  <span class="agentis-assigned human"><img src="assets/team-member2.webp" alt="assigned user" loading="lazy"></span>
-                  <span class="assigned-name">Ava T.</span>
-                </div>
-              </div>
-              <div style="height: 3rem;"></div>
-
-              <h4 class="ai-review_activity"><strong>Activity</strong></h4>
-
-              <div class="ai-activities">
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Found two identical payments</span>
-                </div>
-                <div class="connector"></div>
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Matched the refund to policy</span>
-                </div>
-                <div class="connector"></div>
-                <div class="ai-activity">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="activity-txt">Requested approval for the refund</span>
-                </div>
-              </div>
-
-              <div style="height: 3rem;"></div>
-
-              <div class="ai-thinking">
-                <div style="display: flex;gap: .8rem; align-items: center;">
-                  <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                  <span class="time-updated">4 minutes ago</span>
-                </div>
-                <div style="height: 1.2rem;"></div>
-                <span class="ai-thought"><strong><span style="color: var(--indigo--accent);">@Review</span> this one's outside what I can approve on my own. Flagging it for you.</strong></span>
-              </div>
-
-              <div style="height:2rem"></div>
-
-              <div class="review-status">
-                <span class="status status--in-progress"></span>
-                <span class="txt">Assigned to Ava T. · 1 minute ago</span>
-              </div>
-
-              </div>
-
-            <div class="chat-panel is-resolved">
-              <header class="chat-panel_header">
-                <div class="chat-panel_title">
-                  <span class="chat-panel_logo"><img src="assets/agentis-favicon.webp" alt="Agentis app logo"></span>
-                  <span class="chat-panel_name">Agentis</span>
-                  <span class="chat-panel_badge">CHT-4821</span>
-                </div>
-                <div class="chat-panel_actions">
-                  <button class="chat-panel_btn min-btn" aria-label="Minimize">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="minus">
-  <path d="M5 12H19"/>
-</svg>
-                  </button>
-                  <button class="chat-panel_btn expand-panel_btn" aria-label="Expand chat">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="maximize-2">
-  <path d="M3 9L3 3.5C3 3.2239 3.2239 3 3.5 3L9 3M9 9L3.6 3.6M21 9L21 3.5C21 3.2239 20.7761 3 20.5 3L15 3M15 9L20.4 3.6M21 15L21 20.5C21 20.7761 20.7761 21 20.5 21L15 21M15 15L20.4 20.4M3 15L3 20.5C3 20.7761 3.2239 21 3.5 21L9 21M9 15L3.6 20.4"/>
-</svg>
-                  </button>
-                  <button class="chat-panel_btn close-panel_btn" aria-label="Close chat">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="x">
-  <path d="M7 7L17 17M17 7L7 17"/>
-</svg>
-                  </button>
-                </div>
-              </header>
-
-              <div class="chat-panel_content">
-                <div class="chat-panel_connected">
-                  <span class="chat-panel_connected-name">Agentis</span>
-                  <span class="chat-panel_connected-text">handled CHT-4821</span>
-                </div>
-
-                <span class="chat-panel_line stagger-3">Checked billing and confirmed a double charge on the renewal. Steps taken:</span>
-
-                <div class="stagger-4">
-                  <div class="chat-panel_listItem" style="margin-bottom: .6rem;"><span>Checked billing and found two payments of $89.00</span></div>
-                  <div class="chat-panel_listItem"><span>Checked the refund policy. Double charges are refunded in full</span></div>
-                </div>
-
-                <div class="chat-panel_summary stagger-5">
-                  <div class="chat-panel_summary-row">
-                    <span class="chat-panel_summary-label">Held for review</span>
-                    <span class="chat-panel_summary-value">Double charge</span>
-                    <span class="chat-panel_summary-refund">$89.00</span>
-                  </div>
-                  <div class="chat-panel_summary-row">
-                    <span class="chat-panel_summary-mono">CHT-4821</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="arrow-left">
-  <path d="M19 12H5.94129M11.8771 5L5.17385 11.5875C4.94205 11.8153 4.94205 12.1847 5.17385 12.4125L11.8771 19"/>
-</svg>
-                    <span class="chat-panel_summary-mono">Visa ···· 4417</span>
-                  </div>
-                </div>
-
-                <div class="chat-panel_handoff stagger-6">
-                  <span class="status status--in-progress" style="height: 1.2rem;width: 1.2rem;"></span>
-                  <span class="chat-panel_handoff-text">Over the $50.00 limit. Waiting on <strong>Ava T.</strong> to sign off.</span>
-                </div>
-              </div>
-
-              <div class="chat-panel_reviewActions">
+                <div class="chat-panel_reviewActions">
                 <button class="chat-panel_correctBtn">Correct</button>
                 <button class="chat-panel_approveBtn">Approve</button>
               </div>
-            </div>
-
+              </section>
+            </aside>
           </div>
         </div>
       </div>
 
-      <!-- ===== PANEL 5: LEARNING ===== -->
       <div class="wf-panel">
-        <div class="act-card" style="height: 61rem;">
+        <div class="wf-sheet wf-sheet-learning">
           <header class="app-header queue-header">
             <div class="app-header_left">
               <span class="queue-current">AI Actions</span>
@@ -1958,175 +1714,16 @@
             </div>
           </header>
 
-          <div class="ln-wrap">
-
-            <div class="ln-feed">
-              <div class="ai-actions_activity">
-
-                <span class="actions-date">Today</span>
-                <div style="height:2.4rem"></div>
-
-                <!-- entry: learned rule -->
-                <div class="issue-activity ln-entry">
-                  <div class="activity-title"><span><strong>Refund limit for double charges is now $100</strong></span></div>
-                  <div class="activity-header">
-                    <div class="activity-header_col">
-                      <span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                      <div class="activity-status">
-                        <span class="status status--resolved"></span>
-                        <span class="action-status resolved">Learned</span>
-                      </div>
-                      <span class="action-id">CHT-4821
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="message-square" style="color:#555">
-  <path d="M6 3L18 3C19.6569 3 21 4.3431 21 6L21 14C21 15.6569 19.6569 17 18 17L7 17L3 21L3 6C3 4.3431 4.3431 3 6 3Z"/>
-</svg>
-                      </span>
-                      <span class="time-updated">Just now</span>
-                    </div>
-                    <button class="activity-btn">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="keyline-icon" data-keyline-icon="more-horizontal" style="color:#333">
-  <path d="M7 12C7 13.1045 6.1045 14 5 14C3.8955 14 3 13.1045 3 12C3 10.8955 3.8955 10 5 10C6.1045 10 7 10.8955 7 12ZM14 12C14 13.1045 13.1045 14 12 14C10.8955 14 10 13.1045 10 12C10 10.8955 10.8955 10 12 10C13.1045 10 14 10.8955 14 12ZM21 12C21 13.1045 20.1045 14 19 14C17.8955 14 17 13.1045 17 12C17 10.8955 17.8955 10 19 10C20.1045 10 21 10.8955 21 12Z" fill="currentColor"/>
-</svg>
-                    </button>
-                  </div>
-
-                  <p class="action-description">Ava T. approved the $89.00 refund and raised my limit for double charges from $50.00 to $100.00. I’ll refund these on my own from now on.</p>
-
-                  <div class="ln-rule">
-                    <div class="ln-rule_l"><span class="ln-rule_k">Refund limit for double charges</span></div>
-                    <div class="ln-rule_r">
-                      <span class="ln-old">$50.00</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="arrow-right">
-  <path d="M5 12H18.0587M12.1229 5L18.8261 11.5875C19.058 11.8153 19.058 12.1847 18.8261 12.4125L12.1229 19"/>
-</svg>
-                      <span class="ln-new">$100.00</span>
-                    </div>
-                  </div>
-
-                  <div style="height:1.6rem"></div>
-
-                  <div class="action-footer">
-                    <div class="action-footer_stat">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="undo">
-  <path d="M21 17.9998C21 13.9534 18.6274 10.283 14.9378 8.6216C11.2482 6.9602 6.9273 7.6166 3.8975 10.2987M3 6.0002V11H8"/>
-</svg>
-                      <span class="action-numb">Undo</span>
-                    </div>
-                    <div class="action-footer_stat">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hi keyline-icon" data-keyline-icon="refresh-cw">
-  <path d="M3.2117 13.9407C3.071 13.3034 3 12.6527 3 12C3 7.0294 7.0294 3 12 3C14.4831 3 16.8559 4.0259 18.5568 5.8349M19.7143 3L19.2707 6.105C19.2317 6.3784 18.9784 6.5683 18.705 6.5293L15.6 6.0857M20.7883 10.0593C20.929 10.6966 21 11.3473 21 12C21 16.9706 16.9706 21 12 21C9.5169 21 7.1441 19.9741 5.4432 18.1651M4.2857 21L4.7293 17.895C4.7683 17.6216 5.0216 17.4317 5.295 17.4707L8.4 17.9143"/>
-</svg>
-                      <span class="action-numb">Used 1 time</span>
-                    </div>
-                    <div class="action-footer_stat">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="copy">
-  <path d="M15.8284 4C15.4046 2.8015 14.2714 2 13 2H5C3.34315 2 2 3.34315 2 5V13C2 14.2714 2.8015 15.4046 4 15.8284M11 8H19C20.65684 8 22 9.34316 22 11V19C22 20.65684 20.65684 22 19 22H11C9.34316 22 8 20.65684 8 19V11C8 9.34316 9.34316 8 11 8Z"/>
-</svg>
-                      <span class="action-numb">Copy</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="workflow-feed-divider" aria-hidden="true"></div>
-
-                <!-- entry: resolved using new rule -->
-                <div class="issue-activity ln-entry">
-                  <div class="activity-title"><span><strong>Charged twice on annual plan</strong></span></div>
-                  <div class="activity-header">
-                    <div class="activity-header_col">
-                      <span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                      <div class="activity-status">
-                        <span class="status status--resolved"></span>
-                        <span class="action-status resolved">Resolved (Chat)</span>
-                      </div>
-                      <span class="action-id">CHT-4826
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="message-square" style="color:#555">
-  <path d="M6 3L18 3C19.6569 3 21 4.3431 21 6L21 14C21 15.6569 19.6569 17 18 17L7 17L3 21L3 6C3 4.3431 4.3431 3 6 3Z"/>
-</svg>
-                      </span>
-                      <span class="time-updated">2 minutes ago</span>
-                    </div>
-                    <button class="activity-btn">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="keyline-icon" data-keyline-icon="more-horizontal" style="color:#333">
-  <path d="M7 12C7 13.1045 6.1045 14 5 14C3.8955 14 3 13.1045 3 12C3 10.8955 3.8955 10 5 10C6.1045 10 7 10.8955 7 12ZM14 12C14 13.1045 13.1045 14 12 14C10.8955 14 10 13.1045 10 12C10 10.8955 10.8955 10 12 10C13.1045 10 14 10.8955 14 12ZM21 12C21 13.1045 20.1045 14 19 14C17.8955 14 17 13.1045 17 12C17 10.8955 17.8955 10 19 10C20.1045 10 21 10.8955 21 12Z" fill="currentColor"/>
-</svg>
-                    </button>
-                  </div>
-
-                  <p class="action-description">Verified the duplicate charge on invoice #4482 and refunded $64.00 without needing a review. Customer confirmed.</p>
-
-                  <div class="ln-used">
-                    <span class="tags" style="margin-right:0;">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="circle-check" style="color:#16A34A">
-  <path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2Z"/>
-  <path d="M8 12L10.6667 15L16 9"/>
-</svg>Used the new refund limit</span>
-                  </div>
-
-                  <div style="height:1.6rem"></div>
-
-                  <div class="action-footer">
-                    <div class="action-footer_stat">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="copy">
-  <path d="M15.8284 4C15.4046 2.8015 14.2714 2 13 2H5C3.34315 2 2 3.34315 2 5V13C2 14.2714 2.8015 15.4046 4 15.8284M11 8H19C20.65684 8 22 9.34316 22 11V19C22 20.65684 20.65684 22 19 22H11C9.34316 22 8 20.65684 8 19V11C8 9.34316 9.34316 8 11 8Z"/>
-</svg>
-                      <span class="action-numb">Copy</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="workflow-feed-divider" aria-hidden="true"></div>
-
-                <span class="actions-date">Yesterday</span>
-                <div style="height:2.4rem"></div>
-
-                <!-- entry: escalated -->
-                <div class="issue-activity ln-entry">
-                  <div class="activity-title"><span><strong>Enterprise admin locked out after MFA reset</strong></span></div>
-                  <div class="activity-header">
-                    <div class="activity-header_col">
-                      <span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
-                      <div class="activity-status">
-                        <span class="status status--escalated"></span>
-                        <span class="action-status escalated">Escalated</span>
-                      </div>
-                      <span class="action-id">CALL-0914
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="phone" style="color:#555">
-  <path d="M2 4C2 2.8954 2.8954 2 4 2L7 2C8.1046 2 9 2.8954 9 4L9 7C9 7.6295 8.7036 8.2223 8.2 8.6L7.7388 8.9459C7.487 9.1348 7.3388 9.4312 7.3388 9.7459C7.3388 9.8992 7.374 10.0504 7.4417 10.1879C8.8053 12.9552 11.0448 15.1947 13.8121 16.5583C13.9496 16.626 14.1008 16.6612 14.2541 16.6612C14.5688 16.6612 14.8652 16.513 15.0541 16.2612L15.4 15.8C15.7777 15.2964 16.3705 15 17 15L20 15C21.1046 15 22 15.8954 22 17L22 20C22 21.1046 21.1046 22 20 22C10.0589 22 2 13.9411 2 4Z"/>
-</svg>
-                      </span>
-                      <span class="time-updated">Yesterday 4:20pm</span>
-                    </div>
-                    <button class="activity-btn">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="keyline-icon" data-keyline-icon="more-horizontal" style="color:#333">
-  <path d="M7 12C7 13.1045 6.1045 14 5 14C3.8955 14 3 13.1045 3 12C3 10.8955 3.8955 10 5 10C6.1045 10 7 10.8955 7 12ZM14 12C14 13.1045 13.1045 14 12 14C10.8955 14 10 13.1045 10 12C10 10.8955 10.8955 10 12 10C13.1045 10 14 10.8955 14 12ZM21 12C21 13.1045 20.1045 14 19 14C17.8955 14 17 13.1045 17 12C17 10.8955 17.8955 10 19 10C20.1045 10 21 10.8955 21 12Z" fill="currentColor"/>
-</svg>
-                    </button>
-                  </div>
-
-                  <p class="action-description">Ran the backup phone challenge to confirm it was actually them, which checked out fine, but a lockout override like this isn’t something I’ll clear on my own, so I looped in Ava to sign off before anything changes on the account.</p>
-
-                  <div style="height:1.6rem"></div>
-
-                  <div class="action-footer">
-                    <div class="action-footer_stat">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="message-square" style="color:#555">
-  <path d="M6 3L18 3C19.6569 3 21 4.3431 21 6L21 14C21 15.6569 19.6569 17 18 17L7 17L3 21L3 6C3 4.3431 4.3431 3 6 3Z"/>
-</svg>
-                      <span class="action-numb">0</span>
-                    </div>
-                    <div class="action-footer_stat">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="keyline-icon" data-keyline-icon="copy">
-  <path d="M15.8284 4C15.4046 2.8015 14.2714 2 13 2H5C3.34315 2 2 3.34315 2 5V13C2 14.2714 2.8015 15.4046 4 15.8284M11 8H19C20.65684 8 22 9.34316 22 11V19C22 20.65684 20.65684 22 19 22H11C9.34316 22 8 20.65684 8 19V11C8 9.34316 9.34316 8 11 8Z"/>
-</svg>
-                      <span class="action-numb">Copy</span>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
+          <div class="wf-sheet-body">
+            <div class="wf-doc">
+              <div class="wf-document-title"><h3>Refund limit for double charges</h3><p>Updated by Ava T. · Just now</p></div>
+              <div class="wf-inline-meta"><span><span class="status status--resolved" aria-hidden="true"></span> Learned</span><span>CHT-4821</span><span>Billing</span></div>
+              <p class="wf-note">Agentis can now refund duplicate payments up to $100 without handing the request to the team.</p>
+              <h4 class="wf-caption-title">Rule change</h4>
+              <div class="wf-rule-diff"><div><span>Previous limit</span><strong>$50.00</strong></div><div><span>New limit</span><strong>$100.00</strong></div></div>
+              <h4 class="wf-caption-title">Recent use</h4>
+              <article class="wf-recent"><span class="status status--resolved" aria-hidden="true"></span><div><strong>Charged twice on annual plan</strong><p>CHT-4826 · $64.00 refunded on invoice #4482</p></div><time>2 min ago</time></article>
             </div>
-
             <aside class="ln-rail">
               <div class="act-sec">
                 <span class="act-h">This week</span>
@@ -2162,12 +1759,11 @@
                 </div>
               </div>
             </aside>
-
           </div>
         </div>
       </div>
 
-    </div><!-- /wf-stage -->
+          </div><!-- /wf-stage -->
 
     <div class="wf-tabs">
       <button class="wf-tab is-active" type="button"><span>01.</span> Incoming request</button>
