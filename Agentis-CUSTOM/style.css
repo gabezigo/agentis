@@ -5173,3 +5173,52 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:360px){
   .agentis-marketing .hero-sales{font-size:1.35rem;padding:1rem 1.05rem}
 }
+
+
+/* Agentis control styling: modest diagonal cuts echo the logomark, with textured edge panels. */
+.agentis-marketing main>.product{padding-top:clamp(8.8rem,8vw,11.2rem)}
+.agentis-marketing .hero-copy{margin-bottom:clamp(6.2rem,6vw,8.2rem)}
+.agentis-marketing .site-nav-links a{font-size:1.6rem}
+.agentis-marketing .hero-actions{gap:1.4rem}
+.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales){
+  --control-cut:.65rem;
+  position:relative;isolation:isolate;overflow:hidden;
+  border:0;border-radius:0;
+  clip-path:polygon(0 0,calc(100% - var(--control-cut)) 0,100% var(--control-cut),100% 100%,var(--control-cut) 100%,0 calc(100% - var(--control-cut)));
+  box-shadow:inset 0 1px 0 #ffffff25,inset 0 -1px 0 #0003;
+  transition:background-color .16s ease,filter .16s ease;
+}
+.agentis-marketing .hero-connect{
+  background:linear-gradient(115deg,#6449ff 0%,#513bf5 54%,#4930d9 100%);
+  padding-inline:1.8rem;
+}
+.agentis-marketing .hero-sales,.agentis-marketing .site-connect{
+  background:linear-gradient(115deg,#333438 0%,#202124 57%,#161719 100%);color:#fff;
+}
+.agentis-marketing .hero-sales{padding-inline:1.65rem}
+.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales)::before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+  background:url("agentis-text-texture.svg") center / auto 330% no-repeat;
+  mask-image:linear-gradient(90deg,#000 0%,transparent 27%,transparent 72%,#000 100%);
+  opacity:.54;
+}
+.agentis-marketing .hero-sales::before,.agentis-marketing .site-connect::before{opacity:.48}
+.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales):hover{filter:brightness(1.14);color:#fff}
+.agentis-marketing .hero-connect:hover{background:linear-gradient(115deg,#745aff,#5b45fb 54%,#5137ee)}
+.agentis-marketing :is(.site-connect,.hero-sales):hover{background:linear-gradient(115deg,#404145,#292a2d 57%,#202124)}
+.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales):focus-visible{
+  outline:2px solid #fff;outline-offset:-4px;
+}
+@media(max-width:62em){
+  .agentis-marketing .site-nav-links a{font-size:1.8rem}
+}
+@media(max-width:50em){
+  .agentis-marketing main>.product{padding-top:6.6rem!important}
+  .agentis-marketing .hero-copy{margin-bottom:5.6rem}
+  .agentis-marketing .hero-actions{gap:1.2rem}
+  .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{padding-inline:1.2rem}
+}
+@media(max-width:360px){
+  .agentis-marketing .hero-actions{gap:1rem}
+  .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{padding-inline:1.05rem}
+}
