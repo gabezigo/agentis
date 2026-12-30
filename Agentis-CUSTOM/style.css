@@ -4631,29 +4631,35 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .plans .price,.agentis-marketing .plans .plan-description{min-height:0}
 }
 
-/* Compact workflow viewport, without changing the app's type scale. */
-.agentis-marketing .workflow .wf-stage{--workflow-height:clamp(40rem,57svh,48rem);padding-block:2.6rem}
+/* Complete workflow previews: compact the empty space, then scale the full UI. */
+.agentis-marketing .workflow .wf-stage{padding-block:2.5rem}
+.agentis-marketing .workflow .wf-panel{zoom:.88}
 .agentis-marketing .workflow .wf-panel>div:first-child{
-  height:var(--workflow-height)!important;
-  min-height:0;display:flex!important;flex-direction:column;
+  height:auto!important;min-height:56rem;
 }
-.agentis-marketing .workflow .wf-panel .app-header{flex:none}
-.agentis-marketing .workflow .wf-panel :is(.live-chat,.act-wrap,.ticket-queue,.rv-wrap,.ln-wrap){
-  flex:1 1 0;height:auto;min-height:0;overflow:auto;scrollbar-width:thin;
+.agentis-marketing .workflow .wf-panel .live-chat{
+  height:auto;min-height:51.5rem;
 }
-.agentis-marketing .workflow .wf-panel .live-chat{grid-template-rows:minmax(0,1fr)}
-.agentis-marketing .workflow .wf-panel .live-main{min-height:0}
-.agentis-marketing .workflow .wf-panel .live-title{padding-top:1.6rem}
-.agentis-marketing .workflow .wf-panel .live-thread{padding-top:1.6rem;gap:1.45rem;overflow-y:auto;scrollbar-width:thin}
-.agentis-marketing .workflow .wf-panel .live-thread::before{top:4.6rem}
-.agentis-marketing .workflow .wf-panel .live-composer{flex:none;margin-bottom:1.5rem}
-.agentis-marketing .workflow .wf-panel .live-props{overflow-y:auto;min-height:0}
-.agentis-marketing .workflow .wf-panel .ln-feed{height:auto;min-height:0;overflow-y:auto}
+.agentis-marketing .workflow .wf-panel .live-title{padding-top:1.8rem}
+.agentis-marketing .workflow .wf-panel .live-thread{
+  padding-top:1.8rem;gap:1.4rem;overflow:visible;
+}
+.agentis-marketing .workflow .wf-panel .live-thread::before{top:4.8rem}
+.agentis-marketing .workflow .wf-panel .live-composer{margin-top:1.5rem;margin-bottom:1.5rem}
+.agentis-marketing .workflow .wf-panel .act-main{padding-block:1.8rem}
+.agentis-marketing .workflow .wf-panel .ln-feed{height:auto;overflow:visible;padding-block:1.8rem}
+.agentis-marketing .workflow .wf-panel :is(.act-main,.review-list,.ln-feed) div[style*="height:"]:empty{max-height:1.4rem}
+.agentis-marketing .workflow .wf-panel,
+.agentis-marketing .workflow .wf-panel *{scrollbar-width:none}
+.agentis-marketing .workflow .wf-panel::-webkit-scrollbar,
+.agentis-marketing .workflow .wf-panel *::-webkit-scrollbar{display:none}
 @media(max-width:50em){
-  .agentis-marketing .workflow .wf-stage{--workflow-height:clamp(38rem,63svh,48rem);padding-block:1rem}
+  .agentis-marketing .workflow .wf-stage{padding-block:1rem}
+  .agentis-marketing .workflow .wf-panel{zoom:.94}
+  .agentis-marketing .workflow .wf-panel>div:first-child{min-height:0}
   .agentis-marketing .workflow .wf-panel .live-chat{min-height:0}
 }
-
+ 
 /* Interior pricing composition: plan, audience, rate, inclusions. */
 .agentis-marketing .plans .plan-intro{
   display:flex;flex-direction:column;gap:.9rem;min-height:9rem;
@@ -4705,4 +4711,39 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 @media(max-width:50em){
   .agentis-marketing .plans .plan-intro{min-height:0}
+}
+
+/* Soft, restrained card finish inspired by the reference, retaining Agentis's own surfaces. */
+.agentis-marketing .plans{
+  background:transparent;border:0;box-shadow:none;
+  overflow:visible;gap:1.2rem;
+}
+.agentis-marketing .plans .plan,
+.agentis-marketing .plans .plan+.plan{
+  border:1px solid #fff!important;border-radius:1.7rem;
+  overflow:hidden;
+  box-shadow:0 2px 3px #2222220a,0 13px 25px -19px #22222245;
+}
+.agentis-marketing .plans .plan:not(:nth-child(2)){
+  background:linear-gradient(160deg,#fff 0%,#f8f7f4 65%,#f4f3ef 100%);
+}
+.agentis-marketing .plans .plan:nth-child(2){
+  border:1px solid #fff!important;
+  background-color:#202124;
+  background-image:linear-gradient(155deg,#29292be0 0%,#202124ce 50%,#151517eb 100%),url("agentis-text-texture.svg");
+  background-size:100% 100%,auto 100%;
+  box-shadow:0 2px 3px #2222220a,0 13px 25px -19px #22222265;
+}
+.agentis-marketing .testiomonials .tab-content-container{
+  border:1px solid #ffffff36;border-radius:1.8rem;
+  background:linear-gradient(155deg,#29292b 0%,#202124 52%,#171719 100%);
+  box-shadow:0 3px 5px #22222210,0 22px 38px -24px #22222255;
+}
+.agentis-marketing .testiomonials .tab-content-container::before{
+  opacity:.19;
+}
+@media(max-width:50em){
+  .agentis-marketing .plans{gap:1.1rem}
+  .agentis-marketing .plans .plan,.agentis-marketing .plans .plan+.plan{border:1px solid #fff!important;border-radius:1.35rem}
+  .agentis-marketing .testiomonials .tab-content-container{border-radius:1.35rem}
 }
