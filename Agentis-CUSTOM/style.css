@@ -6580,3 +6580,26 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .request-rail dd>.request-new{gap:.65rem}
 #process .request-rail dd>.request-new:before{flex:0 0 2rem;width:2rem;height:2rem;border:0;border-radius:0;background:radial-gradient(circle,transparent 0 5px,currentColor 5px 6.5px,transparent 6.5px)}
 #process .request-rail dd:not(:has(img,svg,.ticket-priority,.request-new)){padding-left:2.65rem;overflow-wrap:anywhere}
+
+/* Hero workspace architecture — shared across the product walkthrough. */
+.agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){
+ --preview-chassis:#ededee;
+ --preview-panel-border:1px solid rgba(0,0,0,.10);
+ --preview-panel-shadow:rgba(0,0,0,.05) 0 .706592px .706592px -.666667px,rgba(0,0,0,.05) 0 1.80656px 1.80656px -1.33333px,rgba(0,0,0,.04) 0 3.62176px 3.62176px -2px,rgba(0,0,0,.04) 0 6.8656px 6.8656px -2.66667px,white 0 3px 1px inset;
+ background:var(--preview-chassis);border-radius:.8rem!important;border-color:#0000001f!important;overflow:hidden!important;
+}
+.agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue)>.app-header{
+ background:#fcfcfc;border-bottom:1px solid #0000001a;box-shadow:0 1px 2px #00000006;flex:none;position:relative;z-index:1;
+}
+.agentis-marketing #process .wf-sheet .wf-sheet-body{background:var(--preview-chassis);gap:0;padding:0;min-height:0;grid-template-rows:minmax(0,1fr)}
+.agentis-marketing #process .wf-sheet .wf-doc{margin:.8rem;background:#fff;border:var(--preview-panel-border);border-radius:.8rem;box-shadow:var(--preview-panel-shadow);min-height:0;overflow:auto}
+.agentis-marketing #process .wf-sheet :is(.request-rail,.wf-rf-agent,.ln-rail){margin:.8rem 0 .8rem 0;background:#fcfcfc;border:var(--preview-panel-border);border-right:0;border-radius:.8rem 0 0 .8rem;box-shadow:var(--preview-panel-shadow);min-height:0;overflow:hidden}
+.agentis-marketing #process .wf-sheet :is(.request-rail,.ln-rail){overflow:auto}
+.agentis-marketing #process .wf-sheet :is(.request-rail,.wf-rf-agent)>header{background:#fcfcfc;border-bottom:1px solid #00000014}
+.agentis-marketing #process .wf-sheet .request-contact{background:#fcfcfc}
+.agentis-marketing #process .wf-sheet-review .wf-approval-wrap{margin:.8rem 0 .8rem 0;padding:0;overflow:visible;min-height:0}
+.agentis-marketing #process .wf-sheet-review .wf-approval{background:#fcfcfc;border:var(--preview-panel-border);border-right:0;border-radius:.8rem 0 0 .8rem;box-shadow:var(--preview-panel-shadow);height:100%;min-height:0}
+.agentis-marketing #process .wf-sheet-review .wf-approval-content{background:#fcfcfc;flex:1;min-height:0;overflow:auto}
+.agentis-marketing #process .wf-panel>.app-queue{display:flex!important;flex-direction:column}
+.agentis-marketing #process .wf-panel>.app-queue>.workspace-spaceer{display:none}
+.agentis-marketing #process .wf-panel>.app-queue>.ticket-queue{background:#fff;margin:.8rem;border:var(--preview-panel-border);border-radius:.8rem;box-shadow:var(--preview-panel-shadow);flex:1;min-height:0;overflow:auto}
