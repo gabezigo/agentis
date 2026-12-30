@@ -7480,3 +7480,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-success svg{color:var(--pv-good)}
 .agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .activity-txt strong{font-weight:500;color:var(--black)}
 .agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity time{white-space:nowrap}
+
+/* Hero composer only: matching Keyline stroke and 18px optical grid. */
+.agentis-app .chat-panel_inputActions{gap:.5rem;align-items:center}
+.agentis-app .chat-panel_inputActions :is(.chat-panel_inputBtn,.chat-panel_sendBtn){display:grid;place-items:center;width:2.6rem;height:2.6rem;flex:0 0 2.6rem;padding:0}
+.agentis-app .chat-panel_inputActions .chat-panel_inputBtn{color:#333}
+.agentis-app .chat-panel_inputActions .chat-panel_sendBtn{border-radius:50%;background:var(--black);color:#fff}
+.agentis-app .chat-panel_inputActions :is(.chat-panel_inputBtn,.chat-panel_sendBtn)>svg{width:1.8rem!important;height:1.8rem!important;min-width:1.8rem;stroke-width:2;display:block;opacity:1}
