@@ -6904,3 +6904,72 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_reviewActions{display:flex;justify-content:flex-end;gap:.8rem}
 .agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_approveBtn{background:#513bf5;color:#fff;border:0;border-radius:.6rem;height:3.2rem;padding:0 1.4rem;font-weight:500}
 .agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_correctBtn{background:#fff;color:#111;border:1px solid rgba(0,0,0,.16);border-radius:.6rem;height:3.2rem;padding:0 1.2rem;font-weight:500}
+
+/* Review is the single hero card from the screenshot. It fills the frame. No second panel. */
+.agentis-marketing .workflow .wf-panel>.wf-sheet-review{
+  min-height:56rem!important;
+  height:56rem!important;
+  background:#fff!important;
+  display:flex!important;
+  flex-direction:column!important;
+  overflow:hidden!important;
+  border-radius:1.2rem!important;
+}
+.agentis-marketing #process .wf-sheet-review .rv-wrap{
+  display:block!important;
+  grid-template-columns:none!important;
+  padding:0!important;
+  margin:0!important;
+  gap:0!important;
+  flex:1!important;
+  background:#fff!important;
+}
+.agentis-marketing #process .wf-sheet-review .review-list{
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  background:#fff!important;
+  padding:1.8rem 2.8rem 2.4rem!important;
+  height:auto!important;
+  min-height:0!important;
+}
+.agentis-marketing #process .wf-sheet-review .review-name{font-size:2rem;color:#111}
+.agentis-marketing #process .wf-sheet-review .review-name strong{font-weight:600;color:#111}
+.agentis-marketing #process .wf-sheet-review .ai-thought{color:#111}
+
+/* Conversation and investigation use the same inset cards as the learning screen. */
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation) .wf-sheet-body{
+  display:grid!important;
+  gap:.8rem!important;
+  padding:.8rem!important;
+  background:#e4e4e6!important;
+  height:calc(56rem - 4.4rem)!important;
+  min-height:0!important;
+  align-items:stretch!important;
+}
+.agentis-marketing #process .wf-sheet-conversation .wf-sheet-body{grid-template-columns:minmax(0,1fr) 30rem!important}
+.agentis-marketing #process .wf-sheet-investigation .wf-sheet-body{grid-template-columns:minmax(0,1fr) 36rem!important}
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation) :is(.wf-doc,.request-rail,.wf-rf-agent){
+  margin:0!important;
+  border:1px solid rgba(0,0,0,.14)!important;
+  border-radius:.9rem!important;
+  background:#fff!important;
+  min-width:0!important;
+  overflow:auto!important;
+}
+.agentis-marketing #process .wf-sheet-learning .wf-sheet-body{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) 32rem!important;
+  gap:.8rem!important;
+  padding:.8rem!important;
+  background:#e4e4e6!important;
+  height:calc(56rem - 4.4rem)!important;
+}
+.agentis-marketing #process .wf-sheet-learning :is(.learning-dashboard,.ln-rail){
+  margin:0!important;
+  border:1px solid rgba(0,0,0,.14)!important;
+  border-radius:.9rem!important;
+  background:#fff!important;
+}
+.agentis-marketing #process .wf-sheet-learning .learning-change strong:last-child{color:#513bf5}
