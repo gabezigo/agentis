@@ -6669,3 +6669,30 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .learning-scatter .learning-chart-plot text{font-size:10.5px;fill:#62626d}
 #process .learning-scatter .learning-chart-plot circle{cursor:crosshair}
 #process .learning-scatter .learning-chart-plot circle:hover{stroke:#333;stroke-width:1.4;fill-opacity:1}
+
+/* Step 05 only. Hierarchy pass for the learning visual. Does not restyle the other workflow panels. */
+.agentis-marketing #process .wf-sheet-learning .learning-dashboard{padding:1.2rem 1.4rem 0;gap:.8rem}
+#process .wf-sheet-learning .learning-heading{align-items:center}
+#process .wf-sheet-learning .learning-heading h3{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin:0;font-size:1.5rem;font-weight:500;letter-spacing:-.02em;line-height:1.2;color:#333}
+#process .wf-sheet-learning .learning-heading h3 span,
+#process .wf-sheet-learning .learning-chart-head h4 span{font-size:1.2rem;font-weight:500;letter-spacing:0;color:#686871}
+#process .wf-sheet-learning .learning-period{border:0;background:transparent;padding:0 .2rem;font-size:1.3rem;color:#4f4f57}
+#process .wf-sheet-learning .learning-kpis{grid-template-columns:.85fr 1fr 1.25fr;background:#f6f5f3;border-color:#00000014}
+#process .wf-sheet-learning .learning-kpis>div{padding:.7rem 1.2rem .8rem;gap:0;align-content:center}
+#process .wf-sheet-learning .learning-kpis>div.learning-kpi-lead{background:#fff}
+#process .wf-sheet-learning .learning-kpis>div>span{font-size:1.1rem;color:#6e6e76}
+#process .wf-sheet-learning .learning-kpis strong{font-size:1.8rem;color:#3a3a42}
+#process .wf-sheet-learning .learning-kpi-lead strong{font-size:2.8rem;letter-spacing:-.04em;color:#087d48}
+#process .wf-sheet-learning .learning-chart,
+#process .wf-sheet-learning .learning-scatter{border:0;background:transparent;box-shadow:none;border-radius:0;padding:.2rem 0 0;min-height:0}
+#process .wf-sheet-learning .learning-chart-head,
+#process .wf-sheet-learning .learning-scatter .learning-chart-head{align-items:center;padding:0}
+#process .wf-sheet-learning .learning-chart-head h4{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin:0;font-size:1.3rem;font-weight:500;color:#333}
+#process .wf-sheet-learning .learning-last{padding:.7rem .2rem}
+#process .wf-sheet-learning .learning-detail-head{padding:1rem 1.4rem;font-size:1.2rem;color:#5c5c64}
+#process .wf-sheet-learning .learning-rule{padding:1rem 1.4rem}
+#process .wf-sheet-learning .learning-rule h4{font-size:1.5rem;margin:.6rem 0 .4rem}
+#process .wf-sheet-learning .learning-rule p{font-size:1.2rem;margin:0}
+#process .wf-sheet-learning .learning-rule-list{padding:.8rem 1.4rem 1rem}
+#process .wf-sheet-learning .learning-rule-list h4{font-size:1.2rem;font-weight:500;color:#8a8a92}
+#process .wf-sheet-learning .learning-rule-list .ln-r{padding:.45rem 0}
