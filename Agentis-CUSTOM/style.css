@@ -4916,3 +4916,49 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .benefits .quadrant .svg-canvas{max-width:240px}
   .agentis-marketing .benefits .quadrant-title{font-size:2.3rem}
 }
+
+
+/* Balanced editorial copy and a more spacious customer story composition. */
+.agentis-marketing :is(.hero-copy h1,.section-head,.agentis-close h2,.faq .heading,.faq-head,.plan-description,.story-outcome,.story-support){text-wrap:balance}
+.agentis-marketing .hero-copy h1 span{font-weight:500}
+.agentis-marketing .testiomonials .story-showcase{min-height:41rem}
+.agentis-marketing .story-showcase .story-card-body{
+  width:49%;padding:3.8rem 0 3.8rem 3.8rem;justify-content:flex-start;
+}
+.agentis-marketing .story-showcase .story-card-identity{width:100%;margin-bottom:2.8rem}
+.agentis-marketing .story-showcase .story-customer{font-size:2.3rem;line-height:1.2;margin:0 0 .9rem}
+.agentis-marketing .story-showcase .story-category{font-size:1.45rem;line-height:1.4;margin:0}
+.agentis-marketing .story-showcase .story-card-copy{
+  width:100%;display:flex;flex-direction:column;gap:1.4rem;margin-bottom:3.1rem;
+}
+.agentis-marketing .story-showcase .story-outcome{
+  font-size:clamp(2.45rem,2.6vw,3.1rem);line-height:1.17;letter-spacing:-.03em;
+  font-weight:500;color:#fff;margin:0;text-wrap:balance;
+}
+.agentis-marketing .story-showcase .story-support{
+  font-size:1.65rem;font-weight:500;line-height:1.55;color:#BFC2C9;margin:0;max-width:37ch;text-wrap:balance;
+}
+.agentis-marketing .story-showcase .story-detail-action{margin-top:auto;min-height:3.6rem}
+.agentis-marketing .story-showcase .story-brand-art{inset:0 0 0 49%}
+.agentis-marketing .testiomonials .tabs{gap:3rem}
+.agentis-marketing .testiomonials .tabs-list{padding-top:1.8rem}
+.agentis-marketing .card-dialog-content h2{text-wrap:balance;margin-bottom:2.1rem}
+.agentis-marketing .card-dialog-content h3{margin-top:3.3rem;margin-bottom:1.1rem}
+.agentis-marketing .card-dialog-content .dialog-story-link{margin-top:3.2rem}
+.story-page .story-index .section-head{font-weight:500;text-wrap:balance}
+.story-page .story-index .section-head span{font-weight:500}
+.story-page .story-article{padding:5.6rem 0!important}
+.story-page .story-brand{margin-bottom:4.5rem}
+.story-page .story-article h2{text-wrap:balance;margin-bottom:2.4rem}
+.story-page .story-article h3{margin:3.4rem 0 1.2rem}
+@media(max-width:50em){
+  .agentis-marketing .testiomonials .story-showcase{min-height:0;padding-top:19rem}
+  .agentis-marketing .story-showcase .story-brand-art{inset:0 0 auto;height:19rem}
+  .agentis-marketing .story-showcase .story-card-body{width:100%;min-height:29rem;padding:2.6rem 2.6rem 3rem}
+  .agentis-marketing .story-showcase .story-card-identity{margin-bottom:2.4rem}
+  .agentis-marketing .story-showcase .story-card-copy{gap:1.3rem;margin-bottom:2.7rem}
+  .agentis-marketing .story-showcase .story-detail-action{margin-top:auto}
+  .agentis-marketing .story-showcase .story-outcome{font-size:2.55rem}
+  .story-page .story-article{padding:4.8rem 0!important}
+  .story-page .story-brand{margin-bottom:3.3rem}
+}
