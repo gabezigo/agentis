@@ -3880,7 +3880,7 @@ font-size: 1.1rem;
 .agentis-marketing .agentis-section{padding:var(--section-paddding)}
 .agentis-marketing .workflow{background:#fff;border-top:1px solid var(--rule-soft)}
 .agentis-marketing .section-head{font-size:clamp(2.7rem,3.15vw,3.4rem);letter-spacing:-.028em;line-height:1.24;font-weight:500;margin-bottom:clamp(3.8rem,5vw,6rem)}
-.agentis-marketing .section-head span{color:#5a595c;font-weight:400}
+.agentis-marketing .section-head span{color:#5a595c;font-weight:500}
 .agentis-marketing .wf-stage{min-width:0;border-radius:.9rem}
 .agentis-marketing .wf-tabs{display:flex;align-items:stretch;gap:1.2rem;justify-content:space-between;margin-top:2.7rem}
 .agentis-marketing .wf-tab{position:relative;flex:1 0 auto;padding:1.6rem 0 .4rem;border-top:1px solid #dcdad6;font-size:1.2rem;line-height:1.5;letter-spacing:.015em;font-weight:500;white-space:nowrap;text-align:left}
@@ -3912,7 +3912,7 @@ font-size: 1.1rem;
 .agentis-marketing .agentis-close::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#513BF50a 1px,transparent 1px),linear-gradient(90deg,#513BF50a 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000)}
 .agentis-marketing .agentis-close .agentis-container{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:3rem}
 .agentis-marketing .agentis-close h2{font-size:clamp(2.7rem,3.3vw,3.8rem);letter-spacing:-.035em;line-height:1.19;font-weight:500;color:var(--indigo--accent);max-width:19ch;text-wrap:pretty}
-.agentis-marketing .agentis-close h2 span{color:#504e57;font-weight:400}
+.agentis-marketing .agentis-close h2 span{color:#504e57;font-weight:500}
 .agentis-marketing .agentis-close .nav-cta-btn{background:var(--indigo--accent);white-space:nowrap;min-width:13rem}
 .agentis-marketing .agentis-close .nav-cta-btn:hover{background:#3f36ce}
 .agentis-marketing .agentis-footer{background:var(--paper);background-image:none;border-top:0;padding:5.8rem 4rem 2.5rem}
@@ -4125,7 +4125,7 @@ font-size: 1.1rem;
   margin-bottom:clamp(4.5rem,5.3vw,6.6rem);
 }
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head span{
-  color:#414141;font-weight:400
+  color:#414141;font-weight:500
 }
 .agentis-marketing .benefits{
   background-color:#f7f6f3;
@@ -4376,7 +4376,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   width:68rem;max-width:100%;margin-bottom:clamp(3.8rem,5.2vw,6.2rem);
 }
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head span{
-  color:#56534f;font-weight:400;
+  color:#56534f;font-weight:500;
 }
 .agentis-marketing .benefits .heading{
   font-size:clamp(3rem,3.5vw,3.8rem);font-weight:500;letter-spacing:-.04em;line-height:1.15;
@@ -4408,7 +4408,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .agentis-close h2{
   font-size:clamp(2.8rem,3.4vw,3.8rem);line-height:1.17;font-weight:500;color:var(--accent-on-dark);
 }
-.agentis-marketing .agentis-close h2 span{font-weight:400;color:#f1f1f3}
+.agentis-marketing .agentis-close h2 span{font-weight:500;color:#f1f1f3}
 .agentis-marketing .agentis-close .nav-cta-btn:hover{
   background:color-mix(in srgb,var(--indigo--accent) 12%,white);
   border-color:color-mix(in srgb,var(--indigo--accent) 12%,white)
