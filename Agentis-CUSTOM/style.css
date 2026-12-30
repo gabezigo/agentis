@@ -7122,3 +7122,20 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* Keep customer portraits proportionate to the surrounding product UI. */
 .agentis-marketing #process .wf-sheet-conversation .request-contact .wf-customer-photo,.agentis-marketing #process .wf-sheet-conversation .wf-message .customer-avatar.wf-customer-photo{width:2.6rem!important;height:2.6rem!important;min-width:2.6rem;max-width:2.6rem;flex:0 0 2.6rem;border-radius:50%;background-size:cover!important;background-position:center!important}
 .agentis-marketing #process .wf-sheet-conversation .wf-message{grid-template-columns:2.6rem minmax(0,1fr);gap:1rem}
+
+/* Review assistant typography uses the same readable scale as the hero. */
+.agentis-marketing #process .review-agent .ra-head strong{font-size:1.6rem}
+.agentis-marketing #process .review-agent .ra-context{font-size:1.35rem}
+.agentis-marketing #process .review-agent .ra-author{font-size:1.5rem}
+.agentis-marketing #process .review-agent .ra-author time{font-size:1.3rem}
+.agentis-marketing #process .review-agent .ra-thread p{font-size:1.5rem;line-height:1.48}
+.agentis-marketing #process .review-agent .ra-trace{font-size:1.35rem;line-height:1.4}
+.agentis-marketing #process .review-agent .ra-evidence-line{font-size:1.4rem;padding:.8rem 0}
+.agentis-marketing #process .review-agent .ra-evidence-line strong{font-size:1.5rem}
+.agentis-marketing #process .review-agent .ra-footer{padding:1rem 1.3rem;gap:.8rem}
+.agentis-marketing #process .review-agent .ra-footer .ra-wait{padding:0;border:0;flex:1;min-width:0;gap:.55rem}
+.agentis-marketing #process .review-agent .ra-wait strong{font-size:1.3rem;line-height:1.2}
+.agentis-marketing #process .review-agent .ra-wait div span{font-size:1.25rem;line-height:1.3}
+.agentis-marketing #process .review-agent .ra-footer .ra-wait img{width:1.9rem;height:1.9rem;flex:none}
+.agentis-marketing #process .review-agent .ra-footer button{font-size:1.4rem;height:3.15rem;padding:0 1rem}
+.agentis-marketing #process .review-agent .ra-footer>div:not(.ra-wait){flex:none}
