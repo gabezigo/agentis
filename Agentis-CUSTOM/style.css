@@ -7471,3 +7471,12 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-kpis>div.learning-kpi-lead{background:transparent!important;border-color:#e7e7e7!important}
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-result>div+div,
 .agentis-marketing #process .wf-sheet-review .review-agent .ra-evidence-line+.ra-evidence-line{border-color:#e7e7e7}
+
+/* Varied investigation events: customer, agent, billing event and policy result. */
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.ai-activity{grid-template-columns:1.85rem minmax(0,1fr) 6.5rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-marker{position:relative;z-index:1;display:grid;place-items:center;width:1.85rem;height:1.85rem;background-color:#fff;flex:none;margin-top:.1rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-customer-photo.wf-activity-marker{border-radius:50%;background-size:cover!important;background-position:center!important}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-marker svg{width:1.7rem;height:1.7rem;min-width:1.7rem;color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-success svg{color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .activity-txt strong{font-weight:500;color:var(--black)}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity time{white-space:nowrap}
