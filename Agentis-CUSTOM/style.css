@@ -5055,7 +5055,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   font-weight:500;max-width:85rem;color:var(--indigo--accent);text-wrap:balance;
 }
 .agentis-marketing .hero-copy h1 span{
-  display:block;max-width:78rem;color:#818181;font-weight:500;
+  display:block;max-width:78rem;color:#555;font-weight:500;
   font-size:clamp(2.4rem,4.23vw,2.87rem);line-height:1.28;margin-top:.4rem;text-wrap:balance;
 }
 .agentis-marketing .hero-actions{display:flex;align-items:center;gap:1.8rem;flex-wrap:wrap;margin-top:2.7rem}
@@ -5142,7 +5142,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .site-connect:hover{background:var(--indigo--accent);border-color:var(--indigo--accent);color:#fff}
 .agentis-marketing .hero-copy{max-width:none;display:grid;grid-template-columns:minmax(0,1fr);align-items:end;gap:2.5rem}
 .agentis-marketing .hero-copy h1{max-width:100%;font-size:clamp(2.75rem,2.6vw,3.3rem)}
-.agentis-marketing .hero-copy h1 span{max-width:none;font-size:clamp(2.34rem,2.21vw,2.8rem);color:#818181}
+.agentis-marketing .hero-copy h1 span{max-width:none;font-size:clamp(2.34rem,2.21vw,2.8rem);color:#555}
 .agentis-marketing .hero-conversion{min-width:0}
 .agentis-marketing .hero-actions{margin:0;gap:1rem}
 .agentis-marketing .hero-sales{
