@@ -5293,10 +5293,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 
 /* Slightly stronger hero typography now that the second clause is shorter. */
-.agentis-marketing .hero-copy h1{font-size:clamp(2.85rem,2.6vw,3.2rem)}
+.agentis-marketing .hero-copy h1{font-size:clamp(2.85rem,3vw,3.6rem)}
 .agentis-marketing .hero-friction{font-size:1.5rem;font-weight:500;color:#666}
 @media(min-width:75em){
-  .agentis-marketing .hero-copy h1{font-size:clamp(2.85rem,2.35vw,3.2rem)}
+  .agentis-marketing .hero-copy h1{font-size:clamp(3.2rem,3vw,3.6rem)}
 }
 @media(max-width:50em){
   .agentis-marketing .hero-copy h1{font-size:clamp(2.55rem,4.5vw,3.05rem)}
