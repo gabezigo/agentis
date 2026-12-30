@@ -6696,3 +6696,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet-learning .learning-rule-list{padding:.8rem 1.4rem 1rem}
 #process .wf-sheet-learning .learning-rule-list h4{font-size:1.2rem;font-weight:500;color:#8a8a92}
 #process .wf-sheet-learning .learning-rule-list .ln-r{padding:.45rem 0}
+
+/* Step 05 chart lock. Beats the earlier learning-scatter rules. */
+.agentis-marketing #process .wf-sheet-learning .learning-scatter{border:0;background:transparent;box-shadow:none;padding:.2rem 0 0;min-height:0}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot{display:block;width:100%;height:auto;max-height:none;min-height:0;flex:1}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text{font-size:11px;font-family:Satoshi,sans-serif;font-weight:500;fill:#62626d}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text[fill="#513bf5"]{fill:#513bf5}
