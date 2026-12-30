@@ -7614,3 +7614,12 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .wf-feed-artifact strong{font-size:1.45rem;font-weight:500;line-height:1.3;color:var(--black)}
 .agentis-marketing #process .wf-sheet-review .wf-feed-artifact>div>span{font-size:1.3rem;color:#555;line-height:1.3}
 .agentis-marketing #process .wf-sheet-review .wf-feed-artifact .wf-feed-amount{font-variant-numeric:tabular-nums;font-weight:500;text-align:right}
+
+/* Conversation details hierarchy and deliberate semantic accents only. */
+.agentis-marketing #process .request-rail .wf-simple-properties h5{font-size:1.4rem;font-weight:600;color:var(--black);letter-spacing:0;margin-bottom:.85rem}
+.agentis-marketing #process .request-rail .wf-simple-properties li{grid-template-columns:2rem minmax(0,1fr);gap:.85rem;min-height:3.15rem;font-size:1.45rem;font-weight:500}
+.agentis-marketing #process .request-rail .wf-simple-properties li svg{width:1.85rem;height:1.85rem;min-width:1.85rem;stroke-width:2;color:#333}
+.agentis-marketing #process .request-rail .wf-simple-properties li>.agentis-assigned{width:1.9rem;height:1.9rem;margin-inline:auto}
+.agentis-marketing #process .request-rail .wf-simple-properties li[aria-label="Status"]>.status{--status-color:var(--indigo--accent);border-color:var(--indigo--accent)}
+.agentis-marketing #process .request-rail .wf-simple-properties li[aria-label="Status"]>span:last-child{color:var(--indigo--accent)}
+.agentis-marketing #process .request-rail .wf-simple-properties li[aria-label="Priority"] .ticket-priority span{background:#D97706}
