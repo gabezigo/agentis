@@ -4991,3 +4991,20 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .agentis-close h2{font-size:clamp(2.6rem,5vw,3.2rem);max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){.agentis-marketing .agentis-close .close-cta-btn{transition:none;transform:none}}
+
+/* Workflow previews share one fixed viewport; longer content scrolls inside it. */
+.agentis-marketing .workflow .wf-stage{--workflow-panel-height:56rem}
+.agentis-marketing .workflow .wf-panel>div:first-child{
+  height:var(--workflow-panel-height)!important;min-height:var(--workflow-panel-height);max-height:var(--workflow-panel-height);
+  overflow-x:hidden;overflow-y:auto;
+}
+.agentis-marketing .workflow .wf-panel .ln-wrap{
+  height:calc(var(--workflow-panel-height) - 4.4rem - 2px);min-height:0;grid-template-rows:minmax(0,1fr);
+}
+.agentis-marketing .workflow .wf-panel .ln-feed{
+  height:100%;min-height:0;overflow-y:auto;overflow-x:hidden;
+}
+.agentis-marketing .workflow .wf-panel .ln-rail{min-height:0;overflow-y:auto}
+@media(max-width:50em){
+  .agentis-marketing .workflow .wf-stage{--workflow-panel-height:clamp(46rem,72svh,56rem)}
+}
