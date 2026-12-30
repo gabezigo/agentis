@@ -4632,7 +4632,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 
 /* Complete workflow previews: compact the empty space, then scale the full UI. */
-.agentis-marketing .workflow .wf-stage{display:block;padding-block:2.5rem}
+.agentis-marketing .workflow .wf-stage{display:block}
 .agentis-marketing .workflow .wf-panel{zoom:.88}
 .agentis-marketing .workflow .wf-panel:not(.is-active){display:none}
 .agentis-marketing .workflow .wf-panel.is-active{display:block}
