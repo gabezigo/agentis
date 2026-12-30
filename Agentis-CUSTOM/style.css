@@ -4813,8 +4813,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .story-showcase .story-detail-action{
   display:inline-flex;align-items:center;gap:.8rem;justify-content:flex-start;min-height:3.6rem;margin-top:2rem;color:#f7f6f5;border:0;background:none;padding:0;font:inherit;font-size:1.55rem;cursor:pointer
 }
-.agentis-marketing .story-showcase .story-detail-action .card-expand{width:2.5rem;height:2.5rem;position:static;border:1px solid #fff;background:#fff;color:var(--black)}
-.agentis-marketing .story-showcase .story-detail-action .card-expand svg{width:1.4rem;height:1.4rem}
+.agentis-marketing .story-showcase .story-detail-action .card-expand{width:3.1rem;height:3.1rem;position:static;border:1px solid #fff;background:#fff;color:var(--black)}
+.agentis-marketing .story-showcase .story-detail-action .card-expand svg{width:1.6rem;height:1.6rem}
 .agentis-marketing .story-showcase .story-detail-action:hover .card-expand{background:#fff;color:var(--black);transform:scale(1.06)}
 .agentis-marketing .story-showcase .story-detail-action:focus-visible{outline:2px solid var(--accent-on-dark);outline-offset:5px;border-radius:.3rem}
 /* Native, accessible in-page details. */
