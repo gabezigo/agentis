@@ -7440,3 +7440,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 /* Investigation composer retains the original gray input surface. */
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-composer{background:#f1f1f1!important}
+
+/* Conversation composer: user-specified surface and subtle depth. */
+.agentis-marketing #process .wf-sheet-conversation .live-composer{background:rgb(240 240 240 / .6)!important;border:#e7e7e7 solid 1px!important;box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025)!important}
+.agentis-marketing #process .wf-sheet-conversation .live-composer .live-input{background:transparent!important}
