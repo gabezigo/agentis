@@ -5400,3 +5400,32 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:62em){
   .agentis-marketing .site-nav-links .site-middle-cta{order:1;margin-top:1.5rem;align-self:flex-start;font-size:1.6rem}
 }
+
+
+/* Keyline SVGs use explicit square CSS dimensions, never stroke-width as a width. */
+.agentis-marketing :is(.agentis-app,.workflow) .keyline-icon{
+  display:block;flex:0 0 auto;width:1.65rem;height:1.65rem;vertical-align:middle;
+}
+.agentis-marketing .agentis-app :is(.app-nav_link,.app-search_btn) .keyline-icon{width:1.75rem;height:1.75rem}
+.agentis-marketing .agentis-app .app-nav_btn .keyline-icon,
+.agentis-marketing .agentis-app .workspace-btn .keyline-icon,
+.agentis-marketing .workflow .queue-group .keyline-icon{width:1.3rem;height:1.3rem}
+.agentis-marketing :is(.agentis-app,.workflow) .tags .keyline-icon{width:1.55rem;height:1.55rem}
+.agentis-marketing :is(.agentis-app,.workflow) :is(.app-header_actions,.activity-btn,.review-btns) .keyline-icon{width:1.7rem;height:1.7rem}
+.agentis-marketing :is(.agentis-app,.workflow) .chat-panel_btn .keyline-icon{width:1.45rem;height:1.45rem}
+/* Login is an ordinary centered navigation action, not a second CTA. */
+.agentis-marketing .site-nav-links .site-login-text{
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#555;font:500 1.7rem/1.4 Satoshi,sans-serif;
+  border:0;background:none;cursor:pointer;white-space:nowrap;padding:.35rem 0;
+}
+.agentis-marketing .site-nav-links .site-login-text:hover{color:var(--indigo--accent)}
+@media(min-width:62.01em){
+  .agentis-marketing .site-nav-links{grid-template-columns:repeat(5,minmax(8.7rem,1fr));gap:2.8rem}
+}
+@media(max-width:62em){
+  .agentis-marketing .site-nav-links .site-login-text{
+    order:1;justify-content:flex-start;min-height:4.5rem;padding:1.3rem 0;
+    border-top:1px solid #deddd9;font-size:1.8rem;
+  }
+}
