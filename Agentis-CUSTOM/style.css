@@ -6571,3 +6571,12 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #pricing .plans .plan-overview,.agentis-marketing #pricing .plans .plan-overview+.plan-overview{padding:2.2rem}
  .agentis-marketing .site-navigation{max-height:calc(100dvh - 7rem);overflow:auto}
 }
+
+/* Details: shared label, icon and value alignment across every attribute. */
+#process .request-rail dl>div{grid-template-columns:36% minmax(0,1fr);column-gap:.8rem;min-height:3rem}
+#process .request-rail dd{justify-self:stretch;justify-content:flex-start;text-align:left;gap:.65rem;min-width:0}
+#process .request-rail dd>img,#process .request-rail dd>svg,#process .request-rail dd>.ticket-priority{flex:0 0 2rem;width:2rem;max-width:2rem;box-sizing:border-box}
+#process .request-rail dd>.ticket-priority{justify-content:center}
+#process .request-rail dd>.request-new{gap:.65rem}
+#process .request-rail dd>.request-new:before{flex:0 0 2rem;width:2rem;height:2rem;border:0;border-radius:0;background:radial-gradient(circle,transparent 0 5px,currentColor 5px 6.5px,transparent 6.5px)}
+#process .request-rail dd:not(:has(img,svg,.ticket-priority,.request-new)){padding-left:2.65rem;overflow-wrap:anywhere}
