@@ -5843,3 +5843,62 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   #process .wf-sheet .wf-doc,#process .wf-sheet-conversation .wf-conversation{padding:1.6rem 1.3rem}
   #process .wf-sheet .wf-inline-meta{gap:.7rem 1rem}
 }
+
+/* Calibrated against the live marketing preview at 1363px viewport.
+   Increase the real product viewing area rather than miniaturizing its UI. */
+@media(min-width:70em){
+  #process>.agentis-container{max-width:108rem}
+  #process .wf-stage{--workflow-panel-height:56rem}
+  #process .wf-panel{zoom:1}
+}
+/* Override the earlier grouped heading selector that inadvertently zeroed
+   the activity and rule headings' top margin. */
+#process .wf-sheet .wf-doc>.wf-caption-title{
+  margin:2.15rem 0 1.05rem;font-size:1.5rem;font-weight:500;line-height:1.35;color:#25252b;
+}
+#process .wf-sheet .queue-tab{font-size:1.4rem}
+#process .wf-sheet .queue-current{font-size:1.45rem}
+#process .wf-sheet .wf-document-title p{font-size:1.35rem}
+#process .wf-sheet .wf-event{font-size:1.45rem}
+#process .wf-sheet .wf-event time{font-size:1.25rem}
+#process .wf-sheet .wf-message-head strong{font-size:1.5rem}
+#process .wf-sheet .wf-message-head time{font-size:1.25rem}
+#process .wf-sheet .wf-message p,#process .wf-sheet .wf-note{font-size:1.5rem}
+#process .wf-sheet-conversation .wf-conversation{padding:2.5rem 3.2rem 1.7rem}
+#process .wf-sheet-conversation .wf-document-title{margin-bottom:1.55rem}
+#process .wf-sheet-conversation .wf-message{margin-bottom:1.35rem}
+#process .wf-sheet-conversation .wf-event{margin-bottom:1.25rem}
+#process .wf-sheet-conversation .wf-running{margin-top:-.55rem}
+#process .wf-sheet-conversation .wf-details-heading{padding:1.1rem 1.5rem}
+#process .wf-sheet-conversation .wf-detail-group{padding:.85rem 1.5rem}
+#process .wf-sheet-conversation .wf-detail-group h5{margin-bottom:.5rem}
+#process .wf-sheet-conversation .wf-detail-row{min-height:2.35rem;font-size:1.3rem}
+#process .wf-sheet-investigation .wf-inspector{
+  padding:1.65rem 1.7rem 1.5rem;margin-top:1.5rem;
+  max-height:calc(100% - 3rem)
+}
+#process .wf-sheet-investigation .wf-inspector h4{margin:0 0 .8rem}
+#process .wf-sheet-investigation .wf-ledger>div{
+  padding:.85rem .65rem;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;
+  gap:.15rem .8rem;align-items:center
+}
+#process .wf-sheet-investigation .wf-ledger>div>span:first-child{grid-column:1;grid-row:1/3}
+#process .wf-sheet-investigation .wf-ledger>div>strong{grid-column:2;grid-row:1}
+#process .wf-sheet-investigation .wf-ledger>div>span:last-child{grid-column:2;grid-row:2}
+#process .wf-sheet-investigation .wf-inspector-section{margin-top:1rem;padding-top:1rem}
+#process .wf-sheet-investigation .wf-properties{gap:.65rem}
+#process .wf-sheet-review .wf-approval-wrap{padding-top:3rem}
+#process .wf-sheet-review .wf-review-note{margin-top:1.4rem}
+#process .wf-sheet-learning .ln-rail{padding-top:2.25rem}
+#process .wf-sheet-learning .ln-rail .act-sec{padding-bottom:1.2rem}
+#process .wf-sheet-learning .ln-rail .act-sec+.act-sec{padding-top:1.35rem}
+#process .wf-sheet-learning .ln-rail .act-h{margin:0 0 .8rem}
+#process .wf-sheet-learning .ln-rail .act-kv{height:2.75rem}
+#process .wf-sheet-learning .ln-bars{height:7.2rem}
+#process .wf-sheet-learning .ln-r{padding-block:.45rem}
+#process .wf-sheet-learning .ln-r_s{font-size:1.2rem}
+@media(max-width:62em){
+  #process .wf-sheet-conversation .wf-conversation{padding:2rem 1.6rem}
+  #process .wf-sheet-investigation .wf-inspector{margin-top:0;max-height:none}
+  #process .wf-sheet-review .wf-approval-wrap{padding-top:0}
+}
