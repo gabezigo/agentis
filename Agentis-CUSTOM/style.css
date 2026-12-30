@@ -6973,3 +6973,38 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   background:#fff!important;
 }
 .agentis-marketing #process .wf-sheet-learning .learning-change strong:last-child{color:#513bf5}
+
+/* Shared fixed preview canvas and compact rounded action controls. */
+.agentis-marketing #process .wf-stage{--workflow-panel-height:56rem;overflow-anchor:none;box-sizing:border-box}
+.agentis-marketing #process .wf-panel{box-sizing:border-box;min-width:0;width:100%;height:var(--workflow-panel-height);overflow:hidden;overflow-anchor:none}
+.agentis-marketing #process .wf-panel:not(.is-active){display:none!important}
+.agentis-marketing #process .wf-panel.is-active{display:block!important}
+.agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){box-sizing:border-box!important;width:100%;height:var(--workflow-panel-height)!important;min-height:var(--workflow-panel-height)!important;max-height:var(--workflow-panel-height)!important;display:flex!important;flex-direction:column;overflow:hidden!important}
+.agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue)>.app-header{flex:0 0 4.4rem;min-height:4.4rem;height:4.4rem;box-sizing:border-box}
+.agentis-marketing #process .wf-sheet .wf-sheet-body{flex:1 1 0;min-height:0!important;height:auto!important;max-height:none!important;grid-template-rows:minmax(0,1fr);box-sizing:border-box}
+.agentis-marketing #process .wf-sheet .wf-doc,.agentis-marketing #process .wf-sheet .learning-dashboard{min-height:0!important;height:auto!important;max-height:none!important;box-sizing:border-box}
+.agentis-marketing #process .wf-sheet-review .rv-wrap{min-height:0;overflow:auto}
+.agentis-marketing #process .wf-panel>.app-queue>.ticket-queue{min-height:0;overflow:auto}
+.agentis-marketing #process .wf-tabs{overflow-anchor:none}
+#process .wf-actions{display:flex;align-items:center;justify-content:flex-end;flex:0 0 auto;gap:.4rem;white-space:nowrap}
+#process .wf-action{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;flex:0 0 auto;width:2.65rem;height:2.65rem;padding:0;border:1px solid rgba(0,0,0,.11);background:#f8f8fa;border-radius:999px;color:#45454c;cursor:pointer;box-sizing:border-box;line-height:1;transition:background .15s,border-color .15s,color .15s}
+#process .wf-action svg{width:1.4rem;height:1.4rem;min-width:1.4rem;flex:none;color:inherit}
+#process .wf-action-labeled{width:auto;padding:0 .9rem;font-size:1.2rem;font-weight:500;color:#333}
+#process .wf-action:hover,#process .wf-action:focus-visible{background:#efecff;color:#513bf5;border-color:#513bf54d}
+#process .wf-action.wf-action-done{background:#e7f5ed;border-color:#a7d7bd;color:#087d48}
+#process .wf-title-actions{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+#process .wf-title-actions>div:first-child{min-width:0}
+#process .wf-rail-actions{display:flex;align-items:center;gap:.65rem}
+#process .wf-sheet-conversation .request-rail .wf-rail-actions>span{white-space:nowrap;font-size:1.25rem;color:#555}
+#process .wf-sheet-learning .learning-heading{align-items:center;gap:.8rem;flex-wrap:nowrap}
+#process .wf-sheet-learning .learning-heading h3{margin-right:auto;min-width:0}
+#process .wf-sheet-learning .learning-detail-head .learning-positive{margin-left:auto}
+#process .wf-sheet .wf-pane-closed{display:none}
+.agentis-marketing #process .wf-sheet.wf-pane-closed .wf-sheet-body{grid-template-columns:minmax(0,1fr)!important}
+.agentis-marketing #process .wf-sheet.wf-pane-closed .wf-sheet-body>aside{display:none!important}
+.agentis-marketing #process .wf-panel>.app-queue .app-header_right .wf-actions{margin-left:.5rem;padding-left:.7rem;border-left:1px solid #00000014}
+@media(max-width:68em){
+ .agentis-marketing #process .wf-panel{height:calc(var(--workflow-panel-height)*var(--workflow-preview-scale,.7));zoom:1;overflow-x:auto;overflow-y:hidden;max-width:100%}
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){width:90rem!important;min-width:90rem!important;max-width:90rem!important;zoom:var(--workflow-preview-scale,.7)}
+ .agentis-marketing #process .wf-panel .app-header_right{display:flex}
+}
