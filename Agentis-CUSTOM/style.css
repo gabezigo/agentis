@@ -7487,3 +7487,52 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-app .chat-panel_inputActions .chat-panel_inputBtn{color:#333}
 .agentis-app .chat-panel_inputActions .chat-panel_sendBtn{border-radius:50%;background:var(--black);color:#fff}
 .agentis-app .chat-panel_inputActions :is(.chat-panel_inputBtn,.chat-panel_sendBtn)>svg{width:1.8rem!important;height:1.8rem!important;min-width:1.8rem;stroke-width:2;display:block;opacity:1}
+
+/* Product-only: activity is a mixed feed of messages, people and system events,
+   using the existing Agentis surface, avatar, status and icon styles. */
+.agentis-marketing #process .wf-mixed-feed{display:flex;flex-direction:column;gap:.7rem;min-width:0;flex:none}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-event{display:grid;grid-template-columns:1.85rem minmax(0,1fr) auto;align-items:center;gap:.85rem;font-size:1.4rem;line-height:1.4;font-weight:500;color:var(--ink);min-height:2.25rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker{width:1.85rem;height:1.85rem;display:grid;place-items:center;flex:none}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker svg{width:1.6rem;height:1.6rem;min-width:1.6rem;color:var(--darkgrey)}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker .agentis-assigned{width:1.8rem;height:1.8rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker .status{width:1.25rem;height:1.25rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-verified .wf-feed-marker svg{color:var(--pv-good)}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-event strong{font-weight:500;color:var(--black)}
+.agentis-marketing #process .wf-mixed-feed time{font-size:1.25rem;color:var(--pv-muted);white-space:nowrap;font-weight:500}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-card{background:rgb(240 240 240 / .6);border:#e7e7e7 solid 1px;border-radius:.65rem;box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025);margin:.15rem 0;overflow:hidden}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment{padding:.8rem 1.05rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment+.wf-feed-comment{border-top:1px solid #e7e7e7}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head{display:flex;align-items:center;gap:.6rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head :is(.agentis-assigned,.wf-feed-avatar){width:1.8rem;height:1.8rem;min-width:1.8rem;flex:none;border-radius:50%;background-size:cover!important;background-position:center!important}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head strong{font-weight:500;font-size:1.4rem;color:var(--black)}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head time{margin-left:.15rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment p{font-size:1.4rem;line-height:1.45;color:var(--ink);margin:.5rem 0 0;font-weight:500}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-mention{color:var(--indigo--accent);font-weight:500}
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card header,
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line{padding-block:.92rem;line-height:1.35}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line small{line-height:1.3;margin-top:.25rem}
+.agentis-marketing #process .wf-sheet-investigation .ai-review_activity{margin:1.45rem 0 .75rem}
+.agentis-marketing #process .wf-sheet-review .review-list{gap:1.3rem}
+.agentis-marketing #process .wf-sheet-review .review-list .ai-review_activity{margin:.15rem 0 -.2rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed{gap:1rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed .wf-feed-comment{padding:1rem 1.15rem}
+.agentis-marketing #process .wf-sheet-review .review-list>.flex-stats{margin-top:.15rem}
+
+/* Inspector lists: one icon/value column; section labels and obvious properties
+   rather than tables, repeated headings or borders on each row. */
+.agentis-marketing #process .request-rail{background:#fff!important}
+.agentis-marketing #process .request-rail .request-contact{flex-direction:row-reverse;justify-content:flex-end;gap:1rem;background:#fff!important;border-top:1px solid #e7e7e7}
+.agentis-marketing #process .request-rail .request-contact .wf-customer-photo{width:3rem!important;height:3rem!important;flex-basis:3rem}
+.agentis-marketing #process .request-rail section.wf-simple-properties{display:block;border:0;padding:1.25rem 1.65rem .4rem}
+.agentis-marketing #process .request-rail .wf-simple-properties h5{display:block;font-size:1.3rem;color:var(--darkgrey);font-weight:500;margin:0 0 .7rem;line-height:1.4}
+.agentis-marketing #process .request-rail .wf-simple-properties ul{display:grid;gap:.1rem;list-style:none;padding:0;margin:0}
+.agentis-marketing #process .request-rail .wf-simple-properties li{display:grid;grid-template-columns:1.85rem minmax(0,1fr);align-items:center;gap:.8rem;min-height:3.1rem;padding:.35rem 0;font-size:1.45rem;font-weight:500;color:var(--ink);line-height:1.35}
+.agentis-marketing #process .request-rail .wf-simple-properties li svg{width:1.7rem;height:1.7rem;min-width:1.7rem;color:var(--pv-icon)}
+.agentis-marketing #process .request-rail .wf-simple-properties li>.agentis-assigned{width:1.8rem;height:1.8rem}
+.agentis-marketing #process .request-rail .wf-simple-properties li>.status{width:1.25rem;height:1.25rem;margin-inline:auto}
+.agentis-marketing #process .request-rail .wf-simple-properties li>.ticket-priority{height:1.2rem;width:auto;justify-content:center}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list{border-top:0}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list h4{font-size:1.3rem;font-weight:500;color:var(--darkgrey)}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-context,.agentis-marketing #process .review-agent .ra-context{background:#fff;border-bottom:1px solid #e7e7e7}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r.is-current{background:#f1f1f1}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r.is-current :is(svg,.ln-r_t){color:var(--black)!important}
