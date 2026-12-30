@@ -4802,7 +4802,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   mask-image:linear-gradient(90deg,transparent,#000 12%,#000 94%,transparent);pointer-events:none;
 }
 .agentis-marketing .story-showcase .story-pixel-logo{position:relative;color:var(--accent-on-dark);width:8rem;height:8rem;margin-left:-1.8%;display:grid;place-items:center;}
-.agentis-marketing .story-showcase .story-pixel-logo svg{display:block;width:100%;height:100%}
+.agentis-marketing .story-showcase .story-pixel-logo svg{
+  display:block;width:100%;height:100%;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath d='M0 0h2.3v2.3H0zM6 0h2.3v2.3H6zM3 3h2.3v2.3H3zM9 6h2.3v2.3H9zM3 6h2.3v2.3H3zM0 9h2.3v2.3H0zM6 9h2.3v2.3H6z'/%3E%3Cpath opacity='.75' d='M3 0h2.3v2.3H3zM9 3h2.3v2.3H9zM0 6h2.3v2.3H0zM6 6h2.3v2.3H6zM9 9h2.3v2.3H9z'/%3E%3Cpath opacity='.45' d='M9 0h2.3v2.3H9zM0 3h2.3v2.3H0zM6 3h2.3v2.3H6zM3 9h2.3v2.3H3z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--grain) 0 0 / 12px 12px repeat;
+          mask: var(--grain) 0 0 / 12px 12px repeat;
+  color:inherit;
+}
 .agentis-marketing .story-showcase .story-detail-action{
   display:inline-flex;align-items:center;gap:1.1rem;justify-content:flex-start;margin-top:2rem;color:#f7f6f5;border:0;background:none;padding:0;font:inherit;font-size:1.55rem;cursor:pointer
 }
