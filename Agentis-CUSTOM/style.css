@@ -5368,3 +5368,162 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .site-header-sales{border-top:1px solid #deddd9;padding-top:1.1rem}
   .agentis-marketing .site-contact{font-size:1.75rem}
 }
+
+
+/* The final login sits at the actual right edge of the framed masthead, not the content column. */
+.agentis-marketing .agentis-site-header .site-header-inner{max-width:none}
+@media(min-width:62.01em){
+  .agentis-marketing .site-login{justify-self:end}
+}
+
+/* Product preview design system. Queue keeps its existing layout; colors indicate actual states. */
+.agentis-marketing .workflow .wf-polished{
+  --wf-ink:#22242a;--wf-muted:#6c707a;--wf-line:#e4e5ea;--wf-surface:#f8f9fb;
+  --wf-ai:#513bf5;--wf-ai-bg:#f1eeff;--wf-ai-border:#ded8ff;
+  --wf-amber:#a35b07;--wf-amber-bg:#fff6e5;--wf-amber-line:#f1dcba;
+  --wf-green:#19834d;--wf-green-bg:#e9f8ef;--wf-red:#bd3345;--wf-red-bg:#fff0f2;
+}
+.agentis-marketing :is(.agentis-app,.workflow) .wonder-icon{flex:none;vertical-align:middle}
+.agentis-marketing .agentis-app :is(.app-nav_link,.app-search_btn,.app-nav_btn) .wonder-icon{color:#555b65}
+.agentis-marketing .agentis-app .app-nav_link.active .wonder-icon{color:var(--indigo--accent)}
+.agentis-marketing .agentis-app .app-nav_link.active{background:#f0edff}
+.agentis-marketing .workflow .wf-polished>div:first-child{background:#fff}
+.agentis-marketing .workflow .wf-polished .app-header{
+  background:#fcfcfd;border-bottom:1px solid var(--wf-line);
+}
+.agentis-marketing .workflow .wf-polished .queue-current{font-weight:500;color:#22242a}
+.agentis-marketing .workflow .wf-polished .queue-tab{color:#6a707b}
+.agentis-marketing .workflow .wf-polished .queue-tab.active{
+  background:var(--wf-ai-bg);color:var(--wf-ai);font-weight:500;
+}
+.agentis-marketing .workflow .wf-polished .app-header_actions{color:#626876}
+.agentis-marketing .workflow .wf-polished :is(.review-name,.review-name strong){
+  color:var(--wf-ink);font-size:1.95rem;line-height:1.27;font-weight:500;letter-spacing:-.025em;
+}
+.agentis-marketing .workflow .wf-polished .review-description{color:#616775;font-size:1.45rem;font-weight:400;line-height:1.55;text-wrap:pretty;margin-top:.7rem}
+.agentis-marketing .workflow .wf-polished :is(.act-h,.live-props_title,.ai-review_activity){
+  color:#454b57;letter-spacing:.015em;font-weight:500;font-size:1.4rem;text-transform:none;
+}
+.agentis-marketing .workflow .wf-polished :is(.act-rail,.ln-rail,.live-props){background:var(--wf-surface);border-color:var(--wf-line)}
+.agentis-marketing .workflow .wf-polished :is(.act-kv,.live-prop_label,.time-updated,.live-time){color:var(--wf-muted);font-weight:400}
+.agentis-marketing .workflow .wf-polished :is(.live-prop_value,.act-kv b,.live-id,.activity-txt){color:var(--wf-ink);font-weight:500;text-shadow:none}
+.agentis-marketing .workflow .wf-polished .act-sec+.act-sec{border-color:var(--wf-line)}
+.agentis-marketing .workflow .wf-polished .agentis-assigned:not(.human){border:1px solid #c9bbff;background:#fff}
+.agentis-marketing .workflow .wf-polished .status--in-progress{border-color:var(--wf-ai);color:var(--wf-ai)}
+.agentis-marketing .workflow .wf-polished .chat-panel_sendBtn{background:var(--wf-ai);color:#fff}
+.agentis-marketing .workflow .wf-polished .chat-panel_correctBtn{color:#383b45;border-color:#d7d9e0;background:#fff;font-weight:500}
+.agentis-marketing .workflow .wf-polished .wf-state{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .65rem;border-radius:.4rem;font-size:1.2rem;white-space:nowrap}
+.agentis-marketing .workflow .wf-polished .wf-state-ai{background:var(--wf-ai-bg);color:var(--wf-ai)}
+/* Incoming request: customer and AI messages have distinct surfaces and a persistent composer. */
+.agentis-marketing .workflow .wf-step-1 .live-chat{height:calc(var(--workflow-panel-height) - 4.4rem - 2px);min-height:0}
+.agentis-marketing .workflow .wf-step-1 .live-main{min-height:0}
+.agentis-marketing .workflow .wf-step-1 .live-title{padding-bottom:1.3rem;border-bottom:1px solid var(--wf-line)}
+.agentis-marketing .workflow .wf-step-1 .live-id{color:var(--wf-ai)}
+.agentis-marketing .workflow .wf-step-1 .live-sub{color:var(--wf-muted);font-weight:400}
+.agentis-marketing .workflow .wf-step-1 .live-thread{overflow-y:auto;gap:1.3rem;padding-bottom:.6rem}
+.agentis-marketing .workflow .wf-step-1 .live-thread::before{background:#d9dae2}
+.agentis-marketing .workflow .wf-step-1 .customer-avatar{background:#e3e8f4;color:#455779;text-shadow:none}
+.agentis-marketing .workflow .wf-step-1 .live-body{padding:.7rem 1.1rem 1rem;border-radius:.7rem;background:#f5f6f8;min-width:0}
+.agentis-marketing .workflow .wf-step-1 .live-entry-ai .live-body{background:#f4f1ff;border:1px solid #e2dcff}
+.agentis-marketing .workflow .wf-step-1 .live-head{height:auto;min-height:2.1rem;margin-bottom:.35rem}
+.agentis-marketing .workflow .wf-step-1 .live-name{font-weight:500;text-shadow:none;color:var(--wf-ink)}
+.agentis-marketing .workflow .wf-step-1 .live-text{font-size:1.45rem;line-height:1.5;font-weight:400;color:#30333b}
+.agentis-marketing .workflow .wf-step-1 .live-text+.live-text{margin-top:.45rem}
+.agentis-marketing .workflow .wf-step-1 .live-ai{color:var(--wf-ai);background:#e6dfff;line-height:1.5;font-size:1.15rem}
+.agentis-marketing .workflow .wf-step-1 .live-event{font-size:1.25rem;color:#777c87}
+.agentis-marketing .workflow .wf-step-1 .live-event strong{color:var(--wf-ai);text-shadow:none}
+.agentis-marketing .workflow .wf-step-1 .live-typing{display:flex;align-items:center;gap:.65rem;color:var(--wf-ai);font-size:1.25rem;font-weight:500;margin-top:.8rem}
+.agentis-marketing .workflow .wf-step-1 .wf-working-dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--wf-ai);box-shadow:0 0 0 3px #dcd4ff}
+.agentis-marketing .workflow .wf-step-1 .live-composer{flex:none;border-color:#d5d7df;box-shadow:0 2px 6px #25263807}
+.agentis-marketing .workflow .wf-step-1 .live-prop{height:auto;min-height:3.3rem;gap:.65rem}
+.agentis-marketing .workflow .wf-step-1 .live-props_title{margin-bottom:.8rem}
+.agentis-marketing .workflow .wf-step-1 .live-props_gap{border-top:1px solid var(--wf-line);padding-top:1.6rem;margin-top:1.8rem}
+/* Investigation: invoices and decision states read like real operational data. */
+.agentis-marketing .workflow .wf-step-2 .act-main{min-width:0}
+.agentis-marketing .workflow .wf-step-2 .act-list{max-width:none}
+.agentis-marketing .workflow .wf-step-2 .act-list .ai-activity{min-height:2.7rem}
+.agentis-marketing .workflow .wf-step-2 .connector{background:#e0d9fc}
+.agentis-marketing .workflow .wf-step-2 .act-line{border-left-color:#d8ceff;margin-block:.3rem;padding-block:.6rem}
+.agentis-marketing .workflow .wf-step-2 .act-inv{max-width:100%;border-color:#dfe1e7;background:#fff;border-radius:.65rem}
+.agentis-marketing .workflow .wf-step-2 .act-inv_bar{background:#f5f6f9;font-weight:500;color:#3a3e48}
+.agentis-marketing .workflow .wf-step-2 .act-inv_bar span:last-child{color:#747b87;font-weight:400}
+.agentis-marketing .workflow .wf-step-2 .act-inv_row{grid-template-columns:minmax(0,1fr) 6rem 6rem 11.4rem;gap:.6rem;padding-inline:1rem;font-size:1.3rem}
+.agentis-marketing .workflow .wf-step-2 .act-inv_paid,.agentis-marketing .workflow .wf-step-2 .act-inv-paid{background:#fff}
+.agentis-marketing .workflow .wf-step-2 .act-inv-paid .tags{background:var(--wf-green-bg);color:var(--wf-green);border-color:#d2eddd}
+.agentis-marketing .workflow .wf-step-2 .act-inv-duplicate{background:var(--wf-red-bg);color:var(--wf-red)}
+.agentis-marketing .workflow .wf-step-2 .act-inv-duplicate .tags{background:#ffe3e8;color:var(--wf-red);border-color:#f5cdd5}
+.agentis-marketing .workflow .wf-step-2 .act-run{background:var(--wf-ai-bg);color:var(--wf-ai);padding:.5rem .8rem;border-radius:.45rem;font-size:1.3rem}
+.agentis-marketing .workflow .wf-step-2 .act-rail .app-nav_link{width:100%;color:#666d78;gap:.7rem;border:1px solid transparent;border-radius:.55rem;margin-bottom:.3rem;text-align:left}
+.agentis-marketing .workflow .wf-step-2 .act-rail .app-nav_link.active{background:var(--wf-ai-bg);border-color:var(--wf-ai-border);color:var(--wf-ai);padding:1rem .65rem}
+.agentis-marketing .workflow .wf-step-2 .act-rail .app-nav_link.active .act-opt_main>span:first-child{color:var(--wf-ai);text-shadow:none}
+.agentis-marketing .workflow .wf-step-2 .act-meter{height:.85rem;border-radius:.3rem;background:#dddce4}
+.agentis-marketing .workflow .wf-step-2 .act-meter i{background:var(--wf-ai)}
+.agentis-marketing .workflow .wf-step-2 .act-meter i+i{background:#f3ad4e}
+.agentis-marketing .workflow .wf-step-2 .act-cap{color:var(--wf-amber);font-size:1.25rem}
+.agentis-marketing .workflow .wf-step-2 .act-cap .d{background:#e29322}
+.agentis-marketing .workflow .wf-polished .wf-decision-label{display:inline-flex;align-items:center;gap:.5rem;font-size:1.2rem;font-weight:500;color:var(--wf-amber);background:var(--wf-amber-bg);border:1px solid var(--wf-amber-line);border-radius:.4rem;padding:.25rem .65rem;margin-bottom:.8rem}
+.agentis-marketing .workflow .wf-step-2 .act-decide{background:#fffaf1;border-color:var(--wf-amber-line);box-shadow:none;padding:.9rem 1.3rem}
+.agentis-marketing .workflow .wf-step-2 .act-decide_top{margin-bottom:.45rem}
+.agentis-marketing .workflow .wf-step-2 .act-decide .chat-panel_thinking{color:#4e4230;font-weight:400;line-height:1.45}
+/* Human review: approval is an amber state, and the decision surface has visible hierarchy. */
+.agentis-marketing .workflow .wf-step-4 .review-list{min-width:0}
+.agentis-marketing .workflow .wf-step-4 .review-header{gap:.8rem}
+.agentis-marketing .workflow .wf-step-4 .review-header .flex-stats{flex:none}
+.agentis-marketing .workflow .wf-step-4 .ai-thinking{background:var(--wf-ai-bg);border-color:var(--wf-ai-border);box-shadow:none}
+.agentis-marketing .workflow .wf-step-4 .review-status{background:var(--wf-amber-bg);color:var(--wf-amber);padding:.85rem 1rem;border-radius:.5rem}
+.agentis-marketing .workflow .wf-step-4 .review-status .txt{color:#835018;font-weight:400;line-height:1.45;text-wrap:pretty}
+.agentis-marketing .workflow .wf-step-4 .rv-wrap .chat-panel{border-color:#d9d3f5;box-shadow:0 5px 14px #24214e12;background:#fff}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_header{background:#f2efff;border-bottom:1px solid var(--wf-ai-border)}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_name{color:var(--wf-ai)}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_summary{background:#fffaf1;border:1px solid var(--wf-amber-line);border-radius:.6rem;height:auto;padding:1.2rem}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_summary-row{padding-right:0!important;gap:.55rem}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_summary-label{color:#555;font-weight:400;text-shadow:none}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_summary-value{color:var(--wf-ink);text-shadow:none}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_summary-refund{color:var(--wf-ink);font-size:1.8rem;line-height:1.3;font-weight:500;text-shadow:none;margin-left:auto}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_handoff{padding:.85rem 0;border-color:#eadcc7}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_handoff .status{border-color:#cc861f;background:#efb04e}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_handoff-text{color:#815019;text-shadow:none;font-weight:400}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_reviewActions{border-top:1px solid var(--wf-line);background:#fcfcfd;padding:1rem}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_approveBtn{background:var(--wf-ai);color:#fff;border-color:var(--wf-ai);font-weight:500}
+.agentis-marketing .workflow .wf-step-4 .chat-panel_approveBtn:hover{background:#402bdb}
+/* Learning: before/after rule, distinct outcomes, and a compact metrics dashboard. */
+.agentis-marketing .workflow .wf-step-5 .ln-feed{background:#fff}
+.agentis-marketing .workflow .wf-step-5 .ln-entry{max-width:none}
+.agentis-marketing .workflow .wf-step-5 .ln-entry-learned{border-left:3px solid var(--wf-ai);padding-left:1.3rem}
+.agentis-marketing .workflow .wf-step-5 .activity-title{color:var(--wf-ink);font-size:1.7rem;line-height:1.3}
+.agentis-marketing .workflow .wf-step-5 .activity-title strong{font-weight:500}
+.agentis-marketing .workflow .wf-step-5 .activity-header_col{gap:.8rem;flex-wrap:wrap}
+.agentis-marketing .workflow .wf-step-5 .activity-status{padding:.25rem .6rem;border-radius:.4rem;background:var(--wf-green-bg);gap:.45rem}
+.agentis-marketing .workflow .wf-step-5 .activity-status:has(.learned){background:var(--wf-ai-bg)}
+.agentis-marketing .workflow .wf-step-5 .activity-status:has(.escalated){background:var(--wf-amber-bg)}
+.agentis-marketing .workflow .wf-step-5 .action-status{font-size:1.2rem;text-shadow:none}
+.agentis-marketing .workflow .wf-step-5 .action-status.learned{color:var(--wf-ai)}
+.agentis-marketing .workflow .wf-step-5 .activity-status:has(.learned) .status{background:var(--wf-ai);border-color:var(--wf-ai)}
+.agentis-marketing .workflow .wf-step-5 .action-status.escalated{color:var(--wf-amber)}
+.agentis-marketing .workflow .wf-step-5 .action-description{font-size:1.45rem;font-weight:400;color:#545a66;line-height:1.5}
+.agentis-marketing .workflow .wf-step-5 .ln-rule{background:var(--wf-ai-bg);border-color:var(--wf-ai-border);border-radius:.55rem;padding:1rem 1.15rem;max-width:none}
+.agentis-marketing .workflow .wf-step-5 .ln-rule_k{font-size:1.35rem;white-space:normal;color:#51457b;text-shadow:none}
+.agentis-marketing .workflow .wf-step-5 .ln-new{font-size:1.8rem;color:var(--wf-ai);font-weight:500;text-shadow:none}
+.agentis-marketing .workflow .wf-step-5 .ln-rule_r{color:var(--wf-ai);flex:none}
+.agentis-marketing .workflow .wf-step-5 .ln-used .tags{background:var(--wf-green-bg);color:var(--wf-green);border-color:#d4ebdc}
+.agentis-marketing .workflow .wf-step-5 .action-footer_stat{color:#777c87}
+.agentis-marketing .workflow .wf-step-5 .ln-metrics{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.agentis-marketing .workflow .wf-step-5 .ln-metric{display:flex;flex-direction:column;gap:.65rem;padding:1rem .85rem;background:#fff;border:1px solid #e0deec;border-radius:.6rem}
+.agentis-marketing .workflow .wf-step-5 .ln-metric span{font-size:1.15rem;color:#6c707a;text-wrap:balance}
+.agentis-marketing .workflow .wf-step-5 .ln-metric b{color:var(--wf-ai);font-size:2.8rem;font-weight:500;line-height:1;letter-spacing:-.04em}
+.agentis-marketing .workflow .wf-step-5 .ln-bar i{background:#c0b4ff;border-radius:.35rem .35rem 0 0}
+.agentis-marketing .workflow .wf-step-5 .ln-bar:last-child i{background:var(--wf-ai)}
+.agentis-marketing .workflow .wf-step-5 .ln-cap{color:var(--wf-green);font-size:1.25rem;background:var(--wf-green-bg);padding:.65rem;border-radius:.4rem}
+.agentis-marketing .workflow .wf-step-5 .ln-r{border-bottom:1px solid var(--wf-line);padding:.9rem .3rem}
+.agentis-marketing .workflow .wf-step-5 .ln-r:last-child{border-bottom:0}
+.agentis-marketing .workflow .wf-step-5 .ln-r_t{font-size:1.3rem;color:#353943;font-weight:500;text-shadow:none}
+.agentis-marketing .workflow .wf-step-5 .ln-r_s{font-size:1.15rem;color:#777c87;font-weight:400}
+@media(max-width:56em){
+  .agentis-marketing .workflow .wf-step-1 .live-body{padding:.6rem .8rem}
+  .agentis-marketing .workflow .wf-step-1 .live-chat{height:auto}
+  .agentis-marketing .workflow .wf-step-1 .live-thread{overflow:visible}
+  .agentis-marketing .workflow .wf-step-2 .act-inv_row{grid-template-columns:minmax(0,1fr) 5rem 5rem 9rem;font-size:1.2rem;gap:.4rem}
+  .agentis-marketing .workflow .wf-step-2 .act-inv .tags{padding-inline:.4rem;font-size:1.1rem}
+  .agentis-marketing .workflow .wf-step-5 .ln-rule{flex-wrap:wrap}
+  .agentis-marketing .workflow .wf-step-5 .activity-header_col{gap:.55rem}
+}
