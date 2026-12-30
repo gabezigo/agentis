@@ -4785,7 +4785,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 /* Stories retain the existing customer switcher and the original brand marks. */
 .agentis-marketing .testiomonials .story-showcase{
-  --story-accent:#9874FF;--story-mark-accent:#A17BFF;
+  --story-accent:#A064FF;--story-mark-accent:#B06FFF;
   position:relative;min-height:30rem;height:auto;padding:0;gap:0;align-items:stretch;flex-direction:row;
 }
 .agentis-marketing .story-showcase .story-card-body{
@@ -4799,7 +4799,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   position:absolute;z-index:1;inset:0 0 0 48%;display:grid;place-items:center;overflow:hidden;pointer-events:none;
 }
 .agentis-marketing .story-showcase .story-brand-art::before{
-  content:"";position:absolute;inset:0;background:url("assets/story-pixel-field.svg") center / 100% auto no-repeat;
+  content:"";position:absolute;inset:0;background:url("assets/story-pixel-field.svg?v=charcoal") center / 100% auto no-repeat;
   mask-image:linear-gradient(90deg,transparent,#000 12%,#000 94%,transparent);pointer-events:none;
 }
 .agentis-marketing .story-showcase .story-pixel-logo{position:relative;color:var(--story-mark-accent);width:8rem;height:8rem;margin-left:-1.8%;display:grid;place-items:center;}
@@ -4811,7 +4811,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   color:inherit;
 }
 .agentis-marketing .story-showcase .story-detail-action{
-  display:inline-flex;align-items:center;gap:1rem;justify-content:flex-start;min-height:3.6rem;margin-top:2rem;color:#fff;border:0;background:none;padding:0;font:inherit;font-size:1.8rem;font-weight:500;line-height:1.25;cursor:pointer
+  display:inline-flex;align-items:center;gap:1rem;justify-content:space-between;width:100%;min-height:3.6rem;margin-top:2rem;color:#fff;border:0;background:none;padding:0;font:inherit;font-size:1.8rem;font-weight:500;line-height:1.25;cursor:pointer
 }
 .agentis-marketing .story-showcase .story-detail-action .card-expand{width:3.1rem;height:3.1rem;position:static;border:1px solid #fff;background:#fff;color:var(--black)}
 .agentis-marketing .story-showcase .story-detail-action .card-expand svg{width:2.3rem;height:2.3rem}
