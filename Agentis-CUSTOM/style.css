@@ -4814,7 +4814,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   display:inline-flex;align-items:center;gap:1rem;justify-content:flex-start;min-height:3.6rem;margin-top:2rem;color:#fff;border:0;background:none;padding:0;font:inherit;font-size:1.8rem;font-weight:500;line-height:1.25;cursor:pointer
 }
 .agentis-marketing .story-showcase .story-detail-action .card-expand{width:3.1rem;height:3.1rem;position:static;border:1px solid #fff;background:#fff;color:var(--black)}
-.agentis-marketing .story-showcase .story-detail-action .card-expand svg{width:1.9rem;height:1.9rem}
+.agentis-marketing .story-showcase .story-detail-action .card-expand svg{width:2.3rem;height:2.3rem}
 .agentis-marketing .story-showcase .story-detail-action:hover .card-expand{background:#fff;color:var(--black);transform:scale(1.06)}
 .agentis-marketing .story-showcase .story-detail-action:focus-visible{outline:2px solid var(--accent-on-dark);outline-offset:5px;border-radius:.3rem}
 /* Native, accessible in-page details. */
@@ -4880,7 +4880,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plan-overview .plan-detail-action{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;width:100%;padding:2rem 0 0;border:0;border-top:1px solid var(--plan-rule);background:none;margin-top:auto;color:#171717;font:inherit;font-size:1.65rem;font-weight:500;text-align:left;cursor:pointer}
 .agentis-marketing .plan-overview:nth-child(2) .plan-detail-action{border-top-color:var(--plan-rule);color:#fff}
 .agentis-marketing .plan-overview .plan-detail-action .card-expand{width:3.8rem;height:3.8rem;border:1px solid var(--black);background:var(--black);color:#fff}
-.agentis-marketing .plan-overview .plan-detail-action .card-expand svg{width:2rem;height:2rem}
+.agentis-marketing .plan-overview .plan-detail-action .card-expand svg{width:2.6rem;height:2.6rem}
 .agentis-marketing .plan-overview:nth-child(2) .plan-detail-action .card-expand{border:1px solid #fff;background:#fff;color:var(--black)}
 .agentis-marketing .plan-overview .plan-detail-action:hover .card-expand{background:var(--black);color:#fff;transform:scale(1.06)}
 .agentis-marketing .plan-overview:nth-child(2) .plan-detail-action:hover .card-expand{background:#fff;color:var(--black);transform:scale(1.06)}
