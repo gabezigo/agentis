@@ -5589,3 +5589,27 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   #process .wf-recent{grid-template-columns:1.3rem minmax(0,1fr)}
   #process .wf-recent time{grid-column:2}
 }
+
+/* Support conversation attributes. The column follows Agentis' existing workspace palette. */
+#process .wf-support-details{
+  min-width:0;min-height:0;overflow:auto;background:#fafafb;border-left:1px solid var(--sheet-border);color:var(--sheet-ink)
+}
+#process .wf-details-heading{
+  display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:1.4rem 1.8rem;border-bottom:1px solid var(--sheet-border)
+}
+#process .wf-details-heading h4{font-size:1.45rem;font-weight:600;margin:0}
+#process .wf-details-heading>span{font-size:1.2rem;color:var(--sheet-muted);font-variant-numeric:tabular-nums}
+#process .wf-detail-group{padding:1.45rem 1.8rem 1.4rem;border-bottom:1px solid var(--sheet-border)}
+#process .wf-detail-group:last-child{border-bottom:0}
+#process .wf-detail-group h5{margin:0 0 .85rem;display:flex;align-items:center;gap:.7rem;color:var(--sheet-ink);font-size:1.3rem;font-weight:600}
+#process .wf-detail-group h5 svg{color:#71727c;width:1.4rem!important;height:1.4rem!important}
+#process .wf-detail-group dl{display:grid;gap:0;margin:0}
+#process .wf-detail-row{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:.6rem;min-height:2.7rem;font-size:1.3rem;line-height:1.35}
+#process .wf-detail-row dt{color:var(--sheet-muted);font-weight:400}
+#process .wf-detail-row dd{display:flex;align-items:center;gap:.6rem;min-width:0;margin:0;color:var(--sheet-ink);font-weight:500;overflow-wrap:anywhere}
+#process .wf-detail-row dd .agentis-assigned{width:1.85rem;height:1.85rem;padding:.25rem}
+#process .wf-detail-row dd .status{width:1.15rem;height:1.15rem;flex-shrink:0}
+#process .wf-detail-topic{color:#946123;font-weight:500}
+@media(max-width:62em){
+  #process .wf-support-details{border-left:0;border-top:1px solid var(--sheet-border);overflow:visible}
+}
