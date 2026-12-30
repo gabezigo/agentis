@@ -6436,3 +6436,28 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  #process .wf-sheet-learning .wf-recent time{grid-column:2}
  .agentis-marketing .agentis-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Workflow labels: a single shared track and one consistent number/label rhythm. */
+.agentis-marketing #process .wf-tabs{
+  display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:1.5rem;
+  padding-inline:3rem;margin:2.7rem 0 0;width:100%;min-width:0;
+}
+.agentis-marketing #process .wf-tab{
+  display:flex;align-items:center;justify-content:center;gap:.85rem;
+  flex:0 0 auto;min-width:0;width:auto;box-sizing:border-box;padding:1.2rem 0;
+  margin:0;font:500 1.35rem/1.4 monospace;letter-spacing:.01em;
+  text-transform:uppercase;white-space:nowrap;color:#555;text-align:center;
+}
+.agentis-marketing #process .wf-tab span{color:inherit;margin:0}
+.agentis-marketing #process .wf-step-number{font-variant-numeric:tabular-nums;flex:none}
+.agentis-marketing #process .wf-step-label{white-space:nowrap}
+.agentis-marketing #process .wf-tab:is(:hover,:focus-visible,.is-active),
+.agentis-marketing #process .wf-tab:is(:hover,:focus-visible,.is-active) span{color:var(--indigo--accent);font-weight:500}
+@media(max-width:62em){
+ .agentis-marketing #process .wf-tabs{
+  justify-content:flex-start;
+  gap:2.2rem;overflow-x:auto;scrollbar-width:thin;overscroll-behavior-inline:contain;
+  margin-top:1.5rem;padding-inline:.1rem;
+ }
+ .agentis-marketing #process .wf-tab{width:auto;justify-content:flex-start;padding:1.2rem .1rem;font-size:1.3rem}
+}
