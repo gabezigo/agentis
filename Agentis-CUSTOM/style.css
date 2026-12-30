@@ -4427,15 +4427,15 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 
 /* Full-width inverted heading bands; the content surfaces remain ivory. */
-.agentis-marketing :is(.benefits,.workflow,.plans-section){padding-top:0!important;overflow:hidden}
+.agentis-marketing :is(.benefits,.workflow,.plans-section,.testiomonials){padding-top:0!important;overflow:hidden}
 .agentis-marketing .benefits .section-heading,
-.agentis-marketing :is(.workflow,.plans-section) .section-head{
+.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head{
   position:relative;isolation:isolate;
   padding-block:clamp(3.8rem,5vw,6rem);
   color:var(--accent-on-dark);
 }
 .agentis-marketing .benefits .section-heading::before,
-.agentis-marketing :is(.workflow,.plans-section) .section-head::before{
+.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head::before{
   content:"";position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);
   width:calc(100vw - var(--section-gutter) - var(--section-gutter));
   z-index:-1;pointer-events:none;
@@ -4445,10 +4445,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 .agentis-marketing .benefits .section-heading .heading{color:var(--accent-on-dark)}
 .agentis-marketing .benefits .section-heading .subheading,
-.agentis-marketing :is(.workflow,.plans-section) .section-head span{color:#f1f1f3}
+.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head span{color:#f1f1f3}
 @media(max-width:38em){
   .agentis-marketing .benefits .section-heading,
-  .agentis-marketing :is(.workflow,.plans-section) .section-head{padding-block:3.2rem}
+  .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head{padding-block:3.2rem}
 }
 
 /* Original card surfaces, with crisp white edge highlights. */
