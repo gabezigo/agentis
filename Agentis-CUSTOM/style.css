@@ -4962,3 +4962,29 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .story-page .story-article{padding:4.8rem 0!important}
   .story-page .story-brand{margin-bottom:3.3rem}
 }
+
+
+/* Final CTA: two intentional lines and an inset accent arrow. */
+.agentis-marketing .agentis-close .agentis-container{gap:clamp(2.8rem,4vw,4.6rem)}
+.agentis-marketing .agentis-close h2{flex:1;max-width:100%;min-width:0;font-size:clamp(2.75rem,3vw,3.45rem);line-height:1.24;letter-spacing:-.036em;text-wrap:balance}
+.agentis-marketing .agentis-close h2 span{display:block;margin-top:.3rem;text-wrap:balance}
+.agentis-marketing .agentis-close .close-cta-btn{
+  display:inline-flex;align-items:center;justify-content:space-between;flex:none;gap:1.8rem;
+  background:#fff;color:#171717;border:1px solid #fff;border-radius:.9rem;
+  padding:.5rem .5rem .5rem 1.65rem;min-height:5rem;box-shadow:0 5px 14px #0004;
+  text-decoration:none;transition:background .2s ease,transform .2s ease;
+}
+.agentis-marketing .agentis-close .close-cta-label{font-size:1.65rem;font-weight:500;line-height:1.25}
+.agentis-marketing .agentis-close .close-cta-icon{
+  display:grid;place-items:center;flex:none;width:3.9rem;height:3.9rem;
+  border-radius:.55rem;background:#513BF5;color:#fff;
+  transition:background .2s ease,transform .2s ease;
+}
+.agentis-marketing .agentis-close .close-cta-icon svg{width:2.2rem;height:2.2rem}
+.agentis-marketing .agentis-close .close-cta-btn:hover .close-cta-icon{background:#4028DF;transform:translateX(.1rem)}
+.agentis-marketing .agentis-close .close-cta-btn:focus-visible{outline:2px solid #A064FF;outline-offset:4px}
+@media(max-width:50em){
+  .agentis-marketing .agentis-close .agentis-container{flex-direction:column;align-items:flex-start;gap:2.7rem}
+  .agentis-marketing .agentis-close h2{font-size:clamp(2.6rem,5vw,3.2rem);max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){.agentis-marketing .agentis-close .close-cta-btn,.agentis-marketing .agentis-close .close-cta-icon{transition:none;transform:none}}
