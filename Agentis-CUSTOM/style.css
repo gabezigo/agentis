@@ -5258,3 +5258,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:50em){
   .agentis-marketing main>.product{padding-top:8.2rem!important}
 }
+
+
+/* Single two-tone headline: no extra spacing between clauses. */
+.agentis-marketing .hero-copy h1{line-height:1.13;letter-spacing:-.03em}
+.agentis-marketing .hero-copy h1 span{margin-top:0;line-height:inherit;letter-spacing:inherit;font-size:inherit}
