@@ -5302,3 +5302,12 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .hero-copy h1{font-size:clamp(2.55rem,4.5vw,3.05rem)}
   .agentis-marketing .hero-friction{font-size:1.4rem}
 }
+
+
+/* Left-aligned editorial hero with its CTAs directly beneath the headline. */
+@media(min-width:75em){
+  .agentis-marketing .hero-copy{grid-template-columns:minmax(0,1fr);gap:3.2rem}
+  .agentis-marketing .hero-conversion{justify-self:start;width:max-content;max-width:100%}
+  .agentis-marketing .hero-actions{justify-content:flex-start;flex-wrap:wrap}
+  .agentis-marketing .hero-friction{text-align:right}
+}
