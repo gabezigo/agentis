@@ -7589,3 +7589,28 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-panel .app-header_right .app-header_actions svg{width:2rem;height:2rem;min-width:2rem;stroke-width:2;color:#333;opacity:1}
 .agentis-marketing #process .wf-panel .app-header_right .priority-filter{height:1.7rem;gap:.22rem;align-items:flex-end}
 .agentis-marketing #process .wf-panel .app-header_right .priority-filter span{width:.42rem;border:1px solid #333}
+
+/* Mixed activity feed: clear event hierarchy, connected markers, conversation
+   and an actionable refund artifact. Keep the existing workspace dimensions. */
+.agentis-marketing #process .wf-mixed-feed{gap:1.15rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-event{grid-template-columns:1.9rem minmax(0,1fr);gap:1rem;align-items:start;min-height:2.3rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-line{font-size:1.4rem;line-height:1.45;color:#4a4a4a}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-line strong{font-weight:500;color:#171717}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-line time{font-size:1.3rem;color:#666}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-marker{width:1.9rem;height:1.9rem;margin-top:.02rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-card{margin:.15rem 0 .15rem 2.9rem;border-radius:.65rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment{padding:1rem 1.25rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head{gap:.8rem}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment p{margin:.65rem 0 0;font-size:1.45rem;line-height:1.45}
+.agentis-marketing #process .wf-sheet-investigation .wf-investigation-feed{gap:.95rem}
+.agentis-marketing #process .wf-sheet-investigation .ai-review_activity{margin:1.35rem 0 .95rem}
+.agentis-marketing #process .wf-sheet-review .review-list{gap:1.35rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed{gap:1.15rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed .wf-feed-comment{padding:1rem 1.2rem}
+.agentis-marketing #process .wf-sheet-review .wf-review-feed .wf-feed-artifact{display:grid;grid-template-columns:2.3rem minmax(0,1fr) auto;gap:.85rem;align-items:center;margin:.15rem 0 .15rem 2.9rem;padding:.95rem 1.15rem;background:rgb(240 240 240 / .6);border:1px solid #e7e7e7;border-radius:.65rem;box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025)}
+.agentis-marketing #process .wf-sheet-review .wf-feed-artifact-icon{display:grid;place-items:center;width:2.3rem;height:2.3rem}
+.agentis-marketing #process .wf-sheet-review .wf-feed-artifact-icon svg{color:var(--darkgrey);width:1.8rem;height:1.8rem;min-width:1.8rem}
+.agentis-marketing #process .wf-sheet-review .wf-feed-artifact>div{display:grid;gap:.25rem}
+.agentis-marketing #process .wf-sheet-review .wf-feed-artifact strong{font-size:1.45rem;font-weight:500;line-height:1.3;color:var(--black)}
+.agentis-marketing #process .wf-sheet-review .wf-feed-artifact>div>span{font-size:1.3rem;color:#555;line-height:1.3}
+.agentis-marketing #process .wf-sheet-review .wf-feed-artifact .wf-feed-amount{font-variant-numeric:tabular-nums;font-weight:500;text-align:right}
