@@ -6738,3 +6738,37 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .rv-actions{margin-top:auto;display:flex;justify-content:flex-end;gap:.6rem;padding-top:1.2rem;background:transparent;border:0}
 .agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_correctBtn{height:3.2rem;padding:0 1.2rem;border:1px solid #00000014;border-radius:.6rem;background:#fff;color:#333;font-size:1.3rem;font-weight:500}
 .agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_approveBtn{height:3.2rem;padding:0 1.4rem;border:0;border-radius:.6rem;background:#513bf5;color:#fff;font-size:1.3rem;font-weight:500;box-shadow:none}
+
+/* Step 05 composition. Whole panel, not only the chart. Wins over earlier learning rules. */
+.agentis-marketing #process .wf-sheet-learning .wf-sheet-body{height:calc(56rem - 4.4rem);min-height:0;overflow:hidden;align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(24rem,28%)}
+.agentis-marketing #process .wf-sheet-learning .learning-dashboard{height:100%;min-height:0;overflow:hidden;padding:1rem 1.3rem .2rem;gap:.55rem}
+.agentis-marketing #process .wf-sheet-learning .learning-heading h3{font-size:1.55rem}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis{background:#fff;border:1px solid #00000014}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div.learning-kpi-lead{background:#fff}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div>span{color:#5c5c64;font-size:1.15rem}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis strong{color:#222;font-size:2rem}
+.agentis-marketing #process .wf-sheet-learning .learning-kpi-lead strong{color:#087d48;font-size:2.7rem}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis small{color:#6a6a72}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.agentis-marketing #process .wf-sheet-learning .learning-legend{gap:.8rem;font-size:1.15rem;color:#4f4f57;flex:none}
+.agentis-marketing #process .wf-sheet-learning .learning-legend i{width:.7rem;height:.7rem;border-radius:50%}
+.agentis-marketing #process .wf-sheet-learning .ln-dot-ai{background:#6b53e9}
+.agentis-marketing #process .wf-sheet-learning .ln-dot-hand{background:#c78239}
+.agentis-marketing #process .wf-sheet-learning .ln-line-med,
+.agentis-marketing #process .wf-sheet-learning .ln-line-p90{width:1.4rem;height:0;border-radius:0;border-top:1.5px solid #513bf5;background:transparent}
+.agentis-marketing #process .wf-sheet-learning .ln-line-p90{border-top-style:dashed;border-top-color:#b7b1d2}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot{flex:1;width:100%;height:100%;max-height:none;min-height:0}
+.agentis-marketing #process .wf-sheet-learning .learning-last{padding:.55rem .2rem .4rem}
+.agentis-marketing #process .wf-sheet-learning .learning-detail{height:100%;min-height:0;overflow:hidden;margin:.8rem 0;padding:0;background:#fff;display:flex;flex-direction:column}
+.agentis-marketing #process .wf-sheet-learning .learning-detail-head{padding:.85rem 1.2rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule{padding:.85rem 1.2rem .7rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule h4{font-size:1.45rem;margin:.35rem 0 .25rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule p{font-size:1.2rem;line-height:1.35;margin:0}
+.agentis-marketing #process .wf-sheet-learning .ln-ico-bill{color:#a45005}
+.agentis-marketing #process .wf-sheet-learning .learning-change{margin-top:.6rem;padding:.55rem .7rem}
+.agentis-marketing #process .wf-sheet-learning .learning-change strong{font-size:1.35rem}
+.agentis-marketing #process .wf-sheet-learning .learning-owner{margin-top:.55rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list{padding:.55rem 1.2rem .7rem;overflow:hidden}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list h4{margin:0 0 .15rem;color:#8a8a92;font-size:1.2rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r{padding:.32rem 0;border-bottom:0}
