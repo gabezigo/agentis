@@ -7,8 +7,8 @@
     <link rel="icon" href="assets/agentis-favicon.png" type="image/png">
     <meta name="robots" content="index, follow">
     <title>Agentis | AI Customer Support</title>
-    <link rel="preload" href="style.css?v=agentis-masthead-center-8" as="style">
-    <link rel="stylesheet" href="style.css?v=agentis-masthead-center-8">
+    <link rel="preload" href="style.css?v=agentis-previews-clean-9" as="style">
+    <link rel="stylesheet" href="style.css?v=agentis-previews-clean-9">
     <link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -1234,7 +1234,7 @@
     <div class="wf-stage">
 
       <!-- ===== PANEL 1: INCOMING REQUEST ===== -->
-      <div class="wf-panel wf-polished wf-step-1">
+      <div class="wf-panel">
         <div class="app-queue app-request" data-view="queue" style="display:block;height: 61rem;">
           <header class="app-header queue-header">
             <div class="app-header_left">
@@ -1264,13 +1264,13 @@
             <div class="live-main">
               <div class="live-title">
                 <h3 class="review-name"><strong>Annual plan charged twice</strong></h3>
-                <span class="live-sub"><span class="live-id">CHT-4821</span> · Web chat · Opened just now</span>
+                <span class="live-sub"><span class="live-id">CHT-4821</span> · Opened just now via web chat</span>
               </div>
 
               <div class="live-thread">
                 <span class="live-day">Today</span>
 
-                <div class="live-entry live-entry-customer" style="animation-delay:.1s">
+                <div class="live-entry" style="animation-delay:.1s">
                   <span class="customer-avatar">DR</span>
                   <div class="live-body">
                     <div class="live-head"><span class="live-name">Daniel Reyes</span><span class="live-time">2:08 PM</span></div>
@@ -1284,12 +1284,12 @@
                   <span>Chat routed to <strong>Agentis</strong> · 2s</span>
                 </div>
 
-                <div class="live-entry live-entry-ai" style="animation-delay:.9s">
+                <div class="live-entry" style="animation-delay:.9s">
                   <span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
                   <div class="live-body">
                     <div class="live-head"><span class="live-name">Agentis</span><span class="live-ai">AI</span><span class="live-time">2:08 PM</span></div>
                     <p class="live-text">Hi Daniel, I’m sorry about the double charge. I’m pulling up your billing history now.</p>
-                    <span class="chat-panel_worked live-typing"><span class="wf-working-dot"></span>Checking billing history…</span>
+                    <span class="chat-panel_worked chat-panel_thinking is-thinking live-typing">Checking billing history...</span>
                   </div>
                 </div>
               </div>
@@ -1326,7 +1326,7 @@
                   <svg xmlns="http://www.w3.org/2000/svg" width="2" height="1.5rem" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="wonder-icon" data-wonder-icon="circle">
   <path d="M13.5 8C13.5 11.0376 11.0376 13.5 8 13.5C4.96243 13.5 2.5 11.0376 2.5 8C2.5 4.96243 4.96243 2.5 8 2.5C11.0376 2.5 13.5 4.96243 13.5 8Z" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>Status</span>
-                <span class="live-prop_value"><span class="wf-state wf-state-ai"><span class="status status--in-progress"></span>In progress</span></span>
+                <span class="live-prop_value"><span class="status status--open"></span>New</span>
               </div>
 
               <div class="live-prop">
@@ -1395,7 +1395,7 @@
       <!-- <p class="workflow-step">1.0 Incoming Request</p> -->
 
       <!-- ===== PANEL 2: WORKING ===== -->
-      <div class="wf-panel wf-polished wf-step-2">
+      <div class="wf-panel">
         <div class="act-card" style="height: 61rem;">
           <header class="app-header queue-header">
             <div class="app-header_left">
@@ -1415,7 +1415,7 @@
           <div class="act-wrap">
             <div class="act-main">
               <h3 class="review-name"><strong>Annual plan charged twice</strong></h3>
-              <p class="review-description">Investigating a duplicate renewal payment for Daniel Reyes.</p>
+              <p class="review-description">Agentis is working this chat. Every step it takes is shown here.</p>
               <div style="height:2.8rem"></div>
               <h4 class="ai-review_activity"><strong>Activity</strong></h4>
 
@@ -1443,7 +1443,7 @@
                 <div class="act-line">
                   <div class="act-inv">
                     <div class="act-inv_bar"><span>Invoice #4471</span><span>Annual plan renewal</span></div>
-                    <div class="act-inv_row act-inv-paid">
+                    <div class="act-inv_row">
                       <span>Visa ···· 4417</span><span>2:04 PM</span><span class="r">$89.00</span>
                       <span>
                         <span class="tags" style="margin-right:0;">
@@ -1452,7 +1452,7 @@
 </svg>Paid</span>
                       </span>
                     </div>
-                    <div class="act-inv_row act-inv-duplicate">
+                    <div class="act-inv_row">
                       <span>Visa ···· 4417</span><span>2:04 PM</span><span class="r">$89.00</span>
                       <span>
                         <span class="tags" style="margin-right:0;">
@@ -1472,12 +1472,12 @@
 
                 <div style="height:2.4rem"></div>
 
-                <div class="ai-thinking act-decide"><div class="wf-decision-label">Approval required</div>
+                <div class="ai-thinking act-decide">
                   <div class="act-decide_top">
                     <span class="agentis-assigned" style="transform: scale(.85);"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
                     <span class="time-updated">Now</span>
                   </div>
-                  <span class="chat-panel_worked chat-panel_thinking is-thinking" style="display:block;">The $89.00 refund exceeds my $50.00 approval limit. Handing this to Ava.</span>
+                  <span class="chat-panel_worked chat-panel_thinking is-thinking" style="display:block;">The refund is over my limit, so I’m passing this to Ava.</span>
                 </div>
               </div>
             </div>
@@ -1522,7 +1522,7 @@
               </div>
 
               <div class="act-sec">
-                <span class="act-h">Refund approval</span>
+                <span class="act-h">Refund</span>
                 <div class="act-kv"><span>Amount</span><b>$89.00</b></div>
                 <div class="act-kv"><span>Approval limit</span><b>$50.00</b></div>
                 <div class="act-meter"><i></i><i></i></div>
@@ -1767,14 +1767,14 @@
       </div>
 
       <!-- ===== PANEL 4: REVIEW ===== -->
-      <div class="wf-panel wf-polished wf-step-4">
+      <div class="wf-panel">
         <div class="app-queue" data-view="queue" style="display:block;border: solid 1px rgba(0,0,0,.1);border-radius: 6px;height: 61rem;">
           <header class="app-header queue-header">
             <div class="app-header_left">
               <span class="queue-current">CHT-4821</span>
               <div class="queue-tabs">
                 <button class="queue-tab">List View</button>
-                <button class="queue-tab active">Pending review</button>
+                <button class="queue-tab active">Reviewed</button>
               </div>
             </div>
             <div class="app-header_right">
@@ -1798,7 +1798,7 @@
               <div class="review-header">
                 <div>
                   <h3 class="review-name"><strong>Annual plan charged twice</strong></h3>
-                  <p class="review-description">A duplicate $89.00 payment was confirmed. Approve the refund or correct the action before it is issued.</p>
+                  <p class="review-description">Agentis matched this refund to policy, but held it for approval since it went over the limit Agentis can approve alone.</p>
                 </div>
                 <div class="flex-stats" style="gap: 4px;">
                   <button class="review-btns" aria-label="Copy chat link">
@@ -1910,9 +1910,9 @@
                   <div class="chat-panel_listItem"><span>Checked the refund policy. Double charges are refunded in full</span></div>
                 </div>
 
-                <div class="chat-panel_summary stagger-5"><div class="wf-decision-label">Approval required</div>
+                <div class="chat-panel_summary stagger-5">
                   <div class="chat-panel_summary-row">
-                    <span class="chat-panel_summary-label">Refund</span>
+                    <span class="chat-panel_summary-label">Held for review</span>
                     <span class="chat-panel_summary-value">Double charge</span>
                     <span class="chat-panel_summary-refund">$89.00</span>
                   </div>
@@ -1926,14 +1926,14 @@
                 </div>
 
                 <div class="chat-panel_handoff stagger-6">
-                  <span class="status status--escalated" style="height: 1.2rem;width: 1.2rem;"></span>
+                  <span class="status status--resolved" style="height: 1.2rem;width: 1.2rem;"></span>
                   <span class="chat-panel_handoff-text">Over the $50.00 limit. Waiting on <strong>Ava T.</strong> to sign off.</span>
                 </div>
               </div>
 
               <div class="chat-panel_reviewActions">
                 <button class="chat-panel_correctBtn">Correct</button>
-                <button class="chat-panel_approveBtn">Approve refund</button>
+                <button class="chat-panel_approveBtn">Approve</button>
               </div>
             </div>
 
@@ -1942,7 +1942,7 @@
       </div>
 
       <!-- ===== PANEL 5: LEARNING ===== -->
-      <div class="wf-panel wf-polished wf-step-5">
+      <div class="wf-panel">
         <div class="act-card" style="height: 61rem;">
           <header class="app-header queue-header">
             <div class="app-header_left">
@@ -1986,14 +1986,14 @@
                 <div style="height:2.4rem"></div>
 
                 <!-- entry: learned rule -->
-                <div class="issue-activity ln-entry ln-entry-learned">
+                <div class="issue-activity ln-entry">
                   <div class="activity-title"><span><strong>Refund limit for double charges is now $100</strong></span></div>
                   <div class="activity-header">
                     <div class="activity-header_col">
                       <span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt="Agentis app logo" loading="lazy"></span>
                       <div class="activity-status">
                         <span class="status status--resolved"></span>
-                        <span class="action-status resolved learned">Learned</span>
+                        <span class="action-status resolved">Learned</span>
                       </div>
                       <span class="action-id">CHT-4821
                         <svg xmlns="http://www.w3.org/2000/svg" width="2" height="1.5rem" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="wonder-icon" data-wonder-icon="chat" style="color:#555">
@@ -2147,7 +2147,9 @@
 
             <aside class="ln-rail">
               <div class="act-sec">
-                <span class="act-h">This week</span><div class="ln-metrics"><div class="ln-metric"><span>Rules learned</span><b>3</b></div><div class="ln-metric"><span>Rules applied</span><b>12</b></div></div>
+                <span class="act-h">This week</span>
+                <div class="act-kv"><span>New rules learned</span><b>3</b></div>
+                <div class="act-kv"><span>Times a rule was used</span><b>12</b></div>
               </div>
 
               <div class="act-sec">
