@@ -6877,3 +6877,19 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .rv-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(32rem,38rem);gap:.8rem;padding:.8rem;margin:0;min-height:0;flex:1;background:transparent;align-items:stretch}
 .agentis-marketing #process .wf-sheet-review .review-list{margin:0;padding:1.6rem 2rem 1.4rem;background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:.9rem;display:flex;flex-direction:column;gap:1.2rem;min-height:0}
 .agentis-marketing #process .wf-sheet-review .wf-step-chat{position:relative!important;inset:auto!important;right:auto!important;bottom:auto!important;width:auto!important;height:auto!important;min-height:100%;margin:0!important;z-index:1;border-radius:.9rem;border:1px solid rgba(0,0,0,.14);background:#fff;box-shadow:none}
+
+/* Step tabs stay outside the panels. Hierarchy and keyline icon color. */
+.agentis-marketing .workflow .wf-tabs{display:flex;position:relative;z-index:2}
+.agentis-marketing .workflow .wf-tab{color:#3a3a40}
+.agentis-marketing .workflow .wf-tab.is-active,
+.agentis-marketing .workflow .wf-tab.is-active span{color:#513bf5}
+.agentis-marketing #process .wf-document-title h3,
+.agentis-marketing #process .review-name strong,
+.agentis-marketing #process .learning-heading h3{color:#111;font-weight:600;letter-spacing:-.03em}
+.agentis-marketing #process .wf-document-title h3{font-size:2rem}
+.agentis-marketing #process .wf-document-title p,
+.agentis-marketing #process .review-description{color:#3f3f46}
+.agentis-marketing #process .app-header_actions{color:#222}
+.agentis-marketing #process .app-header_actions .keyline-icon{width:1.6rem;height:1.6rem;color:#222}
+.agentis-marketing #process .wf-caption-title,
+.agentis-marketing #process .ai-review_activity{color:#111;font-weight:600}
