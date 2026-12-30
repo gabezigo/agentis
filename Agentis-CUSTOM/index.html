@@ -7,8 +7,8 @@
     <link rel="icon" href="assets/agentis-favicon.png" type="image/png">
     <meta name="robots" content="index, follow">
     <title>Agentis | AI Customer Support</title>
-    <link rel="preload" href="style.css?v=agentis-hero-left-5" as="style">
-    <link rel="stylesheet" href="style.css?v=agentis-hero-left-5">
+    <link rel="preload" href="style.css?v=agentis-masthead-6" as="style">
+    <link rel="stylesheet" href="style.css?v=agentis-masthead-6">
     <link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -45,10 +45,9 @@
             <a href="customers.html">Customers</a>
             <a href="#pricing">Pricing</a>
           </nav>
-          <div class="site-header-actions">
-            <a class="site-connect" href="#pricing">Connect your team</a>
-          </div>
+          <div class="site-header-sales"><button type="button" class="site-contact" data-card-open="plan-custom">Contact sales</button></div>
         </div>
+        <button class="site-login" type="button" data-card-open="agentis-login-preview">Log in</button>
       </div>
     </header>
 
@@ -2356,6 +2355,7 @@
  <script defer src="script.js"></script>
 
 <dialog id="agentis-card-dialog" class="card-detail-dialog" aria-labelledby="card-dialog-title"><button class="card-dialog-close" type="button" aria-label="Close details"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="card-dialog-content"></div></dialog>
+<template id="agentis-login-preview"><h2 id="card-dialog-title">Log in</h2><p class="dialog-intro">Account login is not connected in this preview.</p></template>
 <template id="plan-basic"><div class="dialog-kicker">Pricing</div><h2 id="card-dialog-title">Basic</h2><div class="price"><span class="price-numb">$19</span><span class="price-unit">per user/mo</span></div><p class="dialog-intro">For small teams handling everyday customer requests.</p><ul class="dialog-features"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Automated customer support</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Shared support queue</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>AI handling and human review</span></li></ul></template>
 <template id="plan-business"><div class="dialog-kicker">Pricing</div><h2 id="card-dialog-title">Business</h2><div class="price"><span class="price-numb">$55</span><span class="price-unit">per user/mo</span></div><p class="dialog-intro">For teams managing a growing volume of requests.</p><ul class="dialog-features"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Shared support queue</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Integrations</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Unlimited usage</span></li></ul></template>
 <template id="plan-custom"><div class="dialog-kicker">Pricing</div><h2 id="card-dialog-title">Custom</h2><div class="price price-custom">Contact sales</div><p class="dialog-intro">For larger teams with more complex support needs.</p><ul class="dialog-features"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Shared support queue</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>AI handling and human review</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Custom support requirements</span></li></ul></template>
