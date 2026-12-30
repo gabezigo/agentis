@@ -4870,11 +4870,11 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .plan-overview:nth-child(2) .plan-bullets li{color:var(--plan-copy)}
 .agentis-marketing .plans .plan-overview:nth-child(2) .plan-bullets li::before{background:var(--accent-on-dark)}
 .agentis-marketing .plan-overview .plan-detail-action{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;width:100%;padding:2rem 0 0;border:0;border-top:1px solid var(--plan-rule);background:none;margin-top:auto;color:#171717;font:inherit;font-size:1.65rem;font-weight:500;text-align:left;cursor:pointer}
-.agentis-marketing .plan-overview:nth-child(2) .plan-detail-action{border-top-color:var(--plan-rule);color:#f5f3f5}
+.agentis-marketing .plan-overview:nth-child(2) .plan-detail-action{border-top-color:var(--plan-rule);color:#fff}
 .agentis-marketing .plan-overview .plan-detail-action .card-expand{width:3.8rem;height:3.8rem;border:1px solid #d3d1cc;background:transparent;color:inherit}
-.agentis-marketing .plan-overview:nth-child(2) .plan-detail-action .card-expand{border-color:#ffffff33}
+.agentis-marketing .plan-overview:nth-child(2) .plan-detail-action .card-expand{border-color:#fff;background:#fff;color:#202124}
 .agentis-marketing .plan-overview .plan-detail-action:hover .card-expand{background:#202124;color:#fff;transform:scale(1.06)}
-.agentis-marketing .plan-overview:nth-child(2) .plan-detail-action:hover .card-expand{background:#f5f3f5;color:#202124}
+.agentis-marketing .plan-overview:nth-child(2) .plan-detail-action:hover .card-expand{background:#fff;color:#202124;transform:scale(1.06)}
 .agentis-marketing .plan-overview .plan-detail-action:focus-visible{outline:2px solid var(--indigo--accent);outline-offset:5px;border-radius:.3rem}
 @media(max-width:56em){.agentis-marketing .plans .plan-overview,.agentis-marketing .plans .plan-overview+.plan-overview{padding:2.5rem 1.9rem}.agentis-marketing .plans .plan-overview .price-custom{font-size:2.35rem}}
 @media(max-width:50em){.agentis-marketing .plans .plan-overview,.agentis-marketing .plans .plan-overview+.plan-overview{padding:2.6rem}.agentis-marketing .plans .plan-overview .plan-summary{min-height:0}.agentis-marketing .plans .plan-overview .price{margin-top:2.4rem;min-height:4.8rem}.agentis-marketing .plans .plan-overview .plan-bullets{padding-block:1.8rem;gap:1.2rem}.agentis-marketing .plan-overview .plan-detail-action{padding-top:1.5rem}}
