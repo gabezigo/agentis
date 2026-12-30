@@ -7147,3 +7147,226 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .ai-activities>.ai-activity:not(:last-child)::before{content:"";position:absolute;left:.9rem;top:1.6rem;bottom:-1.6rem;width:1px;background:#d2d2d6;z-index:0}
 .agentis-marketing #process .wf-sheet-review .ai-activities>.ai-activity>.agentis-assigned{position:relative;z-index:1;width:1.8rem;height:1.8rem;margin-top:.15rem;transform:none!important;background:#fff;box-shadow:none;flex:none}
 .agentis-marketing #process .wf-sheet-review .ai-activities .activity-txt{line-height:1.5;font-size:1.45rem;margin:0;min-width:0;text-wrap:wrap}
+
+
+/* Product preview system — consistent workspace, hierarchy and Keyline icon scale.
+   All five stages use the hero palette; the marketing hero itself is untouched. */
+.agentis-marketing #process{
+ --pv-ink:#171a20;--pv-body:#292b30;--pv-muted:#62646c;--pv-icon:#45474e;
+ --pv-accent:#513bf5;--pv-good:#087d48;--pv-warn:#a65b14;--pv-error:#b53535;
+ --pv-panel:#fff;--pv-soft:#fcfcfc;--pv-chassis:#ededee;--pv-line:#dedee2;
+ --pv-pad:2.25rem;--pv-body-size:1.45rem;--pv-meta:1.3rem;--pv-title:2rem;
+ --pv-shadow:0 .7px .7px -.67px #0000000d,0 1.8px 1.8px -1.33px #0000000d,0 3.6px 3.6px -2px #0000000a;
+}
+.agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){background:var(--pv-chassis)!important;color:var(--pv-body);font-weight:500}
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning) .wf-sheet-body,
+.agentis-marketing #process .wf-sheet-review .rv-wrap{background:var(--pv-chassis)!important;padding:.8rem!important;gap:.8rem!important}
+.agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue)>.app-header{background:var(--pv-soft);padding-inline:2.25rem;gap:1.2rem;box-shadow:none;border-bottom:1px solid var(--pv-line)}
+.agentis-marketing #process .wf-panel :is(.wf-doc,.request-rail,.wf-rf-agent,.ln-rail,.review-list,.review-agent,.ticket-queue){border-color:var(--pv-line)!important;box-shadow:var(--pv-shadow)!important;background:var(--pv-panel)!important;min-width:0}
+.agentis-marketing #process .wf-panel :is(h3,h4,h5,strong,.ticket-title,.queue-group_name,.queue-current,.review-name,.ai-thought,.assigned-name){text-shadow:none!important}
+.agentis-marketing #process .wf-panel :is(.queue-current,.queue-tab){font-size:1.4rem;font-weight:500;line-height:1.3;color:var(--pv-ink)}
+.agentis-marketing #process .wf-panel .queue-tab{padding:.55rem .95rem;border-radius:.5rem}
+.agentis-marketing #process .wf-panel .queue-tab.active{background:#eeeef0;color:var(--pv-ink)}
+.agentis-marketing #process .wf-panel .app-header_right{gap:1rem}
+.agentis-marketing #process .wf-panel .app-header_actions{color:var(--pv-icon);display:grid;place-items:center}
+.agentis-marketing #process .wf-panel .app-header_actions svg{width:1.75rem;height:1.75rem}
+.agentis-marketing #process .wf-panel svg[data-keyline-icon]{width:1.7rem;height:1.7rem;min-width:1.7rem;flex-shrink:0;stroke-width:1.85;opacity:1;vertical-align:middle;color:var(--pv-icon)}
+.agentis-marketing #process .wf-panel svg.wf-icon-accent{color:var(--pv-accent)}
+.agentis-marketing #process .wf-panel svg.wf-icon-success{color:var(--pv-good)}
+.agentis-marketing #process .wf-panel svg.wf-icon-warning{color:var(--pv-warn)}
+.agentis-marketing #process .wf-panel .wf-action{width:2.85rem;height:2.85rem;border-color:#dedee2;background:#fafafa;color:var(--pv-icon)}
+.agentis-marketing #process .wf-panel .wf-action svg{width:1.45rem;height:1.45rem;min-width:1.45rem;color:inherit}
+.agentis-marketing #process .wf-panel .wf-action-labeled{width:auto;padding:0 1rem;font-size:1.3rem;gap:.5rem}
+.agentis-marketing #process .wf-panel .wf-actions{gap:.5rem}
+.agentis-marketing #process .wf-panel .wf-action:hover{color:var(--pv-accent);background:#f1effd}
+.agentis-marketing #process .wf-sheet :is(.wf-document-title h3,.review-name,.learning-heading h3){color:var(--pv-ink);font-size:var(--pv-title);font-weight:500;line-height:1.25;letter-spacing:-.025em}
+.agentis-marketing #process .wf-sheet .wf-document-title p{color:var(--pv-muted);font-size:1.35rem;line-height:1.4;margin-top:.55rem}
+.agentis-marketing #process .wf-sheet .wf-document-title{margin-bottom:1.8rem}
+.agentis-marketing #process .wf-sheet :is(.wf-message p,.wf-event,.wf-note,.review-description,.activity-txt){color:var(--pv-body);font-size:var(--pv-body-size);font-weight:500;line-height:1.45}
+.agentis-marketing #process .wf-sheet :is(time,.wf-day,.wf-message-head time,.wf-event time){color:var(--pv-muted);font-size:var(--pv-meta);font-weight:500;font-variant-numeric:tabular-nums}
+.agentis-marketing #process .wf-sheet .wf-event{grid-template-columns:1.8rem minmax(0,1fr) auto;align-items:center;gap:.9rem;min-height:3.05rem}
+.agentis-marketing #process .wf-sheet .wf-event time{text-align:right}
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation) .wf-doc{padding:2.2rem var(--pv-pad) 1.85rem!important}
+.agentis-marketing #process .wf-sheet .wf-title-actions{align-items:flex-start;gap:1.15rem}
+.agentis-marketing #process .wf-sheet .wf-title-actions .wf-actions{padding-top:.1rem}
+.agentis-marketing #process .wf-panel .chat-panel_logo{width:2rem;height:2rem;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;background:transparent!important}
+.agentis-marketing #process .wf-panel .chat-panel_logo img{border-radius:0}
+.agentis-marketing #process .wf-panel :is(.chat-panel_sendBtn,.rf-send) svg{color:#fff!important}
+
+/* 01 — Conversation; a fixed property grid, equal icon column and avatar scale. */
+.agentis-marketing #process .wf-sheet-conversation .wf-sheet-body{grid-template-columns:minmax(0,1fr) 30rem!important}
+.agentis-marketing #process .wf-sheet-conversation .wf-message{grid-template-columns:2.5rem minmax(0,1fr);gap:1rem;margin-bottom:1.5rem}
+.agentis-marketing #process .wf-sheet-conversation .wf-message>.agentis-assigned{width:2.2rem;height:2.2rem;margin-inline:auto}
+.agentis-marketing #process .wf-sheet-conversation .wf-message .customer-avatar.wf-customer-photo{width:2.5rem!important;height:2.5rem!important;min-width:2.5rem;flex-basis:2.5rem}
+.agentis-marketing #process .wf-sheet-conversation .wf-message-head strong{font-size:1.45rem;color:var(--pv-ink);font-weight:500}
+.agentis-marketing #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div{padding:1.2rem 1.35rem;border:1px solid var(--pv-line);box-shadow:var(--pv-shadow)}
+.agentis-marketing #process .wf-sheet-conversation :is(.wf-event,.wf-running){margin-left:3.5rem}
+.agentis-marketing #process .wf-sheet-conversation .wf-running{font-size:1.4rem;color:var(--pv-accent);margin-top:0}
+.agentis-marketing #process .wf-sheet-conversation .live-composer{padding:1.05rem;border-radius:.85rem}
+.agentis-marketing #process .request-rail{display:flex;flex-direction:column}
+.agentis-marketing #process .request-rail :is(header,section){padding-inline:1.65rem}
+.agentis-marketing #process .request-rail header{min-height:4.8rem;flex:none;border-bottom:0;background:var(--pv-soft)}
+.agentis-marketing #process .request-rail h4{font-size:1.5rem;color:var(--pv-ink)}
+.agentis-marketing #process .request-rail .request-contact{padding-block:1.1rem;flex:none}
+.agentis-marketing #process .request-rail .request-contact strong{font-size:1.55rem}
+.agentis-marketing #process .request-rail .request-contact .wf-customer-photo{width:2.7rem!important;height:2.7rem!important;flex-basis:2.7rem}
+.agentis-marketing #process .request-rail section:not(.request-contact){padding-block:1.15rem;flex:0 0 auto}
+.agentis-marketing #process .request-rail h5{font-size:1.45rem;gap:.7rem;margin:0 0 .65rem;color:var(--pv-ink)}
+.agentis-marketing #process .request-rail h5 svg{color:var(--pv-icon)}
+.agentis-marketing #process .request-rail dl{display:grid;grid-template-rows:repeat(4,3.05rem);flex:none}
+.agentis-marketing #process .request-rail dl>div{grid-template-columns:42% minmax(0,1fr);column-gap:.6rem;min-height:3.05rem}
+.agentis-marketing #process .request-rail dt{font-size:1.35rem;color:var(--pv-muted)}
+.agentis-marketing #process .request-rail dd{font-size:1.4rem;gap:.7rem;justify-content:flex-start;text-align:left;white-space:nowrap;color:var(--pv-body)}
+.agentis-marketing #process .request-rail dd>img,.agentis-marketing #process .request-rail dd>svg,.agentis-marketing #process .request-rail dd>.ticket-priority{width:1.75rem;height:1.75rem;min-width:1.75rem;max-width:1.75rem;flex:0 0 1.75rem}
+.agentis-marketing #process .request-rail dd>img{border-radius:50%;padding:.2rem}
+.agentis-marketing #process .request-rail dd>.ticket-priority{height:1.2rem}
+.agentis-marketing #process .request-rail dd>.request-new{gap:.7rem}
+.agentis-marketing #process .request-rail dd>.request-new:before{width:1.75rem;height:1.75rem;flex:0 0 1.75rem;background:radial-gradient(circle,transparent 0 4.8px,currentColor 5px 6.2px,transparent 6.4px)}
+.agentis-marketing #process .request-rail dd:not(:has(img,svg,.ticket-priority,.request-new)){padding-left:2.45rem}
+.agentis-marketing #process .request-rail .ticket-priority.high span{background:var(--pv-warn)}
+
+/* 02 — Investigation; payment fields share the same aligned baseline and matched agent chrome. */
+.agentis-marketing #process .wf-sheet-investigation .wf-sheet-body{grid-template-columns:minmax(0,1fr) 34rem!important}
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card header{padding:1.25rem 1.4rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card header strong{font-size:1.6rem;font-weight:500}
+.agentis-marketing #process .wf-sheet-investigation .wf-tile-icon{background:#f0f0f2;color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-investigation .wf-tile-icon svg{color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line{grid-template-columns:1.8rem minmax(0,1fr) 6.8rem 6.8rem;gap:.8rem;padding:1.15rem 1.35rem;font-size:1.4rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line>strong{text-align:right;font-variant-numeric:tabular-nums}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate{background:#fff}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate :is(svg,.wf-warning){color:var(--pv-error)}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line small{font-size:1.3rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-caption-title{margin:1.8rem 0 .6rem;font-size:1.5rem;font-weight:500;color:var(--pv-ink)}
+.agentis-marketing #process .wf-sheet-investigation .wf-history{gap:.65rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent{overflow:hidden!important}
+.agentis-marketing #process .wf-panel :is(.rf-agent-head,.ra-head,.learning-detail-head){min-height:4.8rem;padding:.95rem 1.55rem;box-sizing:border-box;background:var(--pv-soft);border-color:var(--pv-line)}
+.agentis-marketing #process .wf-panel :is(.rf-agent-title,.ra-head strong){font-size:1.55rem;font-weight:500;color:var(--pv-ink)}
+.agentis-marketing #process .wf-panel :is(.rf-agent-context,.ra-context){padding:.9rem 1.55rem;font-size:1.35rem;color:var(--pv-muted);background:var(--pv-soft)}
+.agentis-marketing #process .wf-panel :is(.rf-agent-context,.ra-context) svg{color:var(--pv-icon)}
+.agentis-marketing #process .wf-panel .rf-agent-control svg{width:1.5rem;height:1.5rem;min-width:1.5rem;color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-thread{padding:1.5rem 1.6rem;gap:1.45rem}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-message{font-size:1.45rem;line-height:1.45;padding:1.1rem 1.15rem}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-reply{gap:.95rem}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-reply :is(p,.rf-agent-reply-name){font-size:1.45rem;line-height:1.5;color:var(--pv-body)}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-worked{font-size:1.35rem;color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-worked svg{color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div{display:grid;grid-template-columns:1.7rem minmax(0,1fr) auto;gap:.75rem;padding:.85rem .15rem;font-size:1.35rem}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div:first-child svg{color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div:last-child svg{color:var(--pv-warn)}
+.agentis-marketing #process .wf-sheet-investigation .rf-agent-composer{margin:1rem;padding:1.1rem;gap:.9rem}
+
+/* 03 — Queue; retain the original workspace rows in an explicit column grid. */
+.agentis-marketing #process .app-queue .ticket-queue{padding:0;display:flex;flex-direction:column}
+.agentis-marketing #process .app-queue .queue-group{flex:0 0 3.5rem;height:3.5rem;padding-inline:2.1rem;gap:.9rem;margin-top:.45rem;background:#f3f3f4;font-size:1.4rem}
+.agentis-marketing #process .app-queue .queue-group:first-child{margin-top:0}
+.agentis-marketing #process .app-queue .queue-group_count{color:var(--pv-muted);font-size:1.3rem}
+.agentis-marketing #process .app-queue .ticket{display:grid;grid-template-columns:minmax(0,1fr) 24.5rem;column-gap:1.2rem;padding-inline:2.1rem;min-height:4.35rem;height:4.35rem;flex:1 0 4.35rem;border-bottom:1px solid #f0f0f1}
+.agentis-marketing #process .app-queue .ticket-col:first-child{display:grid;grid-template-columns:1.35rem 7rem 1.4rem minmax(0,1fr);gap:.95rem;min-width:0}
+.agentis-marketing #process .app-queue .ticket-col:last-child{display:grid;grid-template-columns:8rem 9rem 5.5rem;gap:1rem;align-items:center;justify-content:end}
+.agentis-marketing #process .app-queue .ticket-title{font-size:1.4rem;font-weight:500;line-height:1.25;color:var(--pv-ink);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.agentis-marketing #process .app-queue .ticket-id{font-size:1.3rem;color:var(--pv-muted);width:auto}
+.agentis-marketing #process .app-queue :is(.assigned-name,.date){font-size:1.3rem;text-shadow:none;width:auto;white-space:nowrap}
+.agentis-marketing #process .app-queue .date{text-align:right;color:var(--pv-muted)}
+.agentis-marketing #process .app-queue .tags,.agentis-marketing #process .review-list .tags{margin:0;font-size:1.3rem;gap:.5rem;color:var(--pv-body);background:#fff}
+.agentis-marketing #process .app-queue .tags svg,.agentis-marketing #process .review-list .tags svg{width:1.45rem;height:1.45rem;min-width:1.45rem;color:var(--pv-icon)!important}
+
+/* 04 — Human review, same agent header and trace treatment as investigation. */
+.agentis-marketing #process .wf-sheet-review .rv-wrap{grid-template-columns:minmax(0,1fr) minmax(32rem,36.5%)!important}
+.agentis-marketing #process .wf-sheet-review .review-list{padding:2.2rem var(--pv-pad)!important;gap:1.45rem}
+.agentis-marketing #process .wf-sheet-review .review-name strong{font-weight:500;text-shadow:none}
+.agentis-marketing #process .wf-sheet-review .review-description{margin-top:.65rem;line-height:1.5;font-size:1.45rem}
+.agentis-marketing #process .wf-sheet-review .ai-review_activity{font-size:1.5rem;font-weight:500;margin:.2rem 0 -.55rem;color:var(--pv-ink)}
+.agentis-marketing #process .wf-sheet-review .ai-activities>.ai-activity{grid-template-columns:1.9rem minmax(0,1fr);column-gap:1.05rem;padding:.65rem 0 1.05rem}
+.agentis-marketing #process .wf-sheet-review .ai-activities>.ai-activity:not(:last-child)::before{left:.95rem;top:1.8rem;bottom:-1.8rem}
+.agentis-marketing #process .wf-sheet-review .ai-activities>.ai-activity>.agentis-assigned{width:1.9rem;height:1.9rem;margin-top:.12rem}
+.agentis-marketing #process .wf-sheet-review .ai-thinking{padding:1.25rem 1.35rem;background:var(--pv-soft)}
+.agentis-marketing #process .wf-sheet-review .ai-thought{font-size:1.45rem;line-height:1.45;font-weight:500}
+.agentis-marketing #process .wf-sheet-review .review-status{align-items:flex-start;font-size:1.35rem;line-height:1.45}
+.agentis-marketing #process .review-agent .ra-thread{padding:1.5rem 1.6rem;gap:1.15rem}
+.agentis-marketing #process .review-agent .ra-author{font-size:1.45rem;color:var(--pv-ink)}
+.agentis-marketing #process .review-agent .ra-author time{font-size:1.3rem;color:var(--pv-muted)}
+.agentis-marketing #process .review-agent .ra-thread p{font-size:1.45rem;line-height:1.5;color:var(--pv-body)}
+.agentis-marketing #process .review-agent .ra-trace{gap:.75rem;margin-left:.3rem;padding:.15rem 0 .15rem .95rem;font-size:1.35rem;color:var(--pv-muted)}
+.agentis-marketing #process .review-agent .ra-trace svg{color:var(--pv-good)}
+.agentis-marketing #process .review-agent .ra-trace .ra-worked svg{color:var(--pv-muted);width:1.3rem;height:1.3rem;min-width:1.3rem}
+.agentis-marketing #process .review-agent .ra-evidence{padding:0 1rem;border-color:var(--pv-line)}
+.agentis-marketing #process .review-agent .ra-evidence-line{grid-template-columns:1.7rem minmax(0,1fr) auto;gap:.8rem;padding:.8rem 0;font-size:1.4rem}
+.agentis-marketing #process .review-agent .ra-evidence-line svg{color:var(--pv-icon)}
+.agentis-marketing #process .review-agent .ra-evidence-line:last-child svg{color:var(--pv-warn)}
+.agentis-marketing #process .review-agent .ra-evidence-line:first-child strong{color:var(--pv-ink)}
+.agentis-marketing #process .review-agent .ra-footer{padding:1.05rem 1.35rem;gap:.75rem}
+.agentis-marketing #process .review-agent .ra-footer .ra-wait{gap:.65rem}
+.agentis-marketing #process .review-agent .ra-footer .ra-wait img{display:none}
+.agentis-marketing #process .review-agent .ra-wait strong{font-size:1.3rem}
+.agentis-marketing #process .review-agent .ra-footer button{height:3.2rem;font-size:1.35rem;padding-inline:1.15rem}
+
+/* 05 — Analytics. Equal stat columns, readable plot, neutral rule categories. */
+.agentis-marketing #process .wf-sheet-learning .wf-sheet-body{grid-template-columns:minmax(0,1fr) 30rem!important}
+.agentis-marketing #process .wf-sheet-learning .learning-dashboard{padding:2rem 2rem 1.5rem!important;gap:1.45rem;grid-template-rows:auto auto minmax(0,1fr) auto}
+.agentis-marketing #process .wf-sheet-learning .learning-heading{align-items:center;gap:1rem}
+.agentis-marketing #process .wf-sheet-learning .learning-heading h3{font-size:2rem;color:var(--pv-ink);gap:.45rem;text-shadow:none}
+.agentis-marketing #process .wf-sheet-learning .learning-heading h3 span{font-size:1.3rem;color:var(--pv-muted)}
+.agentis-marketing #process .wf-sheet-learning .learning-period{display:flex;align-items:center;gap:.6rem;font-size:1.35rem;padding:.6rem .9rem;border:1px solid var(--pv-line);border-radius:.55rem;background:#fff;color:var(--pv-body)}
+.agentis-marketing #process .wf-sheet-learning .learning-period svg{width:1.3rem;height:1.3rem;min-width:1.3rem}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis{grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-color:var(--pv-line)}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div{padding:1.1rem 1.25rem;gap:.35rem;background:#fff!important;align-content:start;min-width:0}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div>span{font-size:1.3rem;line-height:1.3;color:var(--pv-body)}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis strong{font-size:2.6rem;line-height:1.05;font-weight:500;letter-spacing:-.035em;color:var(--pv-ink);text-shadow:none}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis small{font-size:1.2rem;line-height:1.3;color:var(--pv-muted)}
+.agentis-marketing #process .wf-sheet-learning .learning-kpi-lead :is(strong,small){color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-head{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.6rem .8rem;align-items:center;padding:0 0 .65rem}
+.agentis-marketing #process .wf-sheet-learning .learning-chart-head h4{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;width:100%;font-size:1.45rem;color:var(--pv-ink);font-weight:500}
+.agentis-marketing #process .wf-sheet-learning .learning-chart-head h4 span{font-size:1.25rem;color:var(--pv-muted)}
+.agentis-marketing #process .wf-sheet-learning .learning-legend{gap:1rem;font-size:1.25rem;white-space:nowrap;color:var(--pv-body)}
+.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-ai{background:var(--pv-accent)}
+.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-hand{background:#b46b24}
+.agentis-marketing #process .wf-sheet-learning .ln-toggles span{height:2.45rem;font-size:1.25rem;padding:0 .7rem;background:#f3f3f5;color:var(--pv-body)}
+.agentis-marketing #process .wf-sheet-learning .ln-toggles .is-on{background:#efecfd;color:var(--pv-accent)}
+.agentis-marketing #process .wf-sheet-learning .ln-tools svg{width:2.55rem;height:2.55rem;min-width:2.55rem;padding:.45rem;color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot{width:100%;height:100%;min-height:0;max-height:none;flex:1 1 0;overflow:visible}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text{font-size:15px;fill:var(--pv-muted);font-weight:500}
+.agentis-marketing #process .wf-sheet-learning .learning-last{gap:.9rem;padding:1rem 0 0;min-height:3.6rem}
+.agentis-marketing #process .wf-sheet-learning .learning-last strong{font-size:1.4rem;text-shadow:none}
+.agentis-marketing #process .wf-sheet-learning .learning-last :is(time,div>span){font-size:1.25rem;color:var(--pv-muted)}
+.agentis-marketing #process .wf-sheet-learning .learning-last-icon svg{color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-learning .learning-detail{height:auto!important;padding:0;overflow:auto}
+.agentis-marketing #process .wf-sheet-learning .learning-detail-head{font-size:1.45rem;color:var(--pv-ink);padding-inline:1.55rem}
+.agentis-marketing #process .wf-sheet-learning .learning-detail-head .learning-positive{font-size:1.3rem;color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-learning .learning-detail-head .learning-positive svg{color:var(--pv-good)}
+.agentis-marketing #process .wf-sheet-learning .learning-rule{padding:1.45rem 1.55rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-kind{font-size:1.35rem;color:var(--pv-muted);gap:.7rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-kind svg{color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-learning .learning-rule h4{font-size:1.5rem;line-height:1.35;margin:.8rem 0 .7rem;color:var(--pv-ink)}
+.agentis-marketing #process .wf-sheet-learning .learning-rule p{font-size:1.4rem;line-height:1.5;color:var(--pv-body);margin-bottom:1.1rem}
+.agentis-marketing #process .wf-sheet-learning .learning-change{grid-template-columns:minmax(0,1fr) 1.8rem minmax(0,1fr);gap:.8rem;padding:.95rem 1rem;background:var(--pv-soft);border-color:var(--pv-line)}
+.agentis-marketing #process .wf-sheet-learning .learning-change>div{gap:.45rem}
+.agentis-marketing #process .wf-sheet-learning .learning-change span{font-size:1.25rem;color:var(--pv-muted)}
+.agentis-marketing #process .wf-sheet-learning .learning-change strong{font-size:1.55rem;font-weight:500}
+.agentis-marketing #process .wf-sheet-learning .learning-change>div:first-child strong{color:var(--pv-muted)}
+.agentis-marketing #process .wf-sheet-learning .learning-change>div:last-child strong{color:var(--pv-accent)}
+.agentis-marketing #process .wf-sheet-learning .learning-change svg{color:var(--pv-icon)}
+.agentis-marketing #process .wf-sheet-learning .learning-owner{font-size:1.25rem;color:var(--pv-muted);margin-top:.9rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list{padding:1.35rem 1.1rem;border-top:1px solid var(--pv-line)}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list h4{font-size:1.45rem;color:var(--pv-ink);margin:0 0 .65rem .45rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r{grid-template-columns:1.7rem minmax(0,1fr);gap:.8rem;padding:.9rem .75rem!important;border:0!important;border-radius:.55rem!important}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r>svg{width:1.7rem;height:1.7rem;min-width:1.7rem;margin-top:.1rem;color:var(--pv-icon)!important}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r_t{font-size:1.4rem;line-height:1.35;color:var(--pv-ink);font-weight:500}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r_s{font-size:1.25rem;color:var(--pv-muted);line-height:1.4}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r.is-current{background:#f0eefc;box-shadow:none;border:0!important}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r.is-current :is(svg,.ln-r_t){color:var(--pv-accent)!important}
+/* Keep a single stable canvas on every switch, and preserve the app viewport on mobile. */
+.agentis-marketing #process .wf-sheet.wf-pane-closed .wf-sheet-body{grid-template-columns:minmax(0,1fr)!important}
+.agentis-marketing #process .wf-sheet-review:is(.ra-closed,.ra-expanded) .rv-wrap{grid-template-columns:minmax(0,1fr)!important}
+@media(max-width:68em){
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){width:90rem!important;min-width:90rem!important;max-width:90rem!important}
+ .agentis-marketing #process .wf-sheet-learning .wf-sheet-body{grid-template-columns:minmax(0,1fr) 29rem!important}
+ .agentis-marketing #process .wf-sheet-learning .learning-dashboard{padding-inline:1.6rem!important}
+ .agentis-marketing #process .wf-sheet-learning .learning-legend{gap:.65rem;font-size:1.2rem}
+ .agentis-marketing #process .wf-sheet-learning .learning-chart-head h4{font-size:1.4rem}
+ .agentis-marketing #process .wf-sheet.wf-pane-closed .wf-sheet-body{grid-template-columns:minmax(0,1fr)!important}
+}
+
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text{font-size:17px}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text[font-size]{font-size:15px}
+.agentis-marketing #process .wf-sheet-learning .learning-change>div:first-child strong{color:var(--pv-muted)!important}
+.agentis-marketing #process .wf-sheet-learning .learning-change>div:last-child strong{color:var(--pv-accent)!important}
