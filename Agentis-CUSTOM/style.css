@@ -6893,3 +6893,14 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .app-header_actions .keyline-icon{width:1.6rem;height:1.6rem;color:#222}
 .agentis-marketing #process .wf-caption-title,
 .agentis-marketing #process .ai-review_activity{color:#111;font-weight:600}
+
+/* Workflow agent panel uses the hero chat, already resolved, and fills the column. */
+.agentis-marketing #process .wf-sheet-review .wf-step-chat{display:flex;flex-direction:column;height:100%;min-height:100%}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_content{flex:1;min-height:0}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_inputWrap{margin-top:auto}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat.is-resolved :is(.chat-panel_line,.stagger-4,.chat-panel_summary,.chat-panel_handoff){opacity:1;transform:none;animation:none}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_summary{height:auto;background:#f6f3f7;border:1px solid #dedddb}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_summary-refund{color:#dc2626}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_reviewActions{display:flex;justify-content:flex-end;gap:.8rem}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_approveBtn{background:#513bf5;color:#fff;border:0;border-radius:.6rem;height:3.2rem;padding:0 1.4rem;font-weight:500}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_correctBtn{background:#fff;color:#111;border:1px solid rgba(0,0,0,.16);border-radius:.6rem;height:3.2rem;padding:0 1.2rem;font-weight:500}
