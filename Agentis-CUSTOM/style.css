@@ -4750,71 +4750,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .testiomonials .tab-content-container{border-radius:1.35rem}
 }
 
-/* Visual-led cards: original Agentis surfaces, focused product details. */
+/* Plan artwork represents the size of the support operation, not feature access. */
 .agentis-marketing .plans .plan-showcase,
-.agentis-marketing .plans .plan-showcase+.plan-showcase{
-  padding:0;display:flex;flex-direction:column;min-width:0;
+.agentis-marketing .plans .plan-showcase+.plan-showcase{padding:0;display:flex;flex-direction:column;min-width:0}
+.agentis-marketing .plan-showcase .plan-art{
+  height:19rem;position:relative;display:grid;place-items:center;overflow:hidden;flex:none;
 }
-.agentis-marketing .plan-showcase .card-art{
-  height:20rem;position:relative;overflow:hidden;
-  margin:0;flex:none;
-  -webkit-mask-image:linear-gradient(#000 0%,#000 58%,#0009 81%,transparent 100%);
-  mask-image:linear-gradient(#000 0%,#000 58%,#0009 81%,transparent 100%);
-}
-.agentis-marketing .mini-app{
-  --mini-ink:#252527;--mini-muted:#74736f;--mini-rule:#e4e3df;--mini-paper:#fff;--mini-accent:var(--indigo--accent);
-  font-family:inherit;color:var(--mini-ink);background:var(--mini-paper);
-  border:1px solid var(--mini-rule);border-radius:.9rem;
-  box-shadow:0 3px 8px #2222220b,0 16px 28px -19px #22222236;
-  font-size:1.25rem;line-height:1.35;
-}
-.agentis-marketing .plan-showcase .mini-app{
-  position:absolute;top:2.5rem;left:2.1rem;width:calc(100% - 4.2rem);
-}
-.agentis-marketing .plan-showcase:nth-child(2) .mini-app,
-.agentis-marketing .story-showcase .mini-app{
-  --mini-ink:#ededef;--mini-muted:#a4a4aa;--mini-rule:#ffffff17;--mini-paper:#29292e;--mini-accent:#aaa2ff;
-  box-shadow:0 5px 20px #08080b45;
-}
-.agentis-marketing .mini-app-head{
-  display:flex;align-items:center;gap:.6rem;padding:.9rem 1.1rem;
-  border-bottom:1px solid var(--mini-rule);font-weight:500;
-}
-.agentis-marketing .mini-app-tools{display:flex;gap:.3rem;margin-left:auto;align-items:center}
-.agentis-marketing .mini-app-tools i{width:2px;height:2px;background:var(--mini-muted);border-radius:50%}
-.agentis-marketing .mini-ticket,.agentis-marketing .mini-action{
-  min-width:0;display:flex;align-items:center;gap:.8rem;padding:.85rem 1.1rem;border-bottom:1px solid var(--mini-rule);
-}
-.agentis-marketing .mini-ticket:last-child,.agentis-marketing .mini-action:last-child{border-bottom:0}
-.agentis-marketing .mini-ticket>span,.agentis-marketing .mini-action>span{min-width:0}
-.agentis-marketing .mini-ticket small,.agentis-marketing .mini-action small{
-  display:block;color:var(--mini-muted);font-size:1.05rem;margin-top:.2rem;
-}
-.agentis-marketing .mini-state{
-  width:1.1rem;height:1.1rem;flex:0 0 1.1rem;border-radius:50%;border:1px solid var(--mini-muted);
-  display:grid;place-items:center;color:var(--mini-accent);
-}
-.agentis-marketing .mini-state.open{border-color:var(--mini-accent);background:var(--mini-accent)}
-.agentis-marketing .mini-state.done{border-color:var(--mini-accent)}
-.agentis-marketing .mini-state svg,.agentis-marketing .mini-check svg{width:100%;height:100%}
-.agentis-marketing .mini-agent{width:1.5rem;height:1.5rem;object-fit:contain;flex:none;border-radius:50%;background:#fff;padding:.15rem}
-.agentis-marketing .mini-check{margin-left:auto;color:var(--mini-accent);width:1.2rem;height:1.2rem;flex:none}
-.agentis-marketing .mini-invoice{
-  margin:.8rem 1.1rem;padding:.8rem .9rem;
-  display:grid;grid-template-columns:1fr auto;gap:.3rem .8rem;border:1px solid var(--mini-rule);border-radius:.5rem;
-}
-.agentis-marketing .mini-invoice strong{font-weight:500}
-.agentis-marketing .mini-invoice small{grid-column:1/-1;color:var(--mini-muted);font-size:1.1rem}
-.agentis-marketing .mini-review{padding:1.1rem}
-.agentis-marketing .mini-review-title,.agentis-marketing .mini-review-person{display:flex;align-items:center;gap:.7rem}
-.agentis-marketing .mini-review-title{margin-bottom:1.1rem}
-.agentis-marketing .mini-prop{display:flex;justify-content:space-between;gap:.5rem;margin-bottom:.6rem}
-.agentis-marketing .mini-prop span{color:var(--mini-muted)}
-.agentis-marketing .mini-progress{height:.45rem;background:var(--mini-rule);border-radius:1rem;margin:1.1rem 0}
-.agentis-marketing .mini-progress span{display:block;width:64%;height:100%;border-radius:1rem;background:var(--mini-accent)}
-.agentis-marketing .mini-review-person{padding-top:.4rem;font-size:1.15rem}
-.agentis-marketing .mini-note{margin:.9rem 1.1rem;padding:.9rem;border:1px solid var(--mini-rule);border-radius:.5rem}
-.agentis-marketing .mini-note p{margin:.4rem 0 0;font-size:1.15rem;color:var(--mini-muted);line-height:1.45}
+.agentis-marketing .plan-showcase .plan-art svg{display:block;width:100%;height:100%;max-width:29rem;padding:1.5rem .6rem 0;box-sizing:border-box}
 .agentis-marketing .plans .plan-card-body{padding:.6rem 2.4rem 2.5rem;display:flex;flex-direction:column;flex:1;min-width:0}
 .agentis-marketing .plans .plan-card-body .plan-name{
   font-size:1.5rem;line-height:1.4;font-family:inherit;font-weight:400;letter-spacing:0;
@@ -4853,30 +4795,24 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   position:relative;z-index:2;width:47%;min-width:0;padding:3rem 0 5.9rem 3rem;
   display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
 }
-.agentis-marketing .story-showcase .story-identity{
-  justify-content:flex-start;gap:.7rem;height:4rem;max-width:100%;margin:0 0 2rem;
-}
-.agentis-marketing .story-showcase .story-identity .svg-container_logomark{
-  width:3.7rem!important;height:3.7rem;flex:0 0 3.7rem;
-}
-.agentis-marketing .story-showcase .story-identity .logotype-svg{
-  height:4.7rem;width:auto;max-width:calc(100% - 4.4rem);
-}
 .agentis-marketing .story-showcase .story-category{font-size:1.35rem;color:#b1afb8;margin:0 0 .8rem}
 .agentis-marketing .story-showcase .story-outcome{
   color:#f7f6f5;font-size:clamp(1.7rem,1.9vw,2.2rem);line-height:1.4;font-weight:400;letter-spacing:-.015em;margin:0;
 }
-.agentis-marketing .story-showcase .card-art{
-  position:absolute;z-index:1;left:49%;right:0;top:0;bottom:0;overflow:hidden;
-  -webkit-mask-image:linear-gradient(155deg,#000 0%,#000 46%,#000a 72%,transparent 100%);
-  mask-image:linear-gradient(155deg,#000 0%,#000 46%,#000a 72%,transparent 100%);
+.agentis-marketing .story-showcase .story-brand-art{
+  position:absolute;z-index:1;inset:0 0 0 48%;display:grid;place-items:center;overflow:hidden;padding:3.5rem;
 }
-.agentis-marketing .story-showcase .mini-app{
-  width:108%;position:absolute;top:4rem;left:2rem;transform:rotate(-6deg);transform-origin:left top;font-size:1.45rem;
+.agentis-marketing .story-showcase .story-brand-art .story-identity{
+  display:flex;justify-content:center;align-items:center;gap:1.1rem;width:100%;margin:0;
+  color:var(--accent-on-dark);position:relative;z-index:1;height:auto;
 }
-.agentis-marketing .story-showcase .mini-app-head{padding:1.2rem 1.5rem}
-.agentis-marketing .story-showcase .mini-ticket,.agentis-marketing .story-showcase .mini-action{padding:1.2rem 1.5rem}
-.agentis-marketing .story-showcase .mini-ticket small{font-size:1.2rem}
+.agentis-marketing .story-showcase .story-brand-art .svg-container_logomark{width:7.2rem;height:7.2rem;flex:0 0 7.2rem}
+.agentis-marketing .story-showcase .story-brand-art .svg-container_logomark svg{width:100%;height:100%}
+.agentis-marketing .story-showcase .story-brand-art .logotype-svg{width:auto;height:9rem;max-width:calc(100% - 8.3rem);min-width:0}
+.agentis-marketing .story-showcase .story-brand-art::before{
+  content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 72% 53%,transparent 0 13px,#c3b6ff10 14px,transparent 15px 28px);
+  mask-image:radial-gradient(ellipse at 70% 50%,transparent 15%,#000 54%,transparent 80%);pointer-events:none;
+}
 .agentis-marketing .story-showcase .card-expand{position:absolute;bottom:2.2rem;left:3rem}
 .agentis-marketing .story-showcase .card-art{pointer-events:none}
 /* Native, accessible in-page details. */
@@ -4904,17 +4840,17 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .dialog-story-link{display:inline-block;color:var(--indigo--accent);font-size:1.55rem;margin-top:2.4rem}
 @media(max-width:56em){
   .agentis-marketing .plans .plan-card-body{padding-inline:1.8rem}
-  .agentis-marketing .plan-showcase .mini-app{left:1.4rem;width:calc(100% - 2.8rem)}
+  .agentis-marketing .story-showcase .story-brand-art{padding:2rem}
+  .agentis-marketing .story-showcase .story-brand-art .svg-container_logomark{width:5rem;height:5rem;flex-basis:5rem}
+  .agentis-marketing .story-showcase .story-brand-art .logotype-svg{height:6.5rem;max-width:calc(100% - 6.1rem)}
 }
 @media(max-width:50em){
-  .agentis-marketing .plan-showcase .card-art{height:19rem}
-  .agentis-marketing .plan-showcase .mini-app{left:2.5rem;width:calc(100% - 5rem);max-width:36rem}
+  .agentis-marketing .plan-showcase .plan-art{height:17rem}
   .agentis-marketing .plans .plan-card-body{padding:1rem 2.5rem 2.5rem}
-  .agentis-marketing .testiomonials .story-showcase{flex-direction:column;min-height:0;padding-top:17rem}
-  .agentis-marketing .story-showcase .card-art{top:0;left:0;right:0;height:20rem;bottom:auto;mask-image:linear-gradient(#000 0%,#000 45%,transparent 100%)}
-  .agentis-marketing .story-showcase .mini-app{width:90%;top:2rem;left:2rem;transform:rotate(-4deg)}
+  .agentis-marketing .testiomonials .story-showcase{flex-direction:column;min-height:0;padding-top:15rem}
+  .agentis-marketing .story-showcase .story-brand-art{inset:0 0 auto;height:15rem;padding:2rem 3rem}
+  .agentis-marketing .story-showcase .story-brand-art .story-identity{max-width:30rem}
   .agentis-marketing .story-showcase .story-card-body{width:100%;padding:1.5rem 2.2rem 6.8rem}
-  .agentis-marketing .story-showcase .story-identity{margin-bottom:1.1rem}
   .agentis-marketing .story-showcase .card-expand{left:auto;right:2rem;bottom:2rem}
   .agentis-marketing .card-detail-dialog{padding:2.7rem 2.2rem}
 }
