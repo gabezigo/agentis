@@ -6772,3 +6772,61 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list{padding:.55rem 1.2rem .7rem;overflow:hidden}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list h4{margin:0 0 .15rem;color:#8a8a92;font-size:1.2rem}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r{padding:.32rem 0;border-bottom:0}
+
+/* Step 04 and 05, matched to the hero: solid ink, no clipped row, no pale legend marks. */
+.agentis-marketing #process .wf-sheet-review .rv-title,
+.agentis-marketing #process .wf-sheet-review .rv-amount strong,
+.agentis-marketing #process .wf-sheet-learning .learning-heading h3,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis strong,
+.agentis-marketing #process .wf-sheet-learning .learning-rule h4,
+.agentis-marketing #process .wf-sheet-learning .learning-last strong{
+  color:#111;text-shadow:#000 0 0 .4px
+}
+.agentis-marketing #process .wf-sheet-review .rv-kicker,
+.agentis-marketing #process .wf-sheet-review .rv-wait,
+.agentis-marketing #process .wf-sheet-review .rv-amount small{color:#9a3412}
+.agentis-marketing #process .wf-sheet-review .rv-note,
+.agentis-marketing #process .wf-sheet-review .rv-activity .wf-event,
+.agentis-marketing #process .wf-sheet-review .rv-ask p,
+.agentis-marketing #process .wf-sheet-review .rv-props dd{color:#1c1c1c}
+.agentis-marketing #process .wf-sheet-review .rv-sub,
+.agentis-marketing #process .wf-sheet-review .rv-props dt,
+.agentis-marketing #process .wf-sheet-review .rv-tag{color:#3f3f46}
+.agentis-marketing #process .wf-sheet-review .rv-amount strong{font-size:4rem;color:#111}
+.agentis-marketing #process .wf-sheet-review .wf-doc,
+.agentis-marketing #process .wf-sheet-review .wf-approval-wrap{border-color:#0000001f;background:#fff}
+.agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_approveBtn{background:#513bf5;color:#fff;box-shadow:inset 0 1px 0 #ffffff55,0 1px 2px #0003}
+.agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_correctBtn{color:#111;border-color:#00000024;background:#fff}
+.agentis-marketing #process .wf-sheet-learning .wf-sheet-body{height:auto;min-height:0;overflow:hidden}
+.agentis-marketing #process .wf-sheet-learning .learning-dashboard{
+  display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;height:100%;min-height:0;overflow:hidden;
+  padding:1.1rem 1.4rem .7rem;gap:.7rem;background:#fff
+}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div.learning-kpi-lead{background:#fff;border-color:#0000001f}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div>span{color:#3f3f46;font-size:1.2rem}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis strong{font-size:2.2rem;color:#111}
+.agentis-marketing #process .wf-sheet-learning .learning-kpi-lead strong{font-size:3rem;color:#087d48;text-shadow:#087d48 0 0 .45px}
+.agentis-marketing #process .wf-sheet-learning .learning-kpis small{color:#3f3f46}
+.agentis-marketing #process .wf-sheet-learning .learning-kpi-lead small{color:#087d48}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter{min-height:0;overflow:hidden}
+.agentis-marketing #process .wf-sheet-learning .learning-chart-head h4,
+.agentis-marketing #process .wf-sheet-learning .learning-legend{color:#1c1c1c}
+.agentis-marketing #process .wf-sheet-learning .learning-heading h3 span,
+.agentis-marketing #process .wf-sheet-learning .learning-chart-head h4 span,
+.agentis-marketing #process .wf-sheet-learning .learning-period{color:#3f3f46}
+.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-ai{display:block;width:.8rem;height:.8rem;border-radius:50%;background:#513bf5}
+.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-hand{display:block;width:.8rem;height:.8rem;border-radius:50%;background:#c78239}
+.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-line-med{display:block;width:1.8rem;height:2px;border:0;border-radius:1px;background:#513bf5}
+.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-line-p90{display:block;width:1.8rem;height:0;border:0;border-top:2px dashed #5c568f;border-radius:0;background:transparent}
+.agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text{fill:#2a2a2e}
+.agentis-marketing #process .wf-sheet-learning .learning-last{display:flex;align-items:center;min-height:3.2rem;padding:.6rem .2rem 0;border-top:1px solid #00000014;color:#111}
+.agentis-marketing #process .wf-sheet-learning .learning-last>div>span,
+.agentis-marketing #process .wf-sheet-learning .learning-last time{color:#3f3f46}
+.agentis-marketing #process .wf-sheet-learning .learning-detail{background:#fff;border-color:#0000001f}
+.agentis-marketing #process .wf-sheet-learning .learning-rule p,
+.agentis-marketing #process .wf-sheet-learning .ln-r_t{color:#1c1c1c}
+.agentis-marketing #process .wf-sheet-learning .ln-r_s,
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list h4,
+.agentis-marketing #process .wf-sheet-learning .learning-detail-head{color:#3f3f46}
