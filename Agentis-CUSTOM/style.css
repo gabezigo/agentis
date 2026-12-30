@@ -5222,3 +5222,14 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .hero-actions{gap:1rem}
   .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{padding-inline:1.05rem}
 }
+
+
+/* Both clauses of the hero use one consistent type scale, with color as the only emphasis. */
+.agentis-marketing .hero-copy h1{font-size:clamp(2.65rem,2.4vw,3rem);line-height:1.24}
+.agentis-marketing .hero-copy h1 span{font-size:inherit;line-height:inherit}
+@media(min-width:75em){
+  .agentis-marketing .hero-copy h1{font-size:clamp(2.45rem,2vw,2.8rem)}
+}
+@media(max-width:50em){
+  .agentis-marketing .hero-copy h1{font-size:clamp(2.55rem,4.5vw,3.05rem)}
+}
