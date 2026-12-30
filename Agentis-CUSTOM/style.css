@@ -6658,3 +6658,14 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .learning-rule-list .ln-r{padding:.55rem 0}
 #process .learning-rule-list .ln-r_t{font-size:1.25rem}
 #process .learning-rule-list .ln-r_s{font-size:1.1rem}
+
+/* Detailed resolution scatter, with muted percentile guides and channel outcomes. */
+#process .learning-scatter{padding:.95rem .75rem .3rem;min-height:18rem;background:#fff}
+#process .learning-scatter .learning-chart-head{align-items:flex-start;padding:0 .65rem .25rem}
+#process .learning-chart-sub{display:block;font-size:1.05rem;color:#686870;margin-top:.25rem}
+#process .learning-scatter .learning-legend{margin-top:.2rem;gap:1rem}
+#process .learning-scatter .learning-legend span+span i{background:#c78239}
+#process .learning-scatter .learning-chart-plot{max-height:unset;min-height:0;flex:1;object-fit:contain}
+#process .learning-scatter .learning-chart-plot text{font-size:10.5px;fill:#62626d}
+#process .learning-scatter .learning-chart-plot circle{cursor:crosshair}
+#process .learning-scatter .learning-chart-plot circle:hover{stroke:#333;stroke-width:1.4;fill-opacity:1}
