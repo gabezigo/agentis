@@ -7437,3 +7437,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet .wf-icon-success,.agentis-marketing #process .review-agent .ra-trace svg{color:var(--pv-good)}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-worked{color:var(--sage)}
 .agentis-marketing #process .request-rail .ticket-priority.high span{background:var(--black)}
+
+/* Investigation composer retains the original gray input surface. */
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-composer{background:#f1f1f1!important}
