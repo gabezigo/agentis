@@ -7447,3 +7447,27 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 /* Match the incoming customer message to the conversation composer. */
 .agentis-marketing #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div{background:rgb(240 240 240 / .6)!important;border:#e7e7e7 solid 1px!important;box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025)!important}
+
+/* User-approved soft gray inset surfaces, scoped to product visuals only.
+   Preserve white workspace and side panels, status colors and action controls. */
+.agentis-marketing #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div,
+.agentis-marketing #process .wf-sheet-conversation .live-composer,
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card,
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-message,
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-result,
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-composer,
+.agentis-marketing #process .wf-sheet-review .review-list .ai-thinking,
+.agentis-marketing #process .wf-sheet-review .review-agent .ra-evidence,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis,
+.agentis-marketing #process .wf-sheet-learning .learning-rule .learning-change{
+ background:rgb(240 240 240 / .6)!important;
+ border:#e7e7e7 solid 1px!important;
+ box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025)!important;
+}
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card header,
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card .wf-payment-line,
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card .wf-payment-line.duplicate,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div,
+.agentis-marketing #process .wf-sheet-learning .learning-kpis>div.learning-kpi-lead{background:transparent!important;border-color:#e7e7e7!important}
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-result>div+div,
+.agentis-marketing #process .wf-sheet-review .review-agent .ra-evidence-line+.ra-evidence-line{border-color:#e7e7e7}
