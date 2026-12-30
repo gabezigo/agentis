@@ -5988,7 +5988,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   background-size:cover;background-position:center;border-radius:50%;
   border:1px solid #d6d9dd;flex:none
 }
-#process .customer-avatar.wf-customer-photo{width:2.8rem;height:2.8rem;background-color:#e9eaed}
+#process .wf-sheet .customer-avatar.wf-customer-photo{width:2.8rem;height:2.8rem;background-color:#e9eaed;background-size:cover!important;background-position:center!important;background-repeat:no-repeat}
 #process .wf-detail-photo{width:1.8rem;height:1.8rem;vertical-align:middle}
 #process .wf-approval .wf-properties dd:has(.wf-detail-photo){display:flex;gap:.55rem;align-items:center;justify-content:flex-end}
 @media(max-width:62em){
