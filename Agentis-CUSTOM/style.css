@@ -5177,7 +5177,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 /* Agentis control styling: modest diagonal cuts echo the logomark, with textured edge panels. */
 .agentis-marketing main>.product{padding-top:clamp(8.8rem,8vw,11.2rem)}
-.agentis-marketing .hero-copy{margin-bottom:clamp(6.2rem,6vw,8.2rem)}
+.agentis-marketing .hero-copy{margin-bottom:clamp(4.4rem,4.5vw,5.6rem)}
 .agentis-marketing .site-nav-links a{font-size:1.6rem}
 .agentis-marketing .hero-actions{gap:1.4rem}
 .agentis-marketing :is(.site-connect,.hero-connect,.hero-sales){
@@ -5214,7 +5214,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 @media(max-width:50em){
   .agentis-marketing main>.product{padding-top:6.6rem!important}
-  .agentis-marketing .hero-copy{margin-bottom:5.6rem}
+  .agentis-marketing .hero-copy{margin-bottom:4rem}
   .agentis-marketing .hero-actions{gap:1.2rem}
   .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{padding-inline:1.2rem}
 }
