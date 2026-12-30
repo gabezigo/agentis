@@ -6854,3 +6854,26 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .ln-r.is-current{background:#efeaff;border-radius:.6rem;padding:.5rem .7rem}
 .agentis-marketing #process .wf-sheet-learning .ln-r.is-current .ln-r_t{color:#513bf5;font-weight:500}
 .agentis-marketing #process .wf-sheet-learning .learning-last{display:flex}
+
+/* Inset every product panel. Cards are fully rounded, with margin on all sides. */
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning){background:#e4e4e6!important}
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning) .wf-sheet-body{gap:.8rem;padding:.8rem;background:#e4e4e6;align-items:stretch}
+.agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning) :is(.wf-doc,.request-rail,.wf-rf-agent,.ln-rail.learning-detail){
+  margin:0!important;border:1px solid rgba(0,0,0,.14)!important;border-right:1px solid rgba(0,0,0,.14)!important;border-radius:.9rem!important;background:#fff!important;box-shadow:0 1px 2px rgba(0,0,0,.05);min-height:0
+}
+.agentis-marketing #process .wf-sheet-conversation .wf-conversation{display:flex;flex-direction:column}
+.agentis-marketing #process .wf-sheet-conversation .wf-stream{flex:1}
+.agentis-marketing #process .wf-sheet-conversation .wf-message p,.agentis-marketing #process .wf-sheet-conversation .wf-message strong{color:#171a20}
+.agentis-marketing #process .wf-sheet-conversation .request-rail,
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent{overflow:auto}
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card{border:1px solid rgba(0,0,0,.12);border-radius:.8rem;background:#fff}
+.agentis-marketing #process .wf-sheet-investigation .wf-invoice-card header strong{color:#111;font-size:1.8rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate{background:#fff7ed}
+.agentis-marketing #process .wf-sheet-learning .learning-dashboard{overflow:hidden}
+.agentis-marketing #process .wf-sheet-learning .learning-detail{overflow:auto}
+
+/* Step 04 fills the frame with the hero review and the hero agent panel. */
+.agentis-marketing .workflow .wf-panel>.wf-sheet-review{min-height:0!important;height:auto!important;background:#e4e4e6!important;display:flex;flex-direction:column}
+.agentis-marketing #process .wf-sheet-review .rv-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(32rem,38rem);gap:.8rem;padding:.8rem;margin:0;min-height:0;flex:1;background:transparent;align-items:stretch}
+.agentis-marketing #process .wf-sheet-review .review-list{margin:0;padding:1.6rem 2rem 1.4rem;background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:.9rem;display:flex;flex-direction:column;gap:1.2rem;min-height:0}
+.agentis-marketing #process .wf-sheet-review .wf-step-chat{position:relative!important;inset:auto!important;right:auto!important;bottom:auto!important;width:auto!important;height:auto!important;min-height:100%;margin:0!important;z-index:1;border-radius:.9rem;border:1px solid rgba(0,0,0,.14);background:#fff;box-shadow:none}
