@@ -7582,3 +7582,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .review-agent[data-review-state="correct"] .ra-state-symbol svg[data-keyline-icon="clock"]{display:none}
 .agentis-marketing #process .review-agent[data-review-state="approve"] .ra-state-symbol svg[data-keyline-icon="circle-check"]{display:block;color:#16A34A}
 .agentis-marketing #process .review-agent[data-review-state="correct"] .ra-state-symbol svg[data-keyline-icon="circle-alert"]{display:block;color:#D97706}
+
+/* Product toolbar only: equal control width, icon weight and spacing. */
+.agentis-marketing #process .wf-panel .app-header_right{gap:.55rem;align-items:center}
+.agentis-marketing #process .wf-panel .app-header_right .app-header_actions{width:2.8rem;height:2.8rem;flex:0 0 2.8rem;padding:0;display:grid;place-items:center;color:#333}
+.agentis-marketing #process .wf-panel .app-header_right .app-header_actions svg{width:2rem;height:2rem;min-width:2rem;stroke-width:2;color:#333;opacity:1}
+.agentis-marketing #process .wf-panel .app-header_right .priority-filter{height:1.7rem;gap:.22rem;align-items:flex-end}
+.agentis-marketing #process .wf-panel .app-header_right .priority-filter span{width:.42rem;border:1px solid #333}
