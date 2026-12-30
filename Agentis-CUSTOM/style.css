@@ -4384,9 +4384,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .benefits .subheading{font-size:1.75rem;color:#625e58;line-height:1.55}
 .agentis-marketing .benefits .quadrant-title{
   font-size:clamp(1.95rem,2vw,2.2rem);font-weight:500;letter-spacing:-.028em;line-height:1.2;
-  margin-bottom:.9rem;color:#303238;
+  margin-bottom:.9rem;color:#555;
 }
-.agentis-marketing .benefits .quadrant-desc{font-size:1.65rem;line-height:1.58;color:#65676D;font-weight:500}
+.agentis-marketing .benefits .quadrant-desc{font-size:1.65rem;line-height:1.58;color:#888;font-weight:500}
 .agentis-marketing .benefits .fig-label{font-size:1.3rem;font-weight:500;letter-spacing:.08em}
 .agentis-marketing .workflow .wf-tab{font-size:1.4rem;font-weight:500;color:#5c5954;letter-spacing:.025em}
 .agentis-marketing .workflow .wf-tab.is-active{color:var(--indigo--accent);font-weight:500}
