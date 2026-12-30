@@ -5337,3 +5337,34 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .site-navigation{padding-bottom:1.6rem}
   .agentis-marketing .site-nav-links a:last-child{border-bottom:0}
 }
+
+
+/* Side actions balance the centered masthead without repeating the signup CTA. */
+.agentis-marketing .site-contact{
+  font:500 1.6rem/1.35 Satoshi,sans-serif;
+  color:#555;border:0;background:transparent;padding:.7rem 0;cursor:pointer;white-space:nowrap;
+  transition:color .16s ease;
+}
+.agentis-marketing .site-contact:hover{color:var(--indigo--accent)}
+.agentis-marketing .site-login{
+  border:0;border-radius:0;cursor:pointer;white-space:nowrap;
+  min-height:3.8rem;padding:.85rem 1.8rem;color:#fff;
+  background:linear-gradient(174deg,#45464b,#303135 20%,#202124 62%,#191a1c);
+  box-shadow:inset 0 1px 0 #77787d,inset 0 -2px 0 #0e0f11;
+  clip-path:polygon(0 0,calc(100% - .65rem) 0,100% .65rem,100% 100%,.65rem 100%,0 calc(100% - .65rem));
+  font:500 1.55rem/1.3 Satoshi,sans-serif;transition:filter .16s ease;
+}
+.agentis-marketing .site-login:hover{filter:brightness(1.12)}
+.agentis-marketing .site-login:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.agentis-marketing .hero-friction{text-align:left}
+@media(min-width:62.01em){
+  .agentis-marketing .site-header-inner{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+  .agentis-marketing .site-brand,.agentis-marketing .site-nav-links{grid-column:2}
+  .agentis-marketing .site-header-sales{grid-column:1;grid-row:1/3;justify-self:start;align-self:center}
+  .agentis-marketing .site-login{grid-column:3;grid-row:1/3;justify-self:end;align-self:center}
+}
+@media(max-width:62em){
+  .agentis-marketing .site-login{grid-column:3;grid-row:1;justify-self:end;min-height:3.4rem;padding:.7rem 1.2rem;font-size:1.4rem}
+  .agentis-marketing .site-header-sales{border-top:1px solid #deddd9;padding-top:1.1rem}
+  .agentis-marketing .site-contact{font-size:1.75rem}
+}
