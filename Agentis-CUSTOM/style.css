@@ -7572,3 +7572,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .wf-review-feed{gap:1.4rem}
 .agentis-marketing #process .wf-sheet-review .wf-review-feed .wf-feed-comment{padding:1.3rem 1.35rem}
 .agentis-marketing #process .wf-sheet-review .review-list>.flex-stats{margin-top:.45rem}
+
+/* Use real status icons, not decorative dots. */
+.agentis-marketing #process .wf-mixed-feed .wf-feed-card::before{display:none}
+.agentis-marketing #process .review-agent .ra-state-symbol{display:grid;place-items:center;width:1.7rem;height:1.7rem;flex:0 0 1.7rem;align-self:center}
+.agentis-marketing #process .review-agent .ra-state-symbol svg{display:none;width:1.7rem;height:1.7rem;min-width:1.7rem;stroke-width:1.85}
+.agentis-marketing #process .review-agent .ra-state-symbol svg[data-keyline-icon="clock"]{display:block;color:#D97706}
+.agentis-marketing #process .review-agent[data-review-state="approve"] .ra-state-symbol svg[data-keyline-icon="clock"],
+.agentis-marketing #process .review-agent[data-review-state="correct"] .ra-state-symbol svg[data-keyline-icon="clock"]{display:none}
+.agentis-marketing #process .review-agent[data-review-state="approve"] .ra-state-symbol svg[data-keyline-icon="circle-check"]{display:block;color:#16A34A}
+.agentis-marketing #process .review-agent[data-review-state="correct"] .ra-state-symbol svg[data-keyline-icon="circle-alert"]{display:block;color:#D97706}
