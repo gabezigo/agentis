@@ -7829,8 +7829,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-app .ag-command-results::-webkit-scrollbar{width:5px}
 .agentis-app .ag-command-results::-webkit-scrollbar-thumb{background:#c9c9ce;border-radius:5px}
 .agentis-app .ag-command-results::-webkit-scrollbar-track{background:transparent}
-.agentis-app.ag-queue-view.ag-agent-open{grid-template-columns:22rem minmax(0,1fr) 32rem}
-.agentis-app.ag-queue-view.ag-agent-open>.chat-panel{position:relative;grid-column:3;grid-row:1;inset:auto;margin:.7rem .7rem .7rem 0;width:auto;height:auto;min-width:0;min-height:0;box-shadow:0 0 0 2px #00000008;transition:none}
+.agentis-app.ag-agent-open.ag-agent-docked{grid-template-columns:22rem minmax(0,1fr) 32rem}
+.agentis-app.ag-agent-open.ag-agent-docked>.chat-panel{position:relative;grid-column:3;grid-row:1;inset:auto;margin:.7rem .7rem .7rem 0;width:auto;height:auto;min-width:0;min-height:0;box-shadow:0 0 0 2px #00000008;transition:none}
 .agentis-app.ag-queue-view .chat-panel_header{padding-inline:1.2rem .7rem;gap:.5rem}
 .agentis-app.ag-queue-view .chat-panel_title{gap:.45rem}
 .agentis-app.ag-queue-view .chat-panel_logo,.agentis-app.ag-queue-view .chat-panel_logo img{border-radius:0}
@@ -7842,17 +7842,16 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-app.ag-queue-view .chat-panel_summary-mono{overflow-wrap:anywhere;font-size:1.25rem}
 .agentis-app.ag-queue-view .chat-panel_line,.agentis-app.ag-queue-view .chat-panel_connected-text,.agentis-app.ag-queue-view .chat-panel_connected-name{font-size:1.42rem;line-height:1.5;text-shadow:none}
 .agentis-app.ag-queue-view .chat-panel_handoff-text{line-height:1.5}
-.agentis-app.ag-queue-view.ag-agent-expanded.ag-agent-open>.chat-panel{position:absolute;grid-column:auto;inset:.7rem .7rem .7rem auto;width:min(46rem,calc(100% - 2rem));height:auto;z-index:7;box-shadow:0 12px 30px #0002}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ticket{grid-template-columns:minmax(0,1fr) 15.8rem;column-gap:1rem;padding-inline:1.4rem}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ticket-col:first-child{grid-template-columns:1.9rem 6.5rem 1.9rem minmax(0,1fr);gap:.6rem}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ticket-col:last-child{grid-template-columns:2.5rem 4.8rem 6.6rem;gap:.75rem}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .assignee .assigned-name,.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ag-category span{display:none}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ag-category{justify-content:center}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .queue-header{padding-inline:1.3rem;gap:.5rem}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .app-header_left{gap:.6rem;min-width:0}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .queue-tabs{gap:.1rem}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .queue-tab{padding-inline:.6rem}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .app-header_right{gap:.3rem;flex:none}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .ticket{grid-template-columns:minmax(0,1fr) 15.8rem;column-gap:1rem;padding-inline:1.4rem}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .ticket-col:first-child{grid-template-columns:1.9rem 6.5rem 1.9rem minmax(0,1fr);gap:.6rem}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .ticket-col:last-child{grid-template-columns:2.5rem 4.8rem 6.6rem;gap:.75rem}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .assignee .assigned-name,.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .ag-category span{display:none}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .ag-category{justify-content:center}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .queue-header{padding-inline:1.3rem;gap:.5rem}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .app-header_left{gap:.6rem;min-width:0}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .queue-tabs{gap:.1rem}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .queue-tab{padding-inline:.6rem}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .app-header_right{gap:.3rem;flex:none}
 .agentis-app .wf-actions{display:flex;align-items:center;justify-content:flex-end;gap:.6rem;flex:none}
 .agentis-app .wf-action{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border:1px solid #e4e4e7;border-radius:50%;width:2.9rem;height:2.9rem;padding:0;background:#fafafa;color:#444;font:inherit;cursor:pointer;box-sizing:border-box}
 .agentis-app .wf-action:hover{background:#ededef}
@@ -7876,12 +7875,12 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list{padding:1.8rem}
 .benefit-index{display:none}
 @media(max-width:68em){
- .agentis-marketing .product .agentis-app.ag-queue-view.ag-agent-open{grid-template-columns:22rem minmax(0,1fr) 32rem}
+ .agentis-marketing .product .agentis-app.ag-agent-open.ag-agent-docked{grid-template-columns:22rem minmax(0,1fr) 32rem}
  .agentis-marketing #process .wf-panel{scrollbar-width:thin;scrollbar-color:#b7b7ba transparent}
 }
 @media(prefers-reduced-motion:reduce){.agentis-app .chat-panel{transition:none}}
 .agentis-marketing #process .wf-sheet-learning .learning-chart-head h4{flex-direction:row}
-.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ticket-col:last-child{grid-template-columns:2.5rem 4.8rem 6.6rem;justify-content:end}
+.agentis-app.ag-queue-view.ag-agent-open.ag-agent-docked .ag-main-queue .ticket-col:last-child{grid-template-columns:2.5rem 4.8rem 6.6rem;justify-content:end}
 .agentis-app .ag-main-queue .ticket-col:last-child .ag-category{min-width:0}
 /* Use a single soft composer surface for the restored hero agent. */
 .agentis-app .chat-panel_inputWrap:has(textarea){display:flex;flex-direction:column;gap:.65rem}
@@ -7897,7 +7896,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing .product .shadows{width:100%;max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-inline:contain;border-radius:.8rem}
  .agentis-marketing .product .shadows::-webkit-scrollbar{display:none}
  .agentis-marketing .product .agentis-app{width:120rem;min-width:120rem;max-width:none;height:61rem;zoom:var(--hero-preview-scale,.74);grid-template-columns:22rem minmax(0,1fr);flex:none}
- .agentis-marketing .product .agentis-app.ag-queue-view.ag-agent-open{grid-template-columns:22rem minmax(0,1fr) 32rem}
+ .agentis-marketing .product .agentis-app.ag-agent-open.ag-agent-docked{grid-template-columns:22rem minmax(0,1fr) 32rem}
  .agentis-marketing .product .hero-swipe-link:not([hidden]){display:inline-flex;align-items:center;justify-content:flex-end;gap:.7rem;align-self:flex-end;margin:1.15rem 0 0 auto;border:0;background:none;color:#5f5e60;font:500 1.35rem/1.5 Satoshi,sans-serif;padding:.2rem 0;cursor:pointer}
  .agentis-marketing .hero-swipe-link svg{width:1.6rem;height:1.6rem;flex:none;transition:transform .2s ease}
  .agentis-marketing .hero-swipe-link.is-at-end svg{transform:rotate(180deg)}
@@ -7968,3 +7967,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .agentis-close .close-cta-btn{box-sizing:border-box;min-width:0;width:max-content;max-width:100%;min-height:4rem;padding:.85rem 1.25rem .85rem 1.4rem;gap:1.35rem}
 .agentis-marketing .agentis-close .close-cta-label{font-size:1.5rem;line-height:1.35}
 .agentis-marketing .agentis-close .close-cta-chevron{width:1.7rem;height:1.7rem}
+
+/* 62 — Agentis floats by default; the dock control reserves a real sidebar only on demand. */
+.agentis-marketing .product .agentis-app.ag-agent-open:not(.ag-agent-docked)>.chat-panel{position:absolute;inset:auto 2rem 1.6rem auto;width:min(40rem,calc(100% - 4rem));height:48rem;max-height:calc(100% - 3.2rem);margin:0;box-shadow:0 12px 32px #00000020,0 2px 6px #0000000d;z-index:7}
+.agentis-marketing .product .agentis-app>.chat-panel.is-minimized{position:absolute;inset:auto 1.4rem 1.4rem auto;width:20rem;height:4.4rem;margin:0;z-index:7}
+.agentis-app .chat-panel_btn.expand-panel_btn[aria-pressed="true"]{background:#f1f1f1;color:#333}
+.agentis-app .chat-panel_btn.expand-panel_btn svg{width:1.6rem;height:1.6rem;display:block}

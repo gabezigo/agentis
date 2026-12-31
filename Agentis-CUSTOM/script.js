@@ -49,20 +49,37 @@ function runSequence() {
 runSequence();
 
 const heroApp=chatPanel.closest('.agentis-app');
+const dockBtn=chatPanel.querySelector('.expand-panel_btn');
+const dockIcon="<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M4.25 2C2.45508 2 1 3.45508 1 5.25V10.75C1 12.5449 2.45508 14 4.25 14H11.75C13.5449 14 15 12.5449 15 10.75V5.25C15 3.45508 13.5449 2 11.75 2H4.25ZM2.5 5.5C2.5 4.39543 3.39543 3.5 4.5 3.5H11.5C12.6046 3.5 13.5 4.39543 13.5 5.5V10.5C13.5 11.6046 12.6046 12.5 11.5 12.5H4.5C3.39543 12.5 2.5 11.6046 2.5 10.5V5.5Z\"/><rect x=\"10\" y=\"5\" width=\"1.5\" height=\"6\" rx=\".75\"/></svg>";
+const floatIcon="<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 10V4.5A1.5 1.5 0 0 1 4.5 3H11\"/><rect x=\"6\" y=\"6\" width=\"8\" height=\"7\" rx=\"1.5\"/></svg>";
+function syncAgentDock(){
+  const docked=heroApp.classList.contains('ag-agent-docked');
+  const label=docked?'Float Agentis panel':'Dock Agentis panel';
+  dockBtn.setAttribute('aria-label',label);dockBtn.title=label;
+  dockBtn.setAttribute('aria-pressed',String(docked));
+  dockBtn.innerHTML=docked?floatIcon:dockIcon;
+}
 function setAgentOpen(open){
   heroApp.classList.toggle('ag-agent-open',open);
   chatPanel.style.display=open?'flex':'none';
   if(open)chatPanel.classList.remove('is-minimized');
-  else heroApp.classList.remove('ag-agent-expanded');
   heroApp.querySelector('[data-ag-toggle-agent]')?.setAttribute('aria-expanded',String(open));
 }
-minBtn.addEventListener('click', () => {
-  if(heroApp.classList.contains('ag-queue-view'))setAgentOpen(false);
-  else if(chatPanel.classList.contains('is-minimized'))setAgentOpen(true);
-  else {chatPanel.classList.add('is-minimized');heroApp.classList.remove('ag-agent-open')}
+function minimizeAgent(){
+  chatPanel.classList.add('is-minimized');
+  heroApp.classList.remove('ag-agent-open');
+  heroApp.querySelector('[data-ag-toggle-agent]')?.setAttribute('aria-expanded','false');
+}
+minBtn.addEventListener('click',()=>{
+  if(chatPanel.classList.contains('is-minimized'))setAgentOpen(true);
+  else minimizeAgent();
 });
-closeBtn.addEventListener('click', () => setAgentOpen(false));
-chatPanel.querySelector('.expand-panel_btn')?.addEventListener('click',()=>heroApp.classList.toggle('ag-agent-expanded'));
+closeBtn.addEventListener('click',()=>setAgentOpen(false));
+dockBtn.addEventListener('click',()=>{
+  heroApp.classList.toggle('ag-agent-docked');
+  syncAgentDock();
+});
+syncAgentDock();
 
 const originalPanelHTML = content.innerHTML; // save original queue panel markup
 
@@ -213,14 +230,12 @@ navButtons.forEach(btn => {
       view.style.display = view.getAttribute('data-view') === target ? 'block' : 'none';
     });
     heroApp.classList.toggle('ag-queue-view',target==='queue');
-    heroApp.classList.remove('ag-agent-expanded');
     setAgentOpen(target==='queue'||target==='review');
     clearTimeout(sequenceTimer);
 
     if (target === 'review') {
       loadReviewPanel(currentReviewIndex);
-      chatPanel.classList.add('is-minimized');
-      heroApp.classList.remove('ag-agent-open');
+      minimizeAgent();
     } else if (target === 'queue') {
       content.innerHTML = originalPanelHTML;
       chatPanel.querySelector('.chat-panel_badge').textContent='TKT-1055';
