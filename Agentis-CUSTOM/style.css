@@ -6069,10 +6069,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-diagram{width:100%;max-width:660px;margin:0;justify-self:end}
 .ab-diagram .ab-iso{display:block;width:100%;max-width:660px;height:auto}
 .ab-work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem 2rem;margin-top:var(--ag-heading-gap);border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden;padding:3rem;background:var(--ag-paper)}
-.ab-work article{display:flex;flex-direction:column;align-items:flex-start;gap:1.4rem;min-width:0;padding:0;border:0}
+.ab-work article{display:flex;flex-direction:column;align-items:flex-start;gap:0;min-width:0;padding:0;border:0}
 .ab-fig{color:#4825F5;font-weight:600;letter-spacing:.04em;font-size:1.4rem;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;line-height:1}
-.ab-work .ab-iso{display:block;width:100%;max-width:200px;height:auto;margin-top:.6rem}
-.ab-page .ab-work .quadrant-title{margin:0 0 .9rem;color:#555;font-size:clamp(2.3rem,2.45vw,2.65rem);font-weight:500;line-height:1.17;letter-spacing:-.028em;text-transform:none;text-wrap:balance}
+.ab-work .ab-iso{display:block;width:100%;max-width:220px;height:150px;margin:2.4rem 0 2.2rem}
+.ab-page .ab-work .quadrant-title{min-height:2lh;margin:0 0 .9rem;color:#555;font-size:clamp(2.3rem,2.45vw,2.65rem);font-weight:500;line-height:1.17;letter-spacing:-.028em;text-transform:none;text-wrap:balance}
 .ab-page .ab-work .quadrant-desc{margin:0;max-width:38ch;color:#888;font-size:1.65rem;font-weight:500;line-height:1.55;text-wrap:balance}
 @media(max-width:68em){
   .ab-page .ab-work .quadrant-title{font-size:2.1rem;line-height:1.25}
@@ -6113,8 +6113,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .ab-banner{height:clamp(140px,34vw,200px)}
   .ab-why-row{grid-template-columns:minmax(0,1fr);gap:32px}
   .ab-work{grid-template-columns:minmax(0,1fr);padding:2rem;gap:2.8rem}
-  .ab-work article{gap:1.2rem}
-  .ab-work .ab-iso{width:min(180px,64%);margin-top:0}
+  .ab-work .ab-iso{width:min(180px,64%);height:auto;margin:1.4rem 0}
+  .ab-page .ab-work .quadrant-title{min-height:0}
   .ab-team{height:auto;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
   .ab-team li,.ab-team li:has(:checked){flex:0 0 min(80%,320px);aspect-ratio:4/5;scroll-snap-align:start}
   .ab-team li .ab-info{opacity:1;visibility:visible;padding:80px 18px 18px;transition:none}
