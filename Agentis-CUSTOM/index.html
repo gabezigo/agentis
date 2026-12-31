@@ -902,7 +902,7 @@
             </div>
           </div>
         </div>
-        <button class="preview-size-toggle" type="button" aria-controls="hero-product-viewport" aria-expanded="false" hidden><span>Explore preview</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
+        <button class="hero-swipe-link" type="button" aria-controls="hero-product-viewport" hidden><span>Scroll right to explore</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></button>
         </div>
        </section>
 
@@ -1875,7 +1875,19 @@ SOFTWARE.
  const narrow=matchMedia('(max-width:68em)');
  const hero=document.querySelector('#hero-product-viewport'),stage=document.querySelector('#workflow-product-viewport');
  if(!hero||!stage)return;
- const entries=[{el:hero,scale:'--hero-preview-scale',canvas:'--hero-canvas',fallback:120,kind:'hero'},{el:stage,scale:'--workflow-preview-scale',canvas:'--workflow-canvas',fallback:100,kind:'workflow'}];
+ const entries=[{el:stage,scale:'--workflow-preview-scale',canvas:'--workflow-canvas',fallback:100,kind:'workflow'}];
+ // Keep the original swipe/scroll action and a modest amount of horizontal travel.
+ function fitHero(){
+  if(!narrow.matches){hero.style.removeProperty('--hero-preview-scale');return;}
+  const c=getComputedStyle(hero),rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||10;
+  const width=(parseFloat(c.getPropertyValue('--hero-canvas'))||120)*rem;
+  const available=hero.clientWidth-parseFloat(c.paddingLeft||0)-parseFloat(c.paddingRight||0);
+  if(available<=0)return;
+  const value=Math.min(.96,Math.max(.01,(available-1)/width*1.22)).toFixed(5);
+  if(hero.style.getPropertyValue('--hero-preview-scale')!==value)hero.style.setProperty('--hero-preview-scale',value);
+ }
+ if('ResizeObserver'in window){new ResizeObserver(fitHero).observe(hero);}
+ fitHero();
  function viewport(entry){return entry.kind==='hero'?entry.el:entry.el.querySelector('.wf-panel.is-active')}
  function fit(entry){
   const {el,scale,canvas,fallback,button}=entry;
@@ -1900,7 +1912,7 @@ SOFTWARE.
   if('ResizeObserver'in window){new ResizeObserver(()=>fit(entry)).observe(entry.el);}
   fit(entry);
  }
- function update(){entries.forEach(entry=>entry.button&&fit(entry))}
+ function update(){fitHero();entries.forEach(entry=>entry.button&&fit(entry))}
  narrow.addEventListener('change',update);window.addEventListener('resize',update);window.addEventListener('load',update);
 })();
 </script>
