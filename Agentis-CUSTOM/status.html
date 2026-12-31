@@ -13,13 +13,7 @@
 @font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
 
-.st-status{background:#f7f6f3;padding:clamp(6rem,7vw,9rem) 0 clamp(6rem,8vw,10rem)}
-.st-banner-top{display:flex;align-items:flex-end;justify-content:space-between;gap:3.2rem}
-
-
-.st-banner h1{margin:0;max-width:100%;color:#513bf5;font-size:clamp(2.75rem,3.1vw,3.55rem);font-weight:500;letter-spacing:-.032em;line-height:1.22;text-wrap:balance}
-.st-banner h1 span{color:#555;font-weight:500}
-.st-board,.st-log{margin-top:4.8rem;background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden}
+.st-board,.st-log{background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden}
 .st-log{margin-top:2.4rem}
 .st-board-head{display:flex;align-items:baseline;justify-content:space-between;gap:2.4rem;padding:2.2rem 2.8rem;border-bottom:1px solid #eceae6}
 .st-board-head h2{margin:0;color:#141414;font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
@@ -43,22 +37,8 @@
 .st-sub-msg{flex-basis:100%;margin:0;color:#f1f1f3;font-size:1.45rem;line-height:1.45}
 .st-sub-msg[hidden]{display:none}
 .st-history,.st-row,.st-board,.st-service{min-width:0}
-@media(max-width:900px){
-  .st-board,.st-log{margin-top:3.2rem}
-  .st-board-head,.st-row,.st-empty{padding-inline:2rem}
-  .st-history{gap:2px}
-}
 @media(max-width:700px){
-  .st-page main>.st-status{padding-inline:0!important}
-  .st-board,.st-log{margin-top:2.8rem}
-  .st-board-head{align-items:flex-start;flex-direction:column;gap:.4rem;padding:1.6rem 1.6rem 1.4rem}
-  .st-row{padding:1.6rem 1.6rem 1.4rem}
-  .st-empty{padding:1.6rem}
-  .st-row-top{align-items:flex-start;gap:1.2rem}
-  .st-service strong{font-size:1.5rem}
-  .st-history{gap:1px;height:2rem}
-  .st-page .agentis-close .st-close-actions{align-items:stretch;flex-direction:column}
-  .st-page .agentis-close .close-cta-btn,.st-page .agentis-close .st-subscribe{width:100%}
+  .st-history{gap:1px}
 }
 </style>
 </head>
@@ -84,9 +64,7 @@
 <main>
   <section class="agentis-section st-status" id="status">
     <div class="agentis-container">
-      <header class="st-banner">
-        <h1>We’re fully operational. <span>No issues affecting our systems.</span></h1>
-      </header>
+      <h1 class="section-head">We’re fully operational. <span>No issues affecting our systems.</span></h1>
       <section class="st-board" aria-labelledby="st-services">
         <div class="st-board-head">
           <h2 id="st-services">System status</h2>
