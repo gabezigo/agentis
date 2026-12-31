@@ -137,6 +137,15 @@
 @media(max-width:1000px){.cs-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 20px}}
 @media(max-width:740px){.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}.cs-grid .cs-card .cs-mark{width:48px;height:48px}.cs-grid .cs-card h2{font-size:17px}}
 @media(max-width:480px){.cs-page .cs-sheet{padding-top:40px}.cs-intro{margin-bottom:30px}.cs-label{margin-bottom:15px}.cs-grid{grid-template-columns:minmax(0,1fr);gap:29px}.cs-grid .cs-card .cs-art{aspect-ratio:1.9}.cs-grid .cs-card h2{font-size:19px}.cs-grid .cs-card .cs-mark{width:53px;height:53px}}
+
+/* Customers CTA: a tighter, balanced composition, keeping the homepage chevron/button. */
+.cs-page .agentis-close{padding:clamp(54px,6vw,76px) clamp(22px,5vw,56px)!important}
+.cs-page .agentis-close .agentis-container{width:100%;max-width:850px;margin-inline:auto;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:clamp(38px,6vw,80px)}
+.cs-page .agentis-close h2{flex:0 1 auto;max-width:500px;font-size:clamp(39px,4.2vw,52px);line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0}
+.cs-page .agentis-close h2 span{display:block;font-size:inherit;line-height:inherit;text-wrap:balance}
+.cs-page .agentis-close .close-cta-btn{flex:none}
+.cs-page .agentis-close .close-cta-label{font-size:16px;line-height:1.35}
+@media(max-width:700px){.cs-page .agentis-close .agentis-container{flex-direction:column;align-items:flex-start;gap:25px}.cs-page .agentis-close h2{font-size:clamp(32px,6.5vw,40px)}.cs-page .agentis-close{padding:52px 24px!important}}
 </style></head>
 <body class="agentis-marketing cs-page" id="top"><header class="agentis-site-header" aria-label="Site header">
       <div class="site-header-inner">
