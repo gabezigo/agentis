@@ -6058,7 +6058,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-head span{display:block;color:var(--ag-ink)}
 
 .ab-why-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center;margin-top:var(--ag-heading-gap)}
-.ab-why-row>p{max-width:46ch;margin:0!important;color:var(--ag-muted);font-size:17px;line-height:1.65}
+.ab-page .ab-why .ab-head{width:auto;max-width:none;margin:0}
+.ab-why-row p{max-width:46ch;margin:20px 0 0!important;color:var(--ag-muted);font-size:17px;line-height:1.65}
 .ab-diagram{width:100%;max-width:660px;margin:0;justify-self:end}
 .ab-diagram .ab-iso{display:block;width:100%;max-width:660px;height:auto}
 .ab-approach span{color:var(--ag-muted)}
