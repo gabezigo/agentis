@@ -31,20 +31,16 @@
 <link rel="stylesheet" href="mobile-nav.css">
 
 <style id="homepage-preview-responsive">
-/* Mobile/tablet previews: overview first; enlargement only on request. */
-.preview-size-toggle{display:none}
+.hero-preview-canvas{display:contents}
 @media(max-width:68em){
- .agentis-marketing .product .shadows{box-sizing:border-box;min-width:0;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
- .agentis-marketing .product .agentis-app{box-sizing:border-box;width:var(--hero-canvas,120rem);min-width:var(--hero-canvas,120rem);max-width:none;zoom:var(--hero-preview-scale,.28);margin:0}
- .agentis-marketing #process .wf-stage{box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin-inline:0;padding:clamp(.8rem,2.2vw,2.4rem)}
- .agentis-marketing #process .wf-panel{box-sizing:border-box;zoom:1;width:100%;min-width:0;max-width:100%;height:calc(var(--workflow-panel-height)*var(--workflow-preview-scale,.34));overflow-x:hidden;overflow-y:hidden;scrollbar-width:none}
- .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){box-sizing:border-box!important;width:var(--workflow-canvas,100rem)!important;min-width:var(--workflow-canvas,100rem)!important;max-width:var(--workflow-canvas,100rem)!important;zoom:var(--workflow-preview-scale,.34);margin:0!important}
- .agentis-marketing #process .wf-stage.is-preview-expanded .wf-panel{overflow-x:auto;overscroll-behavior-inline:contain}
+ /* Explicit physical canvas dimensions and transforms avoid mobile Safari's inconsistent CSS zoom. */
+ .agentis-marketing .product .shadows{box-sizing:border-box;min-width:0;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;--hero-canvas:120rem}
+ .agentis-marketing .product .hero-preview-canvas{display:block;position:relative;flex:none;width:var(--hero-rendered-width,100%);height:var(--hero-rendered-height,22rem);overflow:hidden}
+ .agentis-marketing .product .hero-preview-canvas>.agentis-app{box-sizing:border-box;position:absolute!important;top:0;left:0;width:var(--hero-canvas)!important;min-width:var(--hero-canvas)!important;max-width:none!important;height:61rem;zoom:1!important;transform:scale(var(--hero-preview-scale,.35))!important;transform-origin:top left!important;margin:0!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ .agentis-marketing #process .wf-stage{box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin-inline:0;padding:clamp(.8rem,2.2vw,2.4rem);--workflow-canvas:100rem}
+ .agentis-marketing #process .wf-panel{position:relative;box-sizing:border-box;zoom:1!important;width:100%;min-width:0;max-width:100%;height:var(--workflow-rendered-height,20rem)!important;overflow:hidden!important;scrollbar-width:none}
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){box-sizing:border-box!important;position:absolute!important;inset:0 auto auto 0!important;width:var(--workflow-canvas)!important;min-width:var(--workflow-canvas)!important;max-width:var(--workflow-canvas)!important;height:var(--workflow-panel-height)!important;zoom:1!important;transform:scale(var(--workflow-preview-scale,.34))!important;transform-origin:top left!important;margin:0!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .agentis-marketing :is(.product .shadows,#process .wf-panel)::-webkit-scrollbar{display:none}
- .agentis-marketing .preview-size-toggle:not([hidden]){display:flex;align-items:center;justify-content:flex-end;gap:.65rem;align-self:flex-end;width:max-content;max-width:100%;margin:.9rem 0 0 auto;padding:.5rem 0;min-height:3.2rem;background:none;border:0;color:#5f5e60;font:500 1.3rem/1.4 Satoshi,sans-serif;cursor:pointer}
- .agentis-marketing .preview-size-toggle svg{width:1.55rem;height:1.55rem;flex:none}
- .agentis-marketing .preview-size-toggle:hover,.agentis-marketing .preview-size-toggle:focus-visible{color:#513bf5}
- .agentis-marketing #process .wf-tabs{margin-top:.65rem}
 }
 @media(max-width:38em){
  .agentis-marketing .product .shadows{--hero-canvas:100rem}
@@ -90,6 +86,7 @@
             </div>
           </div>
           <div class="shadows" id="hero-product-viewport" tabindex="0" role="region" aria-label="Agentis product preview">
+          <div class="hero-preview-canvas">
           <div class="agentis-app ag-queue-view ag-agent-open">
 
             <nav class="app-nav"><button type="button" class="ag-command" aria-label="Search or command"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" class="ag-icon " data-keyline-icon="command"><path d="M9 6L9 18C9 19.6569 7.6569 21 6 21C4.3431 21 3 19.6569 3 18C3 16.3431 4.3431 15 6 15L18 15C19.6569 15 21 16.3431 21 18C21 19.6569 19.6569 21 18 21C16.3431 21 15 19.6569 15 18L15 6C15 4.3431 16.3431 3 18 3C19.6569 3 21 4.3431 21 6C21 7.6569 19.6569 9 18 9L6 9C4.3431 9 3 7.6569 3 6C3 4.3431 4.3431 3 6 3C7.6569 3 9 4.3431 9 6Z"/></svg><span>Search or command</span><kbd>⌘ K</kbd></button><div class="app-nav_links">
@@ -901,6 +898,7 @@
               </div>
             </div>
           </div>
+          </div><!-- /hero-preview-canvas -->
         </div>
         <button class="hero-swipe-link" type="button" aria-controls="hero-product-viewport" hidden><span>Scroll right to explore</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></button>
         </div>
@@ -1603,7 +1601,7 @@
       </div>
 
           </div><!-- /wf-stage -->
-    <button class="preview-size-toggle" type="button" aria-controls="workflow-product-viewport" aria-expanded="false" hidden><span>Explore preview</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
+    
 
     <div class="wf-tabs">
       <button class="wf-tab is-active" type="button"><span class="wf-step-number">01.</span> <span class="wf-step-label">Incoming request</span></button>
@@ -1875,45 +1873,34 @@ SOFTWARE.
  const narrow=matchMedia('(max-width:68em)');
  const hero=document.querySelector('#hero-product-viewport'),stage=document.querySelector('#workflow-product-viewport');
  if(!hero||!stage)return;
- const entries=[{el:stage,scale:'--workflow-preview-scale',canvas:'--workflow-canvas',fallback:100,kind:'workflow'}];
- // Keep the original swipe/scroll action and a modest amount of horizontal travel.
- function fitHero(){
-  if(!narrow.matches){hero.style.removeProperty('--hero-preview-scale');return;}
-  const c=getComputedStyle(hero),rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||10;
-  const width=(parseFloat(c.getPropertyValue('--hero-canvas'))||120)*rem;
-  const available=hero.clientWidth-parseFloat(c.paddingLeft||0)-parseFloat(c.paddingRight||0);
-  if(available<=0)return;
-  const value=Math.min(.96,Math.max(.01,(available-1)/width*1.22)).toFixed(5);
-  if(hero.style.getPropertyValue('--hero-preview-scale')!==value)hero.style.setProperty('--hero-preview-scale',value);
+ const rem=()=>parseFloat(getComputedStyle(document.documentElement).fontSize)||10;
+ function set(el,name,value){if(el.style.getPropertyValue(name)!==value)el.style.setProperty(name,value)}
+ function fit(){
+  if(!narrow.matches){
+   ['--hero-preview-scale','--hero-rendered-width','--hero-rendered-height'].forEach(p=>hero.style.removeProperty(p));
+   ['--workflow-preview-scale','--workflow-rendered-height'].forEach(p=>stage.style.removeProperty(p));
+   return;
+  }
+  const unit=rem(),hc=getComputedStyle(hero),wc=getComputedStyle(stage);
+  const heroCanvas=(parseFloat(hc.getPropertyValue('--hero-canvas'))||120)*unit;
+  const wfCanvas=(parseFloat(wc.getPropertyValue('--workflow-canvas'))||100)*unit;
+  const hw=hero.clientWidth-parseFloat(hc.paddingLeft||0)-parseFloat(hc.paddingRight||0);
+  const ww=stage.clientWidth-parseFloat(wc.paddingLeft||0)-parseFloat(wc.paddingRight||0);
+  if(hw>0){
+   const hs=Math.min(.96,Math.max(.01,(hw-1)/heroCanvas*1.22));
+   set(hero,'--hero-preview-scale',hs.toFixed(6));
+   set(hero,'--hero-rendered-width',Math.ceil(heroCanvas*hs)+'px');
+   set(hero,'--hero-rendered-height',Math.ceil(61*unit*hs)+'px');
+  }
+  if(ww>0){
+   const ws=Math.min(1,Math.max(.01,(ww-1)/wfCanvas));
+   const wh=(parseFloat(wc.getPropertyValue('--workflow-panel-height'))||60)*unit;
+   set(stage,'--workflow-preview-scale',ws.toFixed(6));
+   set(stage,'--workflow-rendered-height',Math.ceil(wh*ws)+'px');
+  }
  }
- if('ResizeObserver'in window){new ResizeObserver(fitHero).observe(hero);}
- fitHero();
- function viewport(entry){return entry.kind==='hero'?entry.el:entry.el.querySelector('.wf-panel.is-active')}
- function fit(entry){
-  const {el,scale,canvas,fallback,button}=entry;
-  if(!narrow.matches){el.classList.remove('is-preview-expanded');el.style.removeProperty(scale);button.hidden=true;button.setAttribute('aria-expanded','false');button.querySelector('span').textContent='Explore preview';return}
-  const c=getComputedStyle(el),rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||10;
-  const canvasWidth=(parseFloat(c.getPropertyValue(canvas))||fallback)*rem;
-  const available=el.clientWidth-parseFloat(c.paddingLeft||0)-parseFloat(c.paddingRight||0);
-  if(available<=0)return;
-  const fitScale=Math.min(1,Math.max(.01,(available-1)/canvasWidth));
-  const expanded=el.classList.contains('is-preview-expanded');
-  const value=expanded?Math.max(fitScale,Math.min(.8,Math.max(.60,fitScale*1.45))):fitScale;
-  const next=value.toFixed(5);
-  if(el.style.getPropertyValue(scale)!==next)el.style.setProperty(scale,next);
-  button.hidden=fitScale>=.8&&!expanded;
-  button.setAttribute('aria-expanded',String(expanded));button.querySelector('span').textContent=expanded?'Fit preview':'Explore preview';
-  if(!expanded){const active=viewport(entry);if(active)active.scrollLeft=0;}
- }
- for(const entry of entries){
-  entry.button=document.querySelector('.preview-size-toggle[aria-controls="'+entry.el.id+'"]');
-  if(!entry.button)continue;
-  entry.button.addEventListener('click',()=>{entry.el.classList.toggle('is-preview-expanded');fit(entry)});
-  if('ResizeObserver'in window){new ResizeObserver(()=>fit(entry)).observe(entry.el);}
-  fit(entry);
- }
- function update(){fitHero();entries.forEach(entry=>entry.button&&fit(entry))}
- narrow.addEventListener('change',update);window.addEventListener('resize',update);window.addEventListener('load',update);
+ fit();narrow.addEventListener('change',fit);window.addEventListener('resize',fit);window.addEventListener('load',fit);
+ if('ResizeObserver'in window){const observer=new ResizeObserver(fit);observer.observe(hero);observer.observe(stage)}
 })();
 </script>
 <script>
