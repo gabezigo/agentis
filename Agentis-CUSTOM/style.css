@@ -6035,3 +6035,36 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .ct-side label{clear:none;padding:.7rem 1rem;border:1px solid #e4e2de}
  .ct-bar{padding-inline:1.4rem}.ct-fields{padding:0 1.4rem}.ct-composer{margin:1.4rem}
 }
+
+/* About */
+.ab-page .ab-about{background:var(--paper)}
+.ab-banner{position:relative;overflow:hidden;border-radius:12px;background:#202124}
+.ab-banner img{display:block;width:100%;height:auto}
+.ab-page .ab-title{width:100%;max-width:none;margin:clamp(3.6rem,5vw,5.2rem) 0 0;text-align:left}
+.ab-mission{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(3.2rem,5vw,7rem);align-items:start;margin-top:clamp(6rem,8vw,9rem)}
+.ab-page .ab-mission .section-head,.ab-page .ab-block .section-head{width:auto;max-width:12em;margin:0;text-align:left}
+.ab-page .ab-block .section-head{max-width:18em;margin-bottom:3.2rem}
+.ab-mission-copy{display:grid;gap:1.8rem}
+.ab-mission-copy p{margin:0;max-width:46ch;color:#3a393c;font-size:1.7rem;font-weight:500;line-height:1.55}
+.ab-block{margin-top:clamp(6rem,8vw,9rem)}
+.ab-beliefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #e4e2dc;border-bottom:1px solid #e4e2dc}
+.ab-beliefs article{min-width:0;padding:2.8rem 2.4rem 3rem 0}
+.ab-beliefs article+article{padding-left:2.4rem;border-left:1px solid #e4e2dc}
+.ab-beliefs h3{margin:0;color:#141414;font-size:1.8rem;font-weight:500;letter-spacing:-.02em}
+.ab-beliefs p{margin:1rem 0 0;max-width:32ch;color:#555;font-size:1.5rem;font-weight:500;line-height:1.5}
+.ab-team{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.6rem 1.2rem}
+.ab-person{min-width:0}
+.ab-person img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:5px;background:#e7e4de}
+.ab-person strong{display:block;margin-top:1.2rem;color:#141414;font-size:1.45rem;font-weight:500}
+.ab-person span{display:block;margin-top:.3rem;color:#555;font-size:1.3rem;font-weight:500;line-height:1.4}
+@media(max-width:900px){
+  .ab-page main>.ab-about{padding:var(--page-top-spacing) var(--ag-content-gutter) var(--section-gap)!important}
+  .ab-mission{grid-template-columns:minmax(0,1fr);gap:2.4rem}
+  .ab-beliefs{grid-template-columns:minmax(0,1fr)}
+  .ab-beliefs article,.ab-beliefs article+article{padding:2.2rem 0;border-left:0;border-top:1px solid #e4e2dc}
+  .ab-beliefs article:first-child{border-top:0}
+  .ab-team{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 1.4rem}
+}
+@media(min-width:901px) and (max-width:70em){
+  .ab-team{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
