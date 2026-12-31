@@ -4,8 +4,8 @@
   html.ag-mobile-ready{
     --mobile-nav-inset:var(--space-sm,16px);
     --mobile-nav-padding:var(--space-xs,8px);
-    --mobile-nav-height:64px;
-    --mobile-nav-radius:14px;
+    --mobile-nav-height:56px;
+    --mobile-nav-radius:999px;
     --mobile-nav-safe:env(safe-area-inset-bottom,0px);
     --mobile-nav-accent:var(--indigo--accent,var(--color-indigo,#513bf5));
     scroll-padding-bottom:calc(var(--mobile-nav-height) + var(--mobile-nav-inset) * 2 + var(--mobile-nav-safe));
@@ -30,17 +30,17 @@
   body.ag-mobile-ready .ag-mobile-nav{
     position:fixed;z-index:145;left:50%;bottom:calc(var(--mobile-nav-padding) + var(--mobile-nav-safe));transform:translateX(-50%);
     display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;
-    box-sizing:border-box;width:min(480px,calc(100% - var(--mobile-nav-inset)*2));min-height:var(--mobile-nav-height);
+    box-sizing:border-box;width:min(90%,440px);min-height:var(--mobile-nav-height);
     padding:calc(var(--mobile-nav-padding)*.5);gap:2px;
     background:#fff;border:1px solid #e1e1e4;border-radius:var(--mobile-nav-radius);
     box-shadow:0 3px 10px #25231f12,0 16px 36px -18px #25231f45;
   }
   body.ag-mobile-ready .ag-mobile-nav-item{
     display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-    min-height:54px;padding:4px 0;color:#55585f;background:transparent;border-radius:9px;
+    min-height:46px;padding:4px 0;color:#55585f;background:transparent;border-radius:999px;
     font:500 11px/1.2 Satoshi,sans-serif;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent
   }
-  body.ag-mobile-ready .ag-mobile-nav-item svg{flex:none;width:23px;height:23px;display:block}
+  body.ag-mobile-ready .ag-mobile-nav-item svg{flex:none;width:20px;height:20px;display:block}
   body.ag-mobile-ready .ag-mobile-nav-item[aria-current]{color:var(--mobile-nav-accent);background:#ededf0}
   body.ag-mobile-ready .ag-mobile-nav-item:focus-visible,body.ag-mobile-ready .ag-mobile-login:focus-visible{outline:2px solid var(--mobile-nav-accent);outline-offset:2px}
   body.ag-mobile-ready .agentis-footer,body.ag-mobile-ready .ag-footer{
