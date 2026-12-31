@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore eight example support stories and see how Agentis helps teams resolve customer requests."><title>Customers — Agentis</title><link rel="icon" href="assets/agentis-favicon.webp" type="image/webp"><link rel="stylesheet" href="style.css?v=agentis-workflow-64"><link rel="stylesheet" href="page-tokens.css"><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore eight example support stories and see how Agentis helps teams resolve customer requests."><title>Customers — Agentis</title><link rel="icon" href="assets/agentis-favicon.webp" type="image/webp"><link rel="stylesheet" href="style.css?v=agentis-system-65"><link rel="stylesheet" href="page-tokens.css?v=65"><style>
 /* Hide only the browser page scrollbar; scrolling remains enabled. */
 html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 @font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
@@ -244,7 +244,27 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 @media(max-width:900px){.cs-grid-heading{align-items:flex-start;flex-direction:column;gap:var(--space-sm)}}
 @media(max-width:600px){.cs-explore{grid-template-columns:1fr;gap:var(--space-md);margin-top:var(--space-lg);padding-top:var(--space-md)}}
 @media(max-width:950px) and (min-width:721px){.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.cs-grid{grid-template-columns:minmax(0,1fr)}.cs-grid .cs-card-copy{padding:var(--space-md);gap:calc(var(--space-xs)*1.5)}}
-</style><link rel="stylesheet" href="mobile-nav.css">
+
+/* USE THIS FOR MOBILE PAGES (AND ALL OTHER STYLING): shared page-tokens.css */
+
+.cs-page{--cs-paper:var(--ag-paper);--cs-ink:var(--ag-ink);--cs-muted:var(--ag-muted);--cs-indigo:var(--ag-accent);--cs-line:var(--ag-border)}
+.cs-page .cs-sheet{padding-inline:var(--ag-content-gutter)}
+.cs-page .cs-intro h1,.cs-page .cs-story-lead h1{font-size:var(--ag-heading);line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking)}
+.cs-page .cs-intro{margin-bottom:var(--ag-heading-gap)}
+.cs-page .cs-results{padding-block:var(--section-gap)}
+.cs-page .cs-overview-stats{padding:var(--section-inner-gap) var(--card-padding)}
+@media(max-width:900px){
+ .cs-page .cs-sheet{padding:var(--page-top-spacing) var(--ag-content-gutter) var(--section-gap)}
+ .cs-page .cs-metrics{padding-block:var(--section-inner-gap)}
+ .cs-page .cs-metric-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:var(--card-gap)}
+ .cs-page .cs-overview-stats{margin:var(--section-gap) 0 0}
+ .cs-page .cs-story-lead{grid-template-columns:minmax(0,1fr);gap:var(--section-inner-gap)}
+ .cs-page .cs-grid .cs-card-copy{padding:var(--card-padding)}
+ .cs-page .cs-art::before{background-image:url("assets/story-pixel-field-mobile.webp")}
+}
+@media(max-width:420px){.cs-page .cs-results-side strong{font-size:clamp(28px,8vw,34px)}.cs-page .cs-results-side span{font-size:var(--ag-body)}.cs-page .cs-results-side{gap:var(--section-inner-gap) var(--card-gap)}.cs-page .cs-next a>div:nth-child(2){min-width:0}}
+
+</style><link rel="stylesheet" href="mobile-nav.css?v=65">
 </head>
 <body class="agentis-marketing cs-page" id="top"><header class="agentis-site-header" aria-label="Site header">
       <div class="site-header-inner">
@@ -479,5 +499,5 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
   </div>
 </footer><dialog id="agentis-card-dialog" class="card-detail-dialog" aria-labelledby="card-dialog-title"><button class="card-dialog-close" type="button" aria-label="Close details"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="card-dialog-content"></div></dialog><template id="agentis-login-preview"><h2 id="card-dialog-title">Log in</h2><p class="dialog-intro">Account login is not connected in this preview.</p></template>
 <script>(()=>{const d=document.getElementById('agentis-card-dialog'),body=d.querySelector('.card-dialog-content'),close=d.querySelector('.card-dialog-close');document.addEventListener('click',e=>{const b=e.target.closest('[data-card-open]');if(!b)return;const t=document.getElementById(b.dataset.cardOpen);if(!t)return;body.replaceChildren(t.content.cloneNode(true));if(!d.open)d.showModal();close.focus();});close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>body.replaceChildren());})();</script><script>(()=>{const header=document.querySelector('.agentis-site-header'),toggle=header.querySelector('.site-menu-toggle'),label=toggle.firstElementChild,nav=header.querySelector('.site-navigation');const setOpen=open=>{toggle.setAttribute('aria-expanded',String(open));label.textContent=open?'Close':'Menu';header.classList.toggle('is-open',open)};toggle.addEventListener('click',()=>setOpen(toggle.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a,button'))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('is-open')){setOpen(false);toggle.focus()}});document.addEventListener('click',e=>{if(!header.contains(e.target)&&header.classList.contains('is-open'))setOpen(false)});})();</script>
-<script>(()=>{const index=document.getElementById('cs-index'),stories=[...document.querySelectorAll('.cs-story')];function route(scroll){const id=location.hash.slice(1),active=stories.find(s=>s.id===id);index.hidden=!!active;stories.forEach(s=>s.hidden=s!==active);document.title=active?active.querySelector('h1').textContent+' — Agentis':'Customers — Agentis';if(scroll)requestAnimationFrame(()=>window.scrollTo({top:id==='stories'?Math.max(0,document.querySelector('.cs-grid').getBoundingClientRect().top+scrollY-122):0,behavior:'instant'}));}window.addEventListener('hashchange',()=>route(true));route(!!location.hash);})();</script><script>(()=>{const buttons=[...document.querySelectorAll('.cs-filters button')],cards=[...document.querySelectorAll('#stories .cs-card')];function filter(value){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===value)));cards.forEach(card=>card.hidden=value!=='all'&&card.dataset.category!==value)}buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));window.addEventListener('hashchange',()=>{if(location.hash==='#stories')filter('all')});})();</script><script src="mobile-nav.js"></script>
+<script>(()=>{const index=document.getElementById('cs-index'),stories=[...document.querySelectorAll('.cs-story')];function route(scroll){const id=location.hash.slice(1),active=stories.find(s=>s.id===id);index.hidden=!!active;stories.forEach(s=>s.hidden=s!==active);document.title=active?active.querySelector('h1').textContent+' — Agentis':'Customers — Agentis';if(scroll)requestAnimationFrame(()=>window.scrollTo({top:id==='stories'?Math.max(0,document.querySelector('.cs-grid').getBoundingClientRect().top+scrollY-122):0,behavior:'instant'}));}window.addEventListener('hashchange',()=>route(true));route(!!location.hash);})();</script><script>(()=>{const buttons=[...document.querySelectorAll('.cs-filters button')],cards=[...document.querySelectorAll('#stories .cs-card')];function filter(value){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===value)));cards.forEach(card=>card.hidden=value!=='all'&&card.dataset.category!==value)}buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));window.addEventListener('hashchange',()=>{if(location.hash==='#stories')filter('all')});})();</script><script src="mobile-nav.js?v=65"></script>
 </body></html>

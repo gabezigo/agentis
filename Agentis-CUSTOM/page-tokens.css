@@ -18,13 +18,61 @@
   --story-grid-gap: calc(var(--space-xs) * 1.25);
   --cta-section-padding: clamp(var(--space-lg), 6vw, calc(var(--space-unit) * 16));
 }
-@media (max-width: 720px) {
-  :root {
-    --page-top-spacing: clamp(56px, 9vw, 80px);
-    --section-gap: clamp(64px, 12vw, var(--space-xl));
-    --section-inner-gap: var(--space-md);
-    --section-gutter: var(--space-md);
-    --card-padding: var(--space-sm);
-    --cta-section-padding: var(--space-lg);
-  }
+
+/* ==========================================================================
+   !!! USE THIS FOR MOBILE PAGES (AND ALL OTHER STYLING) !!!
+   AGENTIS SHARED DESIGN TOKENS — import on EVERY page.
+   Edit variables here, not one-off page overrides. Frame inset is NOT content
+   gutter. Use --ag-content-gutter inside the page and --ag-frame-inset outside.
+   Page section rhythm never applies to nested app components.
+   ========================================================================== */
+:root {
+  --ag-font: Satoshi, Arial, sans-serif;
+  --ag-paper: #f7f6f3;
+  --ag-ink: #171719;
+  --ag-muted: #55585f;
+  --ag-accent: #513bf5;
+  --ag-accent-dark: #aaa2ff;
+  --ag-charcoal: #202124;
+  --ag-border: #e2e0db;
+  --ag-frame-inset: 20px;
+  --ag-frame-radius: 12px;
+  --ag-content-gutter: clamp(24px,4vw,48px);
+  --ag-heading: clamp(32px,3.4vw,42px);
+  --ag-section-heading: clamp(27px,3.2vw,38px);
+  --ag-heading-leading: 1.22;
+  --ag-heading-tracking: -.032em;
+  --ag-body: 15px;
+  --ag-body-leading: 1.5;
+  --ag-label: 14px;
+  --ag-heading-gap: 32px;
+  --ag-card-radius: 10px;
+  --ag-control-gap: 8px;
+  --ag-preview-padding: clamp(20px,5.5vw,32px);
+  --ag-step-row: 32px;
+  --ag-step-gap: 6px;
+  --ag-preview-width: 66rem;
+  --ag-preview-height: 81.5rem;
+}
+@media(max-width:900px){
+ :root{
+  --ag-content-gutter: clamp(18px,4vw,26px);
+  --ag-heading: clamp(28px,5.3vw,36px);
+  --ag-section-heading: clamp(26px,5.1vw,32.5px);
+  --ag-heading-gap: 30px;
+  --page-top-spacing: 80px;
+  --section-gap: 72px;
+  --section-inner-gap: 24px;
+  --card-padding: 22px;
+  --card-gap: 12px;
+  --cta-section-padding: 56px;
+ }
+}
+@media(max-width:640px){
+ :root{
+  --ag-frame-inset: 10px;
+  --ag-frame-radius: 9px;
+  --ag-heading: clamp(27.5px,7.3vw,31px);
+  --page-top-spacing: 72px;
+ }
 }
