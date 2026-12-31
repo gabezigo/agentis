@@ -28,6 +28,7 @@
   font-display: swap;
 }
     </style>
+<link rel="stylesheet" href="mobile-nav.css">
 </head>
 <body class="agentis-marketing" id="top">
 
@@ -1861,5 +1862,6 @@ document.addEventListener('DOMContentLoaded',()=>{
 });
 </script>
 <script>document.addEventListener('click',e=>{const b=e.target.closest('[data-review-agent]');if(!b)return;const sheet=b.closest('.wf-sheet-review'),panel=b.closest('.review-agent');if(!sheet||!panel)return;const action=b.dataset.reviewAgent;if(action==='close'){sheet.classList.remove('ra-expanded','ra-minimized');sheet.classList.add('ra-closed')}else if(action==='expand'){sheet.classList.remove('ra-minimized');sheet.classList.toggle('ra-expanded')}else if(action==='minimize'){sheet.classList.remove('ra-expanded');sheet.classList.toggle('ra-minimized')}else if(action==='approve'||action==='correct'){const ok=action==='approve';panel.querySelector('.ra-wait strong').textContent=ok?'Approved for refund':'Needs correction';panel.querySelector('.ra-footer-status').textContent=ok?'Approved (demo)':'Correction requested';panel.dataset.reviewState=action;panel.querySelectorAll('.ra-footer button').forEach(btn=>btn.disabled=true)}});</script>
+<script src="mobile-nav.js"></script>
 </body>
 </html>
