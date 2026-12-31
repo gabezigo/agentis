@@ -21,7 +21,7 @@ window.addEventListener("load", () => {
 
 // ============ CHAT PANEL ============
 const content = document.querySelector('.chat-panel_content');
-const thinkingLine = document.getElementById('thinkingLine');
+let sequenceTimer;
 const minBtn = document.querySelector('.min-btn');
 const chatPanel = document.querySelector('.chat-panel');
 const closeBtn = document.querySelector('.close-panel_btn');
@@ -29,6 +29,9 @@ const closeBtn = document.querySelector('.close-panel_btn');
 const delays = { '.chat-panel_line': 0, '.stagger-4': 150, '.chat-panel_summary': 300, '.chat-panel_handoff': 450 };
 
 function runSequence() {
+  clearTimeout(sequenceTimer);
+  const thinkingLine = content.querySelector('#thinkingLine');
+  if(!thinkingLine)return;
   content.classList.remove('is-resolved');
   thinkingLine.style.display = '';
   thinkingLine.classList.add('is-thinking');
@@ -37,7 +40,7 @@ function runSequence() {
     const el = content.querySelector(selector);
     if (el) el.style.animationDelay = delays[selector] + 'ms';
   }
-  setTimeout(() => {
+  sequenceTimer=setTimeout(() => {
     thinkingLine.classList.remove('is-thinking');
     thinkingLine.innerHTML = 'Worked for 6s <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" style="transform: rotate(90deg)"><path d="M7.00194 10.6239C6.66861 10.8183 6.25 10.5779 6.25 10.192V5.80802C6.25 5.42212 6.66861 5.18169 7.00194 5.37613L10.7596 7.56811C11.0904 7.76105 11.0904 8.23895 10.7596 8.43189L7.00194 10.6239Z"/></svg>';
     content.classList.add('is-resolved');
@@ -45,19 +48,24 @@ function runSequence() {
 }
 runSequence();
 
-minBtn.addEventListener('click', () => chatPanel.classList.toggle('is-minimized'));
-closeBtn.addEventListener('click', () => chatPanel.style.display = 'none');
+const heroApp=chatPanel.closest('.agentis-app');
+function setAgentOpen(open){
+  heroApp.classList.toggle('ag-agent-open',open);
+  chatPanel.style.display=open?'flex':'none';
+  if(open)chatPanel.classList.remove('is-minimized');
+  else heroApp.classList.remove('ag-agent-expanded');
+  heroApp.querySelector('[data-ag-toggle-agent]')?.setAttribute('aria-expanded',String(open));
+}
+minBtn.addEventListener('click', () => {
+  if(heroApp.classList.contains('ag-queue-view'))setAgentOpen(false);
+  else chatPanel.classList.toggle('is-minimized');
+});
+closeBtn.addEventListener('click', () => setAgentOpen(false));
+chatPanel.querySelector('.expand-panel_btn')?.addEventListener('click',()=>heroApp.classList.toggle('ag-agent-expanded'));
 
 const originalPanelHTML = content.innerHTML; // save original queue panel markup
 
-const originalInputWrapHTML = `
-  <textarea class="chat-panel_input" placeholder="Reply or take over this ticket…"></textarea>
-  <div class="chat-panel_inputActions">
-    <button class="chat-panel_inputBtn" aria-label="Attach file"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.88889 2.55556C3.60022 2.55556 2.55556 3.60022 2.55556 4.88889V5.66667C2.55556 6.09622 2.20733 6.44444 1.77778 6.44444C1.34822 6.44444 1 6.09622 1 5.66667V4.88889C1 2.74111 2.74111 1 4.88889 1H5.66667C6.09622 1 6.44444 1.34822 6.44444 1.77778C6.44444 2.20733 6.09622 2.55556 5.66667 2.55556H4.88889ZM11.1111 2.55556H10.3333C9.90378 2.55556 9.55556 2.20733 9.55556 1.77778C9.55556 1.34822 9.90378 1 10.3333 1H11.1111C13.2589 1 15 2.74111 15 4.88889V5.66667C15 6.09622 14.6518 6.44444 14.2222 6.44444C13.7927 6.44444 13.4444 6.09622 13.4444 5.66667V4.88889C13.4444 3.60022 12.3998 2.55556 11.1111 2.55556ZM1.77778 9.55556C2.20733 9.55556 2.55556 9.90378 2.55556 10.3333V11.1111C2.55556 12.3998 3.60022 13.4444 4.88889 13.4444H5.66667C6.09622 13.4444 6.44444 13.7927 6.44444 14.2222C6.44444 14.6518 6.09622 15 5.66667 15H4.88889C2.74111 15 1 13.2589 1 11.1111V10.3333C1 9.90378 1.34822 9.55556 1.77778 9.55556ZM13.4444 11.1111V10.3333C13.4444 9.90378 13.7927 9.55556 14.2222 9.55556C14.6518 9.55556 15 9.90378 15 10.3333V11.1111C15 13.2589 13.2589 15 11.1111 15H10.3333C9.90378 15 9.55556 14.6518 9.55556 14.2222C9.55556 13.7927 9.90378 13.4444 10.3333 13.4444H11.1111C12.3998 13.4444 13.4444 12.3998 13.4444 11.1111Z"/></svg></button>
-    <button class="chat-panel_inputBtn" aria-label="Add mention"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M12.6429 7.69048L8.92925 11.4041C7.48164 12.8517 5.34347 13.0101 4.16667 11.8333C2.98733 10.654 3.14447 8.52219 4.59216 7.07451L8.00206 3.66461C8.93557 2.73109 10.2976 2.63095 11.0333 3.36667C11.7681 4.10139 11.6658 5.4675 10.7361 6.39727L7.32363 9.8097C6.90202 10.2313 6.32171 10.2741 6.02381 9.97619C5.72651 9.6789 5.76949 9.09718 6.1989 8.66776L9.29048 5.57619C9.56662 5.30005 9.56662 4.85233 9.29048 4.57619C9.01433 4.30005 8.56662 4.30005 8.29048 4.57619L5.1989 7.66776C4.24737 8.6193 4.13865 10.091 5.02381 10.9762C5.9095 11.8619 7.37984 11.7535 8.32363 10.8097L11.7361 7.39727C13.1876 5.94573 13.3564 3.68975 12.0333 2.36667C10.7099 1.04326 8.45782 1.20884 7.00206 2.66461L3.59216 6.07451C1.62229 8.04437 1.39955 11.0662 3.16667 12.8333C4.93146 14.5981 7.9596 14.3737 9.92925 12.4041L13.6429 8.69048C13.919 8.41433 13.919 7.96662 13.6429 7.69048C13.3667 7.41433 12.919 7.41433 12.6429 7.69048Z"/></svg></button>
-    <button class="chat-panel_sendBtn" aria-label="Send"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M11.48 5.674a.75.75 0 1 1-.96 1.152L8.75 5.351v6.899a.75.75 0 0 1-1.5 0V5.351L5.48 6.826a.75.75 0 0 1-.96-1.152l3-2.5a.75.75 0 0 1 .96 0l3 2.5Z"/></svg></button>
-  </div>
-`;
+const originalInputWrapHTML = document.querySelector('.chat-panel_inputWrap').innerHTML;
 
 // ============ REVIEW DATA ============
 const reviewTickets = [
@@ -203,12 +211,16 @@ navButtons.forEach(btn => {
     views.forEach(view => {
       view.style.display = view.getAttribute('data-view') === target ? 'block' : 'none';
     });
-    chatPanel.style.display = (target === 'queue' || target === 'review') ? 'flex' : 'none';
+    heroApp.classList.toggle('ag-queue-view',target==='queue');
+    heroApp.classList.remove('ag-agent-expanded');
+    setAgentOpen(target==='queue'||target==='review');
+    clearTimeout(sequenceTimer);
 
     if (target === 'review') {
       loadReviewPanel(currentReviewIndex);
     } else if (target === 'queue') {
       content.innerHTML = originalPanelHTML;
+      chatPanel.querySelector('.chat-panel_badge').textContent='TKT-1055';
       document.querySelector('.chat-panel_inputWrap').innerHTML = originalInputWrapHTML;
       runSequence();
     }
@@ -300,9 +312,9 @@ show(0); // default: visual 1 + tab 1
  const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const message=(name,body,bot=false,stamp='Just now')=>'<article class="ag-thread-message">'+(bot?'<img class="ag-thread-agent" src="assets/agentis-favicon.webp" alt="">':'<span class="ag-thread-avatar"></span>')+'<div><strong>'+esc(name)+'</strong><time>'+esc(stamp)+'</time><p>'+esc(body)+'</p></div></article>';
  function closeOverlays(){drawer.hidden=true;inbox.hidden=true;palette.hidden=true}
- function showQueue(){app.querySelector('.app-nav_link[data-view="queue"]').click();agent.style.display='none'}
+ function showQueue(){app.querySelector('.app-nav_link[data-view="queue"]').click()}
  function openRow(row){
-  closeOverlays();agent.style.display='none';selected=row;
+  closeOverlays();selected=row;
   const title=$('.ticket-title',row)?.textContent.trim()||'Customer request',id=$('.ticket-id',row)?.textContent.trim()||'New request';
   $('.ag-drawer-title',drawer).textContent=title;$('.ag-drawer-id',drawer).textContent=id+' · '+($('.queue-tab.active',queue)?.textContent||'Tickets');
   const billing=/duplicate|charge|refund|invoice|billed/i.test(title);
@@ -325,7 +337,7 @@ show(0); // default: visual 1 + tab 1
    ['Assign selected request to Agentis',()=>{if(selected){const assignee=$('.assignee',selected);if(assignee)assignee.innerHTML='<span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt=""></span><span class="assigned-name">Agentis</span>';openRow(selected)}else{showQueue();openRow(rows()[0])}}],
    ['Open review',()=>app.querySelector('[data-view="review"].app-nav_link').click()],
    ['Open AI Actions',()=>app.querySelector('[data-view="ai-actions"].app-nav_link').click()],
-   ['Open team inbox',()=>{agent.style.display='none';inbox.hidden=false}],
+   ['Open team inbox',()=>{inbox.hidden=false}],
    ...rows().map(r=>[$('.ticket-id',r).textContent+' · '+$('.ticket-title',r).textContent,()=>{showQueue();openRow(r)}])
   ].filter(x=>!q||x[0].toLowerCase().includes(q));
   results.replaceChildren();actions.forEach(([label,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>{palette.hidden=true;fn()};results.append(b)});
@@ -333,15 +345,23 @@ show(0); // default: visual 1 + tab 1
  }
  search.addEventListener('input',renderCommands);search.addEventListener('keydown',e=>{if(e.key==='Enter')results.querySelector('button')?.click()});
  app.addEventListener('click',e=>{
+  if(e.target.closest('[data-ag-toggle-agent]')){setAgentOpen(!app.classList.contains('ag-agent-open'));return}
+  const reviewAction=e.target.closest('[data-ag-review-action]');
+  if(reviewAction){
+    if(reviewAction.dataset.agReviewAction==='agent'){setAgentOpen(!app.classList.contains('ag-agent-open'));return}
+    const value=reviewAction.dataset.agReviewAction==='copy'?reviewTickets[currentReviewIndex].id:location.href.split('#')[0]+'#review';
+    if(navigator.clipboard)navigator.clipboard.writeText(value).then(()=>{const old=reviewAction.title;reviewAction.title='Copied';setTimeout(()=>reviewAction.title=old,1200)}).catch(()=>{});
+    return;
+  }
   if(e.target.closest('.ag-command,.app-search_btn')){openPalette();return}
   if(e.target.closest('.ag-add')){openPalette('Create a request');return}
   if(e.target.closest('[data-ag-close-command]')){palette.hidden=true;return}
   if(e.target.closest('[data-ag-close]')){drawer.hidden=true;return}
-  if(e.target.closest('[data-ag-inbox]')){closeOverlays();agent.style.display='none';inbox.hidden=false;return}
+  if(e.target.closest('[data-ag-inbox]')){closeOverlays();inbox.hidden=false;return}
   if(e.target.closest('[data-ag-close-inbox]')){inbox.hidden=true;return}
   const row=e.target.closest('.ag-main-queue .ticket');if(row){openRow(row);return}
   const tab=e.target.closest('.ag-main-queue .queue-tab');if(tab){groupQueue(tab.textContent.trim());drawer.hidden=true;return}
-  const nav=e.target.closest('.app-nav_link[data-view]');if(nav){closeOverlays();if(nav.dataset.view==='queue')agent.style.display='none'}
+  const nav=e.target.closest('.app-nav_link[data-view]');if(nav){closeOverlays()}
  });
  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openPalette()}else if(e.key==='Escape')closeOverlays()});
  document.addEventListener('click',e=>{
@@ -356,6 +376,22 @@ show(0); // default: visual 1 + tab 1
   const thread=c.closest('.wf-conversation')?.querySelector('.wf-stream')||c.closest('.wf-rf-agent')?.querySelector('.rf-agent-thread')||c.closest('.review-list')?.querySelector('.wf-review-feed');
   if(thread){const entry=document.createElement('div');entry.className='ag-preview-reply';entry.textContent=(mode.textContent==='Internal note'?'Internal note: ':'Ava T.: ')+value;thread.append(entry);thread.scrollTop=thread.scrollHeight}
  });
- // Keep the queue overview visible; the existing agent panel remains available under Review.
- agent.style.display='none';
+ // The queue opens with its dedicated Agentis panel; overlays retain their own context.
+ setAgentOpen(true);
+ if(location.hash==='#review')app.querySelector('.app-nav_link[data-view=review]').click();
+})();
+
+// Mobile benefits: a single visual canvas, with direct access to every benefit.
+(() => {
+ const grid=document.querySelector('.benefits .grid-layout');if(!grid)return;
+ const cards=[...grid.querySelectorAll('.quadrant')];if(cards.length!==4)return;
+ const labels=['Resolve fast','Get started','Fewer tools','Learn over time'];
+ const nav=document.createElement('div');nav.className='benefit-index';nav.setAttribute('role','group');nav.setAttribute('aria-label','Explore benefits');
+ let active=0;
+ const buttons=labels.map((label,i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-controls','benefit-'+(i+1));b.addEventListener('click',()=>select(i));nav.append(b);cards[i].id='benefit-'+(i+1);return b});
+ function select(i){active=(i+cards.length)%cards.length;cards.forEach((c,j)=>c.classList.toggle('is-benefit-active',j===active));buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===active)))}
+ grid.before(nav);grid.classList.add('has-benefit-index');select(0);
+ let startX=0,startY=0;grid.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX;startY=e.changedTouches[0].clientY},{passive:true});
+ grid.addEventListener('touchend',e=>{if(!matchMedia('(max-width:38em)').matches)return;const dx=e.changedTouches[0].clientX-startX,dy=e.changedTouches[0].clientY-startY;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)select(active+(dx<0?1:-1))},{passive:true});
+ nav.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(active+(e.key==='ArrowRight'?1:-1));buttons[active].focus()}});
 })();
