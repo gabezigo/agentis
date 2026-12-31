@@ -29,6 +29,30 @@
 }
     </style>
 <link rel="stylesheet" href="mobile-nav.css">
+
+<style id="homepage-preview-responsive">
+/* Mobile/tablet previews: overview first; enlargement only on request. */
+.preview-size-toggle{display:none}
+@media(max-width:68em){
+ .agentis-marketing .product .shadows{box-sizing:border-box;min-width:0;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+ .agentis-marketing .product .agentis-app{box-sizing:border-box;width:var(--hero-canvas,120rem);min-width:var(--hero-canvas,120rem);max-width:none;zoom:var(--hero-preview-scale,.28);margin:0}
+ .agentis-marketing #process .wf-stage{box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin-inline:0;padding:clamp(.8rem,2.2vw,2.4rem)}
+ .agentis-marketing #process .wf-panel{box-sizing:border-box;zoom:1;width:100%;min-width:0;max-width:100%;height:calc(var(--workflow-panel-height)*var(--workflow-preview-scale,.34));overflow-x:hidden;overflow-y:hidden;scrollbar-width:none}
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){box-sizing:border-box!important;width:var(--workflow-canvas,100rem)!important;min-width:var(--workflow-canvas,100rem)!important;max-width:var(--workflow-canvas,100rem)!important;zoom:var(--workflow-preview-scale,.34);margin:0!important}
+ .agentis-marketing #process .wf-stage.is-preview-expanded .wf-panel{overflow-x:auto;overscroll-behavior-inline:contain}
+ .agentis-marketing :is(.product .shadows,#process .wf-panel)::-webkit-scrollbar{display:none}
+ .agentis-marketing .preview-size-toggle:not([hidden]){display:flex;align-items:center;justify-content:flex-end;gap:.65rem;align-self:flex-end;width:max-content;max-width:100%;margin:.9rem 0 0 auto;padding:.5rem 0;min-height:3.2rem;background:none;border:0;color:#5f5e60;font:500 1.3rem/1.4 Satoshi,sans-serif;cursor:pointer}
+ .agentis-marketing .preview-size-toggle svg{width:1.55rem;height:1.55rem;flex:none}
+ .agentis-marketing .preview-size-toggle:hover,.agentis-marketing .preview-size-toggle:focus-visible{color:#513bf5}
+ .agentis-marketing #process .wf-tabs{margin-top:.65rem}
+}
+@media(max-width:38em){
+ .agentis-marketing .product .shadows{--hero-canvas:100rem}
+ .agentis-marketing #process .wf-stage{--workflow-canvas:90rem}
+ .agentis-marketing .product .agentis-app.ag-agent-open:not(.ag-agent-docked)>.chat-panel{width:35rem;height:46rem;inset:auto 1.2rem 1.2rem auto}
+ .agentis-marketing #process .app-queue .ticket-queue{min-width:0}
+}
+</style>
 </head>
 <body class="agentis-marketing" id="top">
 
@@ -878,7 +902,7 @@
             </div>
           </div>
         </div>
-        <button class="hero-swipe-link" type="button" aria-controls="hero-product-viewport" hidden><span>Scroll right to explore</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></button>
+        <button class="preview-size-toggle" type="button" aria-controls="hero-product-viewport" aria-expanded="false" hidden><span>Explore preview</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
         </div>
        </section>
 
@@ -1129,7 +1153,7 @@
   <div class="agentis-container">
     <h2 class="section-head">See Agentis handle a request.<span> Follow the work it does and what your team reviews.</span></h2>
 
-    <div class="wf-stage">
+    <div class="wf-stage" id="workflow-product-viewport" role="region" aria-label="Workflow product preview">
 
       <!-- ===== PANEL 1: INCOMING REQUEST ===== -->
       <div class="wf-panel">
@@ -1579,6 +1603,7 @@
       </div>
 
           </div><!-- /wf-stage -->
+    <button class="preview-size-toggle" type="button" aria-controls="workflow-product-viewport" aria-expanded="false" hidden><span>Explore preview</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
 
     <div class="wf-tabs">
       <button class="wf-tab is-active" type="button"><span class="wf-step-number">01.</span> <span class="wf-step-label">Incoming request</span></button>
@@ -1846,7 +1871,38 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
 <script>
-(()=>{const hero=document.querySelector('.product .shadows'),stage=document.querySelector('#process .wf-stage'),mq=matchMedia('(max-width:68em)');if(!hero||!stage)return;function fit(){if(!mq.matches){hero.style.removeProperty('--hero-preview-scale');stage.style.removeProperty('--workflow-preview-scale');return;}const w=hero.clientWidth,p=stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight);hero.style.setProperty('--hero-preview-scale',Math.max(.72,Math.min(.96,w/920)));const rem=parseFloat(getComputedStyle(document.documentElement).fontSize);stage.style.setProperty('--workflow-preview-scale',Math.max(.01,Math.min(1,(p-1)/(100*rem))));}fit();mq.addEventListener('change',fit);if('ResizeObserver'in window){const observer=new ResizeObserver(fit);observer.observe(hero);observer.observe(stage);}else window.addEventListener('resize',fit);})();
+(()=>{
+ const narrow=matchMedia('(max-width:68em)');
+ const hero=document.querySelector('#hero-product-viewport'),stage=document.querySelector('#workflow-product-viewport');
+ if(!hero||!stage)return;
+ const entries=[{el:hero,scale:'--hero-preview-scale',canvas:'--hero-canvas',fallback:120,kind:'hero'},{el:stage,scale:'--workflow-preview-scale',canvas:'--workflow-canvas',fallback:100,kind:'workflow'}];
+ function viewport(entry){return entry.kind==='hero'?entry.el:entry.el.querySelector('.wf-panel.is-active')}
+ function fit(entry){
+  const {el,scale,canvas,fallback,button}=entry;
+  if(!narrow.matches){el.classList.remove('is-preview-expanded');el.style.removeProperty(scale);button.hidden=true;button.setAttribute('aria-expanded','false');button.querySelector('span').textContent='Explore preview';return}
+  const c=getComputedStyle(el),rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||10;
+  const canvasWidth=(parseFloat(c.getPropertyValue(canvas))||fallback)*rem;
+  const available=el.clientWidth-parseFloat(c.paddingLeft||0)-parseFloat(c.paddingRight||0);
+  if(available<=0)return;
+  const fitScale=Math.min(1,Math.max(.01,(available-1)/canvasWidth));
+  const expanded=el.classList.contains('is-preview-expanded');
+  const value=expanded?Math.max(fitScale,Math.min(.8,Math.max(.60,fitScale*1.45))):fitScale;
+  const next=value.toFixed(5);
+  if(el.style.getPropertyValue(scale)!==next)el.style.setProperty(scale,next);
+  button.hidden=fitScale>=.8&&!expanded;
+  button.setAttribute('aria-expanded',String(expanded));button.querySelector('span').textContent=expanded?'Fit preview':'Explore preview';
+  if(!expanded){const active=viewport(entry);if(active)active.scrollLeft=0;}
+ }
+ for(const entry of entries){
+  entry.button=document.querySelector('.preview-size-toggle[aria-controls="'+entry.el.id+'"]');
+  if(!entry.button)continue;
+  entry.button.addEventListener('click',()=>{entry.el.classList.toggle('is-preview-expanded');fit(entry)});
+  if('ResizeObserver'in window){new ResizeObserver(()=>fit(entry)).observe(entry.el);}
+  fit(entry);
+ }
+ function update(){entries.forEach(entry=>entry.button&&fit(entry))}
+ narrow.addEventListener('change',update);window.addEventListener('resize',update);window.addEventListener('load',update);
+})();
 </script>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
