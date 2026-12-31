@@ -6073,7 +6073,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-work article{display:flex;flex-direction:column;align-items:flex-start;gap:0;min-width:0;padding:2.8rem 2.6rem;border:0;border-right:1px solid #d5d3ce}
 .ab-work article:last-child{border-right:0}
 .ab-fig{color:#4825F5;font-weight:600;letter-spacing:.04em;font-size:1.4rem;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;line-height:1}
-.ab-work .ab-iso{display:block;width:100%;max-width:220px;height:150px;margin:2.4rem 0 2.2rem}
+.ab-work .ab-iso{display:block;width:100%;max-width:220px;height:150px;margin:2.4rem auto 2.2rem}
 .ab-page .ab-work .quadrant-title{min-height:2lh;margin:0 0 .9rem;color:#555;font-size:clamp(2.3rem,2.45vw,2.65rem);font-weight:500;line-height:1.17;letter-spacing:-.028em;text-transform:none;text-wrap:balance}
 .ab-page .ab-work .quadrant-desc{margin:0;max-width:38ch;color:#888;font-size:1.65rem;font-weight:500;line-height:1.55;text-wrap:balance}
 @media(max-width:68em){
