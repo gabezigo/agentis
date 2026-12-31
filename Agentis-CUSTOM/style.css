@@ -3568,7 +3568,7 @@ margin-top: 3.4rem;
 
 /* ----- max-width: 56em ----- */
 @media (max-width: 56em) {
-section {
+section:not(.st-status):not(.st-board):not(.st-log) {
 padding: 10rem 2.6rem !important;
 }
 

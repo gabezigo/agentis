@@ -29,7 +29,7 @@
 .st-service strong{color:#141414;font-size:1.55rem;font-weight:500}
 .st-uptime{display:flex;align-items:baseline;gap:.4rem;margin:0;color:#555;font-size:1.4rem;font-weight:500;white-space:nowrap}
 .st-uptime b{color:#141414;font-weight:500;font-variant-numeric:tabular-nums}
-.st-history{display:flex;align-items:stretch;gap:3px;height:1.6rem}
+.st-history{display:flex;align-items:stretch;gap:3px;height:1.6rem;width:100%}
 .st-history i{flex:1 1 0;min-width:0;border-radius:1px;background:#513bf5}
 .st-history i[data-day="partial"]{background:#e2b657}
 .st-history i[data-day="error"]{background:#d4534e}
@@ -38,9 +38,14 @@
 .st-page .agentis-close .st-subscribe{border:1px solid #ffffff33;border-radius:.7rem;background:transparent;color:#f1f1f3;cursor:pointer;font:500 1.5rem/1.25 Satoshi,sans-serif;min-height:5.4rem;padding:1.3rem 1.8rem}
 .st-sub-msg{flex-basis:100%;margin:0;color:#f1f1f3;font-size:1.45rem;line-height:1.45}
 .st-sub-msg[hidden]{display:none}
-.st-history,.st-row,.st-board,.st-service{min-width:0}
-@media(max-width:700px){
-  .st-history{gap:1px}
+.st-history,.st-row,.st-board,.st-service,.st-log{min-width:0}
+.st-log{flex:0 0 auto}
+@media(max-width:50em){
+  .st-board-head,.st-row,.st-empty{padding-left:1.6rem;padding-right:1.6rem}
+  .st-row{padding-top:1.6rem;padding-bottom:1.4rem}
+  .st-history{gap:1px;height:1.4rem}
+  .st-log{margin-top:1.6rem}
+  .st-empty{padding-bottom:1.8rem}
 }
 </style>
 </head>
