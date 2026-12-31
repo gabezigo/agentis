@@ -31,22 +31,54 @@
 <link rel="stylesheet" href="mobile-nav.css">
 
 <style id="homepage-preview-responsive">
-.hero-preview-canvas{display:contents}
 @media(max-width:68em){
- /* Explicit physical canvas dimensions and transforms avoid mobile Safari's inconsistent CSS zoom. */
- .agentis-marketing .product .shadows{box-sizing:border-box;min-width:0;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;--hero-canvas:120rem}
- .agentis-marketing .product .hero-preview-canvas{display:block;position:relative;flex:none;width:var(--hero-rendered-width,100%);height:var(--hero-rendered-height,22rem);overflow:hidden}
- .agentis-marketing .product .hero-preview-canvas>.agentis-app{box-sizing:border-box;position:absolute!important;top:0;left:0;width:var(--hero-canvas)!important;min-width:var(--hero-canvas)!important;max-width:none!important;height:61rem;zoom:1!important;transform:scale(var(--hero-preview-scale,.35))!important;transform-origin:top left!important;margin:0!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
- .agentis-marketing #process .wf-stage{box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin-inline:0;padding:clamp(.8rem,2.2vw,2.4rem);--workflow-canvas:100rem}
- .agentis-marketing #process .wf-panel{position:relative;box-sizing:border-box;zoom:1!important;width:100%;min-width:0;max-width:100%;height:var(--workflow-rendered-height,20rem)!important;overflow:hidden!important;scrollbar-width:none}
- .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){box-sizing:border-box!important;position:absolute!important;inset:0 auto auto 0!important;width:var(--workflow-canvas)!important;min-width:var(--workflow-canvas)!important;max-width:var(--workflow-canvas)!important;height:var(--workflow-panel-height)!important;zoom:1!important;transform:scale(var(--workflow-preview-scale,.34))!important;transform-origin:top left!important;margin:0!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
- .agentis-marketing :is(.product .shadows,#process .wf-panel)::-webkit-scrollbar{display:none}
+ .agentis-marketing #process .wf-stage{width:100%;min-width:0;max-width:100%;margin-inline:0;padding:clamp(1rem,2.2vw,2.4rem);--workflow-panel-height:54rem}
+ .agentis-marketing #process .wf-panel{position:relative;zoom:1!important;width:100%;min-width:0;max-width:100%;height:var(--workflow-panel-height)!important;overflow:hidden!important}
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){position:relative!important;inset:auto!important;box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;zoom:1!important;transform:none!important;margin:0!important;overflow:hidden!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ .agentis-marketing #process .wf-panel>.app-queue>.ticket-queue{min-width:0;max-width:100%;overflow:auto!important}
+ .agentis-marketing #process .wf-panel .app-header{min-width:0!important;max-width:100%;padding-inline:1.2rem;overflow-x:auto;scrollbar-width:none}
+ /* Rasterize the existing artwork and use the same photos at phone resolution. */
+ .agentis-marketing .benefits .section-heading::before,.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head::before,.agentis-marketing .workflow .wf-stage{background-image:linear-gradient(#202124cf,#202124cf),url("agentis-text-texture-mobile.webp")}
+ .agentis-marketing .agentis-close::before,.agentis-marketing .testiomonials .tab-content-container::before,.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales)::before{background-image:url("agentis-text-texture-mobile.webp")}
+ .agentis-marketing .plans .plan:nth-child(2){background-image:linear-gradient(155deg,#29292be0 0%,#202124ce 50%,#151517eb 100%),url("agentis-text-texture-mobile.webp")}
+ .agentis-marketing .agentis-close .close-cta-btn::before{background-image:url("agentis-text-texture-mobile.webp"),url("agentis-text-texture-mobile.webp")}
+ .agentis-marketing :is(.agentis-app,#process) :is(.ag-portrait,.wf-customer-photo),.agentis-marketing .agentis-app .ag-thread-avatar,.agentis-marketing #process .ag-review-avatar,.agentis-marketing #process .wf-sheet-conversation .request-contact .wf-customer-photo,.agentis-marketing #process .wf-sheet-conversation .wf-message .customer-avatar.wf-customer-photo,.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .wf-customer-photo.wf-feed-avatar{background-image:url("assets/reframe-portrait-grid-mobile.webp")!important}
 }
-@media(max-width:38em){
- .agentis-marketing .product .shadows{--hero-canvas:100rem}
- .agentis-marketing #process .wf-stage{--workflow-canvas:90rem}
- .agentis-marketing .product .agentis-app.ag-agent-open:not(.ag-agent-docked)>.chat-panel{width:35rem;height:46rem;inset:auto 1.2rem 1.2rem auto}
- .agentis-marketing #process .app-queue .ticket-queue{min-width:0}
+@media(max-width:56em){
+ .agentis-marketing #process .wf-stage{--workflow-panel-height:clamp(32rem,96vw,40rem)}
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue)>.app-header{flex:0 0 auto;min-height:4.3rem;height:auto;padding:.65rem .9rem;flex-wrap:wrap;gap:.3rem .8rem;overflow:visible;align-items:center}
+ .agentis-marketing #process .wf-panel .app-header_left{flex:1 1 auto;min-width:0;max-width:100%;gap:.45rem;flex-wrap:wrap}
+ .agentis-marketing #process .wf-panel .queue-tabs{display:flex;flex-wrap:wrap;gap:.1rem;min-width:0;max-width:100%}
+ .agentis-marketing #process .wf-panel :is(.queue-tab,.queue-current){font-size:1.15rem;white-space:nowrap;line-height:1.25}
+ .agentis-marketing #process .wf-panel .queue-tab{padding:.45rem .55rem}
+ .agentis-marketing #process .wf-panel .app-header_right{flex:0 1 auto;gap:.3rem;max-width:100%;min-width:0;flex-wrap:wrap}
+ .agentis-marketing #process .wf-panel .app-header_right .app-header_actions{width:2.2rem;height:2.2rem;flex:0 0 2.2rem}
+ .agentis-marketing #process .wf-panel .app-header_right .app-header_actions svg{width:1.5rem;height:1.5rem;min-width:1.5rem}
+ .agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning) .wf-sheet-body,.agentis-marketing #process .wf-sheet-review .rv-wrap{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;grid-auto-rows:auto;align-content:start;align-items:start!important;gap:.7rem!important;padding:.7rem!important;flex:1 1 auto;min-height:0!important;max-height:none!important;height:auto!important;overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:none}
+ .agentis-marketing #process .wf-sheet .wf-doc,.agentis-marketing #process .wf-sheet-review .review-list,.agentis-marketing #process .wf-sheet .learning-dashboard,.agentis-marketing #process .wf-sheet :is(.request-rail,.wf-rf-agent,.learning-detail,.review-agent){height:auto!important;max-height:none!important;min-height:0!important;min-width:0!important;overflow:visible!important;align-self:start;box-sizing:border-box}
+ .agentis-marketing #process .wf-sheet .wf-doc,.agentis-marketing #process .wf-sheet-review .review-list,.agentis-marketing #process .wf-sheet .learning-dashboard{padding:1.15rem!important;gap:.85rem!important}
+ .agentis-marketing #process .wf-sheet :is(.wf-stream,.wf-mixed-feed,.rf-agent-thread,.ra-thread,.ln-feed){height:auto!important;max-height:none!important;min-height:0!important;overflow:visible!important}
+ .agentis-marketing #process .wf-sheet :is(.wf-document-title,.review-header){flex-wrap:wrap;gap:.65rem;margin-bottom:.8rem}
+ .agentis-marketing #process .wf-sheet .wf-document-title h3,.agentis-marketing #process .wf-sheet .review-header h3{font-size:1.8rem;line-height:1.25;overflow-wrap:anywhere}
+ .agentis-marketing #process .wf-sheet .wf-message p,.agentis-marketing #process .wf-mixed-feed .wf-feed-comment p{font-size:1.35rem;line-height:1.45;overflow-wrap:break-word}
+ .agentis-marketing #process .wf-sheet .wf-actions{flex-wrap:wrap;gap:.35rem;max-width:100%}
+ .agentis-marketing #process .wf-sheet .wf-payment-line{grid-template-columns:1.5rem minmax(0,1fr) auto;gap:.5rem;padding:.7rem;font-size:1.2rem}
+ .agentis-marketing #process .wf-sheet .wf-payment-line>span:last-child{grid-column:2/-1;text-align:left}
+ .agentis-marketing #process .app-queue .ticket{display:grid;grid-template-columns:minmax(0,1fr);height:auto;min-height:5.1rem;gap:.5rem;padding:.85rem 1rem;align-content:center}
+ .agentis-marketing #process .app-queue .ticket-col:first-child{display:grid;grid-template-columns:1.5rem 5.5rem 1.5rem minmax(0,1fr);gap:.55rem;align-items:center;min-width:0}
+ .agentis-marketing #process .app-queue .ticket-title{white-space:normal;overflow:visible;text-overflow:clip;font-size:1.35rem;line-height:1.35;overflow-wrap:break-word}
+ .agentis-marketing #process .app-queue .ticket-id{font-size:1.1rem;white-space:nowrap}
+ .agentis-marketing #process .app-queue .ticket-col:last-child{display:flex;justify-content:flex-start;align-items:center;gap:.75rem;flex-wrap:wrap;padding-left:2rem;min-width:0;width:100%}
+ .agentis-marketing #process .app-queue :is(.ag-category,.assigned-name,.date){font-size:1.1rem;white-space:normal}
+ .agentis-marketing #process .app-queue .queue-group{padding:.7rem 1rem;gap:.6rem}
+ .agentis-marketing #process .app-queue .queue-group_name{font-size:1.3rem}
+ .agentis-marketing #process .wf-sheet-learning .learning-heading{display:flex;flex-wrap:wrap;gap:.7rem}
+ .agentis-marketing #process .wf-sheet-learning .learning-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+ .agentis-marketing #process .wf-sheet-learning .learning-kpis>div{min-width:0;padding:.8rem!important}
+ .agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-head{display:flex;flex-wrap:wrap;gap:.65rem}
+ .agentis-marketing #process .wf-sheet-learning .learning-chart-plot{min-height:16rem;max-width:100%}
+ .agentis-marketing #process .wf-sheet-learning .learning-chart-plot svg{width:100%;height:auto;max-width:100%}
+ .agentis-marketing #process :is(.wf-sheet-body,.rv-wrap,.ticket-queue)::-webkit-scrollbar{display:none}
 }
 </style>
 <style id="mobile-trust-logo-sizing">
@@ -92,7 +124,6 @@
             </div>
           </div>
           <div class="shadows" id="hero-product-viewport" tabindex="0" role="region" aria-label="Agentis product preview">
-          <div class="hero-preview-canvas">
           <div class="agentis-app ag-queue-view ag-agent-open">
 
             <nav class="app-nav"><button type="button" class="ag-command" aria-label="Search or command"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true" class="ag-icon " data-keyline-icon="command"><path d="M9 6L9 18C9 19.6569 7.6569 21 6 21C4.3431 21 3 19.6569 3 18C3 16.3431 4.3431 15 6 15L18 15C19.6569 15 21 16.3431 21 18C21 19.6569 19.6569 21 18 21C16.3431 21 15 19.6569 15 18L15 6C15 4.3431 16.3431 3 18 3C19.6569 3 21 4.3431 21 6C21 7.6569 19.6569 9 18 9L6 9C4.3431 9 3 7.6569 3 6C3 4.3431 4.3431 3 6 3C7.6569 3 9 4.3431 9 6Z"/></svg><span>Search or command</span><kbd>⌘ K</kbd></button><div class="app-nav_links">
@@ -904,7 +935,6 @@
               </div>
             </div>
           </div>
-          </div><!-- /hero-preview-canvas -->
         </div>
         <button class="hero-swipe-link" type="button" aria-controls="hero-product-viewport" hidden><span>Scroll right to explore</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></button>
         </div>
@@ -1875,39 +1905,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
 <script>
-(()=>{
- const narrow=matchMedia('(max-width:68em)');
- const hero=document.querySelector('#hero-product-viewport'),stage=document.querySelector('#workflow-product-viewport');
- if(!hero||!stage)return;
- const rem=()=>parseFloat(getComputedStyle(document.documentElement).fontSize)||10;
- function set(el,name,value){if(el.style.getPropertyValue(name)!==value)el.style.setProperty(name,value)}
- function fit(){
-  if(!narrow.matches){
-   ['--hero-preview-scale','--hero-rendered-width','--hero-rendered-height'].forEach(p=>hero.style.removeProperty(p));
-   ['--workflow-preview-scale','--workflow-rendered-height'].forEach(p=>stage.style.removeProperty(p));
-   return;
-  }
-  const unit=rem(),hc=getComputedStyle(hero),wc=getComputedStyle(stage);
-  const heroCanvas=(parseFloat(hc.getPropertyValue('--hero-canvas'))||120)*unit;
-  const wfCanvas=(parseFloat(wc.getPropertyValue('--workflow-canvas'))||100)*unit;
-  const hw=hero.clientWidth-parseFloat(hc.paddingLeft||0)-parseFloat(hc.paddingRight||0);
-  const ww=stage.clientWidth-parseFloat(wc.paddingLeft||0)-parseFloat(wc.paddingRight||0);
-  if(hw>0){
-   const hs=Math.min(.96,Math.max(.01,(hw-1)/heroCanvas*1.22));
-   set(hero,'--hero-preview-scale',hs.toFixed(6));
-   set(hero,'--hero-rendered-width',Math.ceil(heroCanvas*hs)+'px');
-   set(hero,'--hero-rendered-height',Math.ceil(61*unit*hs)+'px');
-  }
-  if(ww>0){
-   const ws=Math.min(1,Math.max(.01,(ww-1)/wfCanvas));
-   const wh=(parseFloat(wc.getPropertyValue('--workflow-panel-height'))||60)*unit;
-   set(stage,'--workflow-preview-scale',ws.toFixed(6));
-   set(stage,'--workflow-rendered-height',Math.ceil(wh*ws)+'px');
-  }
- }
- fit();narrow.addEventListener('change',fit);window.addEventListener('resize',fit);window.addEventListener('load',fit);
- if('ResizeObserver'in window){const observer=new ResizeObserver(fit);observer.observe(hero);observer.observe(stage)}
-})();
+(()=>{const hero=document.querySelector('.product .shadows'),mq=matchMedia('(max-width:68em)');if(!hero)return;function fit(){if(!mq.matches){hero.style.removeProperty('--hero-preview-scale');return;}hero.style.setProperty('--hero-preview-scale',Math.max(.72,Math.min(.96,hero.clientWidth/920)));}fit();mq.addEventListener('change',fit);if('ResizeObserver'in window){new ResizeObserver(fit).observe(hero);}else window.addEventListener('resize',fit);})();
 </script>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
