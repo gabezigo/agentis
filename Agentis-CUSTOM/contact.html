@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Contact Agentis about product support, sales, the AI agent, integrations, or security.">
+<meta name="description" content="Contact Agentis about sales, product support, the AI agent, integrations, security, or a partnership.">
 <title>Contact — Agentis</title>
 <link rel="icon" href="assets/agentis-favicon.webp" type="image/webp">
 <link rel="stylesheet" href="style.css">
@@ -15,29 +15,32 @@
 
 .ct-contact{background:var(--paper)}
 @media(max-width:50em){.ct-page main>.ct-contact{border-radius:var(--section-radius) var(--section-radius) 0 0}}
-.ct-page .ct-lead .section-head{width:100%;max-width:none;margin:0}
-.ct-page .ct-lead .section-head span{display:block;margin-top:.35em}
-.ct-split{display:grid;grid-template-columns:minmax(0,34rem) minmax(0,1fr);gap:clamp(3.6rem,6vw,8rem);align-items:start;width:100%;min-width:0}
-.ct-links{margin-top:3.2rem;border-top:1px solid #e6e4df}
-.ct-links a{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;padding:1.7rem 0;border-bottom:1px solid #e6e4df;text-decoration:none;text-align:left}
-.ct-links strong{display:block;color:#141414;font-size:1.55rem;font-weight:500}
-.ct-links .ct-link-copy{min-width:0}
-.ct-links .ct-link-copy span{display:block;margin-top:.35rem;color:#555;font-size:1.4rem;font-weight:500;line-height:1.45}
-.ct-links svg{flex:none;width:1.8rem;height:1.8rem;color:#8a878f}
-.ct-links a:hover strong,.ct-links a:hover svg{color:#513bf5}
-.ct-panel{background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;padding:2.8rem;min-width:0}
+.ct-page .ct-contact .section-head{width:100%;max-width:none;margin-left:0;margin-right:0;text-align:left}
+.ct-page .ct-contact .section-head span{display:block}
+.ct-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;width:100%;min-width:0}
+.ct-route{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;min-width:0;min-height:16rem;padding:2.2rem 2.2rem 1.8rem;border:1px solid #fff;border-radius:5px;background:#fff;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.ct-route strong{color:#141414;font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
+.ct-route span{color:#555;font-size:1.45rem;font-weight:500;line-height:1.45}
+.ct-route em{margin-top:auto;padding-top:1.6rem;display:inline-flex;align-items:center;gap:.5rem;color:#513bf5;font-style:normal;font-size:1.4rem;font-weight:500}
+.ct-route svg{width:1.6rem;height:1.6rem}
+.ct-route:hover strong{color:#513bf5}
+.ct-route.is-active{background:#f7f6ff}
+.ct-panel{width:100%;min-width:0;margin-top:1.2rem;padding:2.8rem;border:1px solid #fff;border-radius:5px;background:#fff;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30}
+.ct-panel-head{display:block}
 .ct-panel h2{margin:0;color:#141414;font-size:2.2rem;font-weight:500;letter-spacing:-.03em}
-.ct-panel .ct-intro{margin:1rem 0 0;max-width:36ch;color:#555;font-size:1.5rem;font-weight:500;line-height:1.5}
-.ct-form{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 1.4rem;margin-top:2.6rem;min-width:0}
+.ct-panel .ct-intro{margin:.8rem 0 0;max-width:46ch;color:#555;font-size:1.5rem;font-weight:500;line-height:1.45;text-align:left}
+.ct-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 1.4rem;margin-top:2.4rem;min-width:0}
 .ct-form .wide{grid-column:1/-1}
+.ct-span-2{grid-column:span 2}
 .ct-form label{display:grid;gap:.7rem;min-width:0;color:#141414;font-size:1.35rem;font-weight:500}
 .ct-form input,.ct-form select,.ct-form textarea{width:100%;min-width:0;border:1px solid #e4e2de;border-radius:5px;background:#faf9f7;color:#141414;font:500 1.5rem/1.4 Satoshi,sans-serif;padding:1.15rem 1.2rem}
-.ct-form textarea{min-height:13rem;resize:vertical}
+.ct-form textarea{min-height:14rem;resize:vertical}
 .ct-form input::placeholder,.ct-form textarea::placeholder{color:#8d8a90}
 .ct-form input:focus,.ct-form select:focus,.ct-form textarea:focus{outline:2px solid #513bf5;outline-offset:1px;border-color:#513bf5;background:#fff}
 .ct-bottom{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1.8rem}
-.ct-bottom p{margin:0;max-width:32ch;color:#555;font-size:1.3rem;font-weight:500;line-height:1.45}
-.ct-send{flex:none;white-space:nowrap;border:0;border-radius:5px;cursor:pointer;color:#fff;background:linear-gradient(174deg,#8168ff 0%,#6249f9 18%,#513bf5 51%,#3e27d6 100%);box-shadow:inset 0 1px 0 #c9beff,inset 0 -2px 0 #2e19ad;font:500 1.5rem/1.2 Satoshi,sans-serif;min-height:4.6rem;padding:0 1.8rem}
+.ct-bottom p{margin:0;max-width:42ch;color:#555;font-size:1.35rem;font-weight:500;line-height:1.45}
+.ct-send{flex:none;white-space:nowrap;display:inline-flex;align-items:center;gap:.7rem;border:0;border-radius:5px;cursor:pointer;color:#fff;background:linear-gradient(174deg,#8168ff 0%,#6249f9 18%,#513bf5 51%,#3e27d6 100%);box-shadow:inset 0 1px 0 #c9beff,inset 0 -2px 0 #2e19ad;font:500 1.5rem/1.2 Satoshi,sans-serif;min-height:4.6rem;padding:0 1.6rem 0 1.8rem}
+.ct-send svg{width:1.7rem;height:1.7rem}
 .ct-send:hover{filter:brightness(1.08)}
 .ct-result{grid-column:1/-1;display:grid;gap:1rem;margin:0;padding-top:1.8rem;border-top:1px solid #eceae6}
 .ct-result[hidden]{display:none}
@@ -46,15 +49,26 @@
 .ct-copy{justify-self:start;border:1px solid #e4e2de;border-radius:5px;background:#fff;color:#141414;cursor:pointer;font:500 1.4rem/1 Satoshi,sans-serif;min-height:3.8rem;padding:0 1.2rem}
 .ct-copy:hover{border-color:#513bf5;color:#513bf5}
 .ct-result p{margin:0;color:#555;font-size:1.3rem;font-weight:500}
+.ct-resources{width:100%;min-width:0;margin-top:4.8rem;padding-top:2.4rem;border-top:1px solid #e6e4df}
+.ct-resources h2{margin:0 0 1.8rem;color:#141414;font-size:1.5rem;font-weight:500}
+.ct-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem 3rem}
+.ct-resource-grid a{display:block;min-width:0;text-decoration:none}
+.ct-resource-grid strong{display:block;color:#141414;font-size:1.6rem;font-weight:500}
+.ct-resource-grid span{display:block;margin-top:.45rem;color:#555;font-size:1.45rem;font-weight:500;line-height:1.45}
+.ct-resource-grid em{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.1rem;color:#513bf5;font-style:normal;font-size:1.4rem;font-weight:500}
+.ct-resource-grid svg{width:1.6rem;height:1.6rem}
+.ct-resource-grid a:hover strong{color:#513bf5}
 @media(max-width:62em){
-  .ct-split{grid-template-columns:minmax(0,1fr);gap:3.2rem}
-  .ct-page .ct-lead .section-head{max-width:none}
+  .ct-routes,.ct-resource-grid{grid-template-columns:1fr 1fr}
+  .ct-form{grid-template-columns:1fr 1fr}
+  .ct-span-2{grid-column:auto}
 }
 @media(max-width:50em){
+  .ct-routes,.ct-form,.ct-resource-grid{grid-template-columns:minmax(0,1fr)}
+  .ct-route{min-height:0}
   .ct-panel{padding:1.8rem 1.6rem}
-  .ct-form,.ct-bottom{display:grid;grid-template-columns:minmax(0,1fr)}
-  .ct-bottom{gap:1.2rem}
-  .ct-send{width:100%}
+  .ct-bottom{align-items:stretch;flex-direction:column}
+  .ct-send{width:100%;justify-content:center}
 }
 </style>
 </head>
@@ -80,45 +94,66 @@
 <main>
   <section class="agentis-section ct-contact" id="contact">
     <div class="agentis-container">
-      <div class="ct-split">
-        <div class="ct-lead">
-          <h1 class="section-head">Talk with the team. <span>Support, the agent, or how your team would run it.</span></h1>
-          <nav class="ct-links" aria-label="Also on this site">
-            <a href="status.html"><span class="ct-link-copy"><strong>System status</strong><span>Queue, inbox, chat, email, calls, and the agent.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-            <a href="customers.html"><span class="ct-link-copy"><strong>Customers</strong><span>Nodal, ReFrame, and Looper.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-            <a href="pricing.html"><span class="ct-link-copy"><strong>Pricing</strong><span>Plans for the team you have.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-          </nav>
-        </div>
-        <div class="ct-panel" id="ct-form">
+      <h1 class="section-head">Talk with the team. <span>Sales, support, or how a request moves through Agentis.</span></h1>
+      <div class="ct-routes">
+        <button class="ct-route" type="button" data-topic="Sales"><strong>Sales</strong><span>Seats, a plan, or connecting the team you already have.</span><em>Talk to sales <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></button>
+        <button class="ct-route" type="button" data-topic="Product support"><strong>Product support</strong><span>A queue, inbox, or conversation that needs a person to look at it.</span><em>Contact support <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></button>
+        <button class="ct-route" type="button" data-topic="AI agent"><strong>AI agent</strong><span>What the agent answers on its own, and what stays with a teammate.</span><em>Ask about the agent <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></button>
+        <button class="ct-route" type="button" data-topic="Integrations"><strong>Integrations</strong><span>Inbox, email, chat, or calls connected to Agentis.</span><em>Ask about a connection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></button>
+        <button class="ct-route" type="button" data-topic="Security"><strong>Security</strong><span>What the agent can see, and who on the team can review a reply.</span><em>Ask about access <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></button>
+        <button class="ct-route" type="button" data-topic="Partnerships"><strong>Partnerships</strong><span>A customer story, or a product that should run next to Agentis.</span><em>Talk with us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></button>
+      </div>
+      <div class="ct-panel" id="ct-form">
+        <div class="ct-panel-head">
           <h2>Contact Agentis</h2>
-          <p class="ct-intro">Name, work email, and what you want to talk about.</p>
-          <form class="ct-form" id="contact-form">
-            <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
-            <label>Work email<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
-            <label>Company<input name="company" autocomplete="organization" placeholder="Company"></label>
-            <label>Topic
-              <select name="topic" required>
-                <option value="">Select a topic</option>
-                <option>Product support</option>
-                <option>Sales</option>
-                <option>AI agent</option>
-                <option>Integrations</option>
-                <option>Security</option>
-                <option>Partnerships</option>
-              </select>
-            </label>
-            <label class="wide">Message<textarea name="message" required placeholder="The queue, the customer, or the question."></textarea></label>
-            <div class="ct-bottom">
-              <button class="ct-send" type="submit">Prepare message</button>
-              <p>Prepared on this page so you can copy it. Nothing is sent.</p>
-            </div>
-            <div class="ct-result" id="ct-result" hidden>
-              <h3>Message prepared.</h3>
-              <pre id="ct-prepared"></pre>
-              <button class="ct-copy" type="button" id="ct-copy">Copy message</button>
-              <p id="ct-copy-status" role="status"></p>
-            </div>
-          </form>
+          <p class="ct-intro">Name, work email, and which part of the product this is about.</p>
+        </div>
+        <form class="ct-form" id="contact-form">
+          <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
+          <label>Work email<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
+          <label>Company<input name="company" autocomplete="organization" placeholder="Company"></label>
+          <label>Topic
+            <select name="topic" required>
+              <option value="">Select a topic</option>
+              <option>Sales</option>
+              <option>Product support</option>
+              <option>AI agent</option>
+              <option>Integrations</option>
+              <option>Security</option>
+              <option>Partnerships</option>
+            </select>
+          </label>
+          <label class="ct-span-2">System
+            <select name="system">
+              <option>Not tied to a system</option>
+              <option>Queue</option>
+              <option>Inbox</option>
+              <option>Chat</option>
+              <option>Email</option>
+              <option>Calls</option>
+              <option>AI agent</option>
+              <option>Integrations</option>
+            </select>
+          </label>
+          <label class="wide">Message<textarea name="message" required placeholder="The queue, the customer, or the question."></textarea></label>
+          <div class="ct-bottom">
+            <p>Prepared on this page so you can copy it. Nothing is sent.</p>
+            <button class="ct-send" type="submit">Prepare message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="ct-result" id="ct-result" hidden>
+            <h3>Message prepared.</h3>
+            <pre id="ct-prepared"></pre>
+            <button class="ct-copy" type="button" id="ct-copy">Copy message</button>
+            <p id="ct-copy-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+      <div class="ct-resources">
+        <h2>Resources</h2>
+        <div class="ct-resource-grid">
+          <a href="status.html"><strong>System status</strong><span>Queue, inbox, chat, email, calls, and the agent.</span><em>Open status <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a>
+          <a href="customers.html"><strong>Customers</strong><span>How Nodal, ReFrame, and Looper run support in Agentis.</span><em>Read stories <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a>
+          <a href="pricing.html"><strong>Pricing</strong><span>Plans for the team you have today.</span><em>View plans <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a>
         </div>
       </div>
     </div>
@@ -146,20 +181,26 @@
 (() => {
   const form = document.getElementById("contact-form");
   const topic = form.querySelector("[name=topic]");
+  const routes = [...document.querySelectorAll(".ct-route")];
   const hashes = {
-    "#support": "Product support",
     "#sales": "Sales",
+    "#support": "Product support",
     "#agent": "AI agent",
     "#integrations": "Integrations",
     "#security": "Security",
     "#partnerships": "Partnerships"
   };
-  const fromHash = () => {
-    const value = hashes[location.hash];
-    if (!value) return;
+  const choose = value => {
     topic.value = value;
-    document.getElementById("ct-form").scrollIntoView({ block: "nearest" });
+    routes.forEach(route => route.classList.toggle("is-active", route.dataset.topic === value));
   };
+  routes.forEach(route => route.addEventListener("click", () => {
+    choose(route.dataset.topic);
+    document.getElementById("ct-form").scrollIntoView({ block: "nearest" });
+    topic.focus();
+  }));
+  topic.addEventListener("change", () => choose(topic.value));
+  const fromHash = () => { if (hashes[location.hash]) choose(hashes[location.hash]); };
   window.addEventListener("hashchange", fromHash);
   fromHash();
   form.addEventListener("submit", event => {
@@ -169,6 +210,7 @@
     const text = [
       "To: Agentis",
       `Topic: ${data.get("topic")}`,
+      `System: ${data.get("system")}`,
       `Name: ${data.get("name")}`,
       `Work email: ${data.get("email")}`,
       `Company: ${data.get("company") || "—"}`,
