@@ -7946,3 +7946,20 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing .benefits .grid-layout.has-benefit-index .svg-container{max-height:16rem}
 }
 @media(prefers-reduced-motion:reduce){.agentis-marketing .hero-swipe-link svg{transition:none}}
+
+/* 60 — fit the entire desktop product canvas on tablet and mobile; wrap the workflow labels. */
+@media(max-width:68em){
+ .agentis-marketing #process .wf-stage{padding:clamp(1.2rem,2.4vw,2.8rem);overflow:hidden}
+ .agentis-marketing #process .wf-panel{overflow:hidden;overscroll-behavior-inline:auto;border-radius:.8rem;height:calc(var(--workflow-panel-height)*var(--workflow-preview-scale,.4))}
+ .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){zoom:var(--workflow-preview-scale,.4)}
+ .agentis-marketing #process .wf-tabs{display:flex;flex-wrap:wrap;overflow:visible;scroll-snap-type:none;gap:.25rem 2rem;justify-content:flex-start;margin-top:1.4rem;padding:0}
+ .agentis-marketing #process .wf-tab{min-width:0;max-width:100%;flex:0 0 auto;justify-content:flex-start;text-align:left;white-space:normal;scroll-snap-align:none;padding:.9rem 0;min-height:3.6rem;font-size:1.5rem}
+ .agentis-marketing #process .wf-step-label{white-space:normal}
+}
+
+/* Compact pricing actions; the full row remains the click target. */
+.agentis-marketing .plan-overview .plan-detail-action .card-expand{width:2.4rem;height:2.4rem;min-width:2.4rem;flex:0 0 2.4rem}
+.agentis-marketing .plan-overview .plan-detail-action .card-expand svg{width:1.6rem;height:1.6rem}
+
+.agentis-marketing #projects .story-showcase .story-detail-action .card-expand{width:2.4rem;height:2.4rem;min-width:2.4rem;flex:0 0 2.4rem}
+.agentis-marketing #projects .story-showcase .story-detail-action .card-expand svg{width:1.6rem;height:1.6rem}

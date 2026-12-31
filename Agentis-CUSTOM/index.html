@@ -7,8 +7,8 @@
     <link rel="icon" href="assets/agentis-favicon.png" type="image/png">
     <meta name="robots" content="index, follow">
     <title>Agentis | AI Customer Support</title>
-    <link rel="preload" href="style.css?v=agentis-workflow-59" as="style">
-    <link rel="stylesheet" href="style.css?v=agentis-workflow-59">
+    <link rel="preload" href="style.css?v=agentis-workflow-60" as="style">
+    <link rel="stylesheet" href="style.css?v=agentis-workflow-60">
     <link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -1844,7 +1844,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
 <script>
-(()=>{const hero=document.querySelector('.product .shadows'),stage=document.querySelector('#process .wf-stage'),mq=matchMedia('(max-width:68em)');if(!hero||!stage)return;function fit(){if(!mq.matches){hero.style.removeProperty('--hero-preview-scale');stage.style.removeProperty('--workflow-preview-scale');return;}const w=hero.clientWidth,p=stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight);hero.style.setProperty('--hero-preview-scale',Math.max(.72,Math.min(.96,w/920)));stage.style.setProperty('--workflow-preview-scale',Math.max(.72,Math.min(1,p/1000)));}fit();mq.addEventListener('change',fit);if('ResizeObserver'in window){const observer=new ResizeObserver(fit);observer.observe(hero);observer.observe(stage);}else window.addEventListener('resize',fit);})();
+(()=>{const hero=document.querySelector('.product .shadows'),stage=document.querySelector('#process .wf-stage'),mq=matchMedia('(max-width:68em)');if(!hero||!stage)return;function fit(){if(!mq.matches){hero.style.removeProperty('--hero-preview-scale');stage.style.removeProperty('--workflow-preview-scale');return;}const w=hero.clientWidth,p=stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight);hero.style.setProperty('--hero-preview-scale',Math.max(.72,Math.min(.96,w/920)));const rem=parseFloat(getComputedStyle(document.documentElement).fontSize);stage.style.setProperty('--workflow-preview-scale',Math.max(.01,Math.min(1,(p-1)/(100*rem))));}fit();mq.addEventListener('change',fit);if('ResizeObserver'in window){const observer=new ResizeObserver(fit);observer.observe(hero);observer.observe(stage);}else window.addEventListener('resize',fit);})();
 </script>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
