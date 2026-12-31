@@ -6114,15 +6114,16 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:56.25rem){
   .ab-banner{height:clamp(14rem,34vw,20rem)}
   .ab-why-row{grid-template-columns:minmax(0,1fr);gap:3.2rem}
-  .ab-team{height:auto;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-  .ab-team li,.ab-team li:has(:checked){flex:0 0 min(80%,32rem);aspect-ratio:4/5;scroll-snap-align:start}
+  .ab-team{height:auto;gap:1rem;margin-inline:calc(var(--ag-content-gutter) * -1);padding-inline:1rem;scroll-padding-inline:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .ab-team::-webkit-scrollbar{display:none}
+  .ab-team li,.ab-team li:has(:checked){flex:0 0 calc(100% - 5.6rem);aspect-ratio:4/5;scroll-snap-align:start;scroll-snap-stop:always}
   .ab-team li .ab-info{opacity:1;visibility:visible;padding:8rem 1.8rem 1.8rem;transition:none}
   .ab-team strong{font-size:2.2rem}
 }
 @media(max-width:50rem){
-  .ab-work{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .ab-work{display:flex;gap:1rem;margin-inline:calc(var(--ag-content-gutter) * -1);padding-inline:1rem;scroll-padding-inline:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:0;border-radius:0;box-shadow:none;background:transparent}
   .ab-work::-webkit-scrollbar{display:none}
-  .ab-work article{flex:0 0 100%;scroll-snap-align:start;border-right:0.1rem solid #eeedea;border-bottom:0}
-  .ab-work article:last-child{border-right:0}
+  .ab-work article{flex:0 0 calc(100% - 5.6rem);scroll-snap-align:start;scroll-snap-stop:always;border:0.1rem solid #fff;border-radius:0.5rem;box-shadow:0 0.2rem 0.8rem #25231f0a,0 1.6rem 3.6rem -2.2rem #25231f30;background:var(--ag-paper)}
+  .ab-work article:last-child{border:0.1rem solid #fff}
   .ab-work .ab-iso{margin-inline:auto}
 }
