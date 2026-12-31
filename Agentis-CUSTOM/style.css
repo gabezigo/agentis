@@ -7963,3 +7963,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 .agentis-marketing #projects .story-showcase .story-detail-action .card-expand{width:2.4rem;height:2.4rem;min-width:2.4rem;flex:0 0 2.4rem}
 .agentis-marketing #projects .story-showcase .story-detail-action .card-expand svg{width:1.6rem;height:1.6rem}
+
+/* 61 — closing CTA follows the compact primary-button proportions. */
+.agentis-marketing .agentis-close .close-cta-btn{box-sizing:border-box;min-width:0;width:max-content;max-width:100%;min-height:4rem;padding:.85rem 1.25rem .85rem 1.4rem;gap:1.35rem}
+.agentis-marketing .agentis-close .close-cta-label{font-size:1.5rem;line-height:1.35}
+.agentis-marketing .agentis-close .close-cta-chevron{width:1.7rem;height:1.7rem}
