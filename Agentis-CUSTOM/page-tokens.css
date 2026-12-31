@@ -1,7 +1,30 @@
-/* Shared marketing subpage rhythm. Keep header-to-content spacing consistent. */
+/* Shared Agentis spacing scale, based on the homepage. */
 :root {
+  --space-unit: 4px;
+  --space-xxs: calc(var(--space-unit) * 1);
+  --space-xs: calc(var(--space-unit) * 2);
+  --space-sm: calc(var(--space-unit) * 4);
+  --space-md: calc(var(--space-unit) * 6);
+  --space-lg: calc(var(--space-unit) * 12);
+  --space-xl: calc(var(--space-unit) * 20);
+  --space-xxl: calc(var(--space-unit) * 30);
   --page-top-spacing: clamp(96px, 8vw, 144px);
+  --section-gap: clamp(96px, 9vw, var(--space-xxl));
+  --section-inner-gap: clamp(var(--space-md), 4vw, var(--space-lg));
+  --section-gutter: clamp(var(--space-md), 4vw, var(--space-lg));
+  --card-padding: var(--space-md);
+  --card-gap: var(--space-sm);
+  --control-gap: var(--space-xs);
+  --story-grid-gap: calc(var(--space-xs) * 1.25);
+  --cta-section-padding: clamp(var(--space-lg), 6vw, calc(var(--space-unit) * 16));
 }
 @media (max-width: 720px) {
-  :root { --page-top-spacing: clamp(56px, 9vw, 80px); }
+  :root {
+    --page-top-spacing: clamp(56px, 9vw, 80px);
+    --section-gap: clamp(64px, 12vw, var(--space-xl));
+    --section-inner-gap: var(--space-md);
+    --section-gutter: var(--space-md);
+    --card-padding: var(--space-sm);
+    --cta-section-padding: var(--space-lg);
+  }
 }
