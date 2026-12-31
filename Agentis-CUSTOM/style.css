@@ -6100,13 +6100,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 @media(prefers-reduced-motion:reduce){.ab-team li,.ab-team .ab-info{transition:none!important}}
 
-/* Headings and copy sit in one centered column; text stays left aligned. */
-.ab-page .ab-about .ab-intro,
-.ab-page .ab-about .ab-head,
-.ab-page .ab-about .ab-why{box-sizing:border-box;width:100%;max-width:680px;margin-inline:auto}
-.ab-page .ab-about .ab-intro{text-align:left}
+.ab-page .ab-about .ab-intro{box-sizing:border-box;width:100%;max-width:none;margin-inline:0;text-align:left}
 .ab-page .ab-about .ab-intro :is(h1,p){margin-inline:0!important}
-.ab-page .ab-about .ab-why{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.ab-page .ab-about .ab-block:has(.ab-team) .ab-head{box-sizing:border-box;width:100%;max-width:680px;margin-inline:auto}
 
 @media(max-width:900px){
   .ab-banner{height:clamp(140px,34vw,200px)}
