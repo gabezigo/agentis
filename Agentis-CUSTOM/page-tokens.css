@@ -1,0 +1,7 @@
+/* Shared marketing subpage rhythm. Keep header-to-content spacing consistent. */
+:root {
+  --page-top-spacing: clamp(96px, 8vw, 144px);
+}
+@media (max-width: 720px) {
+  :root { --page-top-spacing: clamp(56px, 9vw, 80px); }
+}
