@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore eight example support stories and see how Agentis helps teams resolve customer requests."><title>Customers — Agentis</title><link rel="icon" href="assets/agentis-favicon.webp" type="image/webp"><link rel="stylesheet" href="style.css?v=agentis-workflow-64"><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore eight example support stories and see how Agentis helps teams resolve customer requests."><title>Customers — Agentis</title><link rel="icon" href="assets/agentis-favicon.webp" type="image/webp"><link rel="stylesheet" href="style.css?v=agentis-workflow-64"><link rel="stylesheet" href="page-tokens.css"><style>
 /* Hide only the browser page scrollbar; scrolling remains enabled. */
 html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 @font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
@@ -7,7 +7,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .cs-page{--cs-paper:#f7f6f3;--cs-ink:#171719;--cs-muted:#5e6065;--cs-indigo:#513bf5;--cs-line:#deddd9;font-family:Satoshi,Arial,sans-serif}
 .cs-page [hidden]{display:none!important}
 .cs-page .site-nav-links [aria-current=page]{color:var(--cs-indigo)}
-.cs-page .cs-sheet{background:var(--cs-paper);color:var(--cs-ink);padding:clamp(64px,8vw,116px) clamp(22px,6vw,84px) clamp(76px,9vw,128px)}
+.cs-page .cs-sheet{background:var(--cs-paper);color:var(--cs-ink);padding:var(--page-top-spacing) clamp(22px,6vw,84px) clamp(76px,9vw,128px)}
 .cs-container{width:100%;max-width:1130px;margin-inline:auto}
 .cs-intro{margin:0 0 clamp(38px,5vw,64px);max-width:790px}
 .cs-eyebrow{font-size:15px;font-weight:500;color:var(--cs-indigo);line-height:1.4;margin:0 0 20px}
@@ -74,12 +74,12 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .cs-next a:hover h2{color:var(--cs-indigo)}
 .cs-page .agentis-close .close-cta-btn>svg{width:17px;height:17px;flex:none}
 @media(max-width:960px){.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cs-card,.cs-featured{grid-column:auto}.cs-card:nth-child(-n+2) .cs-art,.cs-art{height:190px}.cs-featured .cs-mark{width:75px;height:75px}.cs-featured h2{font-size:22px}.cs-story-lead{gap:30px}.cs-reading{grid-template-columns:195px minmax(0,1fr);gap:35px}}
-@media(max-width:620px){.cs-page .cs-sheet{padding:57px 20px 74px}.cs-desktop-break{display:none}.cs-intro{margin-bottom:34px}.cs-intro h1{font-size:34px}.cs-eyebrow{margin-bottom:14px}.cs-intro-note{font-size:15px;margin-top:14px}.cs-grid{grid-template-columns:minmax(0,1fr);gap:18px}.cs-card:nth-child(-n+2) .cs-art,.cs-art{height:180px}.cs-card-copy{padding:21px;gap:12px}.cs-card h2{font-size:23px}.cs-card p{margin-bottom:8px}.cs-story-lead{grid-template-columns:minmax(0,1fr);gap:25px;padding-bottom:32px}.cs-story-lead h1{font-size:34px}.cs-story-lead .cs-art{height:225px}.cs-story-lead .cs-mark{width:80px;height:80px}.cs-lede{font-size:17px;margin-top:14px}.cs-reading{grid-template-columns:minmax(0,1fr);gap:32px;padding:32px 0 50px}.cs-facts{padding:18px}.cs-facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px}.cs-facts dt,.cs-facts dd{margin:0}.cs-prose{gap:31px}.cs-prose p{font-size:16px}.cs-back{margin-bottom:25px}.cs-next a{gap:12px}}
+@media(max-width:620px){.cs-page .cs-sheet{padding:var(--page-top-spacing) 20px 74px}.cs-desktop-break{display:none}.cs-intro{margin-bottom:34px}.cs-intro h1{font-size:34px}.cs-eyebrow{margin-bottom:14px}.cs-intro-note{font-size:15px;margin-top:14px}.cs-grid{grid-template-columns:minmax(0,1fr);gap:18px}.cs-card:nth-child(-n+2) .cs-art,.cs-art{height:180px}.cs-card-copy{padding:21px;gap:12px}.cs-card h2{font-size:23px}.cs-card p{margin-bottom:8px}.cs-story-lead{grid-template-columns:minmax(0,1fr);gap:25px;padding-bottom:32px}.cs-story-lead h1{font-size:34px}.cs-story-lead .cs-art{height:225px}.cs-story-lead .cs-mark{width:80px;height:80px}.cs-lede{font-size:17px;margin-top:14px}.cs-reading{grid-template-columns:minmax(0,1fr);gap:32px;padding:32px 0 50px}.cs-facts{padding:18px}.cs-facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px}.cs-facts dt,.cs-facts dd{margin:0}.cs-prose{gap:31px}.cs-prose p{font-size:16px}.cs-back{margin-bottom:25px}.cs-next a{gap:12px}}
 @media(prefers-reduced-motion:reduce){.cs-card,.cs-mark svg,.cs-plus{transition:none}}
 
 /* Customer pages — exact Agentis pricing, benefit and workspace tokens. */
 .cs-page{--cs-indigo:#513bf5;--cs-ink:#171719;--cs-muted:#65676d;--cs-line:#e2e0db}
-.cs-page .cs-sheet{padding-top:72px}
+.cs-page .cs-sheet{padding-top:var(--page-top-spacing)}
 .cs-intro{max-width:900px;margin-bottom:52px}
 .cs-intro h1{max-width:23em;font-size:clamp(32px,3.4vw,42px);letter-spacing:-.032em;line-height:1.22;color:var(--cs-indigo);font-weight:500;text-wrap:balance}
 .cs-intro h1 span{display:block;color:#555;font-weight:500;text-wrap:balance}
@@ -114,10 +114,10 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .cs-next a h2{color:var(--cs-indigo)}
 .cs-next a p{color:#555}
 @media(max-width:960px){.cs-card-copy{padding:24px}.cs-intro{margin-bottom:44px}}
-@media(max-width:620px){.cs-page .cs-sheet{padding-top:40px}.cs-intro h1,.cs-story-lead h1{font-size:30px}.cs-intro{margin-bottom:32px}.cs-label{margin-bottom:18px}.cs-card-copy{padding:21px}.cs-card{border-radius:12px}.cs-card .cs-art{border-radius:8px}.cs-example{padding:18px}.cs-example blockquote{padding:12px 14px}}
+@media(max-width:620px){.cs-page .cs-sheet{padding-top:var(--page-top-spacing)}.cs-intro h1,.cs-story-lead h1{font-size:30px}.cs-intro{margin-bottom:32px}.cs-label{margin-bottom:18px}.cs-card-copy{padding:21px}.cs-card{border-radius:12px}.cs-card .cs-art{border-radius:8px}.cs-example{padding:18px}.cs-example blockquote{padding:12px 14px}}
 
 /* Compact story archive: original Agentis texture and type, without oversized card shells. */
-.cs-page .cs-sheet{padding-top:72px}
+.cs-page .cs-sheet{padding-top:var(--page-top-spacing)}
 .cs-intro{max-width:850px;margin-bottom:42px}
 .cs-label{display:inline-flex;align-items:center;justify-content:center;padding:4px 10px;min-height:26px;border:1px solid #dddde1;background:#ededf0;border-radius:5px;color:#513bf5;box-shadow:none;font:500 13px/1.3 Satoshi,sans-serif;margin:0 0 20px}
 .cs-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px}
@@ -139,7 +139,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .cs-grid .cs-company span,.cs-intro h1,.cs-intro h1 span{text-wrap:balance}
 @media(max-width:1000px){.cs-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 20px}}
 @media(max-width:740px){.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}.cs-grid .cs-card .cs-mark{width:48px;height:48px}.cs-grid .cs-card h2{font-size:17px}}
-@media(max-width:480px){.cs-page .cs-sheet{padding-top:40px}.cs-intro{margin-bottom:30px}.cs-label{margin-bottom:15px}.cs-grid{grid-template-columns:minmax(0,1fr);gap:29px}.cs-grid .cs-card .cs-art{aspect-ratio:1.9}.cs-grid .cs-card h2{font-size:19px}.cs-grid .cs-card .cs-mark{width:53px;height:53px}}
+@media(max-width:480px){.cs-page .cs-sheet{padding-top:var(--page-top-spacing)}.cs-intro{margin-bottom:30px}.cs-label{margin-bottom:15px}.cs-grid{grid-template-columns:minmax(0,1fr);gap:29px}.cs-grid .cs-card .cs-art{aspect-ratio:1.9}.cs-grid .cs-card h2{font-size:19px}.cs-grid .cs-card .cs-mark{width:53px;height:53px}}
 
 /* Customers CTA: a tighter, balanced composition, keeping the homepage chevron/button. */
 .cs-page .agentis-close{padding:clamp(54px,6vw,76px) clamp(22px,5vw,56px)!important}
@@ -151,7 +151,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 @media(max-width:700px){.cs-page .agentis-close .agentis-container{flex-direction:column;align-items:flex-start;gap:25px}.cs-page .agentis-close h2{font-size:clamp(32px,6.5vw,40px)}.cs-page .agentis-close{padding:52px 24px!important}}
 
 /* Story gallery: inherit the page container and shared spacing scale. */
-.cs-page .cs-sheet{padding:var(--space-xl) clamp(var(--space-md),4vw,var(--space-lg)) var(--space-xxl)}
+.cs-page .cs-sheet{padding:var(--page-top-spacing) clamp(var(--space-md),4vw,var(--space-lg)) var(--space-xxl)}
 .cs-container{max-width:1130px;width:100%;margin-inline:auto}
 .cs-intro{max-width:100%;margin-bottom:var(--space-lg)}
 .cs-intro h1{max-width:100%;text-wrap:balance}
@@ -179,7 +179,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .cs-metric{display:grid;gap:var(--space-xs);padding:var(--space-md);background:#fff;border:1px solid var(--cs-line);border-radius:var(--radius-xs);box-shadow:0 2px 8px #25231f0a,0 17px 36px -22px #25231f30}
 .cs-metric strong{color:var(--cs-ink);font-size:var(--font-md);font-weight:var(--weight-500);line-height:1.3;text-wrap:balance}
 .cs-metric p{color:var(--cs-muted);font-size:var(--font-sm);line-height:1.55;text-wrap:balance}
-@media(max-width:720px){.cs-page .cs-sheet{padding:var(--space-lg) var(--space-md) var(--space-xl)}.cs-intro{margin-bottom:var(--space-lg)}.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--space-xs)*1.25)}.cs-grid .cs-card-copy{padding:var(--space-sm);gap:var(--space-xs)}.cs-grid .cs-card .cs-mark{width:6.3rem;height:6.3rem}.cs-metric-grid{grid-template-columns:1fr;gap:var(--space-sm)}}
+@media(max-width:720px){.cs-page .cs-sheet{padding:var(--page-top-spacing) var(--space-md) var(--space-xl)}.cs-intro{margin-bottom:var(--space-lg)}.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--space-xs)*1.25)}.cs-grid .cs-card-copy{padding:var(--space-sm);gap:var(--space-xs)}.cs-grid .cs-card .cs-mark{width:6.3rem;height:6.3rem}.cs-metric-grid{grid-template-columns:1fr;gap:var(--space-sm)}}
 /* Customer overview — shared Agentis spacing, type and palette. */
 .cs-overview-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-lg);margin-top:var(--space-xl);padding-top:var(--space-lg);border-top:1px solid var(--cs-line)}
 .cs-grid-heading h2,.cs-grid-heading h2,.cs-explore h2{font-size:clamp(var(--font-lg),2.6vw,var(--font-xl));line-height:1.2;font-weight:var(--weight-500);letter-spacing:-.035em;color:var(--cs-indigo);text-wrap:balance;margin:0}
