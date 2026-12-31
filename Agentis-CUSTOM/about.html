@@ -35,72 +35,42 @@
 </header>
 <main>
   <section class="agentis-section ab-about">
-    <div class="ab-banner">
-      <img src="assets/about-banner.svg" alt="">
-    </div>
+    <div class="ab-banner" aria-hidden="true"></div>
     <div class="agentis-container">
-      <h1 class="section-head ab-title">Customer support, with the team in control. <span>We're building Agentis for support teams that want an agent in the queue and a person on the reply.</span></h1>
-      <div class="ab-block">
-        <h2 class="section-head">Why we're building Agentis. <span>The request should stay with the people who answer it.</span></h2>
-        <div class="ab-prose">
+      <header class="ab-intro">
+        <h1>Customer support, with the team in control.</h1>
+        <p>We're building Agentis for support teams that want an agent in the queue and a person on the reply.</p>
+      </header>
+      <section class="ab-block ab-why">
+        <div>
+          <h2 class="ab-head">Why we're building Agentis. <span>The request should stay with the people who answer it.</span></h2>
           <p>A customer writes in chat, follows up by email, or calls, and the next person on the team is not looking at the same thread.</p>
           <p>Agentis puts that request in one queue. The agent drafts from what the team has already written down. The team sends the reply.</p>
         </div>
-      </div>
-      <div class="ab-block">
-        <h2 class="section-head">How we work. <span>What stays with the team.</span></h2>
+        <div class="ab-flow" aria-label="Chat, email and calls go into one request. The agent drafts and the team sends.">
+          <ul><li>Chat</li><li>Email</li><li>Call</li></ul>
+          <ol><li><strong>One queue</strong><span>One request, one thread</span></li><li><strong>Agent drafts</strong><span>From what the team wrote down</span></li><li class="ab-send"><strong>Team sends</strong><span>A person on the reply</span></li></ol>
+        </div>
+      </section>
+      <section class="ab-block">
+        <h2 class="ab-head">How we work. <span>What stays with the team.</span></h2>
         <div class="ab-work">
-          <div>
-            <h3>Keep the team in control.</h3>
-            <p>The agent can prepare a reply. The team still decides what the customer receives.</p>
-          </div>
-          <div>
-            <h3>One queue, not another inbox.</h3>
-            <p>Chat, email, and calls land on the request the team already has. A new channel is not a new tool.</p>
-          </div>
-          <div>
-            <h3>Leave a record.</h3>
-            <p>The conversation, the owner, and what went out stay on the request. The next person is not starting over.</p>
-          </div>
+          <article><svg class="ab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-5.5 6-5.5 1.3 0 2.500.3 3.5.9M14 17l2.500 2.500L21 15"/></svg><h3>Keep the team in control.</h3><p>The agent can prepare a reply. The team still decides what the customer receives.</p></article>
+          <article><svg class="ab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l3-8h10l3 8v6H4z"/><path d="M4 13h5l1.500 2.500h3L15 13h5"/></svg><h3>One queue, not another inbox.</h3><p>Chat, email, and calls land on the request the team already has. A new channel is not a new tool.</p></article>
+          <article><svg class="ab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg><h3>Leave a record.</h3><p>The conversation, the owner, and what went out stay on the request. The next person is not starting over.</p></article>
         </div>
-      </div>
-      <div class="ab-block">
-        <h2 class="section-head">Meet the people behind Agentis. <span>Engineering, product, and the queue.</span></h2>
-        <div class="ab-team">
-          <input class="ab-pick" type="radio" name="ab-team" id="ab-levi" checked>
-          <input class="ab-pick" type="radio" name="ab-team" id="ab-seth">
-          <input class="ab-pick" type="radio" name="ab-team" id="ab-joel">
-          <input class="ab-pick" type="radio" name="ab-team" id="ab-marco">
-          <input class="ab-pick" type="radio" name="ab-team" id="ab-shaw">
-          <input class="ab-pick" type="radio" name="ab-team" id="ab-rich">
-          <div class="ab-team-row">
-            <figure class="ab-person">
-              <img src="assets/team/levi-hemsworth.webp" alt="">
-              <label for="ab-levi"><figcaption><strong>Levi Hemsworth</strong><span>Co-founder & CEO</span></figcaption></label>
-            </figure>
-            <figure class="ab-person">
-              <img src="assets/team/seth-morrow.webp" alt="">
-              <label for="ab-seth"><figcaption><strong>Seth Morrow</strong><span>Co-founder & CTO</span></figcaption></label>
-            </figure>
-            <figure class="ab-person">
-              <img src="assets/team/joel-farris.webp" alt="">
-              <label for="ab-joel"><figcaption><strong>Joel Farris</strong><span>Head of Engineering</span></figcaption></label>
-            </figure>
-            <figure class="ab-person">
-              <img src="assets/team/marco-reyes.webp" alt="">
-              <label for="ab-marco"><figcaption><strong>Marco Reyes</strong><span>Lead Engineer</span></figcaption></label>
-            </figure>
-            <figure class="ab-person">
-              <img src="assets/team/shaw-patel.webp" alt="">
-              <label for="ab-shaw"><figcaption><strong>Shaw Patel</strong><span>Head of Product</span></figcaption></label>
-            </figure>
-            <figure class="ab-person">
-              <img src="assets/team/rich-dalton.webp" alt="">
-              <label for="ab-rich"><figcaption><strong>Rich Dalton</strong><span>Head of Operations</span></figcaption></label>
-            </figure>
-          </div>
-        </div>
-      </div>
+      </section>
+      <section class="ab-block">
+        <h2 class="ab-head">Meet the people behind Agentis. <span>Engineering, product, and the queue.</span></h2>
+        <ul class="ab-team">
+          <li><label><input type="radio" name="ab-team" checked aria-label="Levi Hemsworth"><img src="assets/team/levi-hemsworth.webp" alt=""></label><div class="ab-info"><span>Co-founder &amp; CEO</span><strong>Levi Hemsworth</strong><nav aria-label="Levi Hemsworth profiles"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.5h3.800v1.600c.6-1 1.900-1.900 3.700-1.900 3 0 4 1.900 4 5V21h-4v-6c0-1.500-.3-2.700-1.800-2.700s-1.7 1.100-1.7 2.700v6h-4z"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.200h-6.200l-4.900-6.400L5.4 21H2.3l7.300-8.3L1.9 3h6.4l4.400 5.8zm-1.1 16.200h1.7L7.4 4.7H5.500z"/></svg></a></nav></div></li>
+          <li><label><input type="radio" name="ab-team" aria-label="Seth Morrow"><img src="assets/team/seth-morrow.webp" alt=""></label><div class="ab-info"><span>Co-founder &amp; CTO</span><strong>Seth Morrow</strong><nav aria-label="Seth Morrow profiles"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.5h3.800v1.600c.6-1 1.900-1.900 3.700-1.900 3 0 4 1.900 4 5V21h-4v-6c0-1.500-.3-2.700-1.800-2.700s-1.7 1.100-1.7 2.700v6h-4z"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.200h-6.200l-4.900-6.400L5.4 21H2.3l7.300-8.3L1.9 3h6.4l4.400 5.8zm-1.1 16.200h1.7L7.4 4.7H5.500z"/></svg></a></nav></div></li>
+          <li><label><input type="radio" name="ab-team" aria-label="Joel Farris"><img src="assets/team/joel-farris.webp" alt=""></label><div class="ab-info"><span>Head of AI Engineering</span><strong>Joel Farris</strong><nav aria-label="Joel Farris profiles"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.5h3.800v1.600c.6-1 1.900-1.900 3.700-1.900 3 0 4 1.900 4 5V21h-4v-6c0-1.500-.3-2.700-1.800-2.700s-1.7 1.100-1.7 2.700v6h-4z"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.200h-6.200l-4.900-6.400L5.4 21H2.3l7.300-8.3L1.9 3h6.4l4.400 5.8zm-1.1 16.200h1.7L7.4 4.7H5.500z"/></svg></a></nav></div></li>
+          <li><label><input type="radio" name="ab-team" aria-label="Marco Reyes"><img src="assets/team/marco-reyes.webp" alt=""></label><div class="ab-info"><span>Integrations Lead</span><strong>Marco Reyes</strong><nav aria-label="Marco Reyes profiles"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.5h3.800v1.600c.6-1 1.900-1.900 3.700-1.900 3 0 4 1.900 4 5V21h-4v-6c0-1.500-.3-2.700-1.800-2.700s-1.7 1.100-1.7 2.700v6h-4z"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.200h-6.200l-4.900-6.400L5.4 21H2.3l7.300-8.3L1.9 3h6.4l4.400 5.8zm-1.1 16.200h1.7L7.4 4.7H5.500z"/></svg></a></nav></div></li>
+          <li><label><input type="radio" name="ab-team" aria-label="Shaw Patel"><img src="assets/team/shaw-patel.webp" alt=""></label><div class="ab-info"><span>Head of Product</span><strong>Shaw Patel</strong><nav aria-label="Shaw Patel profiles"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.5h3.800v1.600c.6-1 1.900-1.900 3.700-1.900 3 0 4 1.900 4 5V21h-4v-6c0-1.500-.3-2.700-1.800-2.700s-1.7 1.100-1.7 2.700v6h-4z"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.200h-6.200l-4.900-6.400L5.4 21H2.3l7.300-8.3L1.9 3h6.4l4.400 5.8zm-1.1 16.200h1.7L7.4 4.7H5.500z"/></svg></a></nav></div></li>
+          <li><label><input type="radio" name="ab-team" aria-label="Rich Dalton"><img src="assets/team/rich-dalton.webp" alt=""></label><div class="ab-info"><span>Head of Customer Support</span><strong>Rich Dalton</strong><nav aria-label="Rich Dalton profiles"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.5h3.800v1.600c.6-1 1.900-1.900 3.700-1.900 3 0 4 1.900 4 5V21h-4v-6c0-1.500-.3-2.700-1.800-2.700s-1.7 1.100-1.7 2.700v6h-4z"/></svg></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.200h-6.200l-4.900-6.400L5.4 21H2.3l7.300-8.3L1.9 3h6.4l4.400 5.8zm-1.1 16.200h1.7L7.4 4.7H5.500z"/></svg></a></nav></div></li>
+        </ul>
+      </section>
     </div>
   </section>
   <section class="agentis-close" aria-labelledby="ab-close">
