@@ -8197,3 +8197,14 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 /* Contact uses the same page rhythm; retain its existing form and route cards. */
 @media(max-width:900px){.ct-page main>.ct-contact{padding:var(--page-top-spacing) var(--ag-content-gutter) var(--section-gap)!important}.ct-page .ct-layout,.ct-page .ct-resources{gap:var(--card-gap)}.ct-page .ct-card-head,.ct-page .ct-route,.ct-page .ct-form,.ct-page .ct-resource{padding-inline:var(--card-padding)}}
+
+/* Intermediate screens show the full desktop composition, not an enlarged portrait canvas. */
+@media(min-width:601px) and (max-width:68em){
+ .agentis-marketing #process .wf-stage{--ag-preview-width:100rem;--ag-preview-height:60rem}
+ .agentis-marketing #process .wf-sheet-conversation:not(.wf-pane-closed) .wf-sheet-body,.agentis-marketing #process .wf-sheet-learning:not(.wf-pane-closed) .wf-sheet-body{grid-template-columns:minmax(0,1fr) 30rem!important}
+ .agentis-marketing #process .wf-sheet-investigation:not(.wf-pane-closed) .wf-sheet-body{grid-template-columns:minmax(0,1fr) 34rem!important}
+ .agentis-marketing #process .wf-sheet-review:not(.ra-closed):not(.ra-expanded) .rv-wrap{grid-template-columns:minmax(0,1fr) 36rem!important}
+ .agentis-marketing #process .wf-sheet .wf-title-actions>div:first-child{flex:1 1 auto}
+ .agentis-marketing #process .wf-sheet .wf-title-actions{flex-wrap:nowrap}
+}
+@media(max-width:68em){.agentis-marketing #process .wf-panel{transition:none!important}}
