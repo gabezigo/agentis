@@ -1,320 +1,546 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="description" content="Agentis pricing. Basic, Business, and Custom plans for support teams.">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="assets/agentis-favicon.png" type="image/png">
-    <meta name="robots" content="index, follow">
-    <title>Pricing — Agentis</title>
-    <link rel="preload" href="style.css?v=agentis-workflow-64" as="style">
-    <link rel="stylesheet" href="style.css?v=agentis-workflow-64">
-    <link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
-
-        <style>
-          @font-face {
-  font-family: 'Satoshi';
-  src: url('fonts/subset-Satoshi-Medium.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: optional;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Agentis plans for support teams. Basic, Business, and Custom, with what each includes for the queue, AI handling, and human review.">
+<meta name="theme-color" content="#202124">
+<title>Pricing — Agentis</title>
+<link rel="icon" href="assets/agentis-favicon.png" type="image/png">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap">
+<style>
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host { --font-sans: "Satoshi", "Avenir Next", "Segoe UI", sans-serif; --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace; --color-red-500: oklch(63.7% 0.237 25.331); --color-zinc-50: oklch(98.5% 0 none); --color-zinc-400: oklch(70.5% 0.015 286.067); --color-zinc-500: oklch(55.2% 0.016 285.938); --color-zinc-900: oklch(21% 0.006 285.885); --color-zinc-950: oklch(14.1% 0.005 285.823); --color-neutral-100: oklch(97% 0 none); --color-neutral-300: oklch(87% 0 none); --color-neutral-500: oklch(55.6% 0 none); --color-neutral-700: oklch(37.1% 0 none); --color-neutral-900: oklch(20.5% 0 none); --color-black: #000; --color-white: #fff; --spacing: 0.25rem; --container-sm: 24rem; --container-md: 28rem; --text-xs: 0.75rem; --text-sm: 0.875rem; --text-sm--line-height: calc(1.25 / 0.875); --text-base: 1rem; --text-lg: 1.125rem; --text-lg--line-height: calc(1.75 / 1.125); --text-xl: 1.25rem; --text-xl--line-height: calc(1.75 / 1.25); --text-2xl: 1.5rem; --text-3xl: 1.875rem; --font-weight-medium: 500; --font-weight-semibold: 600; --tracking-tight: -0.025em; --leading-tight: 1.25; --leading-snug: 1.375; --leading-normal: 1.5; --radius-xs: 0.125rem; --radius-sm: 0.25rem; --radius-md: 0.375rem; --radius-lg: 0.5rem; --radius-xl: 0.75rem; --radius-2xl: 1rem; --ease-out: cubic-bezier(0, 0, 0.2, 1); --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1); --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; --default-transition-duration: 150ms; --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); --default-font-family: var(--font-sans); --default-mono-font-family: var(--font-mono); --color-paper: #f7f6f3; --color-ink-soft: #45484e; --color-muted: #65676d; --color-line: #e2e0db; --color-indigo: #513bf5; --color-frame: #202124; --color-indigo-on-dark: #aaa2ff; --color-ink-strong: #171717; --radius-frame: 12px; --gutter-frame: 20px; --frame-top: 24px; }
 }
-          @font-face {
-  font-family: 'Satoshi';
-  src: url('fonts/subset-Satoshi-Regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button { box-sizing: border-box; margin: 0px; padding: 0px; border: 0px solid; }
+  html, :host { line-height: 1.5; text-size-adjust: 100%; tab-size: 4; font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"); font-feature-settings: var(--default-font-feature-settings, normal); font-variation-settings: var(--default-font-variation-settings, normal); -webkit-tap-highlight-color: transparent; }
+  hr { height: 0px; color: inherit; border-top-width: 1px; }
+  abbr:where([title]) { text-decoration: underline dotted; }
+  h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+  a { color: inherit; text-decoration: inherit; }
+  b, strong { font-weight: bolder; }
+  code, kbd, samp, pre { font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace); font-feature-settings: var(--default-mono-font-feature-settings, normal); font-variation-settings: var(--default-mono-font-variation-settings, normal); font-size: 1em; }
+  small { font-size: 80%; }
+  sub, sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; }
+  sub { bottom: -0.25em; }
+  sup { top: -0.5em; }
+  table { text-indent: 0px; border-color: inherit; border-collapse: collapse; }
+  progress { vertical-align: baseline; }
+  summary { display: list-item; }
+  ol, ul, menu { list-style: none; }
+  img, svg, video, canvas, audio, iframe, embed, object { display: block; vertical-align: middle; }
+  img, video { max-width: 100%; height: auto; }
+  button, input, select, optgroup, textarea, ::file-selector-button { font: inherit; letter-spacing: inherit; color: inherit; border-radius: 0px; background-color: transparent; opacity: 1; }
+  :where(select:is([multiple], [size])) optgroup { font-weight: bolder; }
+  :where(select:is([multiple], [size])) optgroup option { padding-inline-start: 20px; }
+  ::file-selector-button { margin-inline-end: 4px; }
+  ::placeholder { opacity: 1; }
+  @supports (not (-webkit-appearance: -apple-pay-button)) or (contain-intrinsic-size: 1px) {
+  ::placeholder {
+  color: currentcolor;
+  @supports (color: color-mix(in lab, red, red)) {
+  color: color-mix(currentcolor, transparent);
 }
-    </style>
+}
+}
+  textarea { resize: vertical; }
+  ::-webkit-search-decoration { appearance: none; }
+  ::-webkit-date-and-time-value { min-height: 1lh; text-align: inherit; }
+  ::-webkit-datetime-edit { display: inline-flex; }
+  ::-webkit-datetime-edit-fields-wrapper { padding: 0px; }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field { padding-block: 0px; }
+  ::-webkit-calendar-picker-indicator { line-height: 1; }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button { appearance: button; }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button { height: auto; }
+  [hidden]:where(:not([hidden="until-found"])) { display: none !important; }
+}
+@layer utilities {
+  .collapse { visibility: collapse; }
+  .invisible { visibility: hidden; }
+  .visible { visibility: visible; }
+  .absolute { position: absolute; }
+  .fixed { position: fixed; }
+  .relative { position: relative; }
+  .static { position: static; }
+  .sticky { position: sticky; }
+  .inset-0 { inset: 0px; }
+  .right-1 { right: var(--spacing); }
+  .right-2 { right: calc(var(--spacing) * 2); }
+  .right-3 { right: calc(var(--spacing) * 3); }
+  .right-4 { right: calc(var(--spacing) * 4); }
+  .left-1 { left: var(--spacing); }
+  .left-2 { left: calc(var(--spacing) * 2); }
+  .left-3 { left: calc(var(--spacing) * 3); }
+  .left-4 { left: calc(var(--spacing) * 4); }
+  .container {
+  width: 100%;
+  @media (width >= 40rem) {
+  max-width: 40rem;
+}
+  @media (width >= 48rem) {
+  max-width: 48rem;
+}
+  @media (width >= 64rem) {
+  max-width: 64rem;
+}
+  @media (width >= 80rem) {
+  max-width: 80rem;
+}
+  @media (width >= 96rem) {
+  max-width: 96rem;
+}
+}
+  .ml-px { margin-left: 1px; }
+  .block { display: block; }
+  .contents { display: contents; }
+  .flex { display: flex; }
+  .grid { display: grid; }
+  .hidden { display: none; }
+  .inline { display: inline; }
+  .table { display: table; }
+  .size-5 { width: calc(var(--spacing) * 5); height: calc(var(--spacing) * 5); }
+  .size-10 { width: calc(var(--spacing) * 10); height: calc(var(--spacing) * 10); }
+  .h-8 { height: calc(var(--spacing) * 8); }
+  .min-h-screen { min-height: 100vh; }
+  .w-8 { width: calc(var(--spacing) * 8); }
+  .w-full { width: 100%; }
+  .max-w-md { max-width: var(--container-md); }
+  .max-w-sm { max-width: var(--container-sm); }
+  .flex-shrink { flex-shrink: 1; }
+  .shrink { flex-shrink: 1; }
+  .flex-grow { flex-grow: 1; }
+  .grow { flex-grow: 1; }
+  .scale-100 { --tw-scale-x: 100%; --tw-scale-y: 100%; --tw-scale-z: 100%; scale: var(--tw-scale-x) var(--tw-scale-y); }
+  .scale-\[0\.25\] { scale: 0.25; }
+  .transform { transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, ); }
+  .animate-pulse { animation: var(--animate-pulse); }
+  .cursor-pointer { cursor: pointer; }
+  .resize { resize: both; }
+  .flex-col { flex-direction: column; }
+  .flex-wrap { flex-wrap: wrap; }
+  .place-items-center { place-items: center; }
+  .items-center { align-items: center; }
+  .justify-center { justify-content: center; }
+  .gap-2 { gap: calc(var(--spacing) * 2); }
+  .gap-3 { gap: calc(var(--spacing) * 3); }
+  :where(.space-y-3 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse)); margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse))); }
+  .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rounded { border-radius: 0.25rem; }
+  .rounded-2xl { border-radius: var(--radius-2xl); }
+  .rounded-full { border-radius: calc(infinity * 1px); }
+  .rounded-lg { border-radius: var(--radius-lg); }
+  .rounded-md { border-radius: var(--radius-md); }
+  .rounded-xl { border-radius: var(--radius-xl); }
+  .border { border-style: var(--tw-border-style); border-width: 1px; }
+  .border-t { border-top-style: var(--tw-border-style); border-top-width: 1px; }
+  .border-b { border-bottom-style: var(--tw-border-style); border-bottom-width: 1px; }
+  .border-neutral-300 { border-color: var(--color-neutral-300); }
+  .bg-black { background-color: var(--color-black); }
+  .bg-black\/10 {
+  background-color: color-mix(in srgb, rgb(0, 0, 0) 10%, transparent 90%);
+  @supports (color: color-mix(in lab, red, red)) {
+  background-color: color-mix(in oklab, var(--color-black) 10%, transparent);
+}
+}
+  .bg-zinc-50 { background-color: var(--color-zinc-50); }
+  .object-cover { object-fit: cover; }
+  .p-2 { padding: calc(var(--spacing) * 2); }
+  .p-6 { padding: calc(var(--spacing) * 6); }
+  .p-8 { padding: calc(var(--spacing) * 8); }
+  .p-\[16px\] { padding: 16px; }
+  .px-4 { padding-inline: calc(var(--spacing) * 4); }
+  .px-6 { padding-inline: calc(var(--spacing) * 6); }
+  .py-2 { padding-block: calc(var(--spacing) * 2); }
+  .pr-3\.5 { padding-right: calc(var(--spacing) * 3.5); }
+  .pl-4 { padding-left: calc(var(--spacing) * 4); }
+  .text-center { text-align: center; }
+  .text-lg { font-size: var(--text-lg); line-height: var(--tw-leading, var(--text-lg--line-height)); }
+  .text-sm { font-size: var(--text-sm); line-height: var(--tw-leading, var(--text-sm--line-height)); }
+  .text-xl { font-size: var(--text-xl); line-height: var(--tw-leading, var(--text-xl--line-height)); }
+  .text-\[13px\] { font-size: 13px; }
+  .font-medium { --tw-font-weight: var(--font-weight-medium); font-weight: var(--font-weight-medium); }
+  .font-semibold { --tw-font-weight: var(--font-weight-semibold); font-weight: var(--font-weight-semibold); }
+  .text-balance { text-wrap: balance; }
+  .text-wrap { text-wrap: wrap; }
+  .break-words { overflow-wrap: break-word; }
+  .tab-1 { tab-size: 1; }
+  .tab-2 { tab-size: 2; }
+  .tab-3 { tab-size: 3; }
+  .tab-4 { tab-size: 4; }
+  .tab-5 { tab-size: 5; }
+  .text-neutral-500 { color: var(--color-neutral-500); }
+  .text-red-500 { color: var(--color-red-500); }
+  .text-white { color: var(--color-white); }
+  .text-zinc-500 { color: var(--color-zinc-500); }
+  .text-zinc-900 { color: var(--color-zinc-900); }
+  .tabular-nums { --tw-numeric-spacing: tabular-nums; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, ); }
+  .underline { text-decoration-line: underline; }
+  .underline-offset-4 { text-underline-offset: 4px; }
+  .antialiased { -webkit-font-smoothing: antialiased; }
+  .opacity-0 { opacity: 0; }
+  .opacity-70 { opacity: 0.7; }
+  .opacity-100 { opacity: 1; }
+  .shadow { --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); }
+  .ring { --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); }
+  .outline { outline-style: var(--tw-outline-style); outline-width: 1px; }
+  .outline-1 { outline-style: var(--tw-outline-style); outline-width: 1px; }
+  .-outline-offset-1 { outline-offset: calc(-1px); }
+  .outline-black\/10 {
+  outline-color: color-mix(in srgb, rgb(0, 0, 0) 10%, transparent 90%);
+  @supports (color: color-mix(in lab, red, red)) {
+  outline-color: color-mix(in oklab, var(--color-black) 10%, transparent);
+}
+}
+  .blur { --tw-blur: blur(8px); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .blur-\[4px\] { --tw-blur: blur(4px); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .blur-none { --tw-blur: ; filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .grayscale { --tw-grayscale: grayscale(100%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .invert { --tw-invert: invert(100%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .sepia { --tw-sepia: sepia(100%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .filter { filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .backdrop-filter { backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); }
+  .transition { transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+  .transition-\[box-shadow\] { transition-property: box-shadow; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+  .transition-\[opacity\,filter\,scale\] { transition-property: opacity, filter, scale; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+  .transition-\[scale\,background-color\] { transition-property: scale, background-color; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+  .transition-\[scale\,opacity\,filter\] { transition-property: scale, opacity, filter; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+  .transition-transform { transition-property: transform, translate, scale, rotate; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration)); }
+  .duration-150 { --tw-duration: 150ms; transition-duration: 150ms; }
+  .duration-300 { --tw-duration: 300ms; transition-duration: 300ms; }
+  .ease-\[cubic-bezier\(0\.2\,0\,0\,1\)\] { --tw-ease: cubic-bezier(0.2,0,0,1); transition-timing-function: cubic-bezier(0.2, 0, 0, 1); }
+  .ease-in-out { --tw-ease: var(--ease-in-out); transition-timing-function: var(--ease-in-out); }
+  .ease-out { --tw-ease: var(--ease-out); transition-timing-function: var(--ease-out); }
+  .after\:absolute::after { content: var(--tw-content); position: absolute; }
+  .after\:top-1\/2::after { content: var(--tw-content); top: calc(50%); }
+  .after\:left-1\/2::after { content: var(--tw-content); left: calc(50%); }
+  .after\:size-10::after { content: var(--tw-content); width: calc(var(--spacing) * 10); height: calc(var(--spacing) * 10); }
+  .after\:-translate-1\/2::after { content: var(--tw-content); --tw-translate-x: calc(calc(1 / 2 * 100%) * -1); --tw-translate-y: calc(calc(1 / 2 * 100%) * -1); translate: var(--tw-translate-x) var(--tw-translate-y); }
+  @media (hover: hover) {
+  .hover\:bg-neutral-100:hover { background-color: var(--color-neutral-100); }
+  .hover\:underline:hover { text-decoration-line: underline; }
+}
+  .active\:scale-\[0\.96\]:active { scale: 0.96; }
+  .active\:not-disabled\:scale-\[0\.96\]:active:not(:disabled) { scale: 0.96; }
+  .disabled\:cursor-wait:disabled { cursor: wait; }
+  .disabled\:no-underline:disabled { text-decoration-line: none; }
+  @media (prefers-color-scheme: dark) {
+  .dark\:border-neutral-700 { border-color: var(--color-neutral-700); }
+  .dark\:bg-white\/20 { background-color: color-mix(in srgb, rgb(255, 255, 255) 20%, transparent 80%); }
+  @supports (color: color-mix(in lab, red, red)) {
+  .dark\:bg-white\/20 { background-color: color-mix(in oklab, var(--color-white) 20%, transparent); }
+}
+  .dark\:bg-zinc-950 { background-color: var(--color-zinc-950); }
+  .dark\:text-zinc-50 { color: var(--color-zinc-50); }
+  .dark\:text-zinc-400 { color: var(--color-zinc-400); }
+  .dark\:outline-white\/10 { outline-color: color-mix(in srgb, rgb(255, 255, 255) 10%, transparent 90%); }
+  @supports (color: color-mix(in lab, red, red)) {
+  .dark\:outline-white\/10 { outline-color: color-mix(in oklab, var(--color-white) 10%, transparent); }
+}
+  @media (hover: hover) {
+  .dark\:hover\:bg-neutral-900:hover { background-color: var(--color-neutral-900); }
+}
+}
+}
+@layer base {
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+  html { color-scheme: light; scroll-behavior: smooth; }
+  body { margin: 0px; min-height: 100%; font-family: var(--font-sans); background: var(--color-frame); color: var(--color-ink-strong); -webkit-font-smoothing: antialiased; }
+  button, summary { font: inherit; color: inherit; }
+}
+.ag-page { min-height: 100vh; background: var(--color-frame); color: var(--color-ink-strong); }
+.ag-stick { position: sticky; top: 0px; z-index: 30; background: var(--color-frame); padding: var(--frame-top) var(--gutter-frame) 0; }
+.ag-header { position: relative; background: var(--color-paper); border-radius: var(--radius-frame) var(--radius-frame) 0 0; border-bottom: 1px solid rgb(222, 221, 217); padding: 18px 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.ag-brand { display: inline-flex; align-items: center; gap: 6px; color: var(--color-ink-strong); text-decoration: none; font-weight: 500; letter-spacing: -0.035em; font-size: 18px; }
+.ag-brand img { width: 26px; height: 26px; display: block; }
+.ag-menu { display: none; }
+.ag-nav { display: grid; grid-template-columns: repeat(2, minmax(88px, 1fr)) auto repeat(2, minmax(88px, 1fr)); gap: 8px 28px; place-items: center; }
+.ag-nav a, .ag-login { color: rgb(85, 85, 85); text-decoration: none; font-size: 16px; font-weight: 500; background: none; border: 0px; padding: 6px 0px; }
+.ag-nav a:hover, .ag-login:hover { color: var(--color-indigo); }
+.ag-nav a[aria-current="page"] { color: var(--color-indigo); }
+.ag-login { min-height: 36px; padding: 8px 16px; color: rgb(255, 255, 255); border-radius: 8px; background: linear-gradient(174deg, rgb(129, 104, 255) 0%, rgb(98, 73, 249) 18%, rgb(81, 59, 245) 51%, rgb(62, 39, 214) 100%); box-shadow: rgb(201, 190, 255) 0px 1px 0px inset, rgb(46, 25, 173) 0px -2px 0px inset; }
+.ag-login:hover { color: rgb(255, 255, 255); filter: brightness(1.08); }
+.ag-sheet { margin: 0 var(--gutter-frame) var(--gutter-frame); background: var(--color-paper); }
+.ag-intro, .ag-plans, .ag-compare, .ag-faq, .ag-close-inner { width: min(1120px, 100% - 64px); margin-inline: auto; }
+.ag-intro { padding: 72px 0px 8px; }
+.ag-intro h1, .compare-lead h2, .ag-faq h2, .ag-close h2 { font-weight: 500; letter-spacing: -0.032em; line-height: 1.22; text-wrap: balance; }
+.ag-intro h1 { max-width: 18em; font-size: clamp(32px, 3.4vw, 42px); color: var(--color-indigo); }
+.ag-intro h1 span, .compare-lead h2 span, .ag-faq h2 span { color: rgb(85, 85, 85); font-weight: 500; }
+.ag-intro > p { margin: 16px 0px 0px; max-width: 46ch; color: var(--color-muted); font-size: 16px; line-height: 1.5; }
+.ag-bill { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
+.benefit-scroll { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: top; scrollbar-width: none; }
+.benefit-scroll::-webkit-scrollbar { display: none; }
+.benefit-index { display: flex; align-items: center; width: max-content; gap: 6px; padding: 6.5px; background: rgb(250, 250, 250); border: 1px solid rgb(228, 228, 231); border-radius: 7.5px; box-shadow: rgba(0, 0, 0, 0.024) 0px 1px 2px; }
+.benefit-index button { flex: 0 0 auto; border: 1px solid transparent; border-radius: 5px; background: none; min-height: 40px; padding: 6.5px 10.5px; color: rgb(66, 66, 71); font: 500 13.5px / 1.35 Satoshi, sans-serif; white-space: nowrap; cursor: pointer; }
+.benefit-index button[aria-pressed="true"], .benefit-index button[aria-selected="true"] { background: rgb(237, 237, 240); border-color: transparent; color: rgb(81, 59, 245); box-shadow: none; font-weight: 600; }
+.ag-plans { margin-top: 36px; margin-bottom: 88px; display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 16px; align-items: stretch; }
+.plan-card { background: rgb(255, 255, 255); border: 1px solid rgb(255, 255, 255); border-radius: 16px; box-shadow: rgba(37, 35, 31, 0.04) 0px 2px 8px, rgba(37, 35, 31, 0.19) 0px 16px 36px -22px; padding: 28px 26px 22px; display: flex; flex-direction: column; min-width: 0px; --plan-copy: #45484e; --plan-secondary: #65676d; --plan-rule: #d9d9d7; }
+.plan-summary { min-height: 92px; }
+.plan-card h2 { margin: 0px 0px 8px; font-size: 20px; font-weight: 500; line-height: 1.3; color: rgb(48, 50, 56); }
+.plan-card .plan-summary p { margin: 0px; color: var(--plan-secondary); font-size: 15px; font-weight: 500; line-height: 1.5; }
+.plan-price { margin: 22px 0px 0px; min-height: 58px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.plan-price strong { display: inline-flex; align-items: flex-start; font-size: clamp(40px, 4vw, 48px); font-weight: 500; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; }
+.plan-price .currency { font-size: 0.52em; letter-spacing: 0px; line-height: 1.25; padding-top: 0.18em; }
+.plan-price > span { color: var(--plan-secondary); font-size: 14px; white-space: nowrap; }
+.plan-contact { align-items: center; }
+.plan-contact strong { font-size: 28px; letter-spacing: -0.045em; line-height: 1.15; }
+.plan-card ul { list-style: none; margin: 14px 0px 0px; padding: 22px 0px 18px; border-top: 1px solid var(--plan-rule); display: flex; flex-direction: column; gap: 14px; flex: 1 1 0%; }
+.plan-card li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; font-weight: 500; line-height: 1.45; color: var(--plan-copy); }
+.plan-card li::before { content: ""; width: 6px; height: 6px; margin-top: 7px; flex: 0 0 auto; background: rgb(133, 135, 138); transform: rotate(45deg); }
+.plan-go { margin-top: auto; padding-top: 16px; border-right: 0px; border-bottom: 0px; border-left: 0px; border-image: none; border-top: 1px solid var(--plan-rule); background: none; width: 100%; display: flex; align-items: center; justify-content: space-between; color: rgb(23, 23, 23); text-decoration: none; font-size: 16px; font-weight: 500; min-height: 44px; text-align: left; }
+.plus { width: 24px; height: 24px; border-radius: 50%; background: rgb(17, 17, 17); color: rgb(255, 255, 255); display: grid; place-items: center; flex: 0 0 auto; transition: transform 0.16s; }
+.plus svg { width: 14px; height: 14px; }
+.plan-go:hover .plus { transform: scale(1.06); }
+.plus.is-light { background: rgb(255, 255, 255); color: rgb(17, 17, 17); }
+.plan-card.is-business { --plan-copy: #e4e6ea; --plan-secondary: #aeb2ba; --plan-rule: #ffffff29; background-color: var(--color-frame); background-image: linear-gradient(rgba(32, 33, 36, 0.81), rgba(32, 33, 36, 0.81)), url("agentis-text-texture.svg"); background-position: center center; background-size: 100% 100%, 108% 119%; color: rgb(244, 244, 245); border-color: rgb(44, 45, 49); }
+.plan-card.is-business h2 { color: rgb(240, 241, 243); }
+.plan-card.is-business .plan-price strong { color: var(--color-indigo-on-dark); }
+.plan-card.is-business li::before { background: var(--color-indigo-on-dark); }
+.plan-card.is-business .plan-go { color: rgb(255, 255, 255); }
+.ag-compare { margin-bottom: 28px; scroll-margin-top: 150px; }
+.compare-lead h2, .ag-faq h2 { max-width: 18em; font-size: clamp(28px, 3vw, 36px); color: var(--color-indigo); }
+.compare-scroll { margin-top: 28px; }
+.compare-grid { display: flex; flex-direction: column; }
+.compare-head, .compare-row { display: grid; grid-template-columns: minmax(240px, 1.7fr) repeat(3, minmax(128px, 1fr)); align-items: center; }
+.compare-head { position: sticky; top: 136px; z-index: 4; display: grid; width: 100%; margin-bottom: 8px; }
+.compare-head .compare-feature, .compare-head button { width: 100%; }
+.compare-head button { display: flex; flex-direction: column; align-items: center; justify-content: center; white-space: normal; cursor: default; }
+.compare-head .compare-feature { display: flex; align-items: center; padding: 6.5px 10.5px; color: rgb(66, 66, 71); font: 500 13.5px / 1.35 Satoshi, sans-serif; }
+.compare-head div, .compare-row div { padding: 0px 8px; }
+.compare-head small { display: block; margin-top: 2px; color: var(--color-muted); font-weight: 500; font-size: 13px; font-variant-numeric: tabular-nums; }
+.compare-head button[aria-pressed="true"] small { color: rgb(81, 59, 245); }
+.compare-head div:not(:first-child), .compare-row div:not(:first-child) { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.compare-block h3 { margin: 0px; padding: 28px 8px 8px; display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-indigo); scroll-margin-top: 168px; }
+.compare-block h3::after { content: ""; flex: 1 1 0%; height: 1px; background: rgb(231, 229, 224); }
+.compare-row { border-top: 1px solid rgb(231, 229, 224); min-height: 48px; transition: background-color 0.18s; }
+.compare-row:hover { background: rgb(255, 255, 255); }
+.compare-row div { padding: 13px 8px; font-size: 15px; }
+.compare-row div:first-child { color: var(--color-ink-soft); }
+.cell-yes { width: 16px; height: 16px; color: var(--color-indigo); }
+.cell-no { color: rgb(176, 174, 168); }
+.cell-text { font-weight: 500; color: var(--color-ink-strong); font-size: 14px; }
+.compare-legend, .swipe-note { color: var(--color-muted); font-size: 13px; }
+.compare-legend { margin: 18px 0px 0px; display: flex; align-items: center; gap: 8px; }
+.compare-legend .cell-yes { width: 14px; height: 14px; }
+.plan-switch, .plan-sheet { display: none; }
+.ag-faq { padding: 56px 0px 88px; min-width: 0px; }
+.ag-faq h2 { margin-bottom: 16px; }
+.faq-a { margin: 16px 0px 0px; max-width: 62ch; color: rgb(66, 66, 71); font-size: 15px; line-height: 1.55; }
+.ag-close { position: relative; isolation: isolate; overflow: hidden; background: rgb(32, 33, 36); border: 0px; padding: clamp(60px, 7vw, 90px) 0px; }
+.ag-close::before { content: ""; position: absolute; inset: 0px; z-index: -1; pointer-events: none; background: url("agentis-text-texture.svg") center center / 108% 119% no-repeat; opacity: 0.19; }
+.ag-close-inner { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 28px; }
+.ag-close h2 { margin: 0px; max-width: 12em; font-size: clamp(36px, 4.4vw, 52px); line-height: 1.12; letter-spacing: -0.04em; font-weight: 500; color: rgb(147, 133, 249); text-wrap: balance; }
+.ag-close h2 span { display: block; margin-top: 3px; font-weight: 500; color: rgb(241, 241, 243); text-wrap: balance; }
+.ag-choose { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: space-between; flex: 0 0 auto; gap: 20px; box-sizing: border-box; min-width: 190px; min-height: 54px; padding: 13px 19px 13px 22px; color: rgb(255, 255, 255); background: linear-gradient(148deg, rgb(104, 74, 255) 0%, rgb(81, 59, 245) 56%, rgb(57, 36, 213) 100%); border: 1px solid rgb(142, 119, 255); border-radius: 7px; box-shadow: rgba(255, 255, 255, 0.25) 0px 1px 0px inset, rgba(0, 0, 0, 0.333) 0px 5px 16px; text-decoration: none; cursor: pointer; transition: filter 0.2s, transform 0.2s, box-shadow 0.2s; }
+.ag-choose::before { content: ""; position: absolute; inset: 0px; z-index: -1; pointer-events: none; background-image: url("agentis-text-texture.svg"), url("agentis-text-texture.svg"); background-position: left center, right center; background-size: auto 450%, auto 450%; background-repeat: no-repeat; mask-image: linear-gradient(90deg, rgb(0, 0, 0), transparent 28%, transparent 72%, rgb(0, 0, 0)); opacity: 0.38; }
+.ag-choose .close-cta-label { font-size: 19px; font-weight: 500; line-height: 1.25; white-space: nowrap; }
+.ag-choose .close-cta-chevron { width: 24px; height: 24px; flex: 0 0 auto; display: block; }
+.ag-choose:hover { filter: brightness(1.12); transform: translateY(-2px); box-shadow: rgba(255, 255, 255, 0.25) 0px 1px 0px inset, rgba(0, 0, 0, 0.4) 0px 8px 20px; }
+.ag-footer { padding: 56px 48px 28px; }
+.ag-footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 32px; }
+.ag-footer-grid p { margin: 14px 0px 0px; max-width: 24ch; color: var(--color-muted); font-size: 15px; line-height: 1.45; }
+.ag-footer nav { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.ag-footer h2 { margin: 0px 0px 6px; font-size: 15px; font-weight: 500; }
+.ag-footer a { color: rgb(105, 102, 109); text-decoration: none; font-size: 15px; }
+.ag-footer a:hover { color: var(--color-indigo); }
+.ag-footer-bar { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--color-line); display: flex; justify-content: space-between; gap: 12px; color: var(--color-muted); font-size: 14px; }
+.ag-dialog { width: min(480px, 100% - 32px); border: 0px; border-radius: 16px; padding: 28px 28px 24px; background: var(--color-paper); color: var(--color-ink-strong); box-shadow: rgba(0, 0, 0, 0.25) 0px 24px 60px; }
+.ag-dialog::backdrop { background: rgba(17, 17, 17, 0.5); }
+.ag-dialog h2 { margin: 0px 0px 12px; font-size: 28px; font-weight: 500; letter-spacing: -0.03em; }
+.ag-dialog p { margin: 10px 0px 0px; color: var(--color-muted); font-size: 15px; line-height: 1.5; }
+.ag-kicker { margin: 0px 0px 8px; color: var(--color-indigo); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+.ag-note { color: var(--color-ink-soft); }
+.ag-dialog-close { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border: 0px; border-radius: 50%; background: none; color: rgb(51, 51, 51); display: grid; place-items: center; }
+.ag-dialog-close:hover { background: var(--color-frame); color: rgb(255, 255, 255); }
+.ag-dialog-close svg { width: 18px; height: 18px; }
+.ag-login:focus-visible, .ag-nav a:focus-visible, .plan-go:focus-visible, .ag-choose:focus-visible, .benefit-index button:focus-visible, .ag-dialog-close:focus-visible, .ag-menu:focus-visible { outline: 2px solid var(--color-indigo); outline-offset: 3px; }
+@media (max-width: 900px) {
+  .ag-menu { display: inline-flex; align-items: center; gap: 8px; position: absolute; left: 16px; top: 16px; min-height: 44px; padding: 0px; border: 0px; background: none; font-size: 15px; font-weight: 500; }
+  .ag-menu-lines { width: 16px; height: 10px; position: relative; display: block; }
+  .ag-menu-lines::before, .ag-menu-lines::after { content: ""; position: absolute; left: 0px; right: 0px; height: 1.5px; background: currentcolor; }
+  .ag-menu-lines::before { top: 1px; }
+  .ag-menu-lines::after { bottom: 1px; }
+  .ag-header.is-open .ag-menu-lines::before { transform: translateY(3px) rotate(45deg); }
+  .ag-header.is-open .ag-menu-lines::after { transform: translateY(-3px) rotate(-45deg); }
+  .ag-header { padding-top: 14px; }
+  .ag-nav { display: none; width: 100%; grid-template-columns: 1fr; justify-items: stretch; gap: 0px; padding-bottom: 8px; }
+  .ag-header.is-open .ag-nav { display: grid; }
+  .ag-nav a, .ag-login { justify-self: start; text-align: left; padding: 12px 0px; border-bottom: 1px solid rgb(222, 221, 217); font-size: 17px; }
+  .ag-login { margin-top: 12px; border-bottom: 0px; }
+  .ag-intro, .ag-plans, .ag-compare, .ag-faq, .ag-close-inner { width: min(1120px, 100% - 40px); }
+  .ag-intro { padding-top: 40px; }
+  .ag-plans { grid-template-columns: 1fr; width: min(520px, 100% - 40px); margin-bottom: 56px; }
+  .plan-summary, .plan-price { min-height: 0px; }
+  .ag-close-inner, .ag-footer-grid { display: grid; grid-template-columns: 1fr; }
+  .ag-close { padding: 64px 0px; }
+  .ag-close-inner { gap: 22px; }
+  .ag-close h2 { font-size: clamp(32px, 8vw, 40px); }
+  .ag-footer { padding: 40px 24px 24px; }
+}
+@media (max-width: 1100px) {
+  .compare-scroll { display: none; }
+  .plan-switch { display: inline-block; margin-top: 22px; }
+  .plan-sheet { display: block; margin-top: 14px; background: rgb(255, 255, 255); border: 1px solid rgb(255, 255, 255); border-radius: 16px; box-shadow: rgba(37, 35, 31, 0.04) 0px 2px 8px, rgba(37, 35, 31, 0.19) 0px 16px 36px -22px; padding: 6px 6px 10px; animation: 0.34s cubic-bezier(0.2, 0.7, 0.2, 1) 0s 1 normal none running plan-in; }
+  .plan-sheet-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 16px 14px 8px; }
+  .plan-sheet-head h3 { font-size: 20px; font-weight: 500; }
+  .plan-sheet-head p { color: var(--color-muted); font-size: 14px; }
+  .plan-sheet-head strong { color: var(--color-ink-strong); font-size: 22px; font-weight: 500; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  .plan-group h4 { margin: 4px 8px 0px; padding: 16px 8px 4px; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-indigo); }
+  .plan-line { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 46px; margin: 0px 8px; padding: 10px 8px; border-top: 1px solid rgb(231, 229, 224); font-size: 15px; }
+  .plan-line > span:first-child { color: var(--color-ink-soft); }
+  .plan-sheet.is-business { background-color: rgb(32, 33, 36); background-image: linear-gradient(rgba(32, 33, 36, 0.92), rgba(32, 33, 36, 0.92)), url("agentis-text-texture.svg"); background-size: auto, 720px auto; background-position: center center; color: rgb(241, 241, 243); border-color: rgb(44, 45, 49); }
+  .plan-sheet.is-business .plan-sheet-head h3, .plan-sheet.is-business .cell-text { color: rgb(244, 244, 245); }
+  .plan-sheet.is-business .plan-sheet-head p, .plan-sheet.is-business .plan-line > span:first-child { color: rgb(183, 182, 188); }
+  .plan-sheet.is-business .plan-sheet-head strong, .plan-sheet.is-business .plan-group h4, .plan-sheet.is-business .cell-yes { color: rgb(170, 162, 255); }
+  .plan-sheet.is-business .plan-line { border-top-color: rgba(255, 255, 255, 0.14); }
+}
+@keyframes plan-in { 
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: none; }
+}
+@media (max-width: 640px) {
+  .ag-stick { --gutter-frame: 10px; --frame-top: 12px; --radius-frame: 9px; padding-left: 10px; padding-right: 10px; }
+  .ag-sheet { margin-left: 10px; margin-right: 10px; }
+  .ag-intro h1 { font-size: 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .plus, .plan-sheet, .ag-choose { transition: none; animation: auto ease 0s 1 normal none running none; }
+}
+@property --tw-scale-x { syntax: "*"; inherits: false; initial-value: 1; }
+@property --tw-scale-y { syntax: "*"; inherits: false; initial-value: 1; }
+@property --tw-scale-z { syntax: "*"; inherits: false; initial-value: 1; }
+@property --tw-rotate-x { syntax: "*"; inherits: false; }
+@property --tw-rotate-y { syntax: "*"; inherits: false; }
+@property --tw-rotate-z { syntax: "*"; inherits: false; }
+@property --tw-skew-x { syntax: "*"; inherits: false; }
+@property --tw-skew-y { syntax: "*"; inherits: false; }
+@property --tw-space-y-reverse { syntax: "*"; inherits: false; initial-value: 0; }
+@property --tw-border-style { syntax: "*"; inherits: false; initial-value: solid; }
+@property --tw-font-weight { syntax: "*"; inherits: false; }
+@property --tw-ordinal { syntax: "*"; inherits: false; }
+@property --tw-slashed-zero { syntax: "*"; inherits: false; }
+@property --tw-numeric-figure { syntax: "*"; inherits: false; }
+@property --tw-numeric-spacing { syntax: "*"; inherits: false; }
+@property --tw-numeric-fraction { syntax: "*"; inherits: false; }
+@property --tw-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; }
+@property --tw-shadow-color { syntax: "*"; inherits: false; }
+@property --tw-shadow-alpha { syntax: "<percentage>"; inherits: false; initial-value: 100%; }
+@property --tw-inset-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; }
+@property --tw-inset-shadow-color { syntax: "*"; inherits: false; }
+@property --tw-inset-shadow-alpha { syntax: "<percentage>"; inherits: false; initial-value: 100%; }
+@property --tw-ring-color { syntax: "*"; inherits: false; }
+@property --tw-ring-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; }
+@property --tw-inset-ring-color { syntax: "*"; inherits: false; }
+@property --tw-inset-ring-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; }
+@property --tw-ring-inset { syntax: "*"; inherits: false; }
+@property --tw-ring-offset-width { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --tw-ring-offset-color { syntax: "*"; inherits: false; initial-value: #fff; }
+@property --tw-ring-offset-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0000; }
+@property --tw-outline-style { syntax: "*"; inherits: false; initial-value: solid; }
+@property --tw-blur { syntax: "*"; inherits: false; }
+@property --tw-brightness { syntax: "*"; inherits: false; }
+@property --tw-contrast { syntax: "*"; inherits: false; }
+@property --tw-grayscale { syntax: "*"; inherits: false; }
+@property --tw-hue-rotate { syntax: "*"; inherits: false; }
+@property --tw-invert { syntax: "*"; inherits: false; }
+@property --tw-opacity { syntax: "*"; inherits: false; }
+@property --tw-saturate { syntax: "*"; inherits: false; }
+@property --tw-sepia { syntax: "*"; inherits: false; }
+@property --tw-drop-shadow { syntax: "*"; inherits: false; }
+@property --tw-drop-shadow-color { syntax: "*"; inherits: false; }
+@property --tw-drop-shadow-alpha { syntax: "<percentage>"; inherits: false; initial-value: 100%; }
+@property --tw-drop-shadow-size { syntax: "*"; inherits: false; }
+@property --tw-backdrop-blur { syntax: "*"; inherits: false; }
+@property --tw-backdrop-brightness { syntax: "*"; inherits: false; }
+@property --tw-backdrop-contrast { syntax: "*"; inherits: false; }
+@property --tw-backdrop-grayscale { syntax: "*"; inherits: false; }
+@property --tw-backdrop-hue-rotate { syntax: "*"; inherits: false; }
+@property --tw-backdrop-invert { syntax: "*"; inherits: false; }
+@property --tw-backdrop-opacity { syntax: "*"; inherits: false; }
+@property --tw-backdrop-saturate { syntax: "*"; inherits: false; }
+@property --tw-backdrop-sepia { syntax: "*"; inherits: false; }
+@property --tw-duration { syntax: "*"; inherits: false; }
+@property --tw-ease { syntax: "*"; inherits: false; }
+@property --tw-content { syntax: "*"; inherits: false; initial-value: ""; }
+@property --tw-translate-x { syntax: "*"; inherits: false; initial-value: 0; }
+@property --tw-translate-y { syntax: "*"; inherits: false; initial-value: 0; }
+@property --tw-translate-z { syntax: "*"; inherits: false; initial-value: 0; }
+@keyframes pulse { 
+  50% { opacity: 0.5; }
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+  *, ::before, ::after, ::backdrop { --tw-scale-x: 1; --tw-scale-y: 1; --tw-scale-z: 1; --tw-rotate-x: initial; --tw-rotate-y: initial; --tw-rotate-z: initial; --tw-skew-x: initial; --tw-skew-y: initial; --tw-space-y-reverse: 0; --tw-border-style: solid; --tw-font-weight: initial; --tw-ordinal: initial; --tw-slashed-zero: initial; --tw-numeric-figure: initial; --tw-numeric-spacing: initial; --tw-numeric-fraction: initial; --tw-shadow: 0 0 #0000; --tw-shadow-color: initial; --tw-shadow-alpha: 100%; --tw-inset-shadow: 0 0 #0000; --tw-inset-shadow-color: initial; --tw-inset-shadow-alpha: 100%; --tw-ring-color: initial; --tw-ring-shadow: 0 0 #0000; --tw-inset-ring-color: initial; --tw-inset-ring-shadow: 0 0 #0000; --tw-ring-inset: initial; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-offset-shadow: 0 0 #0000; --tw-outline-style: solid; --tw-blur: initial; --tw-brightness: initial; --tw-contrast: initial; --tw-grayscale: initial; --tw-hue-rotate: initial; --tw-invert: initial; --tw-opacity: initial; --tw-saturate: initial; --tw-sepia: initial; --tw-drop-shadow: initial; --tw-drop-shadow-color: initial; --tw-drop-shadow-alpha: 100%; --tw-drop-shadow-size: initial; --tw-backdrop-blur: initial; --tw-backdrop-brightness: initial; --tw-backdrop-contrast: initial; --tw-backdrop-grayscale: initial; --tw-backdrop-hue-rotate: initial; --tw-backdrop-invert: initial; --tw-backdrop-opacity: initial; --tw-backdrop-saturate: initial; --tw-backdrop-sepia: initial; --tw-duration: initial; --tw-ease: initial; --tw-content: ""; --tw-translate-x: 0; --tw-translate-y: 0; --tw-translate-z: 0; }
+}
+}
+body.nav-open .ag-nav { display: flex; }
+</style>
 </head>
-<body class="agentis-marketing" id="top">
-<header class="agentis-site-header" aria-label="Site header">
-      <div class="site-header-inner">
-        <a class="site-brand" href="index.html" aria-label="Agentis home">
-          <img src="assets/agentis-favicon.webp" alt="" width="26" height="26">
-          <span>AGENTIS</span>
-        </a>
-        <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="site-menu-lines" aria-hidden="true"></span></button>
-        <div class="site-navigation" id="site-navigation">
-          <nav class="site-nav-links" aria-label="Main navigation">
-            <a href="index.html#features">Product</a>
-            <a href="index.html#process">AI agents</a>
-            <button type="button" class="site-connect site-middle-cta" data-card-open="agentis-login-preview">Log in</button>
-            <a href="customers.html">Customers</a>
-            <a href="pricing.html">Pricing</a>
-          </nav>
-        </div>
-      </div>
-    </header>
-<main>
-<section class="agentis-section plans-section" id="plans">
-  <div class="agentis-container">
-    <h2 class="section-head">A plan for the way you support customers.<span> Start with what your team needs today.</span></h2>
-
-    <div class="plans">
-<article class="plan plan-showcase plan-overview"><div class="plan-summary"><h3 class="plan-name">Basic</h3><p class="plan-description">For small teams handling everyday customer requests.</p></div><div class="price"><span class="price-numb"><span class="price-currency">$</span>19</span><span class="price-unit">per user/mo</span></div><ul class="plan-bullets"><li>Automated customer support</li><li>Shared support queue</li><li>AI handling and human review</li></ul><button type="button" class="plan-detail-action" data-card-open="plan-basic" aria-label="View Basic plan details"><span>View plan</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button></article>
-<article class="plan plan-showcase plan-overview"><div class="plan-summary"><h3 class="plan-name">Business</h3><p class="plan-description">For teams managing a growing volume of requests.</p></div><div class="price"><span class="price-numb"><span class="price-currency">$</span>55</span><span class="price-unit">per user/mo</span></div><ul class="plan-bullets"><li>Shared support queue</li><li>Integrations</li><li>Unlimited usage</li></ul><button type="button" class="plan-detail-action" data-card-open="plan-business" aria-label="View Business plan details"><span>View plan</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button></article>
-<article class="plan plan-showcase plan-overview"><div class="plan-summary"><h3 class="plan-name">Custom</h3><p class="plan-description">For larger teams with more complex support needs.</p></div><div class="price price-custom">Contact sales</div><ul class="plan-bullets"><li>Shared support queue</li><li>AI handling and human review</li><li>Custom support requirements</li></ul><button type="button" class="plan-detail-action" data-card-open="plan-custom" aria-label="View Custom plan details"><span>View plan</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button></article>
-    </div>
-  </div>
- </section>
-
-    <!-- PROJECTS SECTION -->
-    <section class="agentis-section testiomonials" id="projects">
-      <div class="agentis-container">
-        <h2 class="section-head">Support in action.<span> Explore five ways teams can get customers the answers they need.</span></h2>
-        <div class="testimonials-container">
-          <input id="tab-1" type="radio" class="input-tab" name="tab-group" checked aria-label="Nodal">
-          <input id="tab-2" type="radio" class="input-tab" name="tab-group"  aria-label="UpGrid">
-          <input id="tab-3" type="radio" class="input-tab" name="tab-group"  aria-label="Archer">
-          <input id="tab-4" type="radio" class="input-tab" name="tab-group"  aria-label="ReFrame">
-          <input id="tab-5" type="radio" class="input-tab" name="tab-group"  aria-label="Looper">
-          <div class="tabs">
-            <div class="tabs-list" aria-label="Customer stories">
-              <div class="trigger-container"><div class="tabs-trigger"><label for="tab-1" class="tab-label">Nodal</label></div></div>
-              <div class="trigger-container"><div class="tabs-trigger"><label for="tab-2" class="tab-label">UpGrid</label></div></div>
-              <div class="trigger-container"><div class="tabs-trigger"><label for="tab-3" class="tab-label">Archer</label></div></div>
-              <div class="trigger-container"><div class="tabs-trigger"><label for="tab-4" class="tab-label">ReFrame</label></div></div>
-              <div class="trigger-container"><div class="tabs-trigger"><label for="tab-5" class="tab-label">Looper</label></div></div>
-            </div>
-            <div class="tab-content-container">
-              <article class="tab-content one story-showcase"><div class="story-card-body"><div class="story-card-identity"><p class="story-customer">Nodal</p><p class="story-category">Issue tracking</p></div><div class="story-card-copy"><h3 class="story-outcome">Fewer interruptions during sprints.</h3><p class="story-support">Routine access and issue questions can be resolved without pulling developers away from their planned work.</p></div></div><button type="button" class="story-detail-action" data-card-open="story-nodal" aria-label="Read Nodal customer story"><span>Read story</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button><div class="card-art story-brand-art" aria-hidden="true"><div class="story-pixel-logo">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <mask id="home-nodal-nodal-mask">
-                                <rect width="32" height="32" fill="white"/>
-                                <rect x="-5" y="14" width="40" height="4" fill="black" transform="rotate(-45 16 16)"/>
-                            </mask>
-                        </defs>
-                        <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="6" mask="url(#home-nodal-nodal-mask)"/>
-                        <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
-                    </svg>
-                </div></div></article>
-              <article class="tab-content two story-showcase"><div class="story-card-body"><div class="story-card-identity"><p class="story-customer">UpGrid</p><p class="story-category">Account support</p></div><div class="story-card-copy"><h3 class="story-outcome">Less time spent on billing requests.</h3><p class="story-support">Routine account questions can be answered while billing changes that need approval stay with the right person.</p></div></div><button type="button" class="story-detail-action" data-card-open="story-upgrid" aria-label="Read UpGrid customer story"><span>Read story</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button><div class="card-art story-brand-art" aria-hidden="true"><div class="story-pixel-logo">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="agentis-story-upgrid-cut"><rect width="32" height="32" fill="white"/><path d="M10 20h10v10M20 10h10" fill="none" stroke="black" stroke-width="2.4"/></mask></defs><path d="M2 30V20h8V10h10V2h10v28Z" fill="currentColor" mask="url(#agentis-story-upgrid-cut)"/></svg>
-                </div></div></article>
-              <article class="tab-content three story-showcase"><div class="story-card-body"><div class="story-card-identity"><p class="story-customer">Archer</p><p class="story-category">Support operations</p></div><div class="story-card-copy"><h3 class="story-outcome">Faster handoffs on urgent requests.</h3><p class="story-support">The next teammate can take over with the priority and conversation history already in view.</p></div></div><button type="button" class="story-detail-action" data-card-open="story-archer" aria-label="Read Archer customer story"><span>Read story</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button><div class="card-art story-brand-art" aria-hidden="true"><div class="story-pixel-logo">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <mask id="home-archer-archer-mask">
-                                <rect width="32" height="32" fill="white"/>
-                                <polygon points="16,14 24,28 8,28" fill="black"/>
-                                <rect x="0" y="21" width="32" height="3.5" fill="black"/>
-                            </mask>
-                        </defs>
-                        <path d="M 16 1 L 32 29 L 0 29 Z" fill="currentColor" mask="url(#home-archer-archer-mask)"/>
-                    </svg>
-                </div></div></article>
-              <article class="tab-content four story-showcase"><div class="story-card-body"><div class="story-card-identity"><p class="story-customer">ReFrame</p><p class="story-category">Developer tools</p></div><div class="story-card-copy"><h3 class="story-outcome">More engineering time for the product.</h3><p class="story-support">Recurring repository and agent questions can be handled without sending every request to engineering.</p></div></div><button type="button" class="story-detail-action" data-card-open="story-reframe" aria-label="Read ReFrame customer story"><span>Read story</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button><div class="card-art story-brand-art" aria-hidden="true"><div class="story-pixel-logo">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <mask id="home-reframe-reframe-cut">
-                                <rect width="32" height="32" fill="white"/>
-                                <polygon points="9,27 24,27 9,12" fill="black"/>
-                                <rect x="0" y="20" width="32" height="2" fill="black"/>
-                            </mask>
-                        </defs>
-                        <polygon points="2,30 30,30 2,2" fill="currentColor" mask="url(#home-reframe-reframe-cut)"/>
-                    </svg>
-                </div></div></article>
-              <article class="tab-content five story-showcase"><div class="story-card-body"><div class="story-card-identity"><p class="story-customer">Looper</p><p class="story-category">Automation</p></div><div class="story-card-copy"><h3 class="story-outcome">Less time repeating troubleshooting steps.</h3><p class="story-support">Setup details and prior checks stay with each request, so customers don't have to explain the same issue again.</p></div></div><button type="button" class="story-detail-action" data-card-open="story-looper" aria-label="Read Looper customer story"><span>Read story</span><span class="card-expand" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></button><div class="card-art story-brand-art" aria-hidden="true"><div class="story-pixel-logo">
-                    <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                        <g fill="currentColor">
-                            <path d="M3.138 1.71a10.714 10.714 0 0 0 15.153 15.152l-3.536-3.536c-.558-.558-1.459-.53-2.169-.185A4.286 4.286 0 0 1 6.86 7.414c.345-.71.373-1.611-.185-2.169z"/>
-                            <path d="M5 0h5.245c.758 0 1.485.301 2.02.837l6.898 6.898c.536.535.837 1.262.837 2.02V15zm9.643 0h3.214C19.041 0 20 .96 20 2.143v3.214z" opacity="0.3"/>
-                        </g>
-                    </svg>
-                </div></div></article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-       <section class="faq" id="faq" hidden>
-        <div class="container">
-
-          <div class="section-heading">
-            <div class="section-label">
-              <div class="section-icon">
-                <div>
-                  <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="12" cy="12" r="10" stroke="#000" stroke-width="2.6"></circle>
-                    <path d="M12 8.25C13.2426 8.25 14.25 9.25736 14.25 10.5C14.25 11.7426 13 12.25 12 13.25" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                    <circle cx="12" cy="16.5" r="1" fill="currentColor"></circle>
-                  </svg>
-                </div>
-              </div>
-              <p>FAQ</p>
-            </div>
-            <h2 class="heading">Questions before getting started.</h2>
-            <p class="subheading">What to know about handling support with Agentis.</p>
-          </div>
-
-          <div class="faq-container">
-
-            <details class="faq-item">
-
-              <summary class="faq-question">
-                <h2 class="faq-head">What requests can Agentis handle?</h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="faq-icon">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </summary>
-
-              <div class="faq-body">
-                <p class="faq-answer">
-                  Agentis prepares responses to routine customer questions, gathers relevant context and routes requests that need human review.
-                </p>
-              </div>
-
-            </details>
-
-            <details class="faq-item">
-
-              <summary class="faq-question">
-                <h2 class="faq-head">Do I need technical experience?</h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="faq-icon">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </summary>
-
-              <div class="faq-body">
-                <p class="faq-answer">
-                  No. Your team can manage requests and review Agentis's work without writing code.
-                </p>
-              </div>
-
-            </details>
-
-            <details class="w-element w-item-2 faq-item">
-
-              <summary class="faq-question">
-                <h2 class="faq-head">Can Agentis work with our existing tools?</h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="faq-icon">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </summary>
-
-              <div class="faq-body">
-                <p class="faq-answer">
-                  Agentis supports connections with business tools such as CRM and email platforms. Your team can use integrations to bring relevant information into support conversations.
-                </p>
-              </div>
-
-            </details>
-
-            <details class="faq-item">
-
-              <summary class="faq-question">
-                <h2 class="faq-head">How quickly can I get started?</h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="faq-icon">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </summary>
-
-              <div class="faq-body">
-                <p class="faq-answer">
-                  You can begin setup in minutes. The time to connect your tools and prepare support guidance depends on your team's needs.
-                </p>
-              </div>
-
-            </details>
-
-            <details class="faq-item">
-
-              <summary class="faq-question">
-                <h2 class="faq-head">Can Agentis grow with my team?</h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="faq-icon">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </summary>
-
-              <div class="faq-body">
-                <p class="faq-answer">
-                  Yes. Agentis supports individuals and larger teams, with shared requests, human review and collaboration as your support needs grow.
-                </p>
-              </div>
-
-            </details>
-          </div>
-        </div>
-      </section>
- 
-<section class="agentis-close" aria-labelledby="agentis-close-title"><div class="agentis-container"><h2 id="agentis-close-title">Switch your support team<span>over to Agentis.</span></h2><a class="close-cta-btn" href="#plans"><span class="close-cta-label">Switch now</span><svg class="close-cta-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6L15 12L9 18"/></svg></a></div></section>
-
-</main>
-<footer class="footer agentis-footer">
-  <div class="container">
-    <div class="agentis-footer-grid">
-      <div class="agentis-footer-brand"><a class="agentis-footer-logo" href="index.html"><img src="assets/agentis-favicon.webp" alt="" width="28" height="28"> AGENTIS</a><p>AI customer support with your team in control.</p></div>
-      <nav aria-label="Product footer"><h2>Product</h2><a href="index.html#features">Features</a><a href="index.html#process">Workflow</a><a href="pricing.html">Pricing</a></nav>
-      <nav aria-label="Customers footer"><h2>Customers</h2><a href="customers.html">All stories</a><a href="customers.html#nodal">Nodal</a><a href="customers.html#reframe">ReFrame</a><a href="customers.html#looper">Looper</a></nav>
-    </div>
-    <div class="agentis-footer-bottom"><span>© 2026 Agentis</span><a href="index.html">Back to top</a></div>
-  </div>
-</footer>
-
-<script defer src="script.js?v=64"></script>
-
-<dialog id="agentis-card-dialog" class="card-detail-dialog" aria-labelledby="card-dialog-title"><button class="card-dialog-close" type="button" aria-label="Close details"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="card-dialog-content"></div></dialog>
-<template id="agentis-login-preview"><h2 id="card-dialog-title">Log in</h2><p class="dialog-intro">Account login is not connected in this preview.</p></template>
-<template id="plan-basic"><div class="dialog-kicker">Pricing</div><h2 id="card-dialog-title">Basic</h2><div class="price"><span class="price-numb">$19</span><span class="price-unit">per user/mo</span></div><p class="dialog-intro">For small teams handling everyday customer requests.</p><ul class="dialog-features"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Automated customer support</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Shared support queue</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>AI handling and human review</span></li></ul></template>
-<template id="plan-business"><div class="dialog-kicker">Pricing</div><h2 id="card-dialog-title">Business</h2><div class="price"><span class="price-numb">$55</span><span class="price-unit">per user/mo</span></div><p class="dialog-intro">For teams managing a growing volume of requests.</p><ul class="dialog-features"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Shared support queue</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Integrations</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Unlimited usage</span></li></ul></template>
-<template id="plan-custom"><div class="dialog-kicker">Pricing</div><h2 id="card-dialog-title">Custom</h2><div class="price price-custom">Contact sales</div><p class="dialog-intro">For larger teams with more complex support needs.</p><ul class="dialog-features"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Shared support queue</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>AI handling and human review</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg><span>Custom support requirements</span></li></ul></template>
-<template id="story-nodal"><div class="dialog-kicker">Nodal / Issue tracking</div><h2 id="card-dialog-title">Fewer interruptions during sprints.</h2><p>Routine access and issue questions can be resolved without pulling developers away from their planned work.</p><h3>The challenge</h3><p>Questions about access, issue status and sprint plans can interrupt engineers in the middle of their work.</p><h3>How Agentis helps</h3><p>Agentis checks the customer's context and relevant guidance, then prepares an answer. Requests involving a product defect stay available for a teammate to review.</p><h3>The outcome</h3><p>Customers get a clear next step, while the team can stay focused on development.</p><a class="dialog-story-link" href="customers.html#nodal">Open customer story</a></template>
-<template id="story-upgrid"><div class="dialog-kicker">UpGrid / Account support</div><h2 id="card-dialog-title">Less time spent on billing requests.</h2><p>Routine account questions can be answered while billing changes that need approval stay with the right person.</p><h3>The challenge</h3><p>Billing and account requests often require the same details to be checked again and again.</p><h3>How Agentis helps</h3><p>Agentis keeps customer details, the request and relevant policies in one conversation. Routine questions can receive a prepared response; billing changes that need approval remain visible to a teammate.</p><h3>The outcome</h3><p>Account support takes less repetitive work, and decisions stay connected to the customer's conversation.</p><a class="dialog-story-link" href="customers.html#upgrid">Open customer story</a></template>
-<template id="story-archer"><div class="dialog-kicker">Archer / Support operations</div><h2 id="card-dialog-title">Faster handoffs on urgent requests.</h2><p>The next teammate can take over with the priority and conversation history already in view.</p><h3>The challenge</h3><p>Urgent requests are harder to manage when priorities and conversation history live in different tools.</p><h3>How Agentis helps</h3><p>Agentis organizes the incoming request, prepares the first response and surfaces issues that need a person. The next teammate can see what has already happened.</p><h3>The outcome</h3><p>Urgent requests stay visible, and handoffs don't require starting from scratch.</p><a class="dialog-story-link" href="customers.html#archer">Open customer story</a></template>
-<template id="story-reframe"><div class="dialog-kicker">ReFrame / Developer tools</div><h2 id="card-dialog-title">More engineering time for the product.</h2><p>Recurring repository and agent questions can be handled without sending every request to engineering.</p><h3>The challenge</h3><p>Repeated questions about repository setup and agent sessions can pull developers away from their planned work.</p><h3>How Agentis helps</h3><p>Agentis finds the relevant guidance and prepares a troubleshooting response. More complex issues can be routed to engineering with the conversation and previous checks attached.</p><h3>The outcome</h3><p>Customers have a clearer route to a resolution, and engineers can spend more time on the work that requires them.</p><a class="dialog-story-link" href="customers.html#reframe">Open customer story</a></template>
-<template id="story-looper"><div class="dialog-kicker">Looper / Automation</div><h2 id="card-dialog-title">Less time repeating troubleshooting steps.</h2><p>Setup details and prior checks stay with each request, so customers don't have to explain the same issue again.</p><h3>The challenge</h3><p>Automation troubleshooting often starts with the same questions about setup, configuration and the last run.</p><h3>How Agentis helps</h3><p>Agentis gathers the details, checks available documentation and prepares guidance. When a deeper investigation is needed, the next teammate can work from the original conversation and findings.</p><h3>The outcome</h3><p>Your team can spend less time repeating intake questions and more time helping customers get their automations running.</p><a class="dialog-story-link" href="customers.html#looper">Open customer story</a></template>
+<body><div class="ag-page"><div class="ag-stick"><header class="ag-header"><button type="button" class="ag-menu" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="ag-menu-lines" aria-hidden="true"></span></button><a class="ag-brand" href="index.html"><img src="assets/agentis-mark.webp" alt="" width="26" height="26"><span>AGENTIS</span></a><nav id="site-navigation" class="ag-nav" aria-label="Main"><a href="index.html#features">Product</a><a href="index.html#process">AI agents</a><button type="button" class="ag-login">Log in</button><a href="customers.html">Customers</a><a href="pricing.html" aria-current="page">Pricing</a></nav></header></div><div class="ag-sheet"><main id="top"><section class="ag-intro"><h1>A plan for the way you support customers.<span> Start with what your team needs today.</span></h1><div class="ag-bill"><div class="benefit-scroll"><div class="benefit-index" role="group" aria-label="Billing period"><button type="button" aria-pressed="true">Monthly</button><button type="button" aria-pressed="false">Annually</button></div></div></div></section><section class="ag-plans" aria-label="Plans"><article class="plan-card"><div class="plan-summary"><h2>Basic</h2><p>For small teams handling everyday customer requests.</p></div><p class="plan-price"><strong><span class="currency">$</span>19</strong><span>per user/mo</span></p><ul><li>Automated customer support</li><li>Shared support queue</li><li>AI handling and human review</li></ul><a class="plan-go" href="#compare"><span>Compare</span><span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"></path></svg></span></a></article><article class="plan-card is-business"><div class="plan-summary"><h2>Business</h2><p>For teams managing a growing volume of requests.</p></div><p class="plan-price"><strong><span class="currency">$</span>55</strong><span>per user/mo</span></p><ul><li>Shared support queue</li><li>Integrations</li><li>Unlimited usage</li></ul><a class="plan-go" href="#compare"><span>Compare</span><span class="plus is-light" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"></path></svg></span></a></article><article class="plan-card"><div class="plan-summary"><h2>Custom</h2><p>For larger teams with more complex support needs.</p></div><p class="plan-price plan-contact"><strong>Contact sales</strong></p><ul><li>Shared support queue</li><li>AI handling and human review</li><li>Custom support requirements</li></ul><button type="button" class="plan-go"><span>Contact sales</span><span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"></path></svg></span></button></article></section><section class="ag-compare" id="compare"><div class="compare-lead"><h2>Compare plans.<span> See what’s included at every level.</span></h2></div><div class="benefit-scroll plan-switch"><div class="benefit-index" role="tablist" aria-label="Plan breakdown"><button type="button" role="tab" aria-selected="true">Basic</button><button type="button" role="tab" aria-selected="false">Business</button><button type="button" role="tab" aria-selected="false">Custom</button></div></div><div class="plan-sheet"><header class="plan-sheet-head"><h3>Basic</h3><p><strong>$<!-- -->19</strong> per user/mo</p></header><div class="plan-group"><h4>Channels</h4><div class="plan-line"><span>Web chat</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Tickets</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Video</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="plan-group"><h4>Queue</h4><div class="plan-line"><span>Shared support queue</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Needs review, in progress, and resolved</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Priority, labels, and assignee</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Search and filters</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="plan-group"><h4 id="ai-plan">AI handling</h4><div class="plan-line"><span>Replies on routine requests</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Shows the steps it took</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Checks billing and account history</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Matches a request to policy</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Approval limit</span><span class="cell-text">You set it</span></div><div class="plan-line"><span>Holds anything over the limit for a person</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Take over a live conversation</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="plan-group"><h4>Human review</h4><div class="plan-line"><span>Review queue</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Approve or correct</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Activity on the request</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Preview of the prepared action</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Assign to a teammate</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="plan-group"><h4>Learning</h4><div class="plan-line"><span>Rules from team corrections</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Where a learned rule was used</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Automation performance</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Breakdown by channel</span><span class="cell-no" aria-label="Not included">—</span></div></div><div class="plan-group"><h4>Workspace</h4><div class="plan-line"><span>Team directory</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Knowledge base</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Inbox</span><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="plan-line"><span>Analytics</span><span class="cell-no" aria-label="Not included">—</span></div></div><div class="plan-group"><h4>Integrations</h4><div class="plan-line"><span>Billing connection</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Webhooks</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Slack</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Identity provider</span><span class="cell-no" aria-label="Not included">—</span></div></div><div class="plan-group"><h4>Admin</h4><div class="plan-line"><span>Usage</span><span class="cell-text">Included</span></div><div class="plan-line"><span>Roles</span><span class="cell-text">Member, admin</span></div><div class="plan-line"><span>Audit log</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Custom approval policies</span><span class="cell-no" aria-label="Not included">—</span></div><div class="plan-line"><span>Onboarding</span><span class="cell-text">Self-serve</span></div></div></div><div class="compare-scroll"><div class="compare-grid" role="table" aria-label="Plan comparison"><div class="compare-head benefit-index" role="row"><div class="compare-feature" role="columnheader">Feature</div><button type="button" role="columnheader" tabindex="-1">Basic<small>$<!-- -->19</small></button><button type="button" role="columnheader" tabindex="-1" aria-pressed="true">Business<small>$<!-- -->55</small></button><button type="button" role="columnheader" tabindex="-1">Custom<small>Sales</small></button></div><div class="compare-block"><h3>Channels</h3><div class="compare-row" role="row"><div role="rowheader">Web chat</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Tickets</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Video</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3>Queue</h3><div class="compare-row" role="row"><div role="rowheader">Shared support queue</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Needs review, in progress, and resolved</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Priority, labels, and assignee</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Search and filters</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3 id="ai">AI handling</h3><div class="compare-row" role="row"><div role="rowheader">Replies on routine requests</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Shows the steps it took</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Checks billing and account history</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Matches a request to policy</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Approval limit</div><div role="cell"><span class="cell-text">You set it</span></div><div role="cell"><span class="cell-text">You set it</span></div><div role="cell"><span class="cell-text">Custom policies</span></div></div><div class="compare-row" role="row"><div role="rowheader">Holds anything over the limit for a person</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Take over a live conversation</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3>Human review</h3><div class="compare-row" role="row"><div role="rowheader">Review queue</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Approve or correct</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Activity on the request</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Preview of the prepared action</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Assign to a teammate</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3>Learning</h3><div class="compare-row" role="row"><div role="rowheader">Rules from team corrections</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Where a learned rule was used</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Automation performance</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Breakdown by channel</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3>Workspace</h3><div class="compare-row" role="row"><div role="rowheader">Team directory</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Knowledge base</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Inbox</div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Analytics</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3>Integrations</h3><div class="compare-row" role="row"><div role="rowheader">Billing connection</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Webhooks</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Slack</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Identity provider</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div></div><div class="compare-block"><h3>Admin</h3><div class="compare-row" role="row"><div role="rowheader">Usage</div><div role="cell"><span class="cell-text">Included</span></div><div role="cell"><span class="cell-text">Unlimited</span></div><div role="cell"><span class="cell-text">Custom</span></div></div><div class="compare-row" role="row"><div role="rowheader">Roles</div><div role="cell"><span class="cell-text">Member, admin</span></div><div role="cell"><span class="cell-text">Member, admin, reviewer</span></div><div role="cell"><span class="cell-text">Custom roles</span></div></div><div class="compare-row" role="row"><div role="rowheader">Audit log</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Custom approval policies</div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><span class="cell-no" aria-label="Not included">—</span></div><div role="cell"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div><div class="compare-row" role="row"><div role="rowheader">Onboarding</div><div role="cell"><span class="cell-text">Self-serve</span></div><div role="cell"><span class="cell-text">Guided</span></div><div role="cell"><span class="cell-text">Dedicated</span></div></div></div></div></div><p class="compare-legend"><svg class="cell-yes" viewBox="0 0 16 16" aria-label="Included"><path d="M3.2 8.2 6.4 11.4 12.8 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg> Included <span class="cell-no">—</span> Not included</p></section><section class="ag-faq" id="questions"><h2>Questions.</h2><div class="benefit-scroll"><div class="benefit-index" role="tablist" aria-label="Pricing questions"><button type="button" aria-pressed="true">Seats</button><button type="button" aria-pressed="false">Approval limit</button><button type="button" aria-pressed="false">Usage</button><button type="button" aria-pressed="false">Annual</button><button type="button" aria-pressed="false">Starting</button></div></div><p class="faq-a">Anyone on the team with a seat. Agents who reply, reviewers who approve, and admins who set policy each count. Customers writing in do not.</p></section></main><section class="ag-close"><div class="ag-close-inner"><h2>Switch your support team<span>over to Agentis.</span></h2><button type="button" class="ag-choose"><span class="close-cta-label">Switch now</span><svg class="close-cta-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></section><footer class="ag-footer" id="stories"><div class="ag-footer-grid"><div><a class="ag-brand" href="#top"><img src="assets/agentis-mark.webp" alt="" width="26" height="26"><span>AGENTIS</span></a><p>AI customer support with your team in control.</p></div><nav aria-label="Product"><h2>Product</h2><a href="index.html#features">Features</a><a href="index.html#process">Workflow</a><a href="pricing.html">Pricing</a></nav><nav aria-label="Customers"><h2>Customers</h2><a href="customers.html">All stories</a><a href="customers.html#nodal">Nodal</a><a href="customers.html#reframe">ReFrame</a><a href="customers.html#looper">Looper</a></nav></div><div class="ag-footer-bar"><span>© 2026 Agentis</span><a href="#top">Back to top</a></div></footer></div><dialog class="ag-dialog" aria-labelledby="_R_d6_"><button type="button" class="ag-dialog-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button><h2 id="_R_d6_">Log in</h2><p>Account login is not connected in this preview.</p></dialog></div>
 <script>
-(()=>{const d=document.getElementById('agentis-card-dialog'),body=d.querySelector('.card-dialog-content'),close=d.querySelector('.card-dialog-close');document.addEventListener('click',e=>{const b=e.target.closest('[data-card-open]');if(!b)return;const t=document.getElementById(b.dataset.cardOpen);if(!t)return;body.replaceChildren(t.content.cloneNode(true));if(!d.open)d.showModal();close.focus();});close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>body.replaceChildren());})();
-</script>
-<script>
-(()=>{const header=document.querySelector('.agentis-site-header'),toggle=header.querySelector('.site-menu-toggle'),label=toggle.firstElementChild,nav=header.querySelector('.site-navigation');const setOpen=open=>{toggle.setAttribute('aria-expanded',String(open));label.textContent=open?'Close':'Menu';header.classList.toggle('is-open',open)};toggle.addEventListener('click',()=>setOpen(toggle.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a,button'))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('is-open')){setOpen(false);toggle.focus()}});document.addEventListener('click',e=>{if(!header.contains(e.target)&&header.classList.contains('is-open'))setOpen(false)});})();
-</script>
-<!-- Keyline Icons on the product previews: https://keylineicons.com
-MIT License
-
-Copyright (c) 2026 Keyline Icons
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
--->
-<script>
-(()=>{const hero=document.querySelector('.product .shadows'),stage=document.querySelector('#process .wf-stage'),mq=matchMedia('(max-width:68em)');if(!hero||!stage)return;function fit(){if(!mq.matches){hero.style.removeProperty('--hero-preview-scale');stage.style.removeProperty('--workflow-preview-scale');return;}const w=hero.clientWidth,p=stage.clientWidth-parseFloat(getComputedStyle(stage).paddingLeft)-parseFloat(getComputedStyle(stage).paddingRight);hero.style.setProperty('--hero-preview-scale',Math.max(.72,Math.min(.96,w/920)));const rem=parseFloat(getComputedStyle(document.documentElement).fontSize);stage.style.setProperty('--workflow-preview-scale',Math.max(.01,Math.min(1,(p-1)/(100*rem))));}fit();mq.addEventListener('change',fit);if('ResizeObserver'in window){const observer=new ResizeObserver(fit);observer.observe(hero);observer.observe(stage);}else window.addEventListener('resize',fit);})();
-</script>
-<script>
-document.addEventListener('DOMContentLoaded',()=>{
- const root=document.querySelector('#process');if(!root)return;
- const tabs=[...root.querySelectorAll('.wf-tab')],panels=[...root.querySelectorAll('.wf-panel')];
- const step=Number(new URL(location.href).searchParams.get('step'));if(step>=1&&step<=5)tabs[step-1]?.click();
- const flash=(b,msg)=>{const orig=b.getAttribute('title');b.setAttribute('title',msg);b.classList.add('wf-action-done');clearTimeout(b._wfTimer);b._wfTimer=setTimeout(()=>{b.setAttribute('title',orig);b.classList.remove('wf-action-done')},1000)};
- root.addEventListener('click',async e=>{const b=e.target.closest('[data-wf-action]');if(!b)return;const panel=b.closest('.wf-panel'),sheet=b.closest('.wf-sheet'),index=panels.indexOf(panel);if(index<0)return;let action=b.dataset.wfAction;
- if(action==='pane'&&sheet){let closed=sheet.classList.toggle('wf-pane-closed');sheet.querySelectorAll('[data-wf-action="pane"]').forEach(t=>t.setAttribute('aria-expanded',String(!closed)));return}
- if(action==='agent'){if(index===3){sheet.classList.remove('ra-expanded','ra-minimized');sheet.classList.toggle('ra-closed');return}if(index!==1)tabs[1]?.click();else{sheet?.classList.remove('wf-pane-closed');sheet?.querySelector('.wf-rf-agent')?.focus({preventScroll:true})}return}
- let value='CHT-4821';if(action==='link'){const url=new URL(location.href);url.searchParams.set('step',index+1);url.hash='process';value=url.href}else if(index===2)value='Agentis queue — Chats';else if(index===4)value='Refund limit for double charges';try{await navigator.clipboard.writeText(value);flash(b,'Copied')}catch{flash(b,'Copy unavailable')}
- });
+const faqs = [
+  "Anyone on the team with a seat. Agents who reply, reviewers who approve, and admins who set policy each count. Customers writing in do not.",
+  "Agentis still prepares the action and shows the steps. It does not send it. The request waits in Needs review until someone approves or corrects it.",
+  "Business does not cap resolved requests. Basic includes everyday volume. When that volume is used, new requests wait for a person instead of being handled automatically.",
+  "Annual is two months free. Basic is $16 per user each month, and Business is $46, billed once a year.",
+  "Yes. The queue, review, and rules learned from corrections stay with you. Business adds integrations, learning analytics, and unlimited usage. Custom adds approval policies, identity, and a dedicated setup."
+];
+const dialog = document.querySelector(".ag-dialog");
+const dialogTitle = dialog && dialog.querySelector("h2");
+const dialogCopy = dialog && dialog.querySelector("p");
+function openNote(kind) {
+  if (!dialog) return;
+  if (kind === "sales") {
+    dialogTitle.textContent = "Custom";
+    dialogCopy.textContent = "Tell us about the team and the approval rules you need. We'll follow up with a plan.";
+  } else {
+    dialogTitle.textContent = "Log in";
+    dialogCopy.textContent = "Account login is not connected on this page.";
+  }
+  dialog.showModal();
+}
+document.querySelector(".ag-menu")?.addEventListener("click", () => {
+  const open = document.body.classList.toggle("nav-open");
+  document.querySelector(".ag-menu")?.setAttribute("aria-expanded", String(open));
+});
+document.querySelector(".ag-login")?.addEventListener("click", () => openNote("login"));
+document.querySelector(".ag-choose")?.addEventListener("click", () => openNote("sales"));
+document.querySelector(".plan-card .plan-go[type='button'], .plan-card button.plan-go")?.addEventListener("click", () => openNote("sales"));
+document.querySelector(".ag-dialog-close")?.addEventListener("click", () => dialog.close());
+dialog?.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+document.querySelector(".ag-bill")?.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  document.querySelectorAll(".ag-bill button").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+  const annual = button.textContent.trim() === "Annually";
+  const basic = annual ? "16" : "19";
+  const business = annual ? "46" : "55";
+  const prices = document.querySelectorAll(".plan-card .plan-price strong");
+  if (prices[0]) prices[0].innerHTML = '<span class="currency">$</span>' + basic;
+  if (prices[1]) prices[1].innerHTML = '<span class="currency">$</span>' + business;
+  const heads = document.querySelectorAll(".compare-head small");
+  if (heads[0]) heads[0].textContent = "$" + basic;
+  if (heads[1]) heads[1].textContent = "$" + business;
+  const sheet = document.querySelector(".plan-sheet-head strong");
+  if (sheet) sheet.textContent = "$" + (document.querySelector(".plan-sheet.is-business") ? business : basic);
+});
+const faqBar = document.querySelector("#questions .benefit-index");
+faqBar?.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  const buttons = [...faqBar.querySelectorAll("button")];
+  buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+  const answer = document.querySelector(".faq-a");
+  if (answer) answer.textContent = faqs[buttons.indexOf(button)] || "";
+});
+document.querySelector(".plan-switch")?.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  document.querySelectorAll(".plan-switch button").forEach((item) => item.setAttribute("aria-selected", String(item === button)));
 });
 </script>
-<script>document.addEventListener('click',e=>{const b=e.target.closest('[data-review-agent]');if(!b)return;const sheet=b.closest('.wf-sheet-review'),panel=b.closest('.review-agent');if(!sheet||!panel)return;const action=b.dataset.reviewAgent;if(action==='close'){sheet.classList.remove('ra-expanded','ra-minimized');sheet.classList.add('ra-closed')}else if(action==='expand'){sheet.classList.remove('ra-minimized');sheet.classList.toggle('ra-expanded')}else if(action==='minimize'){sheet.classList.remove('ra-expanded');sheet.classList.toggle('ra-minimized')}else if(action==='approve'||action==='correct'){const ok=action==='approve';panel.querySelector('.ra-wait strong').textContent=ok?'Approved for refund':'Needs correction';panel.querySelector('.ra-footer-status').textContent=ok?'Approved (demo)':'Correction requested';panel.dataset.reviewState=action;panel.querySelectorAll('.ra-footer button').forEach(btn=>btn.disabled=true)}});</script>
-</body>
-</html>
+</body></html>
