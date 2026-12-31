@@ -1,81 +1,310 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore support workflows for teams building software."><title>Customer stories — Agentis</title><link rel="icon" href="assets/agentis-favicon.png"><link rel="stylesheet" href="style.css"><style>@font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Medium.woff2') format('woff2');font-weight:500;font-display:swap}</style></head><body class="story-page"><header class="story-header"><a href="index.html"><img src="assets/agentis-favicon.webp" alt=""> AGENTIS</a><a href="index.html#projects">← Back to homepage</a></header><main class="story-index"><h1 class="section-head">Support in action.<span> Five examples of how teams can resolve requests with less work.</span></h1><nav class="story-index-nav" aria-label="Customer stories"><a href="#nodal">Nodal</a><a href="#upgrid">UpGrid</a><a href="#archer">Archer</a><a href="#reframe">ReFrame</a><a href="#looper">Looper</a></nav><section class="story-article" id="nodal"><div class="story-brand"><div class="logo-mark story-identity" aria-hidden="true">
-                <div class="svg-container_logomark">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore eight example support stories and see how Agentis helps teams resolve customer requests."><title>Customers — Agentis</title><link rel="icon" href="assets/agentis-favicon.webp" type="image/webp"><link rel="stylesheet" href="style.css?v=agentis-workflow-64"><style>@font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+.cs-page{--cs-paper:#f7f6f3;--cs-ink:#171719;--cs-muted:#5e6065;--cs-indigo:#513bf5;--cs-line:#deddd9;font-family:Satoshi,Arial,sans-serif}
+.cs-page [hidden]{display:none!important}
+.cs-page .site-nav-links [aria-current=page]{color:var(--cs-indigo)}
+.cs-page .cs-sheet{background:var(--cs-paper);color:var(--cs-ink);padding:clamp(64px,8vw,116px) clamp(22px,6vw,84px) clamp(76px,9vw,128px)}
+.cs-container{width:100%;max-width:1130px;margin-inline:auto}
+.cs-intro{margin:0 0 clamp(38px,5vw,64px);max-width:790px}
+.cs-eyebrow{font-size:15px;font-weight:500;color:var(--cs-indigo);line-height:1.4;margin:0 0 20px}
+.cs-eyebrow span{color:#85858a;padding:0 3px}
+.cs-intro h1,.cs-story-lead h1{font-size:clamp(34px,4.7vw,58px);font-weight:500;letter-spacing:-.047em;line-height:1.12;text-wrap:balance;margin:0;color:var(--cs-ink)}
+.cs-intro h1 span{color:#68696e}
+.cs-intro-note{font-size:16px;line-height:1.55;color:var(--cs-muted);margin-top:18px}
+.cs-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;scroll-margin-top:130px}
+.cs-card{display:flex;flex-direction:column;grid-column:span 2;min-width:0;color:var(--cs-ink);background:#fbfaf8;border:1px solid #e0dfdc;overflow:hidden;border-radius:12px;box-shadow:0 7px 16px -13px #20212464;text-decoration:none;transition:border-color .2s ease,box-shadow .2s ease}
+.cs-card:hover{border-color:#bcb8d5;box-shadow:0 10px 24px -16px #362b8865}
+.cs-card:focus-visible,.cs-next a:focus-visible,.cs-back:focus-visible{outline:2px solid var(--cs-indigo);outline-offset:4px}
+.cs-featured{grid-column:span 4}
+.cs-art{position:relative;isolation:isolate;background:#202124;overflow:hidden;display:grid;place-items:center;min-height:0;height:184px;color:#aaa2ff}
+.cs-art::before{content:"";position:absolute;inset:0;background:url("assets/story-pixel-field.svg") center / cover no-repeat;opacity:.85;mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 15%,#000c 51%,transparent 100%)}
+.cs-art::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#20212400 0%,#202124a6 100%);pointer-events:none;z-index:-1}
+.cs-mark{position:relative;z-index:1;display:grid;place-items:center;width:64px;height:64px}
+.cs-mark svg{display:block;width:100%;height:100%;color:inherit;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath d='M0 0h2.3v2.3H0zM6 0h2.3v2.3H6zM3 3h2.3v2.3H3zM9 6h2.3v2.3H9zM3 6h2.3v2.3H3zM0 9h2.3v2.3H0zM6 9h2.3v2.3H6z'/%3E%3Cpath opacity='.75' d='M3 0h2.3v2.3H3zM9 3h2.3v2.3H9zM0 6h2.3v2.3H0zM6 6h2.3v2.3H6zM9 9h2.3v2.3H9z'/%3E%3Cpath opacity='.45' d='M9 0h2.3v2.3H9zM0 3h2.3v2.3H0zM6 3h2.3v2.3H6zM3 9h2.3v2.3H3z'/%3E%3C/svg%3E");mask:var(--grain) 0 0 / 9px 9px repeat;transition:transform .28s ease}
+.cs-card:hover .cs-mark svg{transform:scale(1.07)}
+.cs-card:nth-child(-n+2) .cs-art{height:252px}
+.cs-featured .cs-mark{width:100px;height:100px}
+.cs-card-copy{display:flex;flex:1;flex-direction:column;padding:24px;gap:14px}
+.cs-company{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;line-height:1.4}
+.cs-company strong{font-size:17px;font-weight:500;color:var(--cs-indigo)}
+.cs-company span{font-size:13px;color:var(--cs-muted)}
+.cs-card h2{font-size:22px;font-weight:500;letter-spacing:-.033em;line-height:1.25;text-wrap:balance;margin:1px 0 0}
+.cs-featured h2{font-size:clamp(24px,2.8vw,32px)}
+.cs-card p{font-size:15px;line-height:1.58;color:var(--cs-muted);max-width:54ch;margin:0 0 10px}
+.cs-card-action{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--cs-line);padding-top:17px;margin-top:auto;font-size:15px;font-weight:500}
+.cs-plus{display:grid;place-items:center;border-radius:50%;background:#151517;color:white;width:28px;height:28px;transition:background .2s ease}
+.cs-plus svg{width:16px;height:16px}
+.cs-card:hover .cs-plus{background:var(--cs-indigo)}
+.cs-back{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--cs-muted);text-decoration:none;margin-bottom:30px;font-weight:500}
+.cs-back svg{width:17px;height:17px;transform:rotate(180deg)}
+.cs-back:hover{color:var(--cs-indigo)}
+.cs-story-lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(30px,5vw,75px);padding-bottom:52px;border-bottom:1px solid var(--cs-line)}
+.cs-story-lead h1{font-size:clamp(34px,4.2vw,53px)}
+.cs-lede{font-size:18px;color:var(--cs-muted);line-height:1.55;margin:22px 0 0;max-width:52ch}
+.cs-story-lead .cs-art{height:clamp(230px,28vw,330px);border-radius:12px}
+.cs-story-lead .cs-mark{width:100px;height:100px}
+.cs-reading{display:grid;grid-template-columns:230px minmax(0,650px);justify-content:space-between;gap:clamp(32px,6vw,90px);padding-block:58px 76px}
+.cs-facts{align-self:start;padding:22px;background:#eeedeb;border:1px solid var(--cs-line);border-radius:9px}
+.cs-facts h2{font-size:16px;font-weight:500;margin:0 0 22px;color:var(--cs-ink)}
+.cs-facts dl{margin:0;display:grid;gap:3px}
+.cs-facts dt{font-size:13px;color:var(--cs-muted);margin-top:12px}
+.cs-facts dt:first-child{margin-top:0}
+.cs-facts dd{font-size:15px;font-weight:500;margin:0 0 5px;color:var(--cs-ink)}
+.cs-fact-note{font-size:13px;line-height:1.55;color:var(--cs-muted);border-top:1px solid var(--cs-line);margin-top:16px;padding-top:16px}
+.cs-prose{display:grid;gap:40px}
+.cs-prose h2{font-size:clamp(23px,2.4vw,28px);font-weight:500;letter-spacing:-.03em;margin:0 0 12px;color:var(--cs-ink)}
+.cs-prose p{font-size:17px;line-height:1.75;color:#45484e;margin:0;text-wrap:pretty}
+.cs-workflow{border:1px solid #e0dfe4;background:#fbfaf8;border-radius:8px;padding:21px 24px;margin-top:25px;display:grid;gap:13px}
+.cs-workflow h3{font-size:14px;font-weight:500;color:var(--cs-muted);margin:0 0 3px}
+.cs-workflow>div{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--cs-ink)}
+.cs-workflow svg{width:19px;height:19px;flex:none;color:#087e4f}
+.cs-next{padding-top:23px;border-top:1px solid var(--cs-line)}
+.cs-next>span{font-size:14px;color:var(--cs-muted)}
+.cs-next a{display:flex;gap:18px;align-items:center;max-width:100%;padding:23px 0 0;color:var(--cs-ink);text-decoration:none}
+.cs-next-mark{width:55px;height:55px;display:grid;place-items:center;border-radius:8px;background:#202124;color:#aaa2ff;flex:none}
+.cs-next-mark svg{width:26px;height:26px}
+.cs-next a>div:nth-child(2){flex:1}
+.cs-next a p{font-size:14px;color:var(--cs-indigo);margin:0 0 4px}
+.cs-next a h2{font-size:clamp(19px,2vw,25px);line-height:1.25;font-weight:500;letter-spacing:-.025em;margin:0}
+.cs-next a>svg{width:23px;height:23px;flex:none}
+.cs-next a:hover h2{color:var(--cs-indigo)}
+.cs-page .agentis-close .close-cta-btn>svg{width:17px;height:17px;flex:none}
+@media(max-width:960px){.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cs-card,.cs-featured{grid-column:auto}.cs-card:nth-child(-n+2) .cs-art,.cs-art{height:190px}.cs-featured .cs-mark{width:75px;height:75px}.cs-featured h2{font-size:22px}.cs-story-lead{gap:30px}.cs-reading{grid-template-columns:195px minmax(0,1fr);gap:35px}}
+@media(max-width:620px){.cs-page .cs-sheet{padding:57px 20px 74px}.cs-desktop-break{display:none}.cs-intro{margin-bottom:34px}.cs-intro h1{font-size:34px}.cs-eyebrow{margin-bottom:14px}.cs-intro-note{font-size:15px;margin-top:14px}.cs-grid{grid-template-columns:minmax(0,1fr);gap:18px}.cs-card:nth-child(-n+2) .cs-art,.cs-art{height:180px}.cs-card-copy{padding:21px;gap:12px}.cs-card h2{font-size:23px}.cs-card p{margin-bottom:8px}.cs-story-lead{grid-template-columns:minmax(0,1fr);gap:25px;padding-bottom:32px}.cs-story-lead h1{font-size:34px}.cs-story-lead .cs-art{height:225px}.cs-story-lead .cs-mark{width:80px;height:80px}.cs-lede{font-size:17px;margin-top:14px}.cs-reading{grid-template-columns:minmax(0,1fr);gap:32px;padding:32px 0 50px}.cs-facts{padding:18px}.cs-facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px}.cs-facts dt,.cs-facts dd{margin:0}.cs-prose{gap:31px}.cs-prose p{font-size:16px}.cs-back{margin-bottom:25px}.cs-next a{gap:12px}}
+@media(prefers-reduced-motion:reduce){.cs-card,.cs-mark svg,.cs-plus{transition:none}}
+</style></head>
+<body class="agentis-marketing cs-page" id="top"><header class="agentis-site-header" aria-label="Site header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html" aria-label="Agentis home">
+          <img src="assets/agentis-favicon.webp" alt="" width="26" height="26">
+          <span>AGENTIS</span>
+        </a>
+        <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="site-menu-lines" aria-hidden="true"></span></button>
+        <div class="site-navigation" id="site-navigation">
+          <nav class="site-nav-links" aria-label="Main navigation">
+            <a href="index.html#features">Product</a>
+            <a href="index.html#process">AI agents</a>
+            <button type="button" class="site-connect site-middle-cta" data-card-open="agentis-login-preview">Log in</button>
+            <a href="customers.html" aria-current="page">Customers</a>
+            <a href="pricing.html">Pricing</a>
+          </nav>
+        </div>
+      </div>
+    </header><main><div class="cs-sheet"><div class="cs-container"><div id="cs-index"><header class="cs-intro"><p class="cs-eyebrow">Customers</p><h1>See how teams resolve requests<br class="cs-desktop-break"> <span>with Agentis.</span></h1><p class="cs-intro-note">Eight example stories from different support workflows.</p></header><div class="cs-grid" id="stories"><a class="cs-card cs-featured" href="#nodal"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
                         <defs>
-                            <mask id="article-nodal-nodal-mask">
+                            <mask id="card-nodal-home-nodal-nodal-mask">
                                 <rect width="32" height="32" fill="white"/>
                                 <rect x="-5" y="14" width="40" height="4" fill="black" transform="rotate(-45 16 16)"/>
                             </mask>
                         </defs>
-                        <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="6" mask="url(#article-nodal-nodal-mask)"/>
+                        <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="6" mask="url(#card-nodal-home-nodal-nodal-mask)"/>
                         <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
-                    </svg>
-                </div>
-                <svg viewBox="0 0 75 36" width="75" height="36" class="logotype-svg" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <mask id="article-nodal-mask-nodal">
-                            <rect width="100%" height="100%" fill="white" />
-                            <rect x="-10" y="16" width="100" height="1.5" fill="black" transform="rotate(-45 28 18)" />
-                        </mask>
-                    </defs>
-                    <text x="0" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="23" letter-spacing="-0.03em" fill="currentColor" mask="url(#article-nodal-mask-nodal)">Nodal</text>
-                </svg>
-            </div></div><h2>Fewer interruptions during sprints.</h2><p>Routine access and issue questions can be resolved without pulling developers away from their planned work.</p><h3>The challenge</h3><p>Questions about access, issue status and sprint plans can interrupt engineers in the middle of their work.</p><h3>How Agentis helps</h3><p>Agentis checks the customer's context and relevant guidance, then prepares an answer. Requests involving a product defect stay available for a teammate to review.</p><h3>The outcome</h3><p>Customers get a clear next step, while the team can stay focused on development.</p></section><section class="story-article" id="upgrid"><div class="story-brand"><div class="logo-mark story-identity" aria-hidden="true">
-                <div class="svg-container_logomark">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="agentis-customer-upgrid-cut"><rect width="32" height="32" fill="white"/><path d="M10 20h10v10M20 10h10" fill="none" stroke="black" stroke-width="2.4"/></mask></defs><path d="M2 30V20h8V10h10V2h10v28Z" fill="currentColor" mask="url(#agentis-customer-upgrid-cut)"/></svg>
-                </div>
-                <svg viewBox="0 0 85 36" width="85" height="36" class="logotype-svg" xmlns="http://www.w3.org/2000/svg">
-                    <text x="0" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="22" letter-spacing="-0.02em" fill="currentColor">UpGrid</text>
-                </svg>
-            </div></div><h2>Less time spent on billing requests.</h2><p>Routine account questions can be answered while billing changes that need approval stay with the right person.</p><h3>The challenge</h3><p>Billing and account requests often require the same details to be checked again and again.</p><h3>How Agentis helps</h3><p>Agentis keeps customer details, the request and relevant policies in one conversation. Routine questions can receive a prepared response; billing changes that need approval remain visible to a teammate.</p><h3>The outcome</h3><p>Account support takes less repetitive work, and decisions stay connected to the customer's conversation.</p></section><section class="story-article" id="archer"><div class="story-brand"><div class="logo-mark story-identity" aria-hidden="true">
-                <div class="svg-container_logomark">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>Nodal</strong><span>Issue tracking</span></div><h2>Fewer interruptions during sprints.</h2><p>Routine access and issue questions can be resolved without pulling developers away from their planned work.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#reframe"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
                         <defs>
-                            <mask id="article-archer-archer-mask">
-                                <rect width="32" height="32" fill="white"/>
-                                <polygon points="16,14 24,28 8,28" fill="black"/>
-                                <rect x="0" y="21" width="32" height="3.5" fill="black"/>
-                            </mask>
-                        </defs>
-                        <path d="M 16 1 L 32 29 L 0 29 Z" fill="currentColor" mask="url(#article-archer-archer-mask)"/>
-                    </svg>
-                </div>
-                <svg viewBox="0 0 100 36" width="100" height="36" class="logotype-svg" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <mask id="article-archer-mask-archer">
-                            <rect width="100%" height="100%" fill="white" />
-                            <!-- Precision strikethrough cut across the bold typography -->
-                            <rect x="0" y="16.5" width="100%" height="1.5" fill="black" />
-                        </mask>
-                    </defs>
-                    <text x="0" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="21" letter-spacing="0.02em" fill="currentColor" mask="url(#article-archer-mask-archer)">ARCHER</text>
-                </svg>
-            </div></div><h2>Faster handoffs on urgent requests.</h2><p>The next teammate can take over with the priority and conversation history already in view.</p><h3>The challenge</h3><p>Urgent requests are harder to manage when priorities and conversation history live in different tools.</p><h3>How Agentis helps</h3><p>Agentis organizes the incoming request, prepares the first response and surfaces issues that need a person. The next teammate can see what has already happened.</p><h3>The outcome</h3><p>Urgent requests stay visible, and handoffs don't require starting from scratch.</p></section><section class="story-article" id="reframe"><div class="story-brand"><div class="logo-mark story-identity" aria-hidden="true">
-                <div class="svg-container_logomark">
-                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <mask id="article-reframe-reframe-cut">
+                            <mask id="card-reframe-home-reframe-reframe-cut">
                                 <rect width="32" height="32" fill="white"/>
                                 <polygon points="9,27 24,27 9,12" fill="black"/>
                                 <rect x="0" y="20" width="32" height="2" fill="black"/>
                             </mask>
                         </defs>
-                        <polygon points="2,30 30,30 2,2" fill="currentColor" mask="url(#article-reframe-reframe-cut)"/>
-                    </svg>
-                </div>
-                <svg viewBox="0 0 110 36" width="110" height="36" class="logotype-svg" xmlns="http://www.w3.org/2000/svg">
-                    <text x="0" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="21" letter-spacing="0.01em" fill="currentColor">ReFrame</text>
-                </svg>
-            </div></div><h2>More engineering time for the product.</h2><p>Recurring repository and agent questions can be handled without sending every request to engineering.</p><h3>The challenge</h3><p>Repeated questions about repository setup and agent sessions can pull developers away from their planned work.</p><h3>How Agentis helps</h3><p>Agentis finds the relevant guidance and prepares a troubleshooting response. More complex issues can be routed to engineering with the conversation and previous checks attached.</p><h3>The outcome</h3><p>Customers have a clearer route to a resolution, and engineers can spend more time on the work that requires them.</p></section><section class="story-article" id="looper"><div class="story-brand"><div class="logo-mark story-identity" aria-hidden="true">
-                <div class="svg-container_logomark" style="width: 2.8rem;">
-                    <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                        <polygon points="2,30 30,30 2,2" fill="currentColor" mask="url(#card-reframe-home-reframe-reframe-cut)"/>
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>ReFrame</strong><span>Developer tools</span></div><h2>More engineering time for the product.</h2><p>Handle recurring repository and agent questions without sending every request to engineering.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#upgrid"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="card-upgrid-agentis-story-upgrid-cut"><rect width="32" height="32" fill="white"/><path d="M10 20h10v10M20 10h10" fill="none" stroke="black" stroke-width="2.4"/></mask></defs><path d="M2 30V20h8V10h10V2h10v28Z" fill="currentColor" mask="url(#card-upgrid-agentis-story-upgrid-cut)"/></svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>UpGrid</strong><span>Account support</span></div><h2>Less time spent on billing requests.</h2><p>Answer routine account questions while keeping sensitive billing changes with the right person.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#archer"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="card-archer-home-archer-archer-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <polygon points="16,14 24,28 8,28" fill="black"/>
+                                <rect x="0" y="21" width="32" height="3.5" fill="black"/>
+                            </mask>
+                        </defs>
+                        <path d="M 16 1 L 32 29 L 0 29 Z" fill="currentColor" mask="url(#card-archer-home-archer-archer-mask)"/>
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>Archer</strong><span>Support operations</span></div><h2>Faster handoffs on urgent requests.</h2><p>Give the next teammate the priority and conversation history before they take over.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#vellar"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="card-vellar-vellar-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <rect x="0" y="14.5" width="32" height="1.5" fill="black"/>
+                            </mask>
+                        </defs>
+                        <g transform="translate(3, 5.5)" mask="url(#card-vellar-vellar-mask)">
+                            <path fill="currentColor" d="M5.07105 9.1772C5.44448 9.76298 6.30109 9.76298 6.67451 9.1772L11.5955 1.45792C11.998 0.826395 11.5436 0 10.7937 0H0.951838C0.201968 0 -0.252477 0.826393 0.15011 1.45791L5.07105 9.1772Z"/>
+                            <path fill="currentColor" d="M12.6734 20.5607C13.0468 21.1464 13.9035 21.1464 14.2769 20.5607L19.1978 12.8414C19.6004 12.2099 19.146 11.3835 18.3961 11.3835H8.5542C7.80434 11.3835 7.34989 12.2099 7.75248 12.8414L12.6734 20.5607Z"/>
+                            <path fill="currentColor" d="M19.3255 9.1772C19.6989 9.76298 20.5555 9.76298 20.9289 9.1772L25.8499 1.45792C26.2525 0.826395 25.798 0 25.0482 0H15.2063C14.4564 0 14.002 0.826393 14.4045 1.45791L19.3255 9.1772Z"/>
+                        </g>
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>Vellar</strong><span>Customer onboarding</span></div><h2>Help customers get started sooner.</h2><p>Guide customers through setup and direct exceptional cases to a teammate.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#polaris"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="card-polaris-polaris-cut">
+                                <rect width="32" height="32" fill="white"/>
+                                <circle cx="16" cy="16" r="4" fill="black"/>
+                            </mask>
+                        </defs>
+                        <path d="M 16 0 Q 16 16 32 16 Q 16 16 16 32 Q 16 16 0 16 Q 16 16 16 0 Z" fill="currentColor" mask="url(#card-polaris-polaris-cut)"/>
+                        <circle cx="16" cy="16" r="1.5" fill="currentColor"/>
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>Polaris</strong><span>Technical support</span></div><h2>Keep technical requests moving.</h2><p>Collect the right details before escalating an issue that needs investigation.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#looper"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
                         <g fill="currentColor">
                             <path d="M3.138 1.71a10.714 10.714 0 0 0 15.153 15.152l-3.536-3.536c-.558-.558-1.459-.53-2.169-.185A4.286 4.286 0 0 1 6.86 7.414c.345-.71.373-1.611-.185-2.169z"/>
                             <path d="M5 0h5.245c.758 0 1.485.301 2.02.837l6.898 6.898c.536.535.837 1.262.837 2.02V15zm9.643 0h3.214C19.041 0 20 .96 20 2.143v3.214z" opacity="0.3"/>
                         </g>
-                    </svg>
-                </div>
-                <svg viewBox="0 0 85 36" width="85" height="36" class="logotype-svg" xmlns="http://www.w3.org/2000/svg">
-                    <text x="0" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" letter-spacing="-0.03em" fill="currentColor">Looper</text>
-                </svg>
-            </div></div><h2>Less time repeating troubleshooting steps.</h2><p>Setup details and prior checks stay with each request, so customers don't have to explain the same issue again.</p><h3>The challenge</h3><p>Automation troubleshooting often starts with the same questions about setup, configuration and the last run.</p><h3>How Agentis helps</h3><p>Agentis gathers the details, checks available documentation and prepares guidance. When a deeper investigation is needed, the next teammate can work from the original conversation and findings.</p><h3>The outcome</h3><p>Your team can spend less time repeating intake questions and more time helping customers get their automations running.</p></section><a class="story-end" href="index.html#process">Explore the Agentis workflow →</a></main></body></html>
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>Looper</strong><span>Automation</span></div><h2>Less time repeating troubleshooting steps.</h2><p>Keep setup details and previous checks attached to each request.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a><a class="cs-card " href="#fourm"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 70 100" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(40,45)">
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.25" transform="translate(0,-20) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.5" transform="translate(-20,0) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.5" transform="translate(20,0) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="1.0" transform="translate(0,20) rotate(45)"/>
+                        </g>
+                    </svg></div></div><div class="cs-card-copy"><div class="cs-company"><strong>Fourm</strong><span>General support</span></div><h2>Keep everyday questions in one place.</h2><p>Bring customer conversations together so requests do not lose their context.</p><div class="cs-card-action"><span>Read story</span><span class="cs-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M11.995 19.005V5.005"/></svg></span></div></div></a></div></div><article class="cs-story" id="nodal" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">Nodal <span>·</span> Issue tracking</p><h1>Fewer interruptions during sprints.</h1><p class="cs-lede">Routine access and issue questions can be resolved without pulling developers away from their planned work.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="story-nodal-home-nodal-nodal-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <rect x="-5" y="14" width="40" height="4" fill="black" transform="rotate(-45 16 16)"/>
+                            </mask>
+                        </defs>
+                        <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="6" mask="url(#story-nodal-home-nodal-nodal-mask)"/>
+                        <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>Nodal</dd><dt>Support area</dt><dd>Issue tracking</dd><dt>Workflow</dt><dd>Access and permissions</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Questions about access, issue status and sprint plans can interrupt engineers in the middle of their work.</p></section><section><h2>How Agentis helps</h2><p>Agentis can check customer context and knowledge base guidance before drafting an answer. If the question reveals a product defect, it can route the request to the right team with the conversation and findings attached.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Access and permissions</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Knowledge base</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Engineering handoff</span></div></div></section><section><h2>The outcome</h2><p>The intended result is a clear next step for customers and fewer routine interruptions for developers.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#reframe"><div class="cs-next-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="next-nodal-home-reframe-reframe-cut">
+                                <rect width="32" height="32" fill="white"/>
+                                <polygon points="9,27 24,27 9,12" fill="black"/>
+                                <rect x="0" y="20" width="32" height="2" fill="black"/>
+                            </mask>
+                        </defs>
+                        <polygon points="2,30 30,30 2,2" fill="currentColor" mask="url(#next-nodal-home-reframe-reframe-cut)"/>
+                    </svg></div><div><p>ReFrame</p><h2>More engineering time for the product.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="reframe" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">ReFrame <span>·</span> Developer tools</p><h1>More engineering time for the product.</h1><p class="cs-lede">Handle recurring repository and agent questions without sending every request to engineering.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="story-reframe-home-reframe-reframe-cut">
+                                <rect width="32" height="32" fill="white"/>
+                                <polygon points="9,27 24,27 9,12" fill="black"/>
+                                <rect x="0" y="20" width="32" height="2" fill="black"/>
+                            </mask>
+                        </defs>
+                        <polygon points="2,30 30,30 2,2" fill="currentColor" mask="url(#story-reframe-home-reframe-reframe-cut)"/>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>ReFrame</dd><dt>Support area</dt><dd>Developer tools</dd><dt>Workflow</dt><dd>Repository setup</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Repeated questions about repository setup and agent sessions can pull developers away from planned work.</p></section><section><h2>How Agentis helps</h2><p>Agentis can find relevant setup guidance, assemble troubleshooting steps and prepare a response. Issues requiring engineering are escalated with the original conversation and previous checks.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Repository setup</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Technical support</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Engineering handoff</span></div></div></section><section><h2>The outcome</h2><p>Customers have a clearer path to resolution, while engineers can concentrate on issues that require their expertise.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#upgrid"><div class="cs-next-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="next-reframe-agentis-story-upgrid-cut"><rect width="32" height="32" fill="white"/><path d="M10 20h10v10M20 10h10" fill="none" stroke="black" stroke-width="2.4"/></mask></defs><path d="M2 30V20h8V10h10V2h10v28Z" fill="currentColor" mask="url(#next-reframe-agentis-story-upgrid-cut)"/></svg></div><div><p>UpGrid</p><h2>Less time spent on billing requests.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="upgrid" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">UpGrid <span>·</span> Account support</p><h1>Less time spent on billing requests.</h1><p class="cs-lede">Answer routine account questions while keeping sensitive billing changes with the right person.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="story-upgrid-agentis-story-upgrid-cut"><rect width="32" height="32" fill="white"/><path d="M10 20h10v10M20 10h10" fill="none" stroke="black" stroke-width="2.4"/></mask></defs><path d="M2 30V20h8V10h10V2h10v28Z" fill="currentColor" mask="url(#story-upgrid-agentis-story-upgrid-cut)"/></svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>UpGrid</dd><dt>Support area</dt><dd>Account support</dd><dt>Workflow</dt><dd>Billing</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Billing and account requests often involve checking the same details again and again. Refunds and account changes may also require approval.</p></section><section><h2>How Agentis helps</h2><p>Agentis can gather the relevant invoice details, check policy and prepare a response or action. When a request exceeds the approved limit, it stays in review with the evidence attached.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Billing</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Refund policy</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Human review</span></div></div></section><section><h2>The outcome</h2><p>Account support can take less repetitive work while important financial decisions remain under human control.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#archer"><div class="cs-next-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="next-upgrid-home-archer-archer-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <polygon points="16,14 24,28 8,28" fill="black"/>
+                                <rect x="0" y="21" width="32" height="3.5" fill="black"/>
+                            </mask>
+                        </defs>
+                        <path d="M 16 1 L 32 29 L 0 29 Z" fill="currentColor" mask="url(#next-upgrid-home-archer-archer-mask)"/>
+                    </svg></div><div><p>Archer</p><h2>Faster handoffs on urgent requests.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="archer" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">Archer <span>·</span> Support operations</p><h1>Faster handoffs on urgent requests.</h1><p class="cs-lede">Give the next teammate the priority and conversation history before they take over.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="story-archer-home-archer-archer-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <polygon points="16,14 24,28 8,28" fill="black"/>
+                                <rect x="0" y="21" width="32" height="3.5" fill="black"/>
+                            </mask>
+                        </defs>
+                        <path d="M 16 1 L 32 29 L 0 29 Z" fill="currentColor" mask="url(#story-archer-home-archer-archer-mask)"/>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>Archer</dd><dt>Support area</dt><dd>Support operations</dd><dt>Workflow</dt><dd>Triage</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Urgent requests become harder to manage when the priority, owner and previous conversation are spread across tools.</p></section><section><h2>How Agentis helps</h2><p>Agentis can categorize incoming requests, flag urgency and prepare an initial response. Escalated requests carry the conversation history and investigation notes to the assigned teammate.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Triage</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Urgent requests</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Team assignment</span></div></div></section><section><h2>The outcome</h2><p>The team can respond with context rather than reconstructing the issue from scratch.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#vellar"><div class="cs-next-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="next-archer-vellar-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <rect x="0" y="14.5" width="32" height="1.5" fill="black"/>
+                            </mask>
+                        </defs>
+                        <g transform="translate(3, 5.5)" mask="url(#next-archer-vellar-mask)">
+                            <path fill="currentColor" d="M5.07105 9.1772C5.44448 9.76298 6.30109 9.76298 6.67451 9.1772L11.5955 1.45792C11.998 0.826395 11.5436 0 10.7937 0H0.951838C0.201968 0 -0.252477 0.826393 0.15011 1.45791L5.07105 9.1772Z"/>
+                            <path fill="currentColor" d="M12.6734 20.5607C13.0468 21.1464 13.9035 21.1464 14.2769 20.5607L19.1978 12.8414C19.6004 12.2099 19.146 11.3835 18.3961 11.3835H8.5542C7.80434 11.3835 7.34989 12.2099 7.75248 12.8414L12.6734 20.5607Z"/>
+                            <path fill="currentColor" d="M19.3255 9.1772C19.6989 9.76298 20.5555 9.76298 20.9289 9.1772L25.8499 1.45792C26.2525 0.826395 25.798 0 25.0482 0H15.2063C14.4564 0 14.002 0.826393 14.4045 1.45791L19.3255 9.1772Z"/>
+                        </g>
+                    </svg></div><div><p>Vellar</p><h2>Help customers get started sooner.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="vellar" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">Vellar <span>·</span> Customer onboarding</p><h1>Help customers get started sooner.</h1><p class="cs-lede">Guide customers through setup and direct exceptional cases to a teammate.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="story-vellar-vellar-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <rect x="0" y="14.5" width="32" height="1.5" fill="black"/>
+                            </mask>
+                        </defs>
+                        <g transform="translate(3, 5.5)" mask="url(#story-vellar-vellar-mask)">
+                            <path fill="currentColor" d="M5.07105 9.1772C5.44448 9.76298 6.30109 9.76298 6.67451 9.1772L11.5955 1.45792C11.998 0.826395 11.5436 0 10.7937 0H0.951838C0.201968 0 -0.252477 0.826393 0.15011 1.45791L5.07105 9.1772Z"/>
+                            <path fill="currentColor" d="M12.6734 20.5607C13.0468 21.1464 13.9035 21.1464 14.2769 20.5607L19.1978 12.8414C19.6004 12.2099 19.146 11.3835 18.3961 11.3835H8.5542C7.80434 11.3835 7.34989 12.2099 7.75248 12.8414L12.6734 20.5607Z"/>
+                            <path fill="currentColor" d="M19.3255 9.1772C19.6989 9.76298 20.5555 9.76298 20.9289 9.1772L25.8499 1.45792C26.2525 0.826395 25.798 0 25.0482 0H15.2063C14.4564 0 14.002 0.826393 14.4045 1.45791L19.3255 9.1772Z"/>
+                        </g>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>Vellar</dd><dt>Support area</dt><dd>Customer onboarding</dd><dt>Workflow</dt><dd>Getting started</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Customers who get stuck during initial setup often need clarification on a small but important step. Repeated questions can slow down both onboarding and support.</p></section><section><h2>How Agentis helps</h2><p>Agentis can consult setup guidance and draft a response for the customer’s situation. A request involving an unusual configuration can be handed over with the original question and steps already attempted.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Getting started</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>How-to questions</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Knowledge base</span></div></div></section><section><h2>The outcome</h2><p>Customers can move forward with a useful next step, while the team focuses on onboarding cases that need personal attention.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#polaris"><div class="cs-next-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="next-vellar-polaris-cut">
+                                <rect width="32" height="32" fill="white"/>
+                                <circle cx="16" cy="16" r="4" fill="black"/>
+                            </mask>
+                        </defs>
+                        <path d="M 16 0 Q 16 16 32 16 Q 16 16 16 32 Q 16 16 0 16 Q 16 16 16 0 Z" fill="currentColor" mask="url(#next-vellar-polaris-cut)"/>
+                        <circle cx="16" cy="16" r="1.5" fill="currentColor"/>
+                    </svg></div><div><p>Polaris</p><h2>Keep technical requests moving.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="polaris" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">Polaris <span>·</span> Technical support</p><h1>Keep technical requests moving.</h1><p class="cs-lede">Collect the right details before escalating an issue that needs investigation.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="story-polaris-polaris-cut">
+                                <rect width="32" height="32" fill="white"/>
+                                <circle cx="16" cy="16" r="4" fill="black"/>
+                            </mask>
+                        </defs>
+                        <path d="M 16 0 Q 16 16 32 16 Q 16 16 16 32 Q 16 16 0 16 Q 16 16 16 0 Z" fill="currentColor" mask="url(#story-polaris-polaris-cut)"/>
+                        <circle cx="16" cy="16" r="1.5" fill="currentColor"/>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>Polaris</dd><dt>Support area</dt><dd>Technical support</dd><dt>Workflow</dt><dd>Troubleshooting</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Technical requests can arrive without the error message, affected environment or steps needed to reproduce a problem.</p></section><section><h2>How Agentis helps</h2><p>Agentis can ask for missing details, check documented troubleshooting steps and consolidate the findings. If the issue persists, the support team receives the request with that context in place.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Troubleshooting</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Bug reports</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Triage</span></div></div></section><section><h2>The outcome</h2><p>Better-prepared requests can make the next investigation more focused and reduce unnecessary back-and-forth.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#looper"><div class="cs-next-mark"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                        <g fill="currentColor">
+                            <path d="M3.138 1.71a10.714 10.714 0 0 0 15.153 15.152l-3.536-3.536c-.558-.558-1.459-.53-2.169-.185A4.286 4.286 0 0 1 6.86 7.414c.345-.71.373-1.611-.185-2.169z"/>
+                            <path d="M5 0h5.245c.758 0 1.485.301 2.02.837l6.898 6.898c.536.535.837 1.262.837 2.02V15zm9.643 0h3.214C19.041 0 20 .96 20 2.143v3.214z" opacity="0.3"/>
+                        </g>
+                    </svg></div><div><p>Looper</p><h2>Less time repeating troubleshooting steps.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="looper" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">Looper <span>·</span> Automation</p><h1>Less time repeating troubleshooting steps.</h1><p class="cs-lede">Keep setup details and previous checks attached to each request.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                        <g fill="currentColor">
+                            <path d="M3.138 1.71a10.714 10.714 0 0 0 15.153 15.152l-3.536-3.536c-.558-.558-1.459-.53-2.169-.185A4.286 4.286 0 0 1 6.86 7.414c.345-.71.373-1.611-.185-2.169z"/>
+                            <path d="M5 0h5.245c.758 0 1.485.301 2.02.837l6.898 6.898c.536.535.837 1.262.837 2.02V15zm9.643 0h3.214C19.041 0 20 .96 20 2.143v3.214z" opacity="0.3"/>
+                        </g>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>Looper</dd><dt>Support area</dt><dd>Automation</dd><dt>Workflow</dt><dd>Automation setup</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>Automation troubleshooting often starts with the same questions about configuration, setup and the last run.</p></section><section><h2>How Agentis helps</h2><p>Agentis can gather the relevant details, check available documentation and prepare guidance. If deeper investigation is needed, the next teammate can use the original conversation and findings.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Automation setup</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Troubleshooting</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Conversation history</span></div></div></section><section><h2>The outcome</h2><p>Support can spend less time repeating intake questions and more time helping customers get their automations running.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#fourm"><div class="cs-next-mark"><svg viewBox="0 0 70 100" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(40,45)">
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.25" transform="translate(0,-20) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.5" transform="translate(-20,0) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.5" transform="translate(20,0) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="1.0" transform="translate(0,20) rotate(45)"/>
+                        </g>
+                    </svg></div><div><p>Fourm</p><h2>Keep everyday questions in one place.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article><article class="cs-story" id="fourm" hidden>
+<div class="cs-story-head"><a class="cs-back" href="#stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg> All stories</a><div class="cs-story-lead"><div><p class="cs-eyebrow">Fourm <span>·</span> General support</p><h1>Keep everyday questions in one place.</h1><p class="cs-lede">Bring customer conversations together so requests do not lose their context.</p></div><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 70 100" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(40,45)">
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.25" transform="translate(0,-20) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.5" transform="translate(-20,0) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="0.5" transform="translate(20,0) rotate(45)"/>
+                            <rect x="-9" y="-9" width="18" height="18" rx="2.5" fill="currentColor" opacity="1.0" transform="translate(0,20) rotate(45)"/>
+                        </g>
+                    </svg></div></div></div></div>
+<div class="cs-reading"><aside class="cs-facts"><h2>About this story</h2><dl><dt>Company</dt><dd>Fourm</dd><dt>Support area</dt><dd>General support</dd><dt>Workflow</dt><dd>General support</dd></dl><div class="cs-fact-note">An example support workflow, not a measured customer result.</div></aside><div class="cs-prose"><section><h2>The challenge</h2><p>When customers contact support through different channels, routine questions and follow-ups can become separated from the context a teammate needs.</p></section><section><h2>How Agentis helps</h2><p>Agentis can bring incoming messages into the shared queue, categorize them and prepare responses from available guidance. A teammate can take over any conversation with its past messages intact.</p><div class="cs-workflow"><h3>In the workspace</h3><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>General support</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Shared queue</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg><span>Conversation history</span></div></div></section><section><h2>The outcome</h2><p>The team can maintain a consistent response across channels without requiring a customer to repeat their question.</p></section></div></div>
+<div class="cs-next"><span>Next story</span><a href="#nodal"><div class="cs-next-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <mask id="next-fourm-home-nodal-nodal-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <rect x="-5" y="14" width="40" height="4" fill="black" transform="rotate(-45 16 16)"/>
+                            </mask>
+                        </defs>
+                        <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="6" mask="url(#next-fourm-home-nodal-nodal-mask)"/>
+                        <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+                    </svg></div><div><p>Nodal</p><h2>Fewer interruptions during sprints.</h2></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></article></div></div>
+<section class="agentis-close" aria-labelledby="agentis-close-title"><div class="agentis-container"><h2 id="agentis-close-title">Start resolving requests<span> faster with Agentis.</span></h2><a class="close-cta-btn" href="pricing.html"><span class="close-cta-label">Choose a plan</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></a></div></section></main><footer class="footer agentis-footer">
+  <div class="container">
+    <div class="agentis-footer-grid">
+      <div class="agentis-footer-brand"><a class="agentis-footer-logo" href="index.html"><img src="assets/agentis-favicon.webp" alt="" width="28" height="28"> AGENTIS</a><p>AI customer support with your team in control.</p></div>
+      <nav aria-label="Product footer"><h2>Product</h2><a href="index.html#features">Features</a><a href="index.html#process">Workflow</a><a href="pricing.html">Pricing</a></nav>
+      <nav aria-label="Customers footer"><h2>Customers</h2><a href="customers.html">All stories</a><a href="customers.html#nodal">Nodal</a><a href="customers.html#reframe">ReFrame</a><a href="customers.html#looper">Looper</a></nav>
+    </div>
+    <div class="agentis-footer-bottom"><span>© 2026 Agentis</span><a href="#top">Back to top</a></div>
+  </div>
+</footer><dialog id="agentis-card-dialog" class="card-detail-dialog" aria-labelledby="card-dialog-title"><button class="card-dialog-close" type="button" aria-label="Close details"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="card-dialog-content"></div></dialog><template id="agentis-login-preview"><h2 id="card-dialog-title">Log in</h2><p class="dialog-intro">Account login is not connected in this preview.</p></template>
+<script>(()=>{const d=document.getElementById('agentis-card-dialog'),body=d.querySelector('.card-dialog-content'),close=d.querySelector('.card-dialog-close');document.addEventListener('click',e=>{const b=e.target.closest('[data-card-open]');if(!b)return;const t=document.getElementById(b.dataset.cardOpen);if(!t)return;body.replaceChildren(t.content.cloneNode(true));if(!d.open)d.showModal();close.focus();});close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>body.replaceChildren());})();</script><script>(()=>{const header=document.querySelector('.agentis-site-header'),toggle=header.querySelector('.site-menu-toggle'),label=toggle.firstElementChild,nav=header.querySelector('.site-navigation');const setOpen=open=>{toggle.setAttribute('aria-expanded',String(open));label.textContent=open?'Close':'Menu';header.classList.toggle('is-open',open)};toggle.addEventListener('click',()=>setOpen(toggle.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a,button'))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('is-open')){setOpen(false);toggle.focus()}});document.addEventListener('click',e=>{if(!header.contains(e.target)&&header.classList.contains('is-open'))setOpen(false)});})();</script>
+<script>(()=>{const index=document.getElementById('cs-index'),stories=[...document.querySelectorAll('.cs-story')];function route(scroll){const id=location.hash.slice(1),active=stories.find(s=>s.id===id);index.hidden=!!active;stories.forEach(s=>s.hidden=s!==active);document.title=active?active.querySelector('h1').textContent+' — Agentis':'Customers — Agentis';if(scroll)requestAnimationFrame(()=>window.scrollTo({top:id==='stories'?Math.max(0,document.querySelector('.cs-grid').getBoundingClientRect().top+scrollY-122):0,behavior:'instant'}));}window.addEventListener('hashchange',()=>route(true));route(!!location.hash);})();</script></body></html>
