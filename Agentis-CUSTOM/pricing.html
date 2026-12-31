@@ -8,6 +8,7 @@
 <title>Pricing — Agentis</title>
 <link rel="icon" href="assets/agentis-favicon.png" type="image/png">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap">
+<link rel="stylesheet" href="page-tokens.css">
 <style>
 /* Hide only the browser page scrollbar; scrolling remains enabled. */
 html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
@@ -268,7 +269,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .ag-login:hover { color: rgb(255, 255, 255); filter: brightness(1.08); }
 .ag-sheet { margin: 0 var(--gutter-frame) var(--gutter-frame); background: var(--color-paper); }
 .ag-intro, .ag-plans, .ag-compare, .ag-faq, .ag-close-inner { width: min(1120px, 100% - 64px); margin-inline: auto; }
-.ag-intro { padding: 72px 0px 8px; }
+.ag-intro { padding: var(--page-top-spacing) 0px 8px; }
 .ag-intro h1, .compare-lead h2, .ag-faq h2, .ag-close h2 { font-weight: 500; letter-spacing: -0.032em; line-height: 1.22; text-wrap: balance; }
 .ag-intro h1 { max-width: 18em; font-size: clamp(32px, 3.4vw, 42px); color: var(--color-indigo); }
 .ag-intro h1 span, .compare-lead h2 span, .ag-faq h2 span { color: rgb(85, 85, 85); font-weight: 500; }
@@ -374,7 +375,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
   .ag-nav a, .ag-login { justify-self: start; text-align: left; padding: 12px 0px; border-bottom: 1px solid rgb(222, 221, 217); font-size: 17px; }
   .ag-login { margin-top: 12px; border-bottom: 0px; }
   .ag-intro, .ag-plans, .ag-compare, .ag-faq, .ag-close-inner { width: min(1120px, 100% - 40px); }
-  .ag-intro { padding-top: 40px; }
+  .ag-intro { padding-top: var(--page-top-spacing); }
   .ag-plans { grid-template-columns: 1fr; width: min(520px, 100% - 40px); margin-bottom: 56px; }
   .plan-summary, .plan-price { min-height: 0px; }
   .ag-close-inner, .ag-footer-grid { display: grid; grid-template-columns: 1fr; }
