@@ -6048,8 +6048,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-page .ab-about{background:var(--ag-paper)}
 .agentis-marketing.ab-page:not(.st-page) main>.ab-about.ab-about{padding-top:0!important;padding-inline:var(--ag-content-gutter)!important}
 .ab-page .ab-about>.agentis-container,
-.ab-page .agentis-close>.agentis-container,
 .ab-page .agentis-footer>.container{box-sizing:border-box;width:100%;max-width:1120px;margin-inline:auto;padding-inline:0}
+.ab-page .agentis-close>.agentis-container{box-sizing:border-box;width:100%;max-width:1120px;margin-inline:auto;padding-inline:0;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2.8rem}
+.ab-page .agentis-close h2{max-width:none;text-align:center}
 
 .ab-banner{
   height:clamp(180px,22vw,280px);margin-inline:calc(var(--ag-content-gutter) * -1);
