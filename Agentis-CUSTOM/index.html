@@ -31,10 +31,12 @@
 <link rel="stylesheet" href="mobile-nav.css">
 
 <style id="homepage-preview-responsive">
+.agentis-marketing #process .wf-canvas-viewport{display:contents}
 @media(max-width:68em){
- /* One desktop layout, scaled as a whole, just like the hero. The stage is the swipe viewport. */
- .agentis-marketing #process .wf-stage{width:100%;min-width:0;max-width:100%;margin-inline:0;padding:clamp(1rem,2.2vw,2.4rem);--workflow-panel-height:60rem;--workflow-preview-scale:.84;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;overscroll-behavior-inline:contain;touch-action:pan-x pan-y}
- .agentis-marketing #process .wf-stage::-webkit-scrollbar{display:none}
+ /* Keep the desktop UI at a readable scale inside the mobile visual frame. */
+ .agentis-marketing #process .wf-stage{display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);box-sizing:border-box;width:100%;min-width:0;max-width:100%;height:min(52rem,84vw);margin-inline:0;padding:clamp(1rem,2.2vw,2.4rem);--workflow-panel-height:60rem;--workflow-preview-scale:.84;overflow:hidden!important;border-radius:1rem}
+ .agentis-marketing #process .wf-canvas-viewport{display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;box-sizing:border-box;overflow:auto;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:.65rem;background:#fff}
+ .agentis-marketing #process .wf-canvas-viewport::-webkit-scrollbar{display:none}
  .agentis-marketing #process .wf-panel{position:relative;box-sizing:border-box;zoom:var(--workflow-preview-scale)!important;width:100rem!important;min-width:100rem!important;max-width:100rem!important;height:60rem!important;min-height:60rem!important;max-height:60rem!important;overflow:hidden!important;transform:none!important;margin:0!important;border-radius:.8rem}
  .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue){position:relative!important;inset:auto!important;box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:none!important;height:100%!important;min-height:0!important;max-height:none!important;zoom:1!important;transform:none!important;margin:0!important;overflow:hidden!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .agentis-marketing #process .wf-panel>:is(.wf-sheet,.app-queue)>.app-header{flex:0 0 4.4rem;min-height:4.4rem;height:4.4rem;flex-wrap:nowrap;overflow:hidden;white-space:nowrap}
@@ -56,7 +58,7 @@
  .agentis-marketing .benefits:not(.is-near-viewport) .svg-container *{animation-play-state:paused!important}
 }
 @media(max-width:56em){
- .agentis-marketing #process .wf-stage{--workflow-preview-scale:.72}
+ .agentis-marketing #process .wf-stage{--workflow-preview-scale:.72;height:auto;aspect-ratio:1 / 1;max-height:44rem;padding:1.2rem}
 }
 </style>
 <style id="mobile-trust-logo-sizing">
@@ -1166,6 +1168,7 @@
     <h2 class="section-head">See Agentis handle a request.<span> Follow the work it does and what your team reviews.</span></h2>
 
     <div class="wf-stage" id="workflow-product-viewport" role="region" aria-label="Workflow product preview">
+      <div class="wf-canvas-viewport">
 
       <!-- ===== PANEL 1: INCOMING REQUEST ===== -->
       <div class="wf-panel is-active" aria-hidden="false">
@@ -1614,6 +1617,7 @@
         </div>
       </div>
 
+      </div><!-- /wf-canvas-viewport -->
           </div><!-- /wf-stage -->
     
 
@@ -1901,7 +1905,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 <script>document.addEventListener('click',e=>{const b=e.target.closest('[data-review-agent]');if(!b)return;const sheet=b.closest('.wf-sheet-review'),panel=b.closest('.review-agent');if(!sheet||!panel)return;const action=b.dataset.reviewAgent;if(action==='close'){sheet.classList.remove('ra-expanded','ra-minimized');sheet.classList.add('ra-closed')}else if(action==='expand'){sheet.classList.remove('ra-minimized');sheet.classList.toggle('ra-expanded')}else if(action==='minimize'){sheet.classList.remove('ra-expanded');sheet.classList.toggle('ra-minimized')}else if(action==='approve'||action==='correct'){const ok=action==='approve';panel.querySelector('.ra-wait strong').textContent=ok?'Approved for refund':'Needs correction';panel.querySelector('.ra-footer-status').textContent=ok?'Approved (demo)':'Correction requested';panel.dataset.reviewState=action;panel.querySelectorAll('.ra-footer button').forEach(btn=>btn.disabled=true)}});</script>
 <script src="mobile-nav.js" defer></script>
 <script>
-(()=>{const root=document.querySelector('#process'),stage=root?.querySelector('.wf-stage'),mq=matchMedia('(max-width:68em)');if(stage){let selected=root.querySelector('.wf-tab.is-active');root.querySelectorAll('.wf-tab').forEach(tab=>{const reset=()=>{if(tab!==selected){selected=tab;if(mq.matches)stage.scrollLeft=0}};['click','focus','mouseenter'].forEach(event=>tab.addEventListener(event,reset))})}
+(()=>{const root=document.querySelector('#process'),stage=root?.querySelector('.wf-canvas-viewport'),mq=matchMedia('(max-width:68em)');if(stage){let selected=root.querySelector('.wf-tab.is-active');root.querySelectorAll('.wf-tab').forEach(tab=>{const reset=()=>{if(tab!==selected){selected=tab;if(mq.matches){stage.scrollLeft=0;stage.scrollTop=0}}};['click','focus','mouseenter'].forEach(event=>tab.addEventListener(event,reset))})}
 const benefits=document.querySelector('.benefits');if(benefits){if('IntersectionObserver'in window){new IntersectionObserver(entries=>{entries.forEach(e=>e.target.classList.toggle('is-near-viewport',e.isIntersecting))},{rootMargin:'200px'}).observe(benefits)}else benefits.classList.add('is-near-viewport')}
 })();
 </script>
