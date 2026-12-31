@@ -6100,7 +6100,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-team a{display:grid;place-items:center;width:3.4rem;height:3.4rem;border:0.1rem solid #ffffff40;border-radius:0.8rem;color:#fff;pointer-events:auto;transition:background .2s}
 .ab-team a:hover,.ab-team a:focus-visible{background:#a064ff;border-color:#a064ff}
 .ab-team a svg{width:1.6rem;height:1.6rem}
-@media(hover:hover) and (min-width:90.1rem){
+@media(hover:hover) and (min-width:56.3125rem){
   .ab-team:has(li:hover) li{flex-grow:1}
   .ab-team:has(li:hover) li .ab-info{opacity:0;visibility:hidden;transition-delay:0s}
   .ab-team:has(li:hover) li:hover{flex-grow:4}
@@ -6111,16 +6111,18 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-page .ab-about .ab-intro{box-sizing:border-box;width:100%;max-width:none;margin-inline:0;text-align:left}
 .ab-page .ab-about .ab-intro :is(h1,p){margin-inline:0!important}
 
-@media(max-width:90rem){
+@media(max-width:56.25rem){
   .ab-banner{height:clamp(14rem,34vw,20rem)}
   .ab-why-row{grid-template-columns:minmax(0,1fr);gap:3.2rem}
-  .ab-work{grid-template-columns:minmax(0,1fr);gap:0;padding:0}
-  .ab-work article{align-items:stretch;padding:3.2rem 2.8rem;border-right:0;border-bottom:0.1rem solid #eeedea}
-  .ab-work article:last-child{border-bottom:0}
-  .ab-work .ab-iso{width:min(18rem,64%);height:auto;margin:1.6rem auto}
-  .ab-page .ab-work .quadrant-title{min-height:0}
   .ab-team{height:auto;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
   .ab-team li,.ab-team li:has(:checked){flex:0 0 min(80%,32rem);aspect-ratio:4/5;scroll-snap-align:start}
   .ab-team li .ab-info{opacity:1;visibility:visible;padding:8rem 1.8rem 1.8rem;transition:none}
   .ab-team strong{font-size:2.2rem}
+}
+@media(max-width:50rem){
+  .ab-work{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .ab-work::-webkit-scrollbar{display:none}
+  .ab-work article{flex:0 0 100%;scroll-snap-align:start;border-right:0.1rem solid #eeedea;border-bottom:0}
+  .ab-work article:last-child{border-right:0}
+  .ab-work .ab-iso{margin-inline:auto}
 }
