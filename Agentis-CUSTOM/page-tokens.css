@@ -76,3 +76,6 @@
   --page-top-spacing: 72px;
  }
 }
+
+/* Content width for every subpage (matches Pricing). */
+:root { --ag-content-width: 1120px; }
