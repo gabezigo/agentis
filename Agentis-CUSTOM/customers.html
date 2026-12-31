@@ -191,6 +191,11 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
 .cs-grid-heading{display:flex;align-items:center;justify-content:flex-start;gap:var(--space-md);margin-bottom:var(--space-md)}
 .cs-filter-scroll{max-width:100%;min-width:0;overflow-x:auto;scrollbar-width:none;padding:2px}
 .cs-filter-scroll::-webkit-scrollbar{display:none}
+.cs-intro.cs-intro-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:var(--space-md);margin-bottom:var(--space-lg)}
+.cs-intro-copy{min-width:0}
+.cs-intro-row .cs-filters button{padding-inline:var(--space-xs)}
+@media(max-width:1050px){.cs-intro.cs-intro-row{grid-template-columns:minmax(0,1fr);align-items:start;gap:var(--space-md)}.cs-intro-row .cs-filter-scroll{justify-self:start;max-width:100%}}
+
 .cs-filters{display:flex;align-items:center;gap:calc(var(--space-xs)/2);width:max-content;padding:calc(var(--space-xs)/2);background:var(--white);border:1px solid #e1e1e4;border-radius:var(--radius-xs);box-shadow:0 2px 8px #25231f0a,0 17px 36px -22px #25231f30}
 .cs-filters button{border:0;background:transparent;color:var(--cs-muted);font:500 var(--font-sm)/1.35 Satoshi,sans-serif;white-space:nowrap;padding:var(--space-xs) var(--space-sm);border-radius:calc(var(--radius-xs)/2);cursor:pointer}
 .cs-filters button[aria-pressed=true]{color:var(--cs-indigo);background:#ededf0}
@@ -220,7 +225,7 @@ html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
           </nav>
         </div>
       </div>
-    </header><main><div class="cs-sheet"><div class="cs-container"><div id="cs-index"><header class="cs-intro"><span class="cs-label">Customers</span><h1>Support teams that made the switch. <span>More time for customers.</span></h1></header><header class="cs-grid-heading"><div class="cs-filter-scroll"><div class="cs-filters" role="group" aria-label="Filter customer stories"><button type="button" data-filter="all" aria-pressed="true">All stories</button><button type="button" data-filter="technical" aria-pressed="false">Technical support</button><button type="button" data-filter="account" aria-pressed="false">Account &amp; billing</button><button type="button" data-filter="operations" aria-pressed="false">Support operations</button></div></div></header><div class="cs-grid" id="stories"><a class="cs-card" data-category="technical" href="#nodal"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    </header><main><div class="cs-sheet"><div class="cs-container"><div id="cs-index"><header class="cs-intro cs-intro-row"><div class="cs-intro-copy"><span class="cs-label">Customers</span><h1>Support teams that made the switch. <span>More time for customers.</span></h1></div><div class="cs-filter-scroll"><div class="cs-filters" role="group" aria-label="Filter customer stories"><button type="button" data-filter="all" aria-pressed="true">All stories</button><button type="button" data-filter="technical" aria-pressed="false">Technical support</button><button type="button" data-filter="account" aria-pressed="false">Account &amp; billing</button><button type="button" data-filter="operations" aria-pressed="false">Support operations</button></div></div></header><div class="cs-grid" id="stories"><a class="cs-card" data-category="technical" href="#nodal"><div class="cs-art" aria-hidden="true"><div class="cs-mark"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
                         <defs>
                             <mask id="card-nodal-home-nodal-nodal-mask">
                                 <rect width="32" height="32" fill="white"/>
