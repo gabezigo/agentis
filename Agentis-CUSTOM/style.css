@@ -7807,3 +7807,15 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-chart-head h4{font-weight:600}
 .agentis-marketing #process .wf-sheet-learning .learning-chart-plot{min-height:20rem}
 .agentis-marketing #process .wf-sheet-learning .learning-detail-head>span:first-child{font-weight:600}
+
+/* Final measured correction: keep the review editor visible without reducing text. */
+.agentis-marketing #process .wf-sheet-review .review-list{gap:1.15rem}
+.agentis-marketing #process .wf-sheet-review .review-list .ag-composer[data-composer="review"]{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:.7rem 1rem;gap:.9rem;margin-top:auto;min-height:4.4rem}
+.agentis-marketing #process .wf-sheet-review .review-list .ag-composer[data-composer="review"] textarea{height:2.4rem;min-height:2.4rem;line-height:2.4rem}
+.agentis-marketing #process .wf-sheet-review .review-list .ag-composer[data-composer="review"] .ag-mode{display:none}
+.agentis-marketing #process .wf-sheet-review .review-list .ag-composer[data-composer="review"] .ag-tools-spacer{display:none}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .agentis-assigned.ag-portrait{background-size:200% 200%!important;background-repeat:no-repeat!important}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .ag-portrait-priya{background-position:100% 0!important}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .ag-portrait-marcus{background-position:0 100%!important}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .ag-portrait-elena{background-position:100% 100%!important}
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .ag-portrait-daniel{background-position:0 0!important}
