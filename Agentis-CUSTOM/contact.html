@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Contact Agentis about product support, sales, the AI agent, integrations, or security.">
-<title>Contact | Agentis</title>
+<title>Contact — Agentis</title>
 <link rel="icon" href="assets/agentis-favicon.webp" type="image/webp">
 <link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,38 +40,26 @@
     <div class="agentis-container">
       <div class="ct-col">
 <h1 class="section-head">Talk with the team.</h1>
-<nav class="ct-routes" aria-label="Contact topics">
-<a href="#sales"><strong>Sales</strong><span>Seats, plans, and setup.</span></a>
-<a href="#support"><strong>Product support</strong><span>Queue, inbox, or conversation help.</span></a>
-<a href="#agent"><strong>AI agent</strong><span>What it answers and what your team keeps.</span></a>
-<a href="#integrations"><strong>Integrations</strong><span>Email, chat, and calls.</span></a>
-<a href="#security"><strong>Security</strong><span>Access and reply review.</span></a>
-<a href="#partnerships"><strong>Partnerships</strong><span>Customer stories and product tie-ins.</span></a>
-</nav>
-<div class="ct-panel" id="ct-form">
-          <h2>Contact Agentis</h2>
-          <p class="ct-intro">Name, work email, and what you want to talk about.</p>
-          <form class="ct-form" id="contact-form">
-            <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
-            <label>Work email<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
-            <label>Company<input name="company" autocomplete="organization" placeholder="Company"></label>
-            <label>Topic
-              <select name="topic" required>
-                <option value="">Select a topic</option>
-                <option>Product support</option>
-                <option>Sales</option>
-                <option>AI agent</option>
-                <option>Integrations</option>
-                <option>Security</option>
-                <option>Partnerships</option>
-              </select>
-            </label>
-            <label class="wide">Message<textarea name="message" required placeholder="The queue, the customer, or the question."></textarea></label>
-            <div class="ct-bottom">
-              <button class="ct-send" type="button">Send message</button>
-            </div>
-          </form>
-        </div>
+<form class="ct-window">
+<fieldset class="ct-side"><legend>Route to</legend>
+<label id="sales"><input type="radio" name="topic" value="Sales" checked><span>Sales</span></label>
+<label id="support"><input type="radio" name="topic" value="Product support"><span>Product support</span></label>
+<label id="agent"><input type="radio" name="topic" value="AI agent"><span>AI agent</span></label>
+<label id="integrations"><input type="radio" name="topic" value="Integrations"><span>Integrations</span></label>
+<label id="security"><input type="radio" name="topic" value="Security"><span>Security</span></label>
+<label id="partnerships"><input type="radio" name="topic" value="Partnerships"><span>Partnerships</span></label>
+</fieldset>
+<div class="ct-ticket">
+<div class="ct-bar"><img src="assets/agentis-favicon.webp" alt="" width="16" height="16"><strong>Agentis</strong><span>New ticket</span></div>
+<div class="ct-fields">
+<label>From<input name="name" autocomplete="name" placeholder="Your name"></label>
+<label>Email<input name="email" type="email" autocomplete="email" placeholder="you@company.com"></label>
+<label>Company<input name="company" autocomplete="organization" placeholder="Company"></label>
+</div>
+<div class="ct-composer"><textarea name="message" aria-label="Message" placeholder="The queue, the customer, or the question."></textarea>
+<button class="ct-send" type="button" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
+</div>
+</form>
 <nav class="ct-links" aria-label="Also on this site">
             <a href="status.html"><span class="ct-link-copy"><strong>System status</strong><span>Queue, inbox, chat, email, calls, and the agent.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
             <a href="customers.html"><span class="ct-link-copy"><strong>Customers</strong><span>Nodal, ReFrame, and Looper.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
