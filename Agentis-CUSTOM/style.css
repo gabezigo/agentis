@@ -7973,3 +7973,15 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .product .agentis-app>.chat-panel.is-minimized{position:absolute;inset:auto 1.4rem 1.4rem auto;width:20rem;height:4.4rem;margin:0;z-index:7}
 .agentis-app .chat-panel_btn.expand-panel_btn[aria-pressed="true"]{background:#f1f1f1;color:#333}
 .agentis-app .chat-panel_btn.expand-panel_btn svg{width:1.6rem;height:1.6rem;display:block}
+
+/* 63 — keep review state, owner and decisions on separate, aligned reading rows. */
+.agentis-marketing #process .wf-sheet-review .review-agent .ra-footer{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:1.05rem;padding:1.35rem 1.6rem 1.15rem}
+.agentis-marketing #process .review-agent .ra-footer .ra-wait{display:flex;align-items:center;gap:.8rem;min-width:0;flex:none;padding:0;margin:0;border:0}
+.agentis-marketing #process .review-agent .ra-wait>.ra-wait-copy{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex:1;min-width:0}
+.agentis-marketing #process .review-agent .ra-wait-copy strong{font-size:1.4rem;line-height:1.4;font-weight:500;white-space:normal}
+.agentis-marketing #process .review-agent .ra-wait-copy .ra-assignee{display:inline-flex;align-items:center;gap:.6rem;flex:none;min-width:0}
+.agentis-marketing #process .review-agent .ra-assignee .ag-review-avatar{width:2.1rem;height:2.1rem;flex:0 0 2.1rem}
+.agentis-marketing #process .review-agent .ra-assignee .ra-footer-status{font-size:1.3rem;line-height:1.35;white-space:normal;color:#62626b}
+.agentis-marketing #process .wf-sheet-review .review-agent .ra-footer>.ra-footer-actions{display:flex;align-items:center;justify-content:flex-end;gap:1.8rem;width:100%;padding-top:.8rem;border-top:1px solid #0000000d}
+.agentis-marketing #process .review-agent[data-review-state] .ra-assignee .ag-review-avatar{display:none}
+.agentis-marketing #process .review-agent[data-review-state] .ra-wait-copy .ra-assignee{flex:0 1 auto}
