@@ -58,7 +58,8 @@ function setAgentOpen(open){
 }
 minBtn.addEventListener('click', () => {
   if(heroApp.classList.contains('ag-queue-view'))setAgentOpen(false);
-  else chatPanel.classList.toggle('is-minimized');
+  else if(chatPanel.classList.contains('is-minimized'))setAgentOpen(true);
+  else {chatPanel.classList.add('is-minimized');heroApp.classList.remove('ag-agent-open')}
 });
 closeBtn.addEventListener('click', () => setAgentOpen(false));
 chatPanel.querySelector('.expand-panel_btn')?.addEventListener('click',()=>heroApp.classList.toggle('ag-agent-expanded'));
@@ -218,6 +219,8 @@ navButtons.forEach(btn => {
 
     if (target === 'review') {
       loadReviewPanel(currentReviewIndex);
+      chatPanel.classList.add('is-minimized');
+      heroApp.classList.remove('ag-agent-open');
     } else if (target === 'queue') {
       content.innerHTML = originalPanelHTML;
       chatPanel.querySelector('.chat-panel_badge').textContent='TKT-1055';

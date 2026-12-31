@@ -7946,3 +7946,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ticket-col:last-child{grid-template-columns:2.5rem 4.8rem 6.6rem;justify-content:end}
 .agentis-app .ag-main-queue .ticket-col:last-child .ag-category{min-width:0}
 @media(max-width:38em){.agentis-app.ag-queue-view.ag-agent-open .ag-main-queue .ticket-col:last-child{display:none}.agentis-app .ag-main-queue .queue-header .queue-tabs{flex:1 1 100%}}
+/* Use a single soft composer surface for the restored hero agent. */
+.agentis-app .chat-panel_inputWrap:has(textarea){display:flex;flex-direction:column;gap:.65rem}
+.agentis-app .chat-panel_inputWrap textarea{height:3.2rem;min-height:3.2rem;padding:0;outline:none;border:0!important;border-radius:0;line-height:1.4}
+.agentis-app .chat-panel_inputWrap:has(textarea) .chat-panel_inputActions{position:static;justify-content:flex-end}
+.agentis-app .chat-panel_inputWrap:has(textarea):focus-within{border-color:#b8b0f3!important}
+.agentis-app .chat-panel.is-minimized .chat-panel_inputWrap{display:none}
+@media(max-width:38em){.agentis-app .chat-panel_inputWrap textarea{height:2.6rem;min-height:2.6rem}}
