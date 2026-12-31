@@ -8208,3 +8208,16 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #process .wf-sheet .wf-title-actions{flex-wrap:nowrap}
 }
 @media(max-width:68em){.agentis-marketing #process .wf-panel{transition:none!important}}
+
+/* A single canvas height is shared by the frame, active sheet, and its internal layout. */
+@media(max-width:68em){
+ .agentis-marketing #process .wf-stage{--workflow-panel-height:var(--ag-preview-height)}
+ .agentis-marketing #process .wf-panel>div:first-child{width:100%!important;min-width:0!important;max-width:none!important;height:var(--ag-preview-height)!important;min-height:var(--ag-preview-height)!important;max-height:var(--ag-preview-height)!important;zoom:1!important}
+}
+@media(max-width:600px){
+ .agentis-marketing #process .wf-sheet-conversation .wf-conversation{gap:1rem}
+ .agentis-marketing #process .wf-sheet-conversation .wf-document-title{margin-bottom:.6rem}
+ .agentis-marketing #process .wf-sheet-conversation .ag-composer{padding:.65rem 1rem;gap:.45rem}
+ .agentis-marketing #process .wf-sheet-conversation .ag-composer textarea{min-height:2.6rem;height:2.6rem}
+ .agentis-marketing #process .wf-sheet-conversation:not(.wf-pane-closed) .wf-sheet-body{grid-template-rows:minmax(0,1.6fr) minmax(0,1fr)!important}
+}
