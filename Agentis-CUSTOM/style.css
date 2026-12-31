@@ -6065,8 +6065,16 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .ab-work{display:grid;grid-template-columns:minmax(0,1fr);margin-top:var(--ag-heading-gap);border-top:1px solid var(--ag-border)}
 .ab-work article{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding:8px 0;border-bottom:1px solid var(--ag-border)}
 .ab-work .ab-iso{display:block;width:100%;max-width:200px;height:auto}
-.ab-work h3{color:var(--ag-ink);font-size:22px;line-height:1.25;letter-spacing:-.02em}
-.ab-work h3+p{max-width:48ch;margin-top:8px!important;color:var(--ag-muted);font-size:16px;line-height:1.55}
+.ab-page .ab-work .quadrant-title{margin:0 0 .9rem;color:#555;font-size:clamp(2.3rem,2.45vw,2.65rem);font-weight:500;line-height:1.17;letter-spacing:-.028em;text-transform:none;text-wrap:balance}
+.ab-page .ab-work .quadrant-desc{margin:0;max-width:38ch;color:#888;font-size:1.65rem;font-weight:500;line-height:1.55;text-wrap:balance}
+@media(max-width:68em){
+  .ab-page .ab-work .quadrant-title{font-size:2.1rem;line-height:1.25}
+  .ab-page .ab-work .quadrant-desc{font-size:1.5rem;line-height:1.5}
+}
+@media(max-width:38em){
+  .ab-page .ab-work .quadrant-title{font-size:2rem}
+  .ab-page .ab-work .quadrant-desc{font-size:1.6rem}
+}
 
 .ab-team{display:flex;gap:8px;height:520px;margin:var(--ag-heading-gap) 0 0;padding:0;list-style:none}
 .ab-team li{position:relative;flex:1 1 0;min-width:0;overflow:hidden;border-radius:12px;background:var(--ag-charcoal);transition:flex-grow .45s cubic-bezier(.22,1,.36,1)}
