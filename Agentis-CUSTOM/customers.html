@@ -146,6 +146,25 @@
 .cs-page .agentis-close .close-cta-btn{flex:none}
 .cs-page .agentis-close .close-cta-label{font-size:16px;line-height:1.35}
 @media(max-width:700px){.cs-page .agentis-close .agentis-container{flex-direction:column;align-items:flex-start;gap:25px}.cs-page .agentis-close h2{font-size:clamp(32px,6.5vw,40px)}.cs-page .agentis-close{padding:52px 24px!important}}
+
+/* Story gallery — one coherent dark surface per story, using Agentis' existing artwork. */
+.cs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;width:100%;max-width:1050px;margin-inline:auto}
+.cs-grid .cs-card{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:270px;background:#202124;border:1px solid #303136;border-radius:12px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden;transition:border-color .2s ease}
+.cs-grid .cs-card:hover{border:1px solid #655ca5;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30}
+.cs-grid .cs-card .cs-art{position:absolute;inset:0 0 68px;display:grid;place-items:center;width:100%;height:auto;aspect-ratio:auto;margin:0;border-radius:0;box-shadow:none;background:#202124;z-index:-1;mask-image:linear-gradient(to bottom,#000 62%,transparent 100%)}
+.cs-grid .cs-card .cs-art::before{background-size:cover;mask-image:radial-gradient(ellipse 65% 72% at 50% 42%,#000 0%,#000c 45%,transparent 100%)}
+.cs-grid .cs-card .cs-mark{width:70px;height:70px;transform:translateY(-8px);color:#aaa2ff}
+.cs-grid .cs-card-copy{position:relative;flex:0 0 auto;padding:22px 24px 23px;gap:8px;z-index:1}
+.cs-grid .cs-company{display:flex;align-items:baseline;gap:6px 10px;flex-wrap:wrap}
+.cs-grid .cs-company strong{font-size:14px;color:#aaa2ff;font-weight:500}
+.cs-grid .cs-company span{font-size:12px;color:#b8bbc2}
+.cs-grid .cs-card-action{align-items:center;justify-content:space-between;gap:18px;padding:0;border:0;margin:0}
+.cs-grid .cs-card h2{font-size:21px;line-height:1.3;letter-spacing:-.023em;font-weight:500;max-width:29ch;color:#f2f2f4;text-wrap:balance}
+.cs-grid .cs-plus{width:28px;height:28px;flex:0 0 28px;background:#f7f7f8;color:#202124;box-shadow:none}
+.cs-grid .cs-plus svg{width:16px;height:16px}
+.cs-grid .cs-card:hover .cs-plus{background:#aaa2ff;color:#202124}
+.cs-grid .cs-card:hover h2{color:#fff}
+@media(max-width:720px){.cs-grid{grid-template-columns:minmax(0,1fr);gap:16px;max-width:550px}.cs-grid .cs-card{min-height:252px}.cs-grid .cs-card .cs-art{aspect-ratio:auto}.cs-grid .cs-card-copy{padding:20px}.cs-grid .cs-card h2{font-size:20px}.cs-grid .cs-card .cs-mark{width:63px;height:63px}}
 </style></head>
 <body class="agentis-marketing cs-page" id="top"><header class="agentis-site-header" aria-label="Site header">
       <div class="site-header-inner">
