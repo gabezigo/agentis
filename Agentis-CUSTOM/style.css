@@ -200,13 +200,6 @@ align-items: center;
 justify-content: end;
 }
 
-.heading-wrapper {
-width: 100%;
-display: flex;
-align-items: center;
-justify-content: space-between;
-}
-
 .heading {
 font-size: 5rem;
 line-height: 120%;
@@ -231,15 +224,6 @@ letter-spacing: -0.03em;
 font-weight: var(--weight-500);
 line-height: 150%;
 text-align: center;
-}
-
-.supporting-text {
-font-weight: var(--weight-500);
-color: rgb(0 0 0 / 0.6);
-font-size: var(--font-md);
-justify-self: end;
-width: 100%;
-max-width: 32rem;
 }
 
 .badge {
@@ -273,303 +257,19 @@ line-height: 1.6;
 margin: 0 auto;
 }
 
-.nav-cta-btn {
-padding: 1.2rem 2rem;
-font-weight: var(--weight-500);
-border-radius: var(--radius-sm);
-font-size: 1.5rem;
-background-color: var(--ink-strong);
-display: block;
-color: var(--bg-1);
-box-shadow: 0 5px 10px rgb(0 0 0 / 0.3);
-cursor: pointer;
-transition: var(--btn-hover);
-text-decoration: none;
-letter-spacing: 0.02em;
-}
-
-.nav-cta-btn:hover {
-transform: translateY(-2px) scale(1.01);
-}
-
 
 /* ==========================================================================
 4. HEADER — DESKTOP
 ========================================================================== */
-#desktop-header {
-position: sticky;
-top: 0;
-background-color: #F7F6F3;
-width: 100%;
-z-index: 99999999;
-padding: 0 2rem;
--webkit-backdrop-filter: blur(6px);
-backdrop-filter: blur(6px);
-border-bottom: 1px solid rgb(255 255 255 / 0.2);
-}
-
-.header-inner-desktop {
-margin: 0 auto;
-max-width: 120rem;
-width: 100%;
-display: flex;
-flex-direction: row;
-align-items: center;
-column-gap: 2rem;
-row-gap: 2rem;
-justify-content: space-between;
-height: 7rem;
-top: 0;
-}
-
-.company-box-desktop {
-display: flex;
-align-items: center;
-justify-content: center;
-gap: 0;
-}
-
-.hero-icon-desktop {
-width: 2.4rem;
-height: 2.4rem;
-}
-
-.hero-icon-desktop img {
-display: block;
-height: 100%;
-max-width: 100%;
-width: auto;
-border-radius: 0;
-object-fit: cover;
-}
-
-.logo-dekstop {
-font-size: 2.2rem;
-color: var(--ink-strong);
-font-weight: var(--weight-500);
-display: block;
-height: 100%;
-max-width: 100%;
-width: auto;
-border-radius: 0;
-object-fit: cover;
-}
-
-.nav-dekstop {
-display: flex;
-align-items: center;
-column-gap: 3rem;
-row-gap: 3rem;
-font-size: var(--font-base);
-color: var(--ink);
-}
-
-.nav-dekstop a {
-display: inline-block;
-color: var(--nav-links);
-text-decoration-line: none;
-transition: var(--btn-hover);
-letter-spacing: 0.07em;
-}
-
-.nav-dekstop a:hover {
-color: rgb(0 0 0 / 0.5);
-}
 
 
 /* ==========================================================================
 5. HEADER — MOBILE
 ========================================================================== */
-#mobile-header {
-width: 96%;
-background: var(--primary-accent-07);
-z-index: 999;
-position: fixed;
-margin: 0 auto;
-left: 50%;
-transform: translateX(-50%);
-top: 1rem;
-border-radius: var(--radius-xs);
-backdrop-filter: blur(5px);
--webkit-backdrop-filter: blur(5px);
-border: solid 2px var(--white);
-padding: 0 0.4rem;
-display: none;
-}
-
-#mobile-header .nav-cta-btn {
-text-align: center;
-}
-
-#mobile-header .nav-cta {
-padding: 2rem;
-opacity: 0;
-transform: translateY(8px);
-transition:
-opacity 1.2s ease,
-transform 1.2s ease;
-}
-
-.menu-toggle {
-display: none;
-}
-
-.menu-toggle:checked ~ .nav-menu .nav-cta {
-opacity: 1 !important;
-transform: translateY(0) !important;
-transition-delay: 1s !important;
-}
-
-.top-bar {
-display: flex;
-align-items: center;
-justify-content: space-between;
-padding: 1rem 0;
-position: relative;
-}
-
-.company-box-mobile {
-display: flex;
-align-items: center;
-justify-content: center;
-column-gap: 0;
-row-gap: 0;
-}
-
-.mobile-icon {
-width: 3.6rem;
-height: 3.6rem;
-padding: 0rem;
-}
-
-.mobile-logo {
-font-size: 1.6rem;
-color: var(--ink-strong);
-font-weight: var(--weight-500);
-}
 
 /* hamburger */
-.hamburger {
-width: 3.2rem;
-height: 3.3rem;
-display: flex;
-align-items: center;
-justify-content: center;
-cursor: pointer;
-position: relative;
-z-index: 10;
-transform: scale(0.8);
-}
-
-.hamburger span {
-width: 24px;
-height: 2px;
-background: #000;
-display: block;
-position: relative;
-transition: background-color 0.7s ease;
-}
-
-.hamburger span::before,
-.hamburger span::after {
-content: "";
-position: absolute;
-width: 24px;
-height: 2px;
-background: #000;
-left: 0;
-transition:
-top 0.7s ease 0.7s,
-bottom 0.7s ease 0.7s,
-transform 0.7s ease 0s;
-}
-
-.hamburger span::before {
-top: -8px;
-}
-
-.hamburger span::after {
-bottom: -8px;
-}
-
-.menu-toggle:checked ~ .top-bar .hamburger span {
-background: #fff0;
-}
-
-.menu-toggle:checked ~ .top-bar .hamburger span::before {
-top: 0;
-transform: rotate(45deg);
-transition:
-top 0.7s ease 0s,
-transform 0.7s ease 0.7s;
-}
-
-.menu-toggle:checked ~ .top-bar .hamburger span::after {
-bottom: 0;
-transform: rotate(-45deg);
-transition:
-bottom 0.7s ease 0s,
-transform 0.7s ease 0.7s;
-}
 
 /* menu */
-.nav-menu {
-max-height: 0;
-overflow: hidden;
-opacity: 0;
-transform: translateY(-6px);
-transition: var(--nav-menu);
-will-change: max-height, opacity, transform;
-}
-
-.menu-toggle:checked ~ .nav-menu {
-max-height: 40rem;
-opacity: 1;
-transform: translateY(0);
-transition: var(--nav-menu);
-}
-
-.nav-link {
-display: block;
-padding: 1.6rem 2rem;
-font-size: 1.6rem;
-color: #000;
-text-decoration: none;
-transition:
-opacity 1.2s ease,
-transform 1.2s ease;
-font-weight: var(--weight-500);
-opacity: 0;
-transform: translateY(8px);
-}
-
-.nav-link:hover {
-color: rgb(0 0 0 / 0.6);
-}
-
-.menu-toggle:checked ~ .nav-menu .nav-link {
-opacity: 1;
-transform: translateY(0);
-}
-
-.menu-toggle:checked ~ .nav-menu .nav-link:nth-child(1) { transition-delay: 0.3s; }
-.menu-toggle:checked ~ .nav-menu .nav-link:nth-child(2) { transition-delay: 0.45s; }
-.menu-toggle:checked ~ .nav-menu .nav-link:nth-child(3) { transition-delay: 0.6s; }
-.menu-toggle:checked ~ .nav-menu .nav-link:nth-child(4) { transition-delay: 0.75s; }
-
-.nav-menu .cta-btn {
-width: 100%;
-padding: 1.4rem 2rem;
-border-radius: var(--radius-xs);
-box-shadow: var(--shadow-black);
-background: var(--black);
-color: var(--white);
-font-weight: var(--weight-500);
-border: none;
-cursor: pointer;
-transition: var(--mobile-nav-btn);
-text-decoration: none;
-}
 
 
 /* ==========================================================================
@@ -820,24 +520,6 @@ color: var(--black);
 text-shadow: var(--black) 0 0 .1px;
 }
 
-.priority-filter {
-display: flex;
-align-items: flex-end;
-gap: 2px;
-height: 1.4rem;
-}
-
-.priority-filter span {
-width: .4rem;
-border: solid 1px #333;
-border-radius: .2rem;
-display: block;
-}
-
-.priority-filter span:first-of-type { height: 50%; }
-.priority-filter span:nth-of-type(2) { height: 100%; }
-.priority-filter span:last-of-type { height: 75%; }
-
 /* ----- tickets ----- */
 .ticket {
 justify-content: space-between;
@@ -1020,10 +702,6 @@ z-index: 5;
 transition: height 0.5s cubic-bezier(0.16, 1, 0.3, 1),
 width 0.5s cubic-bezier(0.16, 1, 0.3, 1),
 border-radius 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.chat-panel.is-hidden {
-display: none;
 }
 
 .chat-panel.is-minimized {
@@ -1319,11 +997,6 @@ font-weight: var(--weight-500);
 line-height: 1.5;
 }
 
-.chat-panel_summary-arrow {
-font-size: 1.1rem;
-color: #333;
-}
-
 .review-update {
 flex-direction: column;
 align-items: start;
@@ -1336,14 +1009,6 @@ align-items: center;
 gap: .7rem;
 padding-top: .8rem;
 border-top: solid 1px rgba(0,0,0, 0.08);
-}
-
-.chat-panel_handoff-dot {
-width: .8rem;
-height: .8rem;
-border-radius: 50%;
-background: #D97706;
-flex-shrink: 0;
 }
 
 .chat-panel_handoff-text {
@@ -1660,18 +1325,6 @@ max-width: 60rem;
 font-weight: var(--weight-500);
 text-wrap: balance;
 color: #393c41;
-}
-
-.review-btns {
-width: 2.4rem;
-height: 2.4rem;
-transition: background 0.4s ease-in-out;
-background: transparent;
-border: none;
-cursor: pointer;
-border-radius: 4px;
-place-items: center;
-display: grid;
 }
 
 .review-status {
@@ -2088,64 +1741,14 @@ color: var(--indigo--accent);
 }
 
 /* ----- shared by steps 2, 4, 5 ----- */
-.act-card {
-border: solid 1px rgba(0,0,0,.1);
-border-radius: .8rem;
-background: #fff;
-}
 
-.act-rail,
 .ln-rail {
 border-left: solid 1px rgba(0,0,0,.08);
 background: #fcfcfc;
 padding: 2.4rem 1.6rem;
 }
 
-.act-sec {
-padding-bottom: 2rem;
-}
-
-.act-sec + .act-sec {
-padding-top: 2rem;
-border-top: solid 1px rgba(0,0,0,.08);
-}
-
-.act-h {
-display: block;
-padding-inline: .6rem;
-margin-bottom: .8rem;
-font-size: 1.4rem;
-font-weight: 500;
-color: #555;
-}
-
-.act-kv {
-display: flex;
-justify-content: space-between;
-align-items: center;
-height: 3rem;
-padding-inline: .6rem;
-font-size: 1.4rem;
-font-weight: 500;
-color: #555;
-}
-
-.act-kv b {
-font-weight: 500;
-color: var(--black);
-text-shadow: var(--black) 0 0 .4px;
-font-variant-numeric: tabular-nums;
-}
-
-.hi {
-flex-shrink: 0;
-}
-
 /* ----- STEP 1: live customer chat ----- */
-.app-request {
-border: solid 1px rgba(0, 0, 0, 0.12);
-border-radius: .8rem;
-}
 
 .customer-avatar {
 width: 2.8rem;
@@ -2161,356 +1764,13 @@ color: var(--black);
 text-shadow: var(--black) 0 0 .4px;
 }
 
-.live-chat {
-display: grid;
-grid-template-columns: 1fr 25rem;
-height: 57rem;
-}
-
-.live-main {
-display: flex;
-flex-direction: column;
-min-width: 0;
-}
-
-.live-title {
-padding: 2.4rem 3.2rem 0;
-display: flex;
-flex-direction: column;
-gap: .6rem;
-}
-
-.live-sub {
-font-size: var(--font-sm);
-font-weight: var(--weight-500);
-color: #555;
-}
-
-.live-id {
-color: var(--black);
-text-shadow: var(--black) 0 0 .3px;
-}
-
 /* thread: one hairline runs behind the avatars */
-.live-thread {
-flex: 1;
-position: relative;
-display: flex;
-flex-direction: column;
-gap: 2.2rem;
-padding: 2.6rem 3.2rem 0;
-overflow: hidden;
-min-height: 0;
-}
-
-.live-thread::before {
-content: "";
-position: absolute;
-left: 4.6rem;
-top: 5.6rem;
-bottom: 0;
-width: 1px;
-background: rgba(0,0,0, 0.1);
-}
-
-.live-day {
-font-size: 1.2rem;
-font-weight: var(--weight-500);
-color: #555;
-text-transform: uppercase;
-letter-spacing: .06em;
-}
-
-.live-entry {
-position: relative;
-display: grid;
-grid-template-columns: 2.8rem 1fr;
-gap: 1.2rem;
-animation: liveIn .5s ease both;
-}
-
-.live-entry .customer-avatar,
-.live-entry .agentis-assigned {
-position: relative;
-box-shadow: 0 0 0 .5rem var(--white);
-}
-
-.live-entry .agentis-assigned {
-width: 2.8rem;
-height: 2.8rem;
-padding: .4rem;
-background: var(--white);
-}
-
-.live-head {
-display: flex;
-align-items: center;
-gap: .8rem;
-height: 2.8rem;
-}
-
-.live-name {
-font-size: var(--font-sm);
-font-weight: var(--weight-500);
-color: var(--black);
-text-shadow: var(--black) 0 0 .4px;
-}
-
-.live-time {
-font-size: 1.2rem;
-font-weight: var(--weight-500);
-color: #555;
-}
-
-.live-ai {
-font-size: 1.1rem;
-font-weight: var(--weight-500);
-color: var(--indigo--accent);
-background: var(--indigo-secoandary);
-border-radius: 99rem;
-padding: .1rem .7rem;
-}
-
-.live-text {
-font-size: 1.5rem;
-line-height: 1.6;
-font-weight: var(--weight-500);
-color: #171a20;
-max-width: 54rem;
-}
-
-.live-text + .live-text {
-margin-top: .8rem;
-}
-
-.live-typing {
-margin-top: 1rem;
-}
-
-.live-event {
-display: grid;
-grid-template-columns: 2.8rem 1fr;
-gap: 1.2rem;
-align-items: center;
-font-size: var(--font-sm);
-font-weight: var(--weight-500);
-color: #555;
-animation: liveIn .5s ease both;
-}
-
-.live-event strong {
-color: var(--black);
-font-weight: var(--weight-500);
-text-shadow: var(--black) 0 0 .4px;
-}
-
-.live-dot {
-display: grid;
-place-items: center;
-}
-
-.live-dot .status {
-box-shadow: 0 0 0 .5rem var(--white);
-background-color: var(--white);
-}
 
 /* composer */
-.live-composer {
-margin: 0 3.2rem 2rem;
-border: solid 1px rgba(0,0,0, 0.1);
-border-radius: .8rem;
-background: var(--white);
-box-shadow: 0 1px 2px rgba(0,0,0, 0.04);
-}
-
-.live-input {
-display: block;
-width: 100%;
-height: 5.2rem;
-resize: none;
-border: none;
-outline: none;
-background: transparent;
-padding: 1.4rem 1.6rem 0;
-font-family: inherit;
-font-size: 1.4rem;
-font-weight: var(--weight-500);
-color: var(--black);
-}
-
-.live-input::placeholder {
-color: #666;
-}
-
-.live-composer_bar {
-display: flex;
-align-items: center;
-justify-content: space-between;
-padding: .6rem .8rem .8rem;
-}
-
-.live-composer_actions {
-display: flex;
-align-items: center;
-gap: .6rem;
-}
 
 /* properties rail */
-.live-props {
-border-left: solid 1px rgba(0,0,0, 0.06);
-padding: 2.4rem 2rem;
-display: flex;
-flex-direction: column;
-gap: .4rem;
-}
-
-.live-props_title {
-font-size: 1.2rem;
-font-weight: var(--weight-500);
-color: #555;
-text-transform: uppercase;
-letter-spacing: .06em;
-margin-bottom: .6rem;
-}
-
-.live-props_gap {
-margin-top: 2.4rem;
-}
-
-.live-prop {
-display: flex;
-align-items: center;
-justify-content: space-between;
-gap: 1rem;
-height: 3.2rem;
-}
-
-.live-prop_label {
-display: flex;
-align-items: center;
-gap: .8rem;
-font-size: var(--font-sm);
-font-weight: var(--weight-500);
-color: #555;
-}
-
-.live-prop_value {
-display: flex;
-align-items: center;
-gap: .8rem;
-font-size: var(--font-sm);
-font-weight: var(--weight-500);
-color: var(--black);
-text-shadow: var(--black) 0 0 .3px;
-}
 
 /* ----- STEP 2: Agentis working ----- */
-.act-wrap {
-display: grid;
-grid-template-columns: 1fr 27rem;
-min-height: 54rem;
-}
-
-.act-main {
-padding: 2.4rem 3.2rem 3rem;
-}
-
-.act-t {
-margin-left: auto;
-}
-
-.act-list {
-max-width: 60rem;
-display: flex;
-flex-direction: column;
-}
-
-.act-list .activity-txt {
-max-width: none;
-text-wrap: wrap;
-flex: 1;
-}
-
-.act-list .ai-activity {
-height: auto;
-min-height: 2.4rem;
-}
-
-.act-line {
-margin-left: .9rem;
-padding: .8rem 0 .8rem 2.4rem;
-border-left: 1px solid #999;
-}
-
-.act-inv {
-max-width: 48rem;
-border: solid 1px rgba(0,0,0,.09);
-border-radius: .6rem;
-background: #fcfcfc;
-overflow: hidden;
-}
-
-.act-inv_bar {
-display: flex;
-justify-content: space-between;
-align-items: center;
-height: 3.4rem;
-padding: 0 1.4rem;
-font-size: 1.3rem;
-font-weight: 500;
-color: var(--black);
-border-bottom: solid 1px rgba(0,0,0,.07);
-}
-
-.act-inv_bar span:last-child {
-color: #555;
-}
-
-.act-inv_row {
-display: grid;
-grid-template-columns: 1fr 7rem 6rem 12.4rem;
-gap: 1rem;
-align-items: center;
-height: 4.4rem;
-padding: 0 1.4rem;
-font-size: 1.35rem;
-font-weight: 500;
-color: var(--black);
-font-variant-numeric: tabular-nums;
-white-space: nowrap;
-}
-
-.act-inv_row + .act-inv_row {
-border-top: solid 1px rgba(0,0,0,.07);
-}
-
-.act-inv_row .r {
-text-align: right;
-}
-
-.act-inv .tags {
-height: 2.4rem;
-font-size: 1.25rem;
-padding-inline: .5rem .9rem;
-background: #fff;
-}
-
-.act-decide {
-max-width: 60rem;
-}
-
-.act-decide_top {
-display: flex;
-gap: .8rem;
-align-items: center;
-margin-bottom: 1.2rem;
-}
-
-.act-decide .chat-panel_thinking {
-display: block;
-font-size: 1.4rem;
-line-height: 1.6;
-}
 
 .act-run {
 display: flex;
@@ -2520,91 +1780,6 @@ font-size: 1.4rem;
 font-weight: 500;
 color: #D97706;
 margin-right: 1.2rem;
-}
-
-.act-card .app-nav_link {
-height: 3.2rem;
-color: #777;
-}
-
-.act-card .app-nav_link span {
-color: #777;
-text-shadow: none;
-}
-
-.act-card .app-nav_link.active {
-color: var(--black);
-height: auto;
-padding-block: .8rem;
-align-items: flex-start;
-}
-
-.act-card .app-nav_link.active span {
-color: var(--black);
-text-shadow: var(--black) 0 0 .6px;
-}
-
-.act-opt_main {
-display: flex;
-flex-direction: column;
-gap: .5rem;
-flex: 1;
-text-align: left;
-}
-
-.act-opt_main .assignee {
-gap: .6rem;
-}
-
-.act-opt_main .assigned-name {
-width: auto;
-font-size: 1.3rem;
-color: #555;
-font-weight: 500;
-text-shadow: none;
-}
-
-.act-opt_main .agentis-assigned {
-width: 1.8rem;
-height: 1.8rem;
-padding: 0;
-}
-
-.act-meter {
-display: flex;
-height: .6rem;
-margin: 1.2rem .6rem 0;
-border-radius: 99rem;
-overflow: hidden;
-background: rgba(0,0,0,.065);
-}
-
-.act-meter i {
-display: block;
-background: #171a20;
-width: 56%;
-}
-
-.act-meter i + i {
-background: #DC2626;
-width: 44%;
-}
-
-.act-cap {
-display: flex;
-align-items: center;
-gap: .8rem;
-margin: 1rem .6rem 0;
-font-size: 1.4rem;
-font-weight: 500;
-color: var(--black);
-}
-
-.act-cap .d {
-width: .8rem;
-height: .8rem;
-border-radius: 50%;
-background: #DC2626;
 }
 
 /* ----- STEP 3: queue groups ----- */
@@ -2658,78 +1833,6 @@ align-self: start;
 }
 
 /* ----- STEP 5: learning ----- */
-.ln-wrap {
-display: grid;
-grid-template-columns: 1fr 27rem;
-}
-
-.ln-feed {
-height: 54rem;
-overflow-y: auto;
-scrollbar-width: none;
-padding: 2.4rem 0;
-}
-
-.ln-feed::-webkit-scrollbar {
-display: none;
-}
-
-.ln-entry {
-max-width: 60rem;
-}
-
-.ln-rule {
-display: flex;
-align-items: center;
-justify-content: space-between;
-gap: 1.6rem;
-margin-top: 1.4rem;
-max-width: 56rem;
-padding: 1.2rem 1.6rem;
-background: #fcfcfc;
-border: solid 1px rgba(0,0,0,.09);
-border-radius: .6rem;
-}
-
-.ln-rule_l {
-display: flex;
-align-items: center;
-gap: 1.2rem;
-}
-
-.ln-rule_k {
-white-space: nowrap;
-font-size: 1.4rem;
-font-weight: 500;
-color: var(--black);
-text-shadow: var(--black) 0 0 .4px;
-}
-
-.ln-rule_r {
-display: flex;
-align-items: center;
-gap: 1rem;
-font-variant-numeric: tabular-nums;
-color: #777;
-}
-
-.ln-old {
-font-size: 1.4rem;
-font-weight: 500;
-color: #777;
-text-decoration: line-through;
-}
-
-.ln-new {
-font-size: 1.6rem;
-font-weight: 500;
-color: var(--black);
-text-shadow: var(--black) 0 0 .4px;
-}
-
-.ln-used {
-margin-top: 1.2rem;
-}
 
 .ln-r {
 display: flex;
@@ -2756,51 +1859,6 @@ margin-top: .2rem;
 font-size: 1.3rem;
 font-weight: 500;
 color: #555;
-}
-
-.ln-bars {
-display: flex;
-align-items: flex-end;
-gap: 1rem;
-height: 9rem;
-padding: 0 .6rem;
-}
-
-.ln-bar {
-flex: 1;
-display: flex;
-flex-direction: column;
-align-items: center;
-justify-content: flex-end;
-gap: .6rem;
-height: 100%;
-}
-
-.ln-bar i {
-display: block;
-width: 100%;
-height: calc(var(--h) * .6%);
-border-radius: .4rem;
-background: rgba(0,0,0,.14);
-}
-
-.ln-bar:last-child i {
-background: #171a20;
-}
-
-.ln-bar em {
-font-style: normal;
-font-size: 1.2rem;
-font-weight: 500;
-color: #555;
-}
-
-.ln-cap {
-display: block;
-margin: 1rem .6rem 0;
-font-size: 1.4rem;
-font-weight: 500;
-color: var(--black);
 }
 
 
@@ -2950,96 +2008,6 @@ padding: 3rem;
 #tab-3:checked ~ .tabs .tab-content.three {
 display: flex !important;
 }
-
-.testimonials-content {
-width: 100%;
-display: flex;
-align-items: flex-start;
-justify-content: space-between;
-}
-
-.test-number {
-font-size: 1.4rem;
-font-family: monospace;
-color: rgba(255, 255, 255, 0.6);
-font-weight: 600;
-}
-
-.project-text {
-display: flex;
-flex-direction: column;
-gap: 2rem;
-width: 100%;
-max-width: 40rem;
-margin-bottom: 2rem;
-}
-
-.project-heading span {
-    color: var(--black);
-}
-
-.test-description{
-font-size: 1.6rem;
-color: var(--white);
-line-height: 1.4;
-text-wrap: balance;
-max-width: 60ch;
-font-weight: var(--weight-400);
-margin-top: 2rem;
-}
-.test-customer,
-.testimonials-content {
-opacity: 1;
-animation: statReveal 1.2s ease-in-out;
-}
-
-.stats {
-width: 100%;
-display: flex;
-align-items: center;
-justify-content: center;
-gap: 2.4rem;
-}
-
-.stat {
-width: 100%;
-display: flex;
-flex-direction: column;
-align-items: center;
-justify-content: center;
-flex: 1;
-gap: 1rem;
-}
-
-.stat-heading {
-font-size: 2.8rem;
-font-weight: var(--weight-500);
-color: var(--indigo--accent);
-}
-
-.stat-sub {
-color: #555;
-font-size: 1.6rem;
-font-weight: var(--weight-500);
-}
-.test-customer {
-position: absolute;
-    right: 1rem;
-    bottom: 2rem;
- 
-}
-.test-customer span {
-    display: block;
-    text-align: right;
-    position: relative;
-    right: 2rem;
-    top: -1rem;
-    color: rgba(245, 245, 245, 0.7);
-    font-weight: var(--weight-400);
-    font-size: 1.2rem;
-    text-transform: uppercase;
-    letter-spacing: 0.3em;
-}
 /* PRICING */
 .plans-section {border-top: solid 1px rgba(0,0,0, .15);}
 .plans {
@@ -3175,56 +2143,7 @@ position: relative;
 border-top: 1px solid rgb(0 0 0 / 0.2);
 }
 
-.footer-container {
-display: flex;
-flex-direction: column;
-align-items: stretch;
-gap: 2rem;
-}
-
 /* ----- top ----- */
-.footer-top {
-display: grid;
-grid-template-columns: 1fr 1fr;
-column-gap: 4rem;
-justify-items: flex-start;
-}
-
-.footer-top-col.one {
-display: flex;
-flex-direction: column;
-align-items: start;
-justify-content: start;
-gap: 3rem;
-}
-
-.footer-top-col.two {
-display: grid;
-align-items: start;
-gap: 6rem;
-justify-self: end;
-grid-template-columns: repeat(4, 1fr);
-}
-
-.col-top {
-display: flex;
-flex-direction: column;
-align-items: start;
-gap: 1.4rem;
-}
-
-.footer-logo-container {
-display: flex;
-align-items: center;
-justify-content: center;
-}
-
-.footer .logo-icon {
-width: 2.8rem;
-height: 2.8rem;
-align-self: stretch;
-padding: 0rem;
-}
 
 .logo {
 font-size: 1.6rem;
@@ -3233,224 +2152,19 @@ font-weight: var(--weight-500);
 align-self: center;
 }
 
-.footer .tagline {
-font-size: 1.4rem;
-padding-left: 0.8rem;
-color: #000c;
-}
-
 .copyright {
 display: flex;
 align-items: center;
 justify-content: center;
 }
 
-.copyright-text {
-font-size: 1.4rem;
-color: var(--black09);
-}
-
-.col-social {
-display: flex;
-flex-direction: column;
-align-items: start;
-gap: 2rem;
-}
-
-.col-title {
-font-size: 1.5rem;
-font-weight: var(--weight-500);
-}
-
-.footer-links {
-display: flex;
-flex-direction: column;
-align-items: start;
-gap: 1.4rem;
-}
-
-.footer-links a {
-display: inline-block;
-text-decoration-line: none;
-font-size: 1.4rem;
-color: rgb(0 0 0 / 0.7);
-transition: var(--btn-hover);
-cursor: pointer;
-}
-
-.footer-links a:hover {
-color: #000;
-}
-
-.footer-socials {
-background-color: var(--primary-accent);
-display: flex;
-gap: 2rem;
-}
-
-.footer-socials a {
-border-radius: 0.8rem;
-box-shadow: var(--shadow-white);
-padding: 1.2rem;
-transition: var(--btn-hover);
-cursor: pointer;
-}
-
-.footer-socials a:hover {
-transform: translateY(-2px) scale(1.01);
-}
-
-.social-icon {
-width: 1.6rem;
-height: 1.6rem;
-display: block;
-align-items: center;
-justify-content: end;
-}
-
-.footer-divider {
-height: 1px;
-width: 100%;
-background-color: #0000001a;
-margin-top: 2rem;
-margin-bottom: 2rem;
-}
-
 /* ----- bottom ----- */
-.footer-bottom {
-display: grid;
-grid-template-columns: 1fr 1fr;
-column-gap: 6rem;
-justify-items: flex-start;
-}
-
-.footer-bottom-col.one {
-display: flex;
-flex-direction: column;
-align-items: start;
-justify-content: start;
-gap: 3rem;
-}
-
-.footer-bottom-col.two {
-display: flex;
-align-items: start;
-gap: 6rem;
-justify-self: end;
-}
-
-.footer-col.one {
-display: flex;
-flex-direction: column;
-align-items: start;
-gap: 1.4rem;
-}
-
-.footer-col.two {
-display: flex;
-flex-direction: column;
-align-items: start;
-gap: 2rem;
-flex: 1;
-align-self: stretch;
-}
-
-.footer-cta {
-display: flex;
-align-items: center;
-justify-content: center;
-}
-
-.cta-headline {
-font-size: 1.5rem;
-color: var(--ink-strong);
-font-weight: var(--weight-500);
-align-self: center;
-}
-
-.footer-tagline {
-font-size: 1.4rem;
-color: #000000bf;
-}
-
-.cta-form {
-display: flex;
-flex-direction: column;
-align-items: start;
-gap: 2rem;
-}
 
 .form {
 display: flex;
 gap: 1.6rem;
 flex: 1;
 align-self: stretch;
-}
-
-.form-input {
-border-radius: var(--radius-xs);
-border: none;
-box-shadow: var(--shadow-white);
-flex: 1;
-padding: 1.2rem 2rem;
-display: inline-block;
-align-self: stretch;
-}
-
-.form-input:placeholder-shown {
-color: var(--black);
-font-size: 1.3rem;
-padding: 1.4rem 1rem;
-background-color: var(--primary-accent);
-}
-
-.form-btn {
-padding: 1.2rem 2rem;
-font-weight: var(--weight-500);
-border-radius: var(--radius-sm);
-font-size: 1.5rem;
-background-color: var(--ink-strong);
-color: var(--bg-1);
-box-shadow: var(--shadow-black);
-cursor: pointer;
-transition: var(--btn-hover);
-flex: 1;
-letter-spacing: 0.2em;
-}
-
-.form-btn:hover {
-transform: translateY(-2px) scale(1.01);
-}
-
-.agreement {
-display: block;
-align-items: center;
-justify-content: center;
-flex: 1;
-}
-
-.checkbox-field {
-display: flex;
-gap: 0.5rem;
-align-items: center;
-justify-content: start;
-}
-
-.footer-checkbox {
-height: 1.5rem;
-width: 1.5rem;
-border-radius: 0.4rem;
-background-color: var(--primary-accent);
-box-shadow: var(--icon-shadow);
-display: block;
-align-self: stretch;
-border: 2px solid rgb(0 0 0 / 0.1);
-}
-
-.checkbox-label {
-color: #000000bf;
-font-size: 1.5rem;
-margin-top: 1px;
 }
 
 
@@ -3548,23 +2262,6 @@ border-bottom: none;
 }
 
 /* ----- max-width: 68em ----- */
-@media (max-width: 68em) {
-.stats {
-flex-direction: column;
-}
-
-.footer-top-col.two {
-grid-template-columns: repeat(2, 1fr);
-}
-
-.dispatch-footer {
-margin-top: 0;
-}
-
-.confirm-bar {
-margin-top: 3.4rem;
-}
-}
 
 /* ----- max-width: 56em ----- */
 @media (max-width: 56em) {
@@ -3580,10 +2277,6 @@ grid-template-columns: 1fr;
 margin: 0 2rem 2rem;
 }
 
-.ln-wrap {
-grid-template-columns: 1fr;
-}
-
 .ln-rail {
 display: none;
 }
@@ -3595,44 +2288,8 @@ html {
 font-size: 56%;
 }
 
-#mobile-header {
-display: block;
-}
-
-#desktop-header {
-display: none;
-}
-
-.hero-icon-desktop {
-width: 2rem;
-height: 2rem;
-margin-top: 0.1rem;
-}
-
-.mobile-icon {
-width: 3.2rem;
-height: 3.2rem;
-}
-
-.mobile-logo {
-font-size: 1.8rem;
-}
-
 .heading {
 font-size: 3.6rem;
-}
-
-.projects-container {
-padding: 2rem;
-}
-
-.projects-content {
-padding: 1.4rem;
-}
-
-.projects-img-box {
-aspect-ratio: unset;
-min-height: 24rem;
 }
 
 .tab-content {
@@ -3640,47 +2297,18 @@ flex-direction: column;
 padding-bottom: 2rem;
 }
 
-.stats {
-flex-direction: row;
-}
-
 .footer {
 padding-left: 2rem;
 padding-right: 2rem;
 }
 
-.footer-top {
-grid-template-columns: 1fr;
-gap: 6rem;
-}
-
-.footer-top-col.two {
-order: -1;
-width: 100%;
-grid-template-columns: repeat(4, 1fr);
-gap: 4rem;
-}
-
 .form {
 flex-direction: column;
-}
-
-.live-chat {
-grid-template-columns: 1fr;
-height: auto;
-}
-
-.live-props {
-display: none;
 }
 }
 
 /* ----- max-width: 38em ----- */
 @media (max-width: 38em) {
-.heading-wrapper {
-flex-direction: column;
-align-items: center;
-}
 
 .section-heading.visual {
 align-items: center;
@@ -3699,40 +2327,13 @@ font-size: 3.2rem;
 font-size: 1.66rem;
 }
 
-.supporting-text {
-text-align: center;
-max-width: 29rem;
-font-size: 1.66rem;
-}
-
 .section-label p {
 font-size: 1.16rem;
-}
-
-.projects-img-box {
-min-height: 18rem;
-}
-
-.stats {
-flex-direction: column;
-}
-
-.footer-top-col.two {
-grid-template-columns: repeat(2, 1fr);
 }
 }
 
 /* ----- max-width: 28em ----- */
 @media (max-width: 28em) {
-.footer-bottom {
-grid-template-columns: 1fr;
-gap: 4rem;
-}
-
-.footer-bottom-col.two,
-.cta-form {
-width: 100%;
-}
 
 .tabs-list {
 padding: 0;
@@ -3745,17 +2346,13 @@ padding: 1rem 0.8rem;
 .tab-label {
 font-size: 1.4rem;
 }
-
-#tagline {
-font-size: 1.1rem;
-}
 }
 /* Homepage finish — keep the established centred editorial measure. */
 #features,#process,#pricing,#projects{scroll-margin-top:10rem}
 .benefits .quadrant-desc{min-height:4.8rem;text-wrap:pretty}
 .benefits .q1-quadrant:hover .fig-label{color:var(--indigo--accent)}
 .workflow .wf-tabs{display:flex;flex-wrap:wrap;gap:1.5rem clamp(2rem,4vw,5rem);align-items:center}
-.wf-tab:focus-visible,.story-link:focus-visible,.tabs-trigger label:focus-visible{outline:1px solid var(--indigo--accent);outline-offset:5px}
+.wf-tab:focus-visible,.tabs-trigger label:focus-visible{outline:1px solid var(--indigo--accent);outline-offset:5px}
 .plans{align-items:stretch}
 .plan{display:flex;flex-direction:column;min-width:0}
 .plan-description{height:auto;min-height:6rem;text-wrap:pretty}
@@ -3779,42 +2376,12 @@ font-size: 1.1rem;
 #tab-3:checked ~ .tabs .tab-content.three,
 #tab-4:checked ~ .tabs .tab-content.four,
 #tab-5:checked ~ .tabs .tab-content.five{display:flex!important}
-.testiomonials .testimonials-content{gap:1.5rem;position:relative;z-index:2}
-.testiomonials .test-left{min-width:0;max-width:44rem}
-.testiomonials .test-description{font-size:1.6rem;max-width:43ch;text-wrap:pretty;margin-top:1.8rem}
-.story-link{display:inline-flex;align-items:center;gap:.7rem;flex-shrink:0;color:#fff;font-size:1.6rem;font-weight:500;text-decoration:none;white-space:nowrap}
-.story-link:hover{text-decoration:underline;text-underline-offset:.25em}
-.testiomonials .test-customer{right:3rem;bottom:2.7rem;max-width:calc(100% - 6rem)}
-.testiomonials .test-customer span{right:0;top:0;margin-bottom:1rem;font-size:1.15rem}
-.story-identity{color:var(--indigo--accent);gap:1.2rem;cursor:default;justify-content:flex-end}
-.story-identity .svg-container_logomark{width:9rem;height:9rem;flex:0 0 9rem}
-.story-identity .svg-container_logomark svg{width:100%;height:100%}
-.story-identity .logotype-svg{width:auto;height:12.6rem;max-width:calc(100% - 10.2rem)}
 /* Lightweight story index and readable full stories. */
-.story-page{background:#faf9f7;color:var(--ink);min-height:100vh}
-.story-page .story-header{display:flex;align-items:center;justify-content:space-between;gap:2rem;max-width:120rem;margin:auto;padding:2rem 4rem;border-bottom:1px solid var(--border)}
-.story-page .story-header a{display:inline-flex;align-items:center;gap:.8rem;font-size:1.6rem;color:var(--ink);text-decoration:none}
-.story-page .story-header img{width:2.8rem;height:2.8rem}
-.story-page .story-index{max-width:80rem;margin:0 auto;padding:8rem 0 4rem}
-.story-page .story-index .section-head{margin-bottom:3.6rem}
-.story-page .story-index-nav{display:flex;flex-wrap:wrap;gap:1.4rem 3rem;font:600 1.4rem/1.5 monospace}
-.story-page .story-index-nav a{color:var(--indigo--accent);text-decoration:none}
-.story-page .story-article{padding:4rem 0!important;scroll-margin-top:2rem;border-top:1px solid var(--border)}
-.story-page .story-brand{background:#000;border-radius:.6rem;padding:2rem 3rem;display:flex;justify-content:flex-end;align-items:center;min-height:14rem;margin-bottom:3.6rem;background-image:radial-gradient(ellipse at 100% 100%,#34306a,transparent 45%)}
-.story-page .story-article h2{font-size:3rem;line-height:1.2;letter-spacing:-.025em;color:var(--indigo--accent);font-weight:500;margin:0 0 2rem}
-.story-page .story-article h3{font:600 1.3rem/1.45 monospace;text-transform:uppercase;color:var(--ink);margin:2.8rem 0 .8rem}
-.story-page .story-article p{font-size:1.7rem;line-height:1.65;max-width:65ch;color:#555}
-.story-page .story-end{display:block;margin:3rem auto 6rem;color:var(--indigo--accent);font:600 1.5rem/1.5 monospace}
 @media(max-width:70em){.plans .price{font-size:2.2rem}}
 @media(max-width:50em){
  .agentis-section .section-head{font-size:clamp(2.5rem,4.5vw,3rem);margin-bottom:4rem}
  .benefits .quadrant-desc{min-height:0}
  .testiomonials .tab-content{height:30rem;padding:2.4rem}
- .testiomonials .test-customer{right:2.4rem;bottom:2.4rem;max-width:calc(100% - 4.8rem)}
- .story-identity .svg-container_logomark{width:6rem;height:6rem;flex-basis:6rem}
- .story-identity .logotype-svg{height:7.5rem;max-width:calc(100% - 7.2rem)}
- .story-page .story-header{padding:2rem 2.6rem}
- .story-page .story-index{padding:5rem 2.6rem 3rem}
 }
 @media(max-width:38em){
  .plans{flex-direction:column}
@@ -3824,41 +2391,17 @@ font-size: 1.1rem;
  .plan-description{min-height:0}
  .plan .t-logos_cta{padding-top:2.4rem}
  .testiomonials .tab-content{height:31rem;padding:2rem}
- .testiomonials .testimonials-content{flex-wrap:wrap;gap:1.4rem}
- .testiomonials .test-description{margin-top:1rem;font-size:1.6rem}
- .story-link{font-size:1.5rem}
  .testiomonials .tabs-list{gap:.7rem 2.2rem}
  .testiomonials .tabs-trigger{padding:0}
- .testiomonials .test-customer{right:2rem;bottom:2rem;max-width:calc(100% - 4rem)}
- .story-identity .svg-container_logomark{width:4.8rem;height:4.8rem;flex-basis:4.8rem}
- .story-identity .logotype-svg{height:6rem;max-width:calc(100% - 6rem)}
- .story-page .story-brand{padding:2rem}
- .story-page .story-article{padding:4rem 0!important}
 }
-@media(prefers-reduced-motion:reduce){.benefits .svg-canvas *,.testiomonials .testimonials-content,.testiomonials .test-customer{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){.benefits .svg-canvas *{animation:none!important;transition:none!important}}
 
 .testiomonials .trigger-container,.testiomonials .tabs-trigger{overflow:visible}
-.plan-breakdown{margin-top:auto}
-.plan-breakdown summary{list-style:none}
-.plan-breakdown summary::-webkit-details-marker{display:none}
-.plan-breakdown ul{margin-top:1.6rem;padding-left:1.7rem;font-size:1.45rem;color:#555;line-height:1.65}
-.plan-breakdown summary:focus-visible{outline:1px solid var(--indigo--accent);outline-offset:4px}
-@media(max-width:38em){.plan-breakdown{margin-top:0}}
 
 /* Agentis — architectural light system and homepage finish. */
 .agentis-marketing{--paper:#F7F6F3;--paper-deep:#F0EFEC;--paper-white:#FDFCFA;--rule-soft:#E2E0DB;--type-sub:#5E5D60;--section-paddding:clamp(8rem,9vw,12rem) 4rem;background:var(--paper-white);color:var(--ink)}
 .agentis-marketing [hidden]{display:none!important}
-.agentis-marketing #desktop-header{background:rgba(247,246,243,.94);border-bottom:1px solid var(--rule-soft);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-inline:4rem;z-index:100}
-.agentis-marketing .header-inner-desktop{height:6.4rem;max-width:120rem}
-.agentis-marketing .company-box-desktop,.agentis-marketing .company-box-mobile{gap:.4rem}
-.agentis-marketing .logo-dekstop{font-size:1.8rem;letter-spacing:-.035em}
-.agentis-marketing .nav-dekstop{gap:clamp(2rem,3vw,3.6rem);font-size:1.4rem}
-.agentis-marketing .nav-dekstop a{letter-spacing:0}
-.agentis-marketing .nav-dekstop a:hover{color:var(--indigo--accent)}
-.agentis-marketing .nav-cta-btn{display:inline-flex;align-items:center;justify-content:space-between;gap:1.8rem;padding:1.05rem 1.6rem;border-radius:.5rem;box-shadow:0 2px 3px #10101712;font-size:1.4rem;letter-spacing:0;line-height:1.3;transition:background .2s ease,transform .2s ease}
-.agentis-marketing .nav-cta-btn:hover{background:#27262c;transform:translateY(-1px)}
-.agentis-marketing .nav-cta-btn span{font-size:1.5rem;line-height:1}
-.agentis-marketing .nav-cta-btn:focus-visible,.agentis-marketing a:focus-visible,.agentis-marketing button:focus-visible{outline:2px solid var(--indigo--accent);outline-offset:3px}
+.agentis-marketing a:focus-visible,.agentis-marketing button:focus-visible{outline:2px solid var(--indigo--accent);outline-offset:3px}
 .agentis-marketing .product{padding:clamp(6rem,7vw,10rem) 4rem 8rem;background:var(--paper);position:relative}
 .agentis-marketing .hero-copy{max-width:80rem;margin:0 auto clamp(3.5rem,4.2vw,5.4rem)}
 .agentis-marketing .hero-copy h1{font-size:clamp(3.7rem,4.1vw,5.2rem);font-weight:500;letter-spacing:-.045em;line-height:1.11;color:var(--indigo--accent);text-align:left;text-wrap:pretty}
@@ -3887,7 +2430,6 @@ font-size: 1.1rem;
 .agentis-marketing .wf-tab.is-active{border-color:var(--indigo--accent)}
 .agentis-marketing .wf-tab span{color:#77757a; margin-right:.3rem}
 .agentis-marketing .wf-tab.is-active span{color:var(--indigo--accent)}
-.agentis-marketing .workflow .act-card,.agentis-marketing .workflow .app-request{box-shadow:0 10px 25px -20px #24222338}
 .agentis-marketing .plans-section{border-top:1px solid var(--rule-soft);background:var(--paper-white)}
 .agentis-marketing .plans{border:1px solid var(--rule-soft);border-radius:.6rem;overflow:hidden;align-items:stretch;}
 .agentis-marketing .plan{border:0!important;padding:2.8rem 2.4rem 2.6rem}
@@ -3902,10 +2444,6 @@ font-size: 1.1rem;
 .agentis-marketing .testiomonials .tab-content-container::before{background-image:radial-gradient(#f1efff49 .65px,transparent 1px);background-size:7px 7px;mask-image:radial-gradient(ellipse 86% 85% at 94% 100%,#000 0%,transparent 85%)}
 .agentis-marketing .testiomonials .tab-content-container::after{background:linear-gradient(135deg,#513BF515,transparent 44%),linear-gradient(315deg,#513BF522,transparent 38%);z-index:-1}
 .agentis-marketing .testiomonials .tab-content{height:31rem;padding:3rem}
-.agentis-marketing .testiomonials .test-customer{right:3rem;bottom:2.7rem}
-.agentis-marketing .testiomonials .test-description{color:#f2f0f5;line-height:1.55;max-width:40ch}
-.agentis-marketing .testiomonials .story-identity{color:#8c85f4}
-.agentis-marketing .testiomonials .test-number{color:#c1becb;font-size:1.2rem}
 .agentis-marketing .testiomonials .tabs{gap:2.4rem}
 .agentis-marketing .testiomonials .tab-label{font-size:1.3rem;letter-spacing:.015em;font-weight:500}
 .agentis-marketing .agentis-close{isolation:isolate;background:#f0effa;border-block:1px solid #dcd8ed;padding:clamp(6rem,7vw,9rem) 4rem;position:relative}
@@ -3913,8 +2451,6 @@ font-size: 1.1rem;
 .agentis-marketing .agentis-close .agentis-container{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:3rem}
 .agentis-marketing .agentis-close h2{font-size:clamp(2.7rem,3.3vw,3.8rem);letter-spacing:-.035em;line-height:1.19;font-weight:500;color:var(--indigo--accent);max-width:19ch;text-wrap:pretty}
 .agentis-marketing .agentis-close h2 span{color:#504e57;font-weight:500}
-.agentis-marketing .agentis-close .nav-cta-btn{background:var(--indigo--accent);white-space:nowrap;min-width:13rem}
-.agentis-marketing .agentis-close .nav-cta-btn:hover{background:#3f36ce}
 .agentis-marketing .agentis-footer{background:var(--paper);background-image:none;border-top:0;padding:5.8rem 4rem 2.5rem}
 .agentis-footer .container{max-width:80rem}
 .agentis-footer-grid{display:grid;grid-template-columns:1.65fr 1fr 1fr;gap:5.5rem}
@@ -3926,7 +2462,6 @@ font-size: 1.1rem;
 .agentis-footer-grid nav a,.agentis-footer-bottom a{font-size:1.4rem;line-height:1.5;color:#69666d;text-decoration:none}
 .agentis-footer-grid nav a:hover,.agentis-footer-bottom a:hover{color:var(--indigo--accent)}
 .agentis-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:2rem;margin-top:5rem;padding-top:2.1rem;border-top:1px solid var(--rule-soft);font-size:1.3rem;color:#69666d}
-.agentis-marketing .tab-content .story-link:hover{text-decoration:none;color:#b5afff}
 @media(max-width:56em){
  .agentis-marketing .product{padding:8rem 2.6rem 6.4rem!important}
  .agentis-marketing .hero-copy{margin-bottom:3.6rem}
@@ -3935,8 +2470,6 @@ font-size: 1.1rem;
  .agentis-marketing .agentis-close{padding:6.4rem 2.6rem!important}
 }
 @media(max-width:50em){
- .agentis-marketing #mobile-header{top:0;left:0;width:100%;transform:none;border:0;border-radius:0;padding:0 2.4rem;background:rgba(247,246,243,.96);border-bottom:1px solid var(--rule-soft);backdrop-filter:blur(10px)}
- .agentis-marketing #mobile-header .top-bar{height:6.5rem;padding:.6rem 0}
  .agentis-marketing .product{padding-top:10.5rem!important}
  .agentis-marketing .benefits .quadrant{padding:2.8rem 2.4rem}
  .agentis-marketing .benefits .fig-label{left:2.4rem;top:2.2rem}
@@ -3966,15 +2499,13 @@ font-size: 1.1rem;
  .agentis-marketing .plan-description{min-height:0}
  .agentis-marketing .plan .t-logos_cta{padding-top:2rem}
  .agentis-marketing .testiomonials .tab-content{height:32rem;padding:2rem}
- .agentis-marketing .testiomonials .test-customer{right:2rem;bottom:2rem}
- .agentis-marketing .testiomonials .test-description{line-height:1.45}
  .agentis-marketing .agentis-close .agentis-container{align-items:flex-start;flex-direction:column;gap:2.5rem}
  .agentis-marketing .agentis-close h2{max-width:24ch}
  .agentis-footer-grid{grid-template-columns:1fr 1fr;gap:3rem 2rem}
  .agentis-footer-brand{grid-column:1/-1}
  .agentis-footer-bottom{margin-top:3.8rem}
 }
-@media(prefers-reduced-motion:reduce){.agentis-marketing *{scroll-behavior:auto}.agentis-marketing .nav-cta-btn{transition:none}}
+@media(prefers-reduced-motion:reduce){.agentis-marketing *{scroll-behavior:auto}}
 
 /* More readable trust marks and workflow stage on handsets. */
 @media(max-width:38em){
@@ -3986,13 +2517,6 @@ font-size: 1.1rem;
  .agentis-marketing .trust-logos .t-logos_cta{grid-column:1/-1;font-size:1.4rem;justify-self:start;margin-top:.5rem}
  .agentis-marketing .workflow .wf-panel:not(.is-active){display:none}
 }
-.story-page{background:#F7F6F3}
-.story-page .story-header{border-color:#E2E0DB}
-.story-page .story-index .section-head{letter-spacing:-.035em}
-.story-page .story-brand{background:#111117;background-image:radial-gradient(#f1efff38 .7px,transparent 1px),linear-gradient(135deg,#1d1a26,#15151c);background-size:8px 8px,100% 100%;border:1px solid #1e1d28;box-shadow:0 10px 25px -18px #25213e39}
-.story-page .story-identity{color:#8c85f4}
-.story-page .story-article h2{letter-spacing:-.035em}
-.story-page .story-article h3{color:#513BF5}
 
 
 /* Finish the original architectural surfaces without changing the hero. */
@@ -4039,8 +2563,7 @@ font-size: 1.1rem;
 .agentis-marketing .workflow .wf-tabs{margin-top:0;gap:1.6rem}
 .agentis-marketing .workflow .wf-tab{border-top:1px solid #d9d6d0;padding:1.8rem 0 .5rem;font-size:1.25rem}
 .agentis-marketing .workflow .wf-tab.is-active{border-color:var(--indigo--accent)}
-.agentis-marketing .workflow .wf-panel .live-chat{height:calc(61rem - 4.4rem - 2px)}
-.agentis-marketing .workflow .wf-panel .act-wrap,.agentis-marketing .workflow .wf-panel .rv-wrap{min-height:0}
+.agentis-marketing .workflow .wf-panel .rv-wrap{min-height:0}
 
 /* Fine ruled paper, recessed dividers and a restrained tonal price surface. */
 .agentis-marketing .plans-section{position:relative;isolation:isolate;background:#f7f6f3}
@@ -4067,16 +2590,11 @@ font-size: 1.1rem;
 .agentis-marketing .price-numb{font-size:3.4rem;line-height:1;letter-spacing:-.05em;font-weight:500}
 .agentis-marketing .price-unit{font-size:1.4rem;letter-spacing:-.01em;color:#5d5957}
 .agentis-marketing .plan-description{min-height:5.8rem}
-.agentis-marketing .plan-breakdown{margin-top:auto;padding-top:2.2rem}
 .agentis-marketing .plan .t-logos_cta{padding-top:1.4rem;border-top:1px solid #d8d4ce99;font-size:1.35rem;letter-spacing:0;white-space:normal;line-height:1.4}
 .agentis-marketing .testiomonials{background:linear-gradient(180deg,#fdfcfb,#f8f7f5 100%)}
 .agentis-marketing .testiomonials .tab-content-container{background:#0b0b10;border:1px solid #27262d;box-shadow:0 1px 1px #302c3812,0 12px 24px -14px #17151d59}
 .agentis-marketing .testiomonials .tab-content-container::before{background-image:radial-gradient(#d9d6eb5c .65px,transparent 1px);mask-image:radial-gradient(ellipse 85% 95% at 70% 110%,#000 0%,transparent 88%)}
 .agentis-marketing .testiomonials .tab-content-container::after{background:linear-gradient(140deg,#ffffff08,transparent 26%),linear-gradient(315deg,#513BF530,transparent 40%);z-index:-1}
-.agentis-marketing .testiomonials .story-identity{color:#7568f2}
-.agentis-marketing .testiomonials .test-customer span{color:#d9d6df}
-.agentis-marketing .testiomonials .test-description{color:#f8f7fa}
-.agentis-marketing .testiomonials .test-number{color:#a29fad}
 .agentis-marketing .testiomonials .tabs-list{border-top:1px solid #dedbd5;padding-top:1rem;width:100%}
 .agentis-marketing .testiomonials .tab-label{font-size:1.35rem;line-height:1.5;letter-spacing:.02em}
 .agentis-marketing .agentis-close{background:#f8f7fd;border-top:1px solid #e0dce9;border-bottom:1px solid #dedbd5}
@@ -4088,8 +2606,7 @@ font-size: 1.1rem;
   .agentis-marketing .workflow .wf-stage::after{right:-2%}
   .agentis-marketing .workflow .wf-panel:not(.is-active){display:none}
   .agentis-marketing .workflow .wf-panel>div:first-child{height:auto!important;min-height:0}
-  .agentis-marketing .workflow .wf-panel .live-chat{height:auto;min-height:44rem}
-  .agentis-marketing .workflow .wf-panel .rv-wrap,.agentis-marketing .workflow .wf-panel .ln-wrap{min-height:0}
+  .agentis-marketing .workflow .wf-panel .rv-wrap{min-height:0}
   .agentis-marketing .plan{padding:2.5rem 2rem}
   .agentis-marketing .price-numb{font-size:3.1rem}
 }
@@ -4101,13 +2618,11 @@ font-size: 1.1rem;
 }
 @media(max-width:38em){
   .agentis-marketing .workflow .wf-stage{padding:.35rem;margin-bottom:2.7rem}
-  .agentis-marketing .workflow .wf-panel .act-wrap,.agentis-marketing .workflow .wf-panel .rv-wrap{display:grid;grid-template-columns:minmax(0,1fr)}
-  .agentis-marketing .workflow .wf-panel .act-rail{display:none}
+  .agentis-marketing .workflow .wf-panel .rv-wrap{display:grid;grid-template-columns:minmax(0,1fr)}
   .agentis-marketing .workflow .wf-panel .app-header{padding-inline:1.2rem}
   .agentis-marketing .workflow .wf-panel .app-header_left{gap:.65rem;min-width:0}
   .agentis-marketing .workflow .wf-panel .app-header_right{display:none}
   .agentis-marketing .workflow .wf-panel .queue-tab{padding-inline:.45rem;font-size:1.25rem}
-  .agentis-marketing .workflow .wf-panel .live-title,.agentis-marketing .workflow .wf-panel .live-thread,.agentis-marketing .workflow .wf-panel .act-main{padding-inline:1.6rem}
   .agentis-marketing .workflow .wf-panel .rv-wrap .chat-panel{margin:1.6rem;max-width:calc(100% - 3.2rem)}
   .agentis-marketing .workflow .wf-tab{font-size:1.2rem;flex:1 1 42%;white-space:normal;padding-top:1rem}
   .agentis-marketing .plan-description{min-height:0}
@@ -4238,8 +2753,6 @@ font-size: 1.1rem;
 .agentis-marketing .agentis-close .agentis-container{position:relative}
 .agentis-marketing .agentis-close h2{max-width:23ch;font-weight:500;color:var(--draft-indigo)}
 .agentis-marketing .agentis-close h2 span{color:#181818}
-.agentis-marketing .agentis-close .nav-cta-btn{background:#171717;border:1px solid #171717;box-shadow:0 3px 8px #0003;color:white}
-.agentis-marketing .agentis-close .nav-cta-btn:hover{background:var(--draft-indigo);border-color:var(--draft-indigo)}
 .agentis-marketing .agentis-footer{background:#f7f6f3}
 .agentis-marketing .agentis-footer-grid nav h2{font-weight:600;color:#171717}
 @media(max-width:56em){
@@ -4308,13 +2821,6 @@ font-size: 1.1rem;
   content:"";position:fixed;inset:0 0 auto;height:calc(var(--frame-top) + var(--section-radius));
   background:#202124;z-index:99;pointer-events:none;
 }
-.agentis-marketing #desktop-header{
-  top:var(--frame-top);
-  width:calc(100% - var(--section-gutter) - var(--section-gutter));
-  margin:0 auto;
-  border-radius:var(--section-radius) var(--section-radius) 0 0;
-  background:var(--paper);
-}
 .agentis-marketing main{padding:0 var(--section-gutter)}
 .agentis-marketing main>section:not([hidden]){margin:0;border-radius:0}
 .agentis-marketing main>.product{border-radius:0}
@@ -4329,10 +2835,6 @@ font-size: 1.1rem;
 }
 .agentis-marketing .agentis-close h2{color:#aaa2ff}
 .agentis-marketing .agentis-close h2 span{color:#f1f1f3}
-.agentis-marketing .agentis-close .nav-cta-btn{
-  background:#fff;color:#161616;border-color:#fff;
-}
-.agentis-marketing .agentis-close .nav-cta-btn:hover{background:#e8e5ff;border-color:#e8e5ff;color:#171717}
 .agentis-marketing .testiomonials .tab-content-container{
   background:#202124;
   border-color:#38393d;
@@ -4344,12 +2846,6 @@ font-size: 1.1rem;
 .agentis-marketing .testiomonials .tab-content-container::after{content:none}
 @media(max-width:50em){
   .agentis-marketing{--section-gutter:var(--ag-frame-inset,10px);--frame-top:12px;--section-radius:9px;padding-top:var(--frame-top)}
-  .agentis-marketing #mobile-header{
-    top:var(--frame-top);left:var(--section-gutter);
-    width:calc(100% - var(--section-gutter) - var(--section-gutter));
-    border-radius:var(--section-radius) var(--section-radius) 0 0;
-    background:var(--paper);
-  }
   .agentis-marketing main>.product{border-radius:var(--section-radius) var(--section-radius) 0 0}
 }
 
@@ -4400,19 +2896,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 .agentis-marketing .testiomonials .tab-label{font-size:1.45rem;font-weight:500;color:#5c5954}
 .agentis-marketing .testiomonials input:checked+label{font-weight:500}
-.agentis-marketing .testiomonials .test-description{font-size:1.7rem;font-weight:400;line-height:1.6}
-.agentis-marketing .testiomonials .test-number{font-size:1.35rem}
-.agentis-marketing .testiomonials .test-customer span{font-size:1.3rem;letter-spacing:.17em}
-.agentis-marketing .testiomonials .story-identity{color:var(--accent-on-dark)}
-.agentis-marketing .tab-content .story-link:hover{color:var(--accent-on-dark)}
 .agentis-marketing .agentis-close h2{
   font-size:clamp(2.8rem,3.4vw,3.8rem);line-height:1.17;font-weight:500;color:var(--accent-on-dark);
 }
 .agentis-marketing .agentis-close h2 span{font-weight:500;color:#f1f1f3}
-.agentis-marketing .agentis-close .nav-cta-btn:hover{
-  background:color-mix(in srgb,var(--indigo--accent) 12%,white);
-  border-color:color-mix(in srgb,var(--indigo--accent) 12%,white)
-}
 .agentis-marketing .agentis-footer-brand p{font-size:1.55rem}
 .agentis-marketing .agentis-footer-bottom a{font-size:1.45rem}
 .agentis-marketing .agentis-footer-grid nav h2{font-size:1.55rem;font-weight:500}
@@ -4511,29 +2998,11 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .t-logos_text{font-size:1.45rem}
 .agentis-marketing .trust-logos .t-logos_cta{font-size:1.55rem}
 .agentis-marketing .testiomonials .tab-label{font-size:1.55rem;letter-spacing:.015em}
-.agentis-marketing .testiomonials .test-number{font-size:1.45rem}
-.agentis-marketing .testiomonials .test-customer span{font-size:1.4rem;letter-spacing:.12em}
-.agentis-marketing .testiomonials .story-link{font-size:1.6rem}
 .agentis-marketing .agentis-footer-grid nav h2{font-size:1.7rem}
 .agentis-marketing .agentis-footer-grid nav a,.agentis-marketing .agentis-footer-brand p{font-size:1.6rem}
 .agentis-marketing .agentis-footer-bottom,.agentis-marketing .agentis-footer-bottom a{font-size:1.5rem}
 
 /* Marketing action buttons — no arrow ornaments, just a crisp edge and tactile depth. */
-.agentis-marketing .nav-cta-btn{
-  justify-content:center;gap:0;white-space:nowrap;
-  padding:1.15rem 1.9rem;min-height:4.2rem;border-radius:.65rem;
-  font-size:1.5rem;font-weight:500;line-height:1.25;
-  background:linear-gradient(#29292d,#19191b);
-  border:1px solid #151516;color:#fff;
-  box-shadow:inset 0 1px 0 #ffffff25,0 2px 5px #11111125;
-}
-.agentis-marketing .nav-cta-btn:hover{background:#303035;transform:translateY(-1px)}
-.agentis-marketing .agentis-close .nav-cta-btn{
-  background:linear-gradient(#fff,#f3f2ef);color:#171717;border:1px solid #fff;
-  padding:1.35rem 2.3rem;min-height:4.6rem;font-size:1.6rem;
-  box-shadow:inset 0 1px 0 #fff,0 4px 10px #0003;
-}
-.agentis-marketing .agentis-close .nav-cta-btn:hover{background:#fff;border-color:#fff;color:#171717}
 
 /* Pricing includes the existing plan features directly, with one shared card surface. */
 .agentis-marketing .plans .plan{padding:3rem 2.8rem 3.2rem}
@@ -4544,17 +3013,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .price{min-height:4.4rem;margin-bottom:1.2rem}
 .agentis-marketing .plans .price-unit{font-size:1.5rem}
 .agentis-marketing .plans .plan-description{font-size:1.65rem;line-height:1.5;min-height:5rem;margin-bottom:0}
-.agentis-marketing .plan-features{
-  list-style:none;padding:1.9rem 0 0;margin:2.2rem 0 0;
-  border-top:1px solid #e2e0da;
-  display:grid;gap:1.3rem;
-  font-size:1.55rem;line-height:1.5;font-weight:400;color:#393733;
-}
-.agentis-marketing .plan-features li{position:relative;padding-left:2.1rem}
-.agentis-marketing .plan-features li::before{
-  content:"";position:absolute;left:.25rem;top:.45rem;width:.5rem;height:.9rem;
-  border:solid var(--indigo--accent);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)
-}
 @media(max-width:56em){
   .agentis-marketing .plans .plan{padding:2.6rem 2.1rem}
 }
@@ -4564,8 +3022,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 @media(max-width:38em){
   .agentis-marketing .workflow .wf-tab{font-size:1.35rem;white-space:normal;flex:1 1 42%}
-  .agentis-marketing .nav-cta-btn{font-size:1.4rem;min-height:3.8rem;padding:.95rem 1.3rem}
-  .agentis-marketing .agentis-close .nav-cta-btn{font-size:1.5rem}
 }
 
 /* Business shares the charcoal and signature texture of the CTA and story cards. */
@@ -4583,10 +3039,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 .agentis-marketing .plans .plan:nth-child(2) .price{color:#f1f1f3}
 .agentis-marketing .plans .plan:nth-child(2) .price-unit,
-.agentis-marketing .plans .plan:nth-child(2) .plan-description,
-.agentis-marketing .plans .plan:nth-child(2) .plan-features{color:#d6d6da}
-.agentis-marketing .plans .plan:nth-child(2) .plan-features{border-top-color:#ffffff26}
-.agentis-marketing .plans .plan:nth-child(2) .plan-features li::before{border-color:var(--accent-on-dark)}
+.agentis-marketing .plans .plan:nth-child(2) .plan-description{color:#d6d6da}
 .agentis-marketing .plans .plan:nth-child(2) .t-logos_cta{color:var(--accent-on-dark);border-color:#ffffff26}
 
 /* Pricing: one connected surface with a consistent editorial type scale. */
@@ -4617,10 +3070,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .plan:first-child .price-numb{color:var(--indigo--accent)}
 .agentis-marketing .plans .price-unit{font-size:1.5rem;letter-spacing:0}
 .agentis-marketing .plans .plan-description{min-height:6rem;line-height:1.55}
-.agentis-marketing .plans .plan-features{
-  margin-top:2.3rem;padding-top:2.1rem;gap:1.5rem;
-  font-size:1.6rem;line-height:1.45;
-}
 @media(max-width:56em){
   .agentis-marketing .plans .plan{padding:2.8rem 2.2rem}
 }
@@ -4639,17 +3088,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .workflow .wf-panel>div:first-child{
   height:auto!important;min-height:56rem;
 }
-.agentis-marketing .workflow .wf-panel .live-chat{
-  height:auto;min-height:51.5rem;
-}
-.agentis-marketing .workflow .wf-panel .live-title{padding-top:1.8rem}
-.agentis-marketing .workflow .wf-panel .live-thread{
-  padding-top:1.8rem;gap:1.4rem;overflow:visible;
-}
-.agentis-marketing .workflow .wf-panel .live-thread::before{top:4.8rem}
-.agentis-marketing .workflow .wf-panel .live-composer{margin-top:1.5rem;margin-bottom:1.5rem}
-.agentis-marketing .workflow .wf-panel .act-main{padding-block:1.8rem}
-.agentis-marketing .workflow .wf-panel .ln-feed{height:auto;overflow:visible;padding-block:1.8rem}
 .agentis-marketing .workflow .wf-panel :is(.act-main,.review-list,.ln-feed) div[style*="height:"]:empty{max-height:1.4rem}
 .agentis-marketing .workflow .wf-panel,
 .agentis-marketing .workflow .wf-panel *{scrollbar-width:none}
@@ -4659,13 +3097,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .workflow .wf-stage{padding-block:1rem}
   .agentis-marketing .workflow .wf-panel{zoom:.94}
   .agentis-marketing .workflow .wf-panel>div:first-child{min-height:0}
-  .agentis-marketing .workflow .wf-panel .live-chat{min-height:0}
 }
  
 /* Interior pricing composition: plan, audience, rate, inclusions. */
-.agentis-marketing .plans .plan-intro{
-  display:flex;flex-direction:column;gap:.9rem;min-height:9rem;
-}
 .agentis-marketing .plans .plan-name{
   font-size:2.3rem;font-weight:500;letter-spacing:-.035em;
   margin:0;line-height:1.2;text-transform:none;
@@ -4680,10 +3114,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .plans .price-numb{font-size:clamp(4rem,4.8vw,5rem);letter-spacing:-.055em}
 .agentis-marketing .plans .price-unit{font-size:1.5rem;line-height:1.4}
 .agentis-marketing .plans .price-custom{font-size:3rem;align-items:center;letter-spacing:-.035em}
-.agentis-marketing .plans .plan-features{margin-top:1.6rem;padding-top:2.2rem;gap:1.7rem}
-.agentis-marketing .plans .plan-features li{padding-left:2.3rem;line-height:1.45}
 @media(max-width:50em){
-  .agentis-marketing .plans .plan-intro{min-height:0}
   .agentis-marketing .plans .price{min-height:0;margin-top:2.4rem}
 }
 
@@ -4702,18 +3133,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   background-size:100% 100%,auto 100%;
   box-shadow:none;
 }
-.agentis-marketing .plans .plan-intro{min-height:7.8rem;gap:.8rem}
 .agentis-marketing .plans .price-numb{font-size:clamp(4.2rem,4.8vw,5.2rem)}
-.agentis-marketing .plans .plan-features{
-  margin-top:1.5rem;gap:1.5rem;font-size:1.65rem;
-}
-.agentis-marketing .plans .plan-features li{padding-left:2.5rem}
-.agentis-marketing .plans .plan-features li::before{
-  width:.6rem;height:1rem;top:.35em;border-width:0 1.6px 1.6px 0
-}
-@media(max-width:50em){
-  .agentis-marketing .plans .plan-intro{min-height:0}
-}
 
 /* Soft, restrained card finish inspired by the reference, retaining Agentis's own surfaces. */
 .agentis-marketing .plans{
@@ -4753,22 +3173,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* Plan artwork represents the size of the support operation, not feature access. */
 .agentis-marketing .plans .plan-showcase,
 .agentis-marketing .plans .plan-showcase+.plan-showcase{padding:0;display:flex;flex-direction:column;min-width:0}
-.agentis-marketing .plans .plan-card-body{padding:.6rem 2.4rem 2.5rem;display:flex;flex-direction:column;flex:1;min-width:0}
-.agentis-marketing .plans .plan-card-body .plan-name{
-  font-size:1.5rem;line-height:1.4;font-family:inherit;font-weight:400;letter-spacing:0;
-  color:#55534f;margin:0 0 .9rem;text-transform:none;
-}
-.agentis-marketing .plans .plan:nth-child(2) .plan-card-body .plan-name{color:#c8c7cd}
-.agentis-marketing .plans .plan-card-body .price{
-  display:flex;align-items:baseline;min-height:0;flex-wrap:wrap;gap:.65rem;margin:0 0 1.4rem;
-}
-.agentis-marketing .plans .plan-card-body .price-numb{font-size:clamp(3.5rem,3.7vw,4.6rem);font-weight:500}
-.agentis-marketing .plans .plan-card-body .price-unit{font-size:1.35rem}
-.agentis-marketing .plans .plan-card-body .price-custom{font-size:2.8rem;min-height:4.8rem;align-items:center}
-.agentis-marketing .plan-card-foot{display:flex;align-items:flex-end;gap:1.2rem;margin-top:auto;min-height:5rem}
-.agentis-marketing .plans .plan-card-foot .plan-description{
-  flex:1;min-height:0;font-size:1.55rem;line-height:1.48;margin:0;max-width:24ch;
-}
 .agentis-marketing .card-expand,.agentis-marketing .card-dialog-close{
   display:grid;place-items:center;padding:0;flex:none;width:3.8rem;height:3.8rem;
   border-radius:50%;border:1px solid #fff;background:#eae9e4;color:#171717;
@@ -4841,11 +3245,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .dialog-features li{display:flex;gap:1rem;align-items:center}
 .agentis-marketing .dialog-features svg{width:1.6rem;height:1.6rem;color:var(--indigo--accent);flex:none}
 .agentis-marketing .dialog-story-link{display:inline-block;color:var(--indigo--accent);font-size:1.55rem;margin-top:2.4rem}
-@media(max-width:56em){
-  .agentis-marketing .plans .plan-card-body{padding-inline:1.8rem}
-}
 @media(max-width:50em){
-  .agentis-marketing .plans .plan-card-body{padding:1rem 2.5rem 2.5rem}
   .agentis-marketing .testiomonials .story-showcase{flex-direction:column;min-height:0;padding-top:17rem}
   .agentis-marketing .story-showcase .story-brand-art{inset:0 0 auto;height:17rem}
   .agentis-marketing .story-showcase .story-brand-art::before{background-size:auto 110%;-webkit-mask-image:radial-gradient(ellipse 48% 58% at 50% 47%,#000 0%,#000 36%,#000b 68%,transparent 100%);mask-image:radial-gradient(ellipse 48% 58% at 50% 47%,#000 0%,#000 36%,#000b 68%,transparent 100%)}
@@ -4945,12 +3345,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .card-dialog-content h2{text-wrap:balance;margin-bottom:2.1rem}
 .agentis-marketing .card-dialog-content h3{margin-top:3.3rem;margin-bottom:1.1rem}
 .agentis-marketing .card-dialog-content .dialog-story-link{margin-top:3.2rem}
-.story-page .story-index .section-head{font-weight:500;text-wrap:balance}
-.story-page .story-index .section-head span{font-weight:500}
-.story-page .story-article{padding:5.6rem 0!important}
-.story-page .story-brand{margin-bottom:4.5rem}
-.story-page .story-article h2{text-wrap:balance;margin-bottom:2.4rem}
-.story-page .story-article h3{margin:3.4rem 0 1.2rem}
 @media(max-width:50em){
   .agentis-marketing .testiomonials .story-showcase{min-height:0;padding-top:19rem}
   .agentis-marketing .story-showcase .story-brand-art{inset:0 0 auto;height:19rem}
@@ -4959,8 +3353,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .story-showcase .story-card-copy{gap:1.3rem;margin-bottom:0}
   .agentis-marketing .story-showcase .story-detail-action{position:relative;right:auto;bottom:auto;align-self:flex-end;margin:0 2.6rem 2.6rem auto}
   .agentis-marketing .story-showcase .story-outcome{font-size:2.55rem}
-  .story-page .story-article{padding:4.8rem 0!important}
-  .story-page .story-brand{margin-bottom:3.3rem}
 }
 
 
@@ -4998,12 +3390,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   height:var(--workflow-panel-height)!important;min-height:var(--workflow-panel-height);max-height:var(--workflow-panel-height);
   overflow-x:hidden;overflow-y:auto;
 }
-.agentis-marketing .workflow .wf-panel .ln-wrap{
-  height:calc(var(--workflow-panel-height) - 4.4rem - 2px);min-height:0;grid-template-rows:minmax(0,1fr);
-}
-.agentis-marketing .workflow .wf-panel .ln-feed{
-  height:100%;min-height:0;overflow-y:auto;overflow-x:hidden;
-}
 .agentis-marketing .workflow .wf-panel .ln-rail{min-height:0;overflow-y:auto}
 @media(max-width:50em){
   .agentis-marketing .workflow .wf-stage{--workflow-panel-height:clamp(46rem,72svh,56rem)}
@@ -5028,24 +3414,16 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .site-brand img{width:2.6rem;height:2.6rem;object-fit:contain;display:block}
 .agentis-marketing .site-navigation{display:contents}
 .agentis-marketing .site-nav-links{grid-column:1;grid-row:1;display:flex;align-items:center;gap:clamp(1.7rem,2.2vw,3rem)}
-.agentis-marketing .site-nav-links a,.agentis-marketing .site-pricing{
+.agentis-marketing .site-nav-links a{
   font:500 1.45rem/1.3 Satoshi,sans-serif;color:#555;white-space:nowrap;text-decoration:none;
   transition:color .16s ease;
 }
-.agentis-marketing .site-nav-links a:hover,.agentis-marketing .site-pricing:hover{color:var(--indigo--accent)}
-.agentis-marketing .site-header-actions{grid-column:3;grid-row:1;justify-self:end;display:flex;align-items:center;gap:2.4rem}
+.agentis-marketing .site-nav-links a:hover{color:var(--indigo--accent)}
 .agentis-marketing .site-connect{
   display:inline-flex;align-items:center;gap:.9rem;color:#202124;font:500 1.45rem/1.3 Satoshi,sans-serif;
   white-space:nowrap;text-decoration:none;
 }
-.agentis-marketing .site-connect-circle,.agentis-marketing .hero-sales-circle{
-  display:grid;place-items:center;flex:none;border-radius:50%;background:#202124;color:#fff;
-  transition:background .16s ease;
-}
-.agentis-marketing .site-connect-circle{width:3rem;height:3rem;background:var(--indigo--accent)}
-.agentis-marketing .site-connect .action-caret{width:1.7rem;height:1.7rem}
 .agentis-marketing .site-connect:hover{color:var(--indigo--accent)}
-.agentis-marketing .site-connect:hover .site-connect-circle{background:#3925d4}
 .agentis-marketing .site-menu-toggle{display:none}
 /* Left-aligned lead: individually balanced clauses, modest scale, two distinct CTA treatments. */
 .agentis-marketing main>.product{padding-top:clamp(5.6rem,5.5vw,7rem)}
@@ -5078,10 +3456,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   padding:.35rem 0;color:#202124;border:0;background:transparent;cursor:pointer;
   font:500 1.6rem/1.3 Satoshi,sans-serif;white-space:nowrap;transition:color .16s ease;
 }
-.agentis-marketing .hero-sales-circle{width:3.1rem;height:3.1rem}
-.agentis-marketing .hero-sales .action-caret{width:1.8rem;height:1.8rem}
 .agentis-marketing .hero-sales:hover{color:var(--indigo--accent)}
-.agentis-marketing .hero-sales:hover .hero-sales-circle{background:var(--indigo--accent)}
 .agentis-marketing .hero-friction{margin-top:1.5rem;color:#787878;font-size:1.4rem;font-weight:400;line-height:1.5;text-wrap:balance}
 @media(max-width:62em){
   .agentis-marketing .agentis-site-header{padding:0 2.6rem}
@@ -5104,8 +3479,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   }
   .agentis-marketing .is-open .site-navigation{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}
   .agentis-marketing .site-nav-links{flex-direction:column;align-items:stretch;gap:0}
-  .agentis-marketing .site-nav-links a,.agentis-marketing .site-pricing{display:block;padding:1.3rem 0;border-bottom:1px solid #deddd9;font-size:1.75rem}
-  .agentis-marketing .site-header-actions{display:flex;flex-direction:column;align-items:stretch;gap:1.9rem}
+  .agentis-marketing .site-nav-links a{display:block;padding:1.3rem 0;border-bottom:1px solid #deddd9;font-size:1.75rem}
   .agentis-marketing .site-connect{align-self:start;font-size:1.6rem}
 }
 @media(max-width:50em){
@@ -5120,7 +3494,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{font-size:1.45rem;min-height:4.3rem}
   .agentis-marketing .hero-connect{padding:1rem 1.25rem}
   .agentis-marketing .hero-sales{gap:.7rem}
-  .agentis-marketing .hero-sales-circle{width:2.8rem;height:2.8rem}
   .agentis-marketing .hero-friction{font-size:1.35rem;margin-top:1.35rem}
 }
 @media(max-width:360px){
@@ -5133,7 +3506,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 /* Keep navigation links together; align the hero conversion group with the right edge of the preview. */
 .agentis-marketing .site-nav-links{gap:clamp(1.35rem,1.7vw,2.5rem)}
-.agentis-marketing .site-header-actions{justify-self:end}
 .agentis-marketing .site-connect{
   position:relative;isolation:isolate;overflow:hidden;
   min-height:3.8rem;padding:.9rem 1.5rem;border:1px solid #202124;border-radius:.65rem;
@@ -5162,7 +3534,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 @media(max-width:62em){
   .agentis-marketing .site-nav-links{gap:0}
-  .agentis-marketing .site-header-actions{padding-top:1.9rem}
 }
 @media(max-width:50em){
   .agentis-marketing .hero-copy{gap:2.2rem}
@@ -5275,9 +3646,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
     grid-column:1;grid-row:1;justify-self:start;
     font-size:1.9rem;gap:.45rem;
   }
-  .agentis-marketing .site-header-actions{
-    grid-column:2;grid-row:1;justify-self:start;
-  }
   .agentis-marketing .site-connect{
     min-height:3.8rem;padding-inline:1.45rem;
     background:linear-gradient(174deg,#8168ff 0%,#6249f9 18%,#513bf5 51%,#3e27d6 100%);
@@ -5314,7 +3682,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 
 /* Editorial masthead: the wordmark is the masthead, the navigation below it is one clear group. */
-.agentis-marketing .site-header-actions{display:none}
 @media(min-width:62.01em){
   .agentis-marketing .site-header-inner{
     min-height:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;
@@ -5340,44 +3707,17 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 
 /* Side actions balance the centered masthead without repeating the signup CTA. */
-.agentis-marketing .site-contact{
-  font:500 1.6rem/1.35 Satoshi,sans-serif;
-  color:#555;border:0;background:transparent;padding:.7rem 0;cursor:pointer;white-space:nowrap;
-  transition:color .16s ease;
-}
-.agentis-marketing .site-contact:hover{color:var(--indigo--accent)}
-.agentis-marketing .site-login{
-  border:0;border-radius:0;cursor:pointer;white-space:nowrap;
-  min-height:3.8rem;padding:.85rem 1.8rem;color:#fff;
-  background:linear-gradient(174deg,#45464b,#303135 20%,#202124 62%,#191a1c);
-  box-shadow:inset 0 1px 0 #77787d,inset 0 -2px 0 #0e0f11;
-  clip-path:polygon(0 0,calc(100% - .65rem) 0,100% .65rem,100% 100%,.65rem 100%,0 calc(100% - .65rem));
-  font:500 1.55rem/1.3 Satoshi,sans-serif;transition:filter .16s ease;
-}
-.agentis-marketing .site-login:hover{filter:brightness(1.12)}
-.agentis-marketing .site-login:focus-visible{outline:2px solid #fff;outline-offset:-4px}
 .agentis-marketing .hero-friction{text-align:left}
 @media(min-width:62.01em){
   .agentis-marketing .site-header-inner{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
   .agentis-marketing .site-brand,.agentis-marketing .site-nav-links{grid-column:2}
-  .agentis-marketing .site-header-sales{grid-column:1;grid-row:1/3;justify-self:start;align-self:center}
-  .agentis-marketing .site-login{grid-column:3;grid-row:1/3;justify-self:end;align-self:center}
-}
-@media(max-width:62em){
-  .agentis-marketing .site-login{grid-column:3;grid-row:1;justify-self:end;min-height:3.4rem;padding:.7rem 1.2rem;font-size:1.4rem}
-  .agentis-marketing .site-header-sales{border-top:1px solid #deddd9;padding-top:1.1rem}
-  .agentis-marketing .site-contact{font-size:1.75rem}
 }
 
 
 /* The final login sits at the actual right edge of the framed masthead, not the content column. */
 .agentis-marketing .agentis-site-header .site-header-inner{max-width:none}
-@media(min-width:62.01em){
-  .agentis-marketing .site-login{justify-self:end}
-}
 
 /* Native preview controls: keep the sharper icon set without changing the UI surface. */
-.agentis-marketing :is(.agentis-app,.workflow) .wonder-icon{flex:none;vertical-align:middle}
 
 /* The centered action is the visual anchor of the four navigation links. */
 .agentis-marketing .site-nav-links .site-middle-cta{
@@ -5414,20 +3754,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing :is(.agentis-app,.workflow) :is(.app-header_actions,.activity-btn,.review-btns) .keyline-icon{width:1.7rem;height:1.7rem}
 .agentis-marketing :is(.agentis-app,.workflow) .chat-panel_btn .keyline-icon{width:1.45rem;height:1.45rem}
 /* Login is an ordinary centered navigation action, not a second CTA. */
-.agentis-marketing .site-nav-links .site-login-text{
-  display:inline-flex;align-items:center;justify-content:center;
-  color:#555;font:500 1.7rem/1.4 Satoshi,sans-serif;
-  border:0;background:none;cursor:pointer;white-space:nowrap;padding:.35rem 0;
-}
-.agentis-marketing .site-nav-links .site-login-text:hover{color:var(--indigo--accent)}
 @media(min-width:62.01em){
   .agentis-marketing .site-nav-links{grid-template-columns:repeat(5,minmax(8.7rem,1fr));gap:2.8rem}
-}
-@media(max-width:62em){
-  .agentis-marketing .site-nav-links .site-login-text{
-    order:1;justify-content:flex-start;min-height:4.5rem;padding:1.3rem 0;
-    border-top:1px solid #deddd9;font-size:1.8rem;
-  }
 }
 
 
@@ -5488,16 +3816,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-message-head{display:flex;align-items:center;gap:.9rem;margin-bottom:.3rem}
 #process .wf-message-head strong{font-size:1.4rem;color:var(--sheet-ink)}
 #process .wf-sheet time{font-size:1.2rem;color:var(--sheet-muted);white-space:nowrap;font-weight:400}
-#process .wf-message p,#process .wf-note,#process .wf-review-note p{
+#process .wf-message p{
   font-size:1.5rem;line-height:1.55;color:var(--sheet-copy);margin:0;max-width:57rem
 }
 #process .wf-conversation{display:flex;flex-direction:column}
 #process .wf-conversation .wf-document-title{margin-bottom:2rem}
 #process .wf-conversation .wf-event{margin-left:3.9rem;margin-bottom:1.6rem}
 #process .wf-running{display:flex;gap:.7rem;align-items:center;font-size:1.3rem;color:var(--sheet-muted);margin-left:3.9rem}
-#process .wf-pulse{width:.65rem;height:.65rem;background:var(--sheet-accent);border-radius:50%;flex-shrink:0}
-#process .wf-conversation .live-composer{margin:1.5rem 0 0;flex:none;border-color:#dedee4;border-radius:.65rem;box-shadow:none}
-#process .wf-conversation .live-input{height:4.8rem;font-weight:400}
 #process .wf-sheet :is(.live-props,.ln-rail,.wf-inspector){
   min-width:0;overflow:auto;padding:3.4rem 2.3rem 2.4rem;
   background:#fcfcfd;border-left:1px solid var(--sheet-border)
@@ -5506,66 +3831,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   font-size:1.4rem;font-weight:600;color:var(--sheet-ink);
   letter-spacing:0;text-transform:none;margin:0 0 1.3rem;padding:0
 }
-#process .wf-sheet .live-props_gap{margin-top:2.2rem}
 #process .wf-sheet :is(.live-prop_label,.act-kv){color:var(--sheet-muted);font-weight:400}
 #process .wf-sheet :is(.live-prop_value,.act-kv b,.ln-r_t){color:var(--sheet-ink);text-shadow:none;font-weight:500}
-#process .wf-sheet .act-kv{padding:0;height:3rem}
-#process .wf-sheet .act-sec{padding-bottom:2.1rem}
-#process .wf-sheet .act-sec+.act-sec{border-color:var(--sheet-border);padding-top:2rem}
-#process .wf-inline-meta{display:flex;gap:.75rem 1.7rem;align-items:center;flex-wrap:wrap;margin:-.7rem 0 2.4rem;color:var(--sheet-copy);font-size:1.3rem}
-#process .wf-inline-meta>span{display:flex;align-items:center;gap:.6rem}
-#process .wf-inline-meta .agentis-assigned{width:1.9rem;height:1.9rem;padding:0}
-#process .wf-agent-line,#process .wf-person{display:flex;gap:.8rem;align-items:center;color:var(--sheet-ink)}
-#process .wf-agent-line{margin-bottom:1.2rem}
-#process .wf-agent-line>span:last-child,#process .wf-person small{font-size:1.2rem;color:var(--sheet-muted)}
-#process .wf-caption-title{margin-top:2.8rem;margin-bottom:.9rem}
-#process .wf-history{display:flex;flex-direction:column;gap:.45rem}
 #process .wf-event{display:grid;grid-template-columns:1.35rem minmax(0,1fr) auto;align-items:center;gap:.95rem;min-height:2.75rem;color:var(--sheet-copy);font-size:1.35rem}
-#process .wf-event .status,#process .wf-recent .status{width:1.2rem;height:1.2rem}
-#process .wf-handoff,#process .wf-review-note{display:flex;align-items:flex-start;gap:1.1rem;padding-top:1.6rem;border-top:1px solid var(--sheet-border);margin-top:2.15rem}
-#process .wf-handoff p{color:var(--sheet-copy);font-size:1.35rem;margin:.35rem 0 0;line-height:1.45}
-#process .wf-invoice-meta{display:flex;flex-direction:column;gap:.3rem;margin-bottom:1.7rem}
-#process .wf-invoice-meta span{font-size:1.2rem;color:var(--sheet-muted)}
-#process .wf-ledger{border-block:1px solid var(--sheet-border)}
-#process .wf-ledger>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .8rem;padding:1.15rem 0;font-size:1.3rem}
-#process .wf-ledger>div+div{border-top:1px solid var(--sheet-border)}
-#process .wf-ledger small{font-size:1.15rem;display:block;color:var(--sheet-muted)}
-#process .wf-ledger>div>span:last-child{grid-column:2;font-size:1.2rem;text-align:right}
+#process .wf-event .status{width:1.2rem;height:1.2rem}
 #process .wf-success{color:#34845d}
 #process .wf-warning{color:#a36922}
-#process .wf-inspector-section{padding-top:2rem;margin-top:2rem;border-top:1px solid var(--sheet-border)}
-#process .wf-properties{display:grid;gap:.9rem;margin:0}
-#process .wf-properties>div{display:flex;justify-content:space-between;gap:1rem;font-size:1.35rem}
-#process .wf-properties dt{color:var(--sheet-muted);font-weight:400}
-#process .wf-properties dd{margin:0;text-align:right;color:var(--sheet-ink);font-weight:500}
-#process .wf-properties dd.wf-warning{color:#a36922}
-#process .wf-person .agentis-assigned{width:2rem;height:2rem;padding:0}
-#process .wf-person small{margin-left:auto}
 #process .wf-sheet-review .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(28rem,35%)}
-#process .wf-approval-wrap{padding:3.4rem 2.3rem 2.4rem 0;min-width:0;overflow:auto}
-#process .wf-approval{border:1px solid #dddde3;border-radius:.8rem;overflow:hidden;background:#fff;box-shadow:0 6px 20px #2426300d}
-#process .wf-approval>header{display:flex;align-items:center;gap:.8rem;padding:1.15rem 1.5rem;border-bottom:1px solid var(--sheet-border);background:#fafafb}
-#process .wf-approval>header .status{margin-left:auto}
-#process .wf-approval-content{padding:1.8rem 1.6rem}
-#process .wf-quiet{font-size:1.3rem;color:var(--sheet-muted)}
-#process .wf-amount{display:block;font-size:2.6rem;line-height:1.15;letter-spacing:-.04em;margin:.45rem 0 1.9rem;font-variant-numeric:tabular-nums}
-#process .wf-approval-limit{margin-top:1.65rem;padding-top:1.35rem;border-top:1px solid var(--sheet-border);font-size:1.3rem}
-#process .wf-approval-limit>span{font-weight:500}
-#process .wf-approval-limit p{color:var(--sheet-muted);font-size:1.25rem;margin:.35rem 0 0}
-#process .wf-approval .chat-panel_reviewActions{border-top:1px solid var(--sheet-border);padding:1.2rem 1.5rem}
-#process .wf-approval .chat-panel_approveBtn{background:var(--sheet-accent);color:#fff;font-family:inherit;font-size:1.3rem;font-weight:500;line-height:1.5}
-#process .wf-rule-diff{max-width:52rem;border-block:1px solid var(--sheet-border)}
-#process .wf-rule-diff>div{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;color:var(--sheet-muted);font-size:1.35rem}
-#process .wf-rule-diff>div+div{border-top:1px solid var(--sheet-border)}
-#process .wf-rule-diff strong{color:var(--sheet-copy);font-variant-numeric:tabular-nums;font-size:1.5rem}
-#process .wf-rule-diff>div:first-child strong{text-decoration:line-through;color:var(--sheet-muted);font-weight:400}
-#process .wf-rule-diff>div:last-child strong{color:var(--sheet-accent)}
-#process .wf-recent{display:grid;grid-template-columns:1.3rem minmax(0,1fr) auto;gap:1rem;align-items:start;padding-top:.8rem}
-#process .wf-recent strong{font-size:1.4rem;color:var(--sheet-ink)}
-#process .wf-recent p{color:var(--sheet-muted);font-size:1.25rem;margin:.3rem 0 0}
-#process .wf-sheet .ln-bar i{background:#e1e0e8;border-radius:.25rem}
-#process .wf-sheet .ln-bar:last-child i{background:var(--sheet-accent)}
-#process .wf-sheet .ln-cap{color:var(--sheet-muted);font-size:1.25rem;font-weight:400;padding:0;margin-left:0}
 #process .wf-sheet .ln-r{padding-inline:0}
 #process .wf-sheet .ln-r_s{color:var(--sheet-muted);font-weight:400}
 @media(max-width:62em){
@@ -5574,10 +3846,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   #process .wf-sheet-body,#process .wf-sheet-review .wf-sheet-body{height:auto;grid-template-columns:minmax(0,1fr)}
   #process .wf-doc,#process .wf-stream{overflow:visible}
   #process .wf-sheet :is(.live-props,.ln-rail,.wf-inspector){display:block;border-left:0;border-top:1px solid var(--sheet-border);padding:2rem;overflow:visible}
-  #process .wf-approval-wrap{padding:0 2rem 2rem;overflow:visible}
-  #process .wf-sheet .live-prop{height:auto;min-height:3rem}
   #process .wf-document-title h3{font-size:2rem}
-  #process .wf-conversation .live-composer{margin-top:2rem}
 }
 @media(max-width:36em){
   #process .wf-sheet{--sheet-pad:1.5rem}
@@ -5585,34 +3854,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   #process .wf-document-title h3{font-size:1.85rem}
   #process .wf-event{grid-template-columns:1.3rem minmax(0,1fr) auto;gap:.6rem;font-size:1.23rem}
   #process .wf-sheet .app-header_left{min-width:0}
-  #process .wf-message p,#process .wf-note,#process .wf-review-note p{font-size:1.35rem}
-  #process .wf-recent{grid-template-columns:1.3rem minmax(0,1fr)}
-  #process .wf-recent time{grid-column:2}
+  #process .wf-message p{font-size:1.35rem}
 }
 
 /* Support conversation attributes. The column follows Agentis' existing workspace palette. */
-#process .wf-support-details{
-  min-width:0;min-height:0;overflow:auto;background:#fafafb;border-left:1px solid var(--sheet-border);color:var(--sheet-ink)
-}
-#process .wf-details-heading{
-  display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:1.4rem 1.8rem;border-bottom:1px solid var(--sheet-border)
-}
-#process .wf-details-heading h4{font-size:1.45rem;font-weight:600;margin:0}
-#process .wf-details-heading>span{font-size:1.2rem;color:var(--sheet-muted);font-variant-numeric:tabular-nums}
-#process .wf-detail-group{padding:1.45rem 1.8rem 1.4rem;border-bottom:1px solid var(--sheet-border)}
-#process .wf-detail-group:last-child{border-bottom:0}
-#process .wf-detail-group h5{margin:0 0 .85rem;display:flex;align-items:center;gap:.7rem;color:var(--sheet-ink);font-size:1.3rem;font-weight:600}
-#process .wf-detail-group h5 svg{color:#71727c;width:1.4rem!important;height:1.4rem!important}
-#process .wf-detail-group dl{display:grid;gap:0;margin:0}
-#process .wf-detail-row{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:.6rem;min-height:2.7rem;font-size:1.3rem;line-height:1.35}
-#process .wf-detail-row dt{color:var(--sheet-muted);font-weight:400}
-#process .wf-detail-row dd{display:flex;align-items:center;gap:.6rem;min-width:0;margin:0;color:var(--sheet-ink);font-weight:500;overflow-wrap:anywhere}
-#process .wf-detail-row dd .agentis-assigned{width:1.85rem;height:1.85rem;padding:.25rem}
-#process .wf-detail-row dd .status{width:1.15rem;height:1.15rem;flex-shrink:0}
-#process .wf-detail-topic{color:#946123;font-weight:500}
-@media(max-width:62em){
-  #process .wf-support-details{border-left:0;border-top:1px solid var(--sheet-border);overflow:visible}
-}
 
 /* Light product canvas: a clear document plane, quiet utility chrome and
    elevated task-specific inspectors. No change to queue, sizing or navigation. */
@@ -5651,16 +3896,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet .wf-document-title p{
   color:#777781;font-size:1.3rem;line-height:1.4;margin-top:.9rem
 }
-#process .wf-sheet .wf-note{font-size:1.5rem;line-height:1.55;color:#46464e}
-#process .wf-sheet .wf-caption-title{
-  color:#29292d;font-size:1.45rem;font-weight:500;margin-top:2.5rem;margin-bottom:1.15rem
-}
-#process .wf-sheet .wf-inline-meta{
-  font-size:1.3rem;color:#44444d;gap:1.5rem;
-  padding-bottom:1.5rem;border-bottom:1px solid #eeedf1;margin-bottom:1.7rem
-}
-#process .wf-sheet .wf-inline-meta .status{flex:none}
-#process .wf-sheet .wf-message-head strong,#process .wf-sheet .wf-agent-line strong{
+#process .wf-sheet .wf-message-head strong{
   font-weight:500;color:#28282d
 }
 #process .wf-sheet .wf-message p{color:#42424b;font-size:1.5rem;line-height:1.56}
@@ -5668,9 +3904,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet .wf-event{color:#565660;font-size:1.35rem;min-height:2.75rem}
 #process .wf-sheet .wf-event .status--resolved{--status-color:#24965f;border-color:#24965f}
 #process .wf-sheet .wf-success{color:#218450}
-#process .wf-sheet .wf-warning,#process .wf-sheet .wf-properties dd.wf-warning{color:#b76114}
-#process .wf-sheet .wf-person{font-weight:500}
-#process .wf-sheet .wf-person small{font-weight:400}
+#process .wf-sheet .wf-warning{color:#b76114}
 
 /* Conversation: inset conversation workspace and a true utility rail. */
 #process .wf-sheet-conversation .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(24rem,29.5%)}
@@ -5693,26 +3927,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet-conversation .wf-running{
   font-size:1.25rem;color:#5b43db
 }
-#process .wf-sheet-conversation .live-composer{
-  border-color:#dedee5;box-shadow:0 1px 4px #2727310b;
-  border-radius:.7rem;margin-top:1.1rem
-}
-#process .wf-sheet-conversation .live-composer .chat-panel_sendBtn{background:var(--sheet-accent)}
-#process .wf-sheet-conversation .wf-support-details{
-  border-left:0;background:transparent;margin:0;padding:.7rem .5rem .75rem .2rem;
-}
-#process .wf-sheet-conversation .wf-details-heading{
-  padding:1.35rem 1.5rem;border-bottom-color:#dcdce3;
-}
-#process .wf-sheet-conversation .wf-details-heading h4{font-weight:500}
-#process .wf-sheet-conversation .wf-detail-group{
-  padding:1.25rem 1.5rem;border-bottom-color:#dedee5
-}
-#process .wf-sheet-conversation .wf-detail-group h5{font-size:1.35rem;font-weight:500;color:#2c2c33}
-#process .wf-sheet-conversation .wf-detail-row{min-height:2.65rem;font-size:1.3rem;gap:.75rem}
-#process .wf-sheet-conversation .wf-detail-row dt{color:#777782}
-#process .wf-sheet-conversation .wf-detail-row dd{font-weight:500;color:#303039}
-#process .wf-sheet-conversation .wf-detail-topic{color:#aa6119}
 
 /* Investigation: keep the request plane quiet and float the evidence inspector. */
 #process .wf-sheet-investigation .wf-sheet-body{
@@ -5723,37 +3937,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   box-shadow:0 2px 5px #23232907;
   padding-top:2.8rem
 }
-#process .wf-sheet-investigation .wf-agent-line{
-  padding-bottom:.4rem
-}
-#process .wf-sheet-investigation .wf-history{
-  gap:.3rem;border-top:1px solid #e9e9ee;padding-top:.8rem
-}
-#process .wf-sheet-investigation .wf-handoff{
-  margin-top:1.8rem;border-color:#e9e9ee;padding-top:1.4rem
-}
-#process .wf-sheet-investigation .wf-handoff strong{font-weight:500;color:#303039}
-#process .wf-sheet-investigation .wf-inspector{
-  align-self:start;background:#fff;border:1px solid #dcdce4;border-radius:.8rem;
-  margin:2.15rem 1.45rem 1.45rem 1rem;padding:1.85rem 1.7rem 1.65rem;
-  box-shadow:0 1px 3px #2626330b,0 7px 20px -10px #24243244;
-  max-height:calc(100% - 3.6rem);
-}
-#process .wf-sheet-investigation .wf-inspector h4{font-size:1.45rem;font-weight:500}
-#process .wf-sheet-investigation .wf-invoice-meta{
-  background:#f5f5f8;border-radius:.5rem;padding:1rem 1.1rem;margin-bottom:.2rem
-}
-#process .wf-sheet-investigation .wf-invoice-meta strong{font-weight:500}
-#process .wf-sheet-investigation .wf-ledger{
-  border:0;margin:0;padding:0 .25rem
-}
-#process .wf-sheet-investigation .wf-ledger>div{padding:1.2rem .65rem;gap:.35rem .8rem}
-#process .wf-sheet-investigation .wf-ledger>div strong{font-weight:500;color:#27272f;font-variant-numeric:tabular-nums}
-#process .wf-sheet-investigation .wf-ledger>div:first-child{border-bottom:1px solid #e8e8ee}
-#process .wf-sheet-investigation .wf-ledger>div+div{border-top:0}
-#process .wf-sheet-investigation .wf-inspector-section{
-  margin-top:1.15rem;padding-top:1.15rem;border-color:#e4e4e9
-}
 
 /* Approval: the active decision has presence, without burying the request. */
 #process .wf-sheet-review .wf-sheet-body{
@@ -5763,28 +3946,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet-review .wf-doc{
   margin:.75rem 0 .75rem .75rem;border:1px solid #e0e0e5;border-radius:.65rem;
   box-shadow:0 2px 5px #23232907;padding-top:2.8rem
-}
-#process .wf-sheet-review .wf-review-note{
-  background:#f8f8fa;border:1px solid #e8e8ed;border-radius:.65rem;
-  padding:1.2rem 1.3rem;margin-top:1.8rem
-}
-#process .wf-sheet-review .wf-approval-wrap{
-  padding:3.8rem 1.6rem 1.5rem .9rem;
-}
-#process .wf-sheet-review .wf-approval{
-  border:1px solid #d8d8df;border-radius:.85rem;box-shadow:0 2px 4px #24242b10,0 12px 34px -12px #26243355
-}
-#process .wf-sheet-review .wf-approval>header{
-  background:#f9f9fb;padding:1.35rem 1.55rem
-}
-#process .wf-sheet-review .wf-approval>header strong{font-size:1.4rem;font-weight:500}
-#process .wf-sheet-review .wf-approval-content{padding:1.7rem 1.65rem}
-#process .wf-sheet-review .wf-amount{
-  font-size:3.2rem;line-height:1.07;font-weight:500;color:#25252a;margin:.55rem 0 1.7rem
-}
-#process .wf-sheet-review .wf-approval-limit{
-  background:#faf7f2;border:1px solid #ede2d1;border-radius:.5rem;
-  padding:.9rem 1.1rem;margin-top:1.55rem
 }
 #process .wf-sheet-review .chat-panel_reviewActions{
   background:#fafafb;padding:1.2rem 1.5rem
@@ -5802,46 +3963,23 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   margin:.75rem 0 .75rem .75rem;border:1px solid #e0e0e5;border-radius:.65rem;
   box-shadow:0 2px 5px #23232907;padding-top:2.8rem
 }
-#process .wf-sheet-learning .wf-rule-diff{
-  border:1px solid #dfdfe7;border-radius:.65rem;overflow:hidden;max-width:none;background:#fff
-}
-#process .wf-sheet-learning .wf-rule-diff>div{
-  padding:1rem 1.4rem;
-}
-#process .wf-sheet-learning .wf-rule-diff>div:first-child{
-  background:#f8f8fa;
-}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child{
-  background:#f4f2ff;border-color:#e7e3fb;color:#5040b3
-}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child strong{color:#513bf5;font-weight:500}
-#process .wf-sheet-learning .wf-recent{padding:1.1rem 0;border-top:1px solid #e8e8ed}
-#process .wf-sheet-learning .wf-recent strong{font-weight:500}
 #process .wf-sheet-learning .ln-rail{
   border-left:0;background:transparent;padding:3rem 2rem 1.9rem;
 }
-#process .wf-sheet-learning .ln-rail .act-h{font-size:1.4rem;font-weight:500;color:#303039}
-#process .wf-sheet-learning .ln-rail .act-kv b{font-size:1.65rem;font-weight:500}
-#process .wf-sheet-learning .ln-bar i{background:#d8d4ed}
-#process .wf-sheet-learning .ln-bar:last-child i{background:#513bf5}
-#process .wf-sheet-learning .ln-cap{color:#4e4e58}
 @media(max-width:62em){
   #process .wf-sheet :is(.wf-sheet-body){grid-template-columns:minmax(0,1fr);gap:.75rem;height:auto;padding:.75rem}
   #process .wf-sheet .wf-doc,#process .wf-sheet-conversation .wf-conversation{
     margin:0;padding:2.2rem 1.8rem;border:1px solid #e0e0e5;border-radius:.65rem;
   }
   #process .wf-sheet .wf-document-title h3{font-size:2.2rem}
-  #process .wf-sheet-conversation .wf-support-details,#process .wf-sheet-learning .ln-rail{
+  #process .wf-sheet-learning .ln-rail{
     margin:0;padding:.5rem 1rem;border:0;
   }
-  #process .wf-sheet-investigation .wf-inspector{margin:0;max-height:none;padding:1.65rem}
-  #process .wf-sheet-review .wf-approval-wrap{padding:0}
 }
 @media(max-width:36em){
   #process .wf-sheet .wf-document-title h3{font-size:2rem}
-  #process .wf-sheet .wf-message p,#process .wf-sheet .wf-note{font-size:1.35rem}
+  #process .wf-sheet .wf-message p{font-size:1.35rem}
   #process .wf-sheet .wf-doc,#process .wf-sheet-conversation .wf-conversation{padding:1.6rem 1.3rem}
-  #process .wf-sheet .wf-inline-meta{gap:.7rem 1rem}
 }
 
 /* Calibrated against the live marketing preview at 1363px viewport.
@@ -5853,9 +3991,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 /* Override the earlier grouped heading selector that inadvertently zeroed
    the activity and rule headings' top margin. */
-#process .wf-sheet .wf-doc>.wf-caption-title{
-  margin:2.15rem 0 1.05rem;font-size:1.5rem;font-weight:500;line-height:1.35;color:#25252b;
-}
 #process .wf-sheet .queue-tab{font-size:1.4rem}
 #process .wf-sheet .queue-current{font-size:1.45rem}
 #process .wf-sheet .wf-document-title p{font-size:1.35rem}
@@ -5863,44 +3998,17 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet .wf-event time{font-size:1.25rem}
 #process .wf-sheet .wf-message-head strong{font-size:1.5rem}
 #process .wf-sheet .wf-message-head time{font-size:1.25rem}
-#process .wf-sheet .wf-message p,#process .wf-sheet .wf-note{font-size:1.5rem}
+#process .wf-sheet .wf-message p{font-size:1.5rem}
 #process .wf-sheet-conversation .wf-conversation{padding:2.5rem 3.2rem 1.7rem}
 #process .wf-sheet-conversation .wf-document-title{margin-bottom:1.55rem}
 #process .wf-sheet-conversation .wf-message{margin-bottom:1.35rem}
 #process .wf-sheet-conversation .wf-event{margin-bottom:1.25rem}
 #process .wf-sheet-conversation .wf-running{margin-top:-.55rem}
-#process .wf-sheet-conversation .wf-details-heading{padding:1.1rem 1.5rem}
-#process .wf-sheet-conversation .wf-detail-group{padding:.85rem 1.5rem}
-#process .wf-sheet-conversation .wf-detail-group h5{margin-bottom:.5rem}
-#process .wf-sheet-conversation .wf-detail-row{min-height:2.35rem;font-size:1.3rem}
-#process .wf-sheet-investigation .wf-inspector{
-  padding:1.65rem 1.7rem 1.5rem;margin-top:1.5rem;
-  max-height:calc(100% - 3rem)
-}
-#process .wf-sheet-investigation .wf-inspector h4{margin:0 0 .8rem}
-#process .wf-sheet-investigation .wf-ledger>div{
-  padding:.85rem .65rem;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;
-  gap:.15rem .8rem;align-items:center
-}
-#process .wf-sheet-investigation .wf-ledger>div>span:first-child{grid-column:1;grid-row:1/3}
-#process .wf-sheet-investigation .wf-ledger>div>strong{grid-column:2;grid-row:1}
-#process .wf-sheet-investigation .wf-ledger>div>span:last-child{grid-column:2;grid-row:2}
-#process .wf-sheet-investigation .wf-inspector-section{margin-top:1rem;padding-top:1rem}
-#process .wf-sheet-investigation .wf-properties{gap:.65rem}
-#process .wf-sheet-review .wf-approval-wrap{padding-top:3rem}
-#process .wf-sheet-review .wf-review-note{margin-top:1.4rem}
 #process .wf-sheet-learning .ln-rail{padding-top:2.25rem}
-#process .wf-sheet-learning .ln-rail .act-sec{padding-bottom:1.2rem}
-#process .wf-sheet-learning .ln-rail .act-sec+.act-sec{padding-top:1.35rem}
-#process .wf-sheet-learning .ln-rail .act-h{margin:0 0 .8rem}
-#process .wf-sheet-learning .ln-rail .act-kv{height:2.75rem}
-#process .wf-sheet-learning .ln-bars{height:7.2rem}
 #process .wf-sheet-learning .ln-r{padding-block:.45rem}
 #process .wf-sheet-learning .ln-r_s{font-size:1.2rem}
 @media(max-width:62em){
   #process .wf-sheet-conversation .wf-conversation{padding:2rem 1.6rem}
-  #process .wf-sheet-investigation .wf-inspector{margin-top:0;max-height:none}
-  #process .wf-sheet-review .wf-approval-wrap{padding-top:0}
 }
 
 /* Agentis workspace surfaces — neutral greys and ReFrame's compact agent-panel
@@ -5918,70 +4026,15 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 #process .wf-sheet .app-header{background:var(--sheet-chrome);border-bottom-color:var(--sheet-border)}
 #process .wf-sheet :is(.wf-doc,.wf-conversation){border-color:#e0e2e5;background:var(--sheet-paper)}
-#process .wf-sheet-conversation .wf-support-details,#process .wf-sheet-learning .ln-rail{
+#process .wf-sheet-learning .ln-rail{
   background:var(--sheet-workspace)
 }
-#process .wf-sheet-conversation .wf-detail-group,
-#process .wf-sheet-conversation .wf-details-heading{border-bottom-color:#d9dce0}
 #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div{
   background:#eff0f2;border-color:#e1e3e6;border-radius:.9rem .9rem .35rem .9rem;
   padding:1.1rem 1.35rem
 }
-#process .wf-sheet-conversation .live-composer{
-  background:#f0f1f3;border:1px solid #d7dade;border-radius:.9rem;
-  box-shadow:0 1px 2px #282c3209;margin-top:1.15rem
-}
-#process .wf-sheet-conversation .live-composer .live-input{background:transparent;color:#32343b}
-#process .wf-sheet-conversation .live-composer .queue-tab.active{
-  background:#e0e2e7;color:#292c34;box-shadow:none
-}
-#process .wf-sheet-conversation .live-composer .queue-tab{color:#62666e}
-#process .wf-sheet-conversation .live-composer .chat-panel_sendBtn{
-  border-radius:.6rem;width:2.65rem;height:2.65rem;background:var(--sheet-accent)
-}
 /* Small insets on an elevated inspector, rather than warm-colored boxes. */
-#process .wf-sheet-investigation .wf-inspector{
-  border-radius:1.15rem;border-color:#d1d4da;background:#fff;
-  box-shadow:0 2px 5px #2b30370c,0 12px 28px -13px #22293247
-}
-#process .wf-sheet-investigation .wf-invoice-meta{
-  background:var(--sheet-inset);border:1px solid #e0e2e6;
-  border-radius:.7rem
-}
 #process .wf-sheet-review .wf-sheet-body{background:var(--sheet-workspace)}
-#process .wf-sheet-review .wf-review-note{
-  background:#eff0f2;border-color:#e0e2e5;border-radius:.85rem
-}
-#process .wf-sheet-review .wf-approval{
-  border:1px solid #d2d5da;border-radius:1.2rem;background:#fff;
-  box-shadow:0 2px 5px #2b30370d,0 14px 30px -13px #2229324d;
-}
-#process .wf-sheet-review .wf-approval>header{
-  background:var(--sheet-chrome);border-bottom-color:var(--sheet-border);
-  padding:1.25rem 1.5rem;gap:.85rem
-}
-#process .wf-sheet-review .wf-approval>header>.agentis-assigned{
-  width:2.9rem;height:2.9rem;padding:.48rem;background:#fff
-}
-#process .wf-sheet-review .wf-approval>header strong{font-size:1.45rem}
-#process .wf-sheet-review .wf-approval-content{padding:1.7rem 1.65rem 1.55rem}
-#process .wf-sheet-review .wf-approval-limit{
-  background:#eff0f2;border:1px solid #dee1e5;border-radius:.7rem;
-  padding:1rem 1.1rem
-}
-#process .wf-sheet-review .wf-approval-limit>span{color:#b06016;font-weight:500}
-#process .wf-sheet-review .wf-approval .chat-panel_reviewActions{
-  background:var(--sheet-chrome);border-top-color:var(--sheet-border)
-}
-#process .wf-sheet-review .wf-approval .chat-panel_correctBtn{
-  background:#fff;border-color:#d7dade;border-radius:.6rem
-}
-#process .wf-sheet-review .wf-approval .chat-panel_approveBtn{border-radius:.6rem;box-shadow:none}
-#process .wf-sheet-learning .wf-rule-diff{border-color:#dee1e5}
-#process .wf-sheet-learning .wf-rule-diff>div:first-child{background:#f1f2f4}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child{background:#eef0f4;border-top-color:#dfe1e7;color:#4c4f5b}
-#process .wf-sheet-learning .ln-bar i{background:#d9dce1}
-#process .wf-sheet-learning .ln-bar:last-child i{background:#513bf5}
 /* Portrait reused from ReFrame's four-person avatar sheet; 96px WebP. */
 #process .wf-customer-photo{
   display:inline-block;background-image:url("data:image/webp;base64,UklGRnYFAABXRUJQVlA4IGoFAADQGQCdASpgAGAAPlEgjUQjoiGXGYZkOAUEsoBjlExKPFmfKDLbepbvud8XY4z7Kh6t6rg8w8F43LkMiug/4S9MF29hFvOEWhUSRPygR320UtbM0u1h9ORvGIG+zc8sftzp50JOvMsaj9iwVqb/jpoVyDI4/aG2jqb7KtXjMjUC77QowWRfaWbn5KZ/CrY3svHm4MttTt/vuzTdxTP/7MtyVc2i/nU+/EkD+SdefytAPQn9q1LPviWhL5ty1LWyBS7YkqmoPmqCryZ0sw2RVz+uEPuGY2KqAAD+8eEz9234+WDFHE4PsfVPuEwPBzPO2+HnkTt/C6ygGI+QER+GpnuvzabgYGdCDOHofeNlgteqOilDPPP+hWFy4QmlBlBNF+4cPF4rOEx2RpUyqR927N/go217nOP39f84JcArFujQn4iDTFkifKR6jglSq+78KZ5PgGUzzWgwXx6eT4huTIq9/SrkLRrKAL+tbZBq9Zitzep+sF/9daV/T3O9f48oBPTAVcVI6y63ng63TmHS86rqrd3pNNlwY3bRfgTZloJ3qKty4ciYE1avthFCFncUUHM3IwH8ZhriRL4kv5fSSFiGkMmlAmtfI26Zx+y8MZfF1WmvR0pdg1q/3MBWrhtSGBxAL/9Xsu8zFchTizooEK4uIIIpl4wH3MKGcNJzR++Hjqqpa4334nep+Uq5OTlXOih5IRDEZcd9gQUC7xZgjHYQqtcVaMMraucjok3di9FKpbMlnSBq5POK2q3ZMXVq7vxYZvmk9z8V8vWu47d561XvwZ+w1Wdw8Ug3v6l7DzKV+xxHsn4XGk9AcJ59sFz2II/cMCeFr9EKRohoRldnwHMBh1RU5A4bdiXccuxx9mrSorXbfkCU5CJKwop6u7WaxYL3+Dct4t6y7QHr6ugXV02IRtcNQGiGBU8Let2/bNYYkGXyHr/O/59OJPw1ZJ1d0HYF465ZhiJJaZ3goIrgBFm/rR46HziAAJeqyJo2hU2eI4SRfP1aCqy3l0NYK/zQHkwlJ600yNHWxeHCZNMW6tEHB+Opxi7xNfoU3nKzJNhwJxXgmsJ57eXdW/ZuYP0riYnr2L2b+cJbLKX17JSUK5XYXoVpB1kdOox0+iGOIuOIGgpja0WmgDqUpb7l3kgXIT5q2djeKD1hoGS/R9fzH1Dxh+YqYLpld5ZKQ+yXGh0RKDMJc1PI2vN9F07zT+PCP50uletAIobrUlfWv3S0qSueCYVUFO9bGtdqfli7xJ3cRi9bNL/IdKUApNGfwHciC8jwIIZm/ZoROfbsvD5z0A6kiPJS3nNXjihvtH+v2lj7yPoGDiSrOz3GDm7+pKBkFvw/R1WbzuLpAYbwy03E9yoFrp+kMKGpLoOU3JoY0DzYnPT7tbfrmA2Uxk79ymk9i7sPke0hUBAL9WJj45Qj36c22OxRJ+tIEoy2CtHdbTJanDUguPBSfgUfhu8yKpSzsiHdUw0ZGNT9gRsJxNSzlQUkvkKMcqDZEs+rBbqEOPaZJI+Q5OahWaF2xKtAYm1t9FejiNH+zBpGBvCe3rbXSYmFPcYUHfprcDxl2STRI33qo8kmSubWhAFFDDGd2KMYVdOXL7AYu6q+8IurNjL7i5GuudyP0oO2STA297Ot5zWGeN3RMKe+W9aVI1OwFKBCiBmx0KndOoJexECZEjzBuZHlItrTsR5fg6f9SX/0ic7zjWVy1zB2NPXPssVZVwRRGTJJ95hIhRWxPZ0wEiJU08e4pbkf65pYUrYTyWbRmkO4iF0Bk3NoRXJz/BZiEkjWFpQTR8sclnpfwoSKHQonp5tTeqIQZu8BHCBoJTeKIOo+6MSSUuHmKemAAAA=")!important;
@@ -5989,8 +4042,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
   border:1px solid #d6d9dd;flex:none
 }
 #process .wf-sheet .customer-avatar.wf-customer-photo{width:2.8rem;height:2.8rem;background-color:#e9eaed;background-size:cover!important;background-position:center!important;background-repeat:no-repeat}
-#process .wf-detail-photo{width:1.8rem;height:1.8rem;vertical-align:middle}
-#process .wf-approval .wf-properties dd:has(.wf-detail-photo){display:flex;gap:.55rem;align-items:center;justify-content:flex-end}
 @media(max-width:62em){
   #process .wf-tabs{padding-inline:0}
 }
@@ -6006,42 +4057,19 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet .queue-current{color:#222329;font-weight:650;font-size:1.5rem}
 #process .wf-sheet .queue-tab{color:#4a4d55;font-weight:500;font-size:1.45rem}
 #process .wf-sheet .queue-tab.active{color:#202126;background:#e0e2e7;font-weight:600}
-#process .wf-sheet .wf-message-head strong,#process .wf-sheet .wf-agent-line strong{color:#222329;font-weight:600;font-size:1.55rem}
+#process .wf-sheet .wf-message-head strong{color:#222329;font-weight:600;font-size:1.55rem}
 #process .wf-sheet :is(.wf-message p,.wf-note,.wf-review-note p,.wf-handoff p){color:#303138;font-weight:500;line-height:1.48}
-#process .wf-sheet .wf-doc>.wf-caption-title{color:#222329;font-size:1.65rem;font-weight:600}
 #process .wf-sheet .wf-event{color:#353840;font-weight:500}
 #process .wf-sheet time,#process .wf-sheet .wf-day{color:#5f626b;font-weight:500}
-#process .wf-sheet-conversation .wf-detail-row{font-size:1.4rem}
-#process .wf-sheet-conversation .wf-detail-row dt{color:#50545e;font-weight:500}
-#process .wf-sheet-conversation .wf-detail-row dd{color:#25272d;font-weight:550}
-#process .wf-sheet-conversation .wf-details-heading h4,#process .wf-sheet-conversation .wf-detail-group h5{color:#222329;font-size:1.5rem;font-weight:600}
-#process .wf-sheet-conversation .wf-detail-group h5 svg{color:#454952}
-#process .wf-sheet-conversation .wf-detail-topic{color:#975000;font-weight:600}
 #process .wf-sheet-conversation .wf-running{color:#4b32df;font-weight:550;font-size:1.35rem}
-#process .wf-sheet-conversation .live-composer .live-input::placeholder{color:#565a63;opacity:1}
-#process .wf-sheet-conversation .live-composer .queue-tab{color:#484c55}
-#process .wf-sheet-investigation .wf-inspector h4,#process .wf-sheet-learning .ln-rail .act-h{color:#222329;font-weight:600;font-size:1.55rem}
-#process .wf-sheet-investigation .wf-invoice-meta strong,#process .wf-sheet-investigation .wf-handoff strong{color:#222329;font-weight:600}
 #process .wf-sheet :is(.wf-properties dt,.wf-quiet,.wf-invoice-meta span,.wf-ledger small,.act-kv,.ln-r_s){color:#50545e;font-weight:500}
-#process .wf-sheet .wf-properties dd{color:#222329;font-weight:550}
 #process .wf-sheet .wf-success{color:#087840;font-weight:600}
-#process .wf-sheet .wf-warning,#process .wf-sheet .wf-properties dd.wf-warning{color:#a35000;font-weight:600}
-#process .wf-sheet-review .wf-approval>header strong{font-size:1.55rem;font-weight:600;color:#202126}
-#process .wf-sheet-review .wf-amount{font-weight:650;color:#202126}
-#process .wf-sheet-review .wf-approval-limit>span{color:#a35000;font-weight:600}
-#process .wf-sheet-review .wf-approval-limit p{color:#50545e;font-weight:500}
-#process .wf-sheet-learning .wf-rule-diff>div{color:#41454e;font-weight:500}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child strong{color:#4b32df;font-weight:650}
-#process .wf-sheet-learning .wf-recent strong,#process .wf-sheet-learning .ln-r_t{font-weight:600;color:#24262c}
+#process .wf-sheet .wf-warning{color:#a35000;font-weight:600}
+#process .wf-sheet-learning .ln-r_t{font-weight:600;color:#24262c}
 #process .wf-sheet-learning .ln-r_t{font-size:1.4rem;line-height:1.3}
 #process .wf-sheet-learning .ln-r_s{font-size:1.25rem;color:#50545e;font-weight:500}
-#process .wf-sheet-learning .ln-rail .act-kv b{font-size:1.85rem;font-weight:650;color:#202126}
-#process .wf-sheet-learning .ln-cap{color:#41454e;font-weight:500}
-#process .wf-sheet-learning .ln-bar i{background:#aab0bc}
-#process .wf-sheet-learning .ln-bar:last-child i{background:#513bf5}
 #process .wf-sheet .wf-keyline{width:1.6rem;height:1.6rem;min-width:1.6rem;flex:none;display:inline-block;vertical-align:middle;stroke-width:1.9;color:#454952}
 #process .wf-sheet .wf-keyline.wf-icon-success{color:#087840}
-#process .wf-sheet .wf-keyline.wf-icon-warning{color:#a35000}
 #process .wf-sheet .wf-keyline.wf-icon-accent{color:#4b32df}
 #process .wf-sheet .wf-event{grid-template-columns:1.6rem minmax(0,1fr) auto}
 #process .wf-sheet :is(.wf-inspector h4,.wf-success,.wf-approval-limit>span){display:flex;align-items:center;gap:.65rem}
@@ -6068,95 +4096,32 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 #process .wf-sheet .wf-document-title h3{font-size:2.55rem;font-weight:500;color:#333;line-height:1.2;letter-spacing:-.03em}
 #process .wf-sheet .wf-document-title p{color:#666;font-size:1.4rem;font-weight:500}
-#process .wf-sheet .wf-doc>.wf-caption-title{font-weight:500;color:#444;font-size:1.7rem}
 #process .wf-sheet :is(.wf-message-head strong,.wf-agent-line strong,.wf-handoff strong,.wf-recent strong){font-weight:500;color:#333}
 #process .wf-sheet :is(.wf-message p,.wf-note,.wf-review-note p,.wf-handoff p,.wf-event,.wf-inline-meta){color:#444;font-weight:500}
 #process .wf-sheet :is(.wf-message-head time,.wf-event time,.wf-day,.wf-quiet,.wf-properties dt,.wf-invoice-meta span,.wf-ledger small,.act-kv,.ln-r_s){color:#666;font-weight:500}
-#process .wf-sheet .wf-properties dd{color:#333;font-weight:500}
 #process .wf-sheet .wf-keyline{width:1.7rem;height:1.7rem;min-width:1.7rem;stroke-width:1.65;color:#555}
 #process .wf-sheet .wf-keyline.wf-icon-success{color:#15803d}
 #process .wf-sheet .wf-keyline.wf-icon-accent{color:#513bf5}
-#process .wf-sheet .wf-keyline.wf-icon-warning{color:#c66b08}
 #process .wf-sheet .wf-success{color:#15803d;font-weight:500}
-#process .wf-sheet .wf-warning,#process .wf-sheet .wf-properties dd.wf-warning{color:#a85407;font-weight:500}
-#process .wf-sheet .wf-message:has(.customer-avatar)>div,#process .wf-sheet-review .wf-review-note,#process .wf-sheet .wf-handoff{
+#process .wf-sheet .wf-warning{color:#a85407;font-weight:500}
+#process .wf-sheet .wf-message:has(.customer-avatar)>div{
   background:#fcfcfc;border:1px solid rgba(0,0,0,.08);border-radius:.6rem;box-shadow:var(--wf-card-shadow)
 }
-#process .wf-sheet-investigation .wf-handoff{padding:1.25rem 1.4rem}
-#process .wf-sheet .wf-mention{color:#513bf5;font-weight:600}
 #process .wf-sheet-conversation .wf-running{color:#513bf5;font-weight:500}
-#process .wf-sheet-conversation .live-composer{background:#fcfcfc;border:1px solid rgba(0,0,0,.08);border-radius:.8rem;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet-conversation .live-composer .queue-tab.active{background:#eee;color:#333}
-#process .wf-sheet-conversation .live-composer .chat-panel_sendBtn{width:2.9rem;height:2.9rem;border-radius:.6rem;background:#513bf5}
-#process .wf-sheet-conversation .live-composer .chat-panel_sendBtn svg{color:#fff}
 /* Details rail: independent shell, right-aligned values and subtle row separators. */
 #process .wf-sheet-conversation .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(27rem,31%)}
-#process .wf-sheet-conversation .wf-support-details{
-  margin:.8rem 0 .8rem 0;padding:0;background:#fcfcfc;border:1px solid rgba(0,0,0,.08);border-right:0;
-  border-radius:.8rem 0 0 .8rem;box-shadow:0 0 0 2px #00000003;overflow:auto
-}
-#process .wf-sheet-conversation .wf-details-heading{padding:1.25rem 1.6rem;border-color:rgba(0,0,0,.08)}
-#process .wf-sheet-conversation .wf-details-heading h4{color:#333;font-size:1.6rem;font-weight:500}
-#process .wf-sheet-conversation .wf-details-heading>span{color:#666;font-weight:500}
-#process .wf-sheet-conversation .wf-detail-group{padding:.9rem 1.6rem;border-color:rgba(0,0,0,.08)}
-#process .wf-sheet-conversation .wf-detail-group h5{font-size:1.45rem;font-weight:500;color:#444;margin:0 0 .4rem;gap:.8rem}
-#process .wf-sheet-conversation .wf-detail-group h5 svg{color:#555;width:1.6rem!important;height:1.6rem!important}
-#process .wf-sheet-conversation .wf-detail-row{min-height:2.45rem;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);font-size:1.35rem;gap:.6rem}
-#process .wf-sheet-conversation .wf-detail-row+.wf-detail-row{border-top:1px solid rgba(0,0,0,.035)}
-#process .wf-sheet-conversation .wf-detail-row dt{color:#666;font-weight:500}
-#process .wf-sheet-conversation .wf-detail-row dd{color:#333;justify-content:flex-end;text-align:right;font-weight:500}
-#process .wf-sheet-conversation .wf-detail-topic{border:1px solid #00000012;background:#fcfcfc;border-radius:.4rem;padding:.05rem .5rem;color:#b26705;font-weight:500}
-#process .wf-sheet-conversation .wf-status-new{color:#513bf5;font-weight:500}
-#process .wf-sheet-conversation .wf-detail-row .status--open{border-color:#513bf5}
 /* ReFrame agent panel geometry, using Agentis's hero material. */
 #process .wf-sheet-investigation .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(30rem,35%)}
-#process .wf-sheet-investigation .wf-agent-evidence{
-  display:flex;flex-direction:column;align-self:stretch;min-height:0;max-height:none;margin:.8rem .8rem .8rem 0;padding:0;
-  border:1px solid rgba(0,0,0,.1);border-radius:1.3rem;overflow:hidden;background:#fff;box-shadow:var(--wf-card-shadow)
-}
-#process .wf-agent-panel-head{display:flex;align-items:center;gap:.65rem;flex:none;padding:1.1rem 1.2rem;border-bottom:1px solid #00000014;background:#fcfcfc}
-#process .wf-agent-panel-head>.agentis-assigned{width:2.9rem;height:2.9rem;flex:none}
-#process .wf-agent-panel-head strong{color:#333;font-weight:500;font-size:1.5rem}
-#process .wf-agent-panel-badge{font-size:1.15rem;color:#666;border:1px solid #00000014;border-radius:.4rem;padding:.15rem .45rem;font-weight:500}
-#process .wf-agent-panel-head .wf-agent-option{margin-left:auto}
-#process .wf-agent-panel-content{flex:1;min-height:0;padding:1.25rem 1.35rem;overflow:auto}
-#process .wf-sheet-investigation .wf-agent-panel-content h4{font-size:1.5rem;color:#444;font-weight:500}
-#process .wf-sheet-investigation .wf-agent-panel-content .wf-invoice-meta{background:#fcfcfc;border:1px solid #00000014;border-radius:.6rem;padding:.85rem .9rem;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet-investigation .wf-agent-panel-content .wf-inspector-section{margin-top:.9rem;padding-top:.9rem;border-color:#00000012}
-#process .wf-agent-panel-composer{display:flex;align-items:center;gap:.7rem;margin:.8rem;border:1px solid #00000016;border-radius:.8rem;padding:.8rem;background:#fcfcfc;flex:none;box-shadow:var(--wf-card-shadow)}
-#process .wf-agent-panel-composer>span:first-child{color:#666;font-size:1.3rem;font-weight:500;flex:1;min-width:0}
-#process .wf-agent-send{width:2.9rem;height:2.9rem;display:grid;place-items:center;border-radius:.6rem;background:#513bf5;color:#fff;flex:none}
-#process .wf-agent-send .wf-keyline{color:#fff}
-#process .wf-sheet-investigation .wf-ledger>div>strong,#process .wf-sheet-investigation .wf-invoice-meta strong{color:#333;font-weight:500}
 /* Human review uses an integrated full-height right sidebar, not a floating card. */
 #process .wf-sheet-review .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(29rem,34%);background:#fcfcfc}
-#process .wf-sheet-review .wf-approval-wrap{padding:0;margin:.8rem 0 .8rem 0;display:flex;min-height:0;overflow:hidden}
-#process .wf-sheet-review .wf-approval{display:flex;flex-direction:column;width:100%;height:100%;max-height:none;border:1px solid #00000014;border-right:0;border-radius:.8rem 0 0 .8rem;background:#fcfcfc;box-shadow:0 0 0 2px #00000003}
-#process .wf-sheet-review .wf-approval>header{background:#fcfcfc;padding:1.25rem 1.45rem;border-color:#00000014;flex:none}
-#process .wf-sheet-review .wf-approval>header strong{color:#333;font-size:1.55rem;font-weight:500}
-#process .wf-sheet-review .wf-approval-content{padding:1.7rem 1.6rem;flex:1;min-height:0;overflow:auto}
-#process .wf-sheet-review .wf-amount{color:#333;font-weight:500;font-size:3.35rem}
-#process .wf-sheet-review .wf-approval .wf-properties{gap:0}
-#process .wf-sheet-review .wf-approval .wf-properties>div{padding:.9rem 0;border-bottom:1px solid #0000000b}
-#process .wf-sheet-review .wf-approval-limit{background:#fcfcfc;border:1px solid #00000014;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet-review .wf-approval-limit>span{color:#a85407;font-weight:500}
-#process .wf-sheet-review .wf-approval .chat-panel_reviewActions{background:#fcfcfc;border-color:#00000014;margin-top:auto;flex:none}
 #process .wf-sheet-learning .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(27rem,31%)}
 #process .wf-sheet-learning .ln-rail{margin:.8rem 0 .8rem 0;padding:1.6rem 1.6rem;background:#fcfcfc;border:1px solid #00000014;border-right:0;border-radius:.8rem 0 0 .8rem;box-shadow:0 0 0 2px #00000003}
-#process .wf-sheet-learning .ln-rail .act-h{color:#444;font-size:1.5rem;font-weight:500}
-#process .wf-sheet-learning .ln-rail .act-kv b{color:#333;font-weight:500}
 #process .wf-sheet-learning .ln-r_t{font-weight:500;color:#333}
 #process .wf-sheet-learning .ln-r_s{color:#666;font-weight:500}
 #process .wf-sheet-learning .ln-r{padding-block:.65rem}
-#process .wf-sheet-learning .ln-bar i{background:#d4d4d4}
-#process .wf-sheet-learning .ln-bar:last-child i{background:#513bf5}
-#process .wf-sheet-learning .wf-rule-diff{background:#fcfcfc;border-color:#00000014;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet-learning .wf-rule-diff>div:first-child,#process .wf-sheet-learning .wf-rule-diff>div:last-child{background:#fcfcfc;border-color:#00000014;color:#555}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child strong{color:#513bf5;font-weight:500}
 @media(max-width:62em){
   #process .wf-sheet .wf-sheet-body{grid-template-columns:minmax(0,1fr);gap:.8rem}
-  #process .wf-sheet .wf-doc,#process .wf-sheet .wf-support-details,#process .wf-sheet .wf-agent-evidence,#process .wf-sheet .wf-approval-wrap,#process .wf-sheet .ln-rail{margin:0;border-radius:.8rem;border-right:1px solid #00000014}
-  #process .wf-sheet-review .wf-approval{border-radius:.8rem;border-right:1px solid #00000014;height:auto}
+  #process .wf-sheet .wf-doc,#process .wf-sheet .ln-rail{margin:0;border-radius:.8rem;border-right:1px solid #00000014}
 }
 @media(max-width:36em){#process .wf-sheet .wf-document-title h3{font-size:2.2rem}}
 
@@ -6184,8 +4149,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .request-rail dd{justify-self:end;text-align:right;margin:0;display:flex;align-items:center;justify-content:flex-end;gap:.65rem;color:#303030;font-weight:500;font-size:1.45rem}
 #process .request-rail dd img{width:2rem;height:2rem;border:1px solid #513bf5;border-radius:50%;padding:.3rem;background:#fff}
 #process .request-rail dd svg{width:1.65rem;height:1.65rem;stroke-width:1.8;color:#525252}
-#process .request-new{display:flex;align-items:center;gap:.7rem;color:#513bf5}
-#process .request-new:before{content:"";width:1.25rem;height:1.25rem;border:2px solid currentColor;border-radius:50%;box-sizing:border-box}
 #process .request-rail .ticket-priority.high span{background:#cc6908}
 @media(max-width:62em){#process .request-rail{margin:0;border:1px solid #00000014;border-radius:.8rem}}
 
@@ -6194,20 +4157,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  #process .wf-tabs{padding-inline:3rem}
  #process .wf-sheet .wf-doc{padding:2rem 2.6rem 1.5rem}
  #process .wf-sheet .wf-document-title{margin-bottom:1.6rem}
- #process .wf-sheet .wf-doc>.wf-caption-title{margin:1.6rem 0 .8rem}
  #process .wf-sheet-conversation .wf-day{display:none}
  #process .wf-sheet-conversation .wf-message{margin-bottom:1.2rem}
- #process .wf-sheet-conversation .live-input{height:3.8rem}
- #process .wf-sheet-investigation .wf-agent-panel-content .wf-inspector-section:last-child{display:flex;justify-content:space-between;align-items:center}
- #process .wf-agent-panel-content .wf-inspector-section:last-child h4{margin:0}
- #process .wf-sheet-investigation .wf-agent-panel-content .wf-invoice-meta{display:flex;align-items:center;justify-content:space-between;flex-direction:row;padding:.7rem}
- #process .wf-sheet-investigation .wf-agent-panel-content .wf-ledger>div{padding:.6rem .4rem}
- #process .wf-sheet-investigation .wf-agent-panel-content .wf-person small{display:none}
- #process .wf-sheet-learning .ln-rail .act-sec{padding-bottom:.9rem}
- #process .wf-sheet-learning .ln-rail .act-sec+.act-sec{padding-top:1rem}
  #process .wf-sheet-learning .ln-r{padding-block:.45rem}
- #process .wf-sheet-review .wf-approval .wf-properties>div{padding:.7rem 0}
- #process .wf-sheet-review .wf-approval>header svg:last-child{margin-left:auto}
 }
 
 /* Workflow previews: Agentis workspace primitives, actual ReFrame agent-panel
@@ -6220,29 +4172,19 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet .wf-doc{background:#fff;border:1px solid #00000014;border-radius:.9rem;box-shadow:0 .7px .7px -.67px #0000000d,0 1.8px 1.8px -1.33px #0000000d,0 3.6px 3.6px -2px #0000000a,0 6.8px 6.8px -2.67px #0000000a,0 3px 1px #fff inset}
 #process .wf-sheet .wf-document-title h3{color:#333;font-weight:500;letter-spacing:-.026em;font-size:2.55rem;line-height:1.2}
 #process .wf-sheet .wf-document-title p{color:#57575f;font-size:1.4rem;font-weight:500}
-#process .wf-sheet .wf-note,#process .wf-sheet .wf-message p,#process .wf-sheet .wf-review-note p{color:#333;font-size:1.5rem;font-weight:500;line-height:1.47}
-#process .wf-sheet .wf-message-head strong,#process .wf-sheet .wf-doc>.wf-caption-title,#process .wf-sheet .wf-recent strong{color:#333;font-weight:500}
+#process .wf-sheet .wf-message p{color:#333;font-size:1.5rem;font-weight:500;line-height:1.47}
+#process .wf-sheet .wf-message-head strong{color:#333;font-weight:500}
 #process .wf-sheet .wf-message-head strong{font-size:1.5rem}
-#process .wf-sheet .wf-doc>.wf-caption-title{font-size:1.55rem}
 #process .wf-sheet time{color:#606067;font-size:1.3rem;font-weight:500}
 #process .wf-sheet .wf-event{grid-template-columns:1.9rem minmax(0,1fr) auto;font-size:1.45rem;color:#333;font-weight:500;gap:.9rem}
 #process .wf-sheet svg.wf-glyph,#process .app-queue svg.wf-glyph{width:1.8rem;height:1.8rem;min-width:1.8rem;stroke-width:2;opacity:1;flex-shrink:0;color:#414149}
 #process .wf-sheet svg.wf-icon-success,#process .wf-sheet .wf-success{color:#087d48}
 #process .wf-sheet svg.wf-icon-accent,#process .wf-sheet .wf-running{color:#513bf5}
-#process .wf-sheet svg.wf-icon-warning,#process .wf-sheet .wf-warning{color:#a45005}
-#process .wf-sheet .wf-running svg,#process .wf-sheet .wf-inline-meta>span:first-child svg{color:inherit}
-#process .wf-sheet .wf-inline-meta>span:first-child{font-weight:500;color:#a45005}
-#process .wf-sheet-learning .wf-inline-meta>span:first-child{color:#087d48}
-#process .wf-sheet .wf-inline-meta>span:last-child{background:#fcfcfc;border:1px solid #00000014;border-radius:.45rem;color:#333;padding:.15rem .6rem;font-weight:500}
-#process .wf-sheet .wf-inline-meta{font-size:1.35rem;color:#44444b}
+#process .wf-sheet .wf-warning{color:#a45005}
+#process .wf-sheet .wf-running svg{color:inherit}
 #process .wf-sheet .wf-message:has(.customer-avatar)>div{background:#fcfcfc;border-color:#00000014;box-shadow:var(--wf-card-shadow);border-radius:.6rem}
 #process .wf-sheet-conversation .wf-message .customer-avatar{width:3rem;height:3rem}
 #process .wf-sheet-conversation .wf-running{font-size:1.4rem;font-weight:500}
-#process .wf-sheet-conversation .live-composer{background:#fcfcfc;border-color:#dedee4;border-radius:1rem;box-shadow:0 1px 2px #0000000b}
-#process .wf-sheet-conversation .live-input{font-size:1.45rem;font-weight:500}
-#process .wf-sheet-conversation .live-input::placeholder{color:#66666d}
-#process .wf-sheet-conversation .live-composer .queue-tab.active{background:#eeeeee;color:#333}
-#process .wf-sheet-conversation .live-composer .chat-panel_sendBtn svg.wf-glyph{color:white}
 #process .request-rail{background:#fff;border:1px solid #00000014;border-right:0;box-shadow:0 2px 5px #00000007}
 #process .request-rail header{background:#fcfcfc}
 #process .request-rail section{padding-inline:1.7rem}
@@ -6252,8 +4194,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .request-rail dd{font-size:1.45rem;font-weight:500;color:#333}
 #process .request-rail .request-contact{background:#fcfcfc}
 #process .request-rail .request-contact strong{color:#333}
-#process .request-rail .request-new{color:#513bf5}
-#process .request-rail .request-new:before{background:transparent}
 #process .wf-sheet-investigation .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(32rem,39%)}
 #process .wf-invoice-card{border:1px solid #00000015;border-radius:.85rem;overflow:hidden;box-shadow:0 1px 3px #00000008}
 #process .wf-invoice-card header{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:#fcfcfc;border-bottom:1px solid #e4e4e9}
@@ -6266,7 +4206,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-payment-line small{font-size:1.2rem;color:#5b5b64;display:block}
 #process .wf-payment-line>span:last-child{text-align:right;font-size:1.3rem}
 #process .wf-payment-line.duplicate{background:#fcfcfc;border-top:1px solid #00000014}
-#process .wf-investigation-doc .wf-history{gap:.25rem}
 #process .wf-rf-agent{display:flex;flex-direction:column;margin:.8rem .8rem .8rem 0;min-width:0;min-height:0;border:1px solid #d8d8de;border-radius:1.3rem;background:#fff;overflow:hidden;box-shadow:0 5px 14px #22222a12,0 1px 2px #0000000a}
 #process .wf-rf-agent .rf-agent-head{display:flex;align-items:center;gap:.8rem;padding:1rem 1.2rem;background:#fcfcfc;border-bottom:1px solid #e3e3e8;flex:none}
 #process .wf-rf-agent .rf-agent-head>.agentis-assigned{width:2.9rem;height:2.9rem}
@@ -6289,37 +4228,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-rf-agent .rf-agent-result>div{display:flex;align-items:center;gap:.65rem;padding:.65rem 0;font-size:1.3rem;color:#47474f}
 #process .wf-rf-agent .rf-agent-result>div+div{border-top:1px solid #dedee4}
 #process .wf-rf-agent .rf-agent-result strong{margin-left:auto;color:#333;font-size:1.4rem;font-weight:500}
-#process .wf-rf-agent .rf-agent-composer{display:flex;flex-direction:column;gap:1rem;margin:.8rem;border:1px solid #dddde4;border-radius:.9rem;padding:.9rem;background:#fcfcfc;flex:none;color:#62626b;font-size:1.4rem;font-weight:500}
-#process .wf-rf-agent .rf-agent-composer-tools{display:flex;align-items:center;gap:.7rem;font-size:1.25rem;color:#44444c}
-#process .wf-rf-agent .rf-agent-composer-tools i{flex:1}
-#process .wf-rf-agent .rf-send{display:grid;place-items:center;width:2.8rem;height:2.8rem;background:#513bf5;color:white;border-radius:.6rem}
-#process .wf-rf-agent .rf-send svg{color:white}
-#process .wf-sheet-review .wf-review-note{background:#fcfcfc;border-color:#00000014;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet-review .wf-approval{background:#fff}
-#process .wf-sheet-review .wf-approval>header strong{font-weight:500}
-#process .wf-sheet-review .wf-amount{font-size:3.35rem;font-weight:500;letter-spacing:-.03em}
-#process .wf-sheet-review .wf-approval .wf-properties dt{color:#53535b;font-size:1.4rem;font-weight:500}
-#process .wf-sheet-review .wf-approval .wf-properties dd{color:#333;font-size:1.4rem;font-weight:500}
-#process .wf-sheet-review .wf-approval-limit{background:#fcfcfc;border-color:#00000014;box-shadow:none}
-#process .wf-sheet-review .wf-approval-limit p{color:#555;font-weight:500;font-size:1.35rem}
-#process .wf-sheet-review .wf-approval-limit>span{font-weight:500}
-#process .wf-sheet-learning .wf-rule-diff{display:grid;grid-template-columns:minmax(0,1fr) 3.6rem minmax(0,1fr);max-width:none;border:1px solid #dfdfe5;box-shadow:none;border-radius:.9rem;overflow:hidden;background:#fcfcfc}
-#process .wf-sheet-learning .wf-rule-diff>div:first-child,#process .wf-sheet-learning .wf-rule-diff>div:last-child{display:grid;gap:.35rem;padding:1rem 1.35rem;background:#fcfcfc;border:0;color:#53535b;font-weight:500}
-#process .wf-sheet-learning .wf-rule-diff>div:nth-child(2){display:grid;place-items:center;padding:0;border:0;background:#fcfcfc}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child{background:#fcfcfc;color:#555}
-#process .wf-sheet-learning .wf-rule-diff>div strong{font-size:2.3rem;font-weight:500;line-height:1.1}
-#process .wf-sheet-learning .wf-rule-diff>div:last-child strong{font-weight:500;color:#513bf5}
-#process .wf-sheet-learning .wf-recent{border:1px solid #00000014;border-radius:.8rem;background:#fcfcfc;padding:1.1rem;grid-template-columns:1.8rem minmax(0,1fr) auto;align-items:center}
-#process .wf-sheet-learning .wf-recent>svg{color:#087d48}
-#process .wf-sheet-learning .wf-recent p{color:#555;font-weight:500}
 #process .wf-sheet-learning .ln-rail{background:#fff}
-#process .wf-sheet-learning .ln-rail .act-h{display:flex;align-items:center;gap:.6rem;color:#33333a;font-weight:500}
-#process .wf-sheet-learning .ln-rail .act-kv{color:#53535b;font-size:1.35rem}
-#process .wf-sheet-learning .ln-rail .act-kv b{font-size:1.65rem;font-weight:500;color:#333}
 #process .wf-sheet-learning .ln-rail .ln-r{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.8rem;align-items:start;border-bottom:1px solid #f0f0f2}
 #process .wf-sheet-learning .ln-rail .ln-r_t{font-weight:500;color:#333;font-size:1.35rem}
 #process .wf-sheet-learning .ln-rail .ln-r_s{font-weight:500;color:#5d5d64}
-#process .wf-sheet-learning .ln-rail .ln-cap{color:#087d48;font-weight:500}
 #process .app-queue .queue-group{background:#fcfcfc;color:#333}
 #process .app-queue .queue-group_name{font-weight:500}
 #process .app-queue .ticket-title{color:#333;font-weight:500}
@@ -6338,12 +4250,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  #process .wf-stage{--workflow-panel-height:54rem}
  #process .wf-sheet .wf-doc{padding:1.8rem 2.4rem 1.2rem}
  #process .wf-sheet .wf-document-title{margin-bottom:1.4rem}
- #process .wf-sheet .wf-doc>.wf-caption-title{margin:1.25rem 0 .7rem}
  #process .request-rail section{padding-block:1rem}
  #process .request-rail h5{margin-bottom:.5rem}
  #process .request-rail dl{grid-template-rows:repeat(4,minmax(2.6rem,1fr))}
- #process .wf-sheet-learning .ln-rail .act-sec{padding-bottom:.7rem}
- #process .wf-sheet-learning .ln-rail .act-sec+.act-sec{padding-top:.7rem}
  #process .wf-sheet-learning .ln-rail .ln-r{padding-block:.5rem}
 }
 
@@ -6351,23 +4260,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .wf-sheet .queue-tab,#process .app-queue .queue-tab{font-size:var(--font-sm);font-weight:var(--weight-500);color:#333}
 #process .wf-sheet .queue-tab.active,#process .app-queue .queue-tab.active{background:rgba(0,0,0,.05);color:#000;border-radius:.4rem;text-shadow:#000 0 0 .1px}
 #process .wf-sheet .queue-current,#process .app-queue .queue-current{font-size:var(--font-sm);font-weight:var(--weight-500);color:#000;text-shadow:#000 0 0 .2px}
-#process .wf-sheet .wf-document-title h3,#process .wf-sheet .wf-amount{font-weight:500;color:#333;text-shadow:none}
-#process .wf-sheet .wf-doc .wf-caption-title,#process .wf-sheet .wf-message-head strong,#process .wf-sheet .wf-handoff strong,#process .wf-sheet .wf-review-note .wf-mention,#process .wf-sheet .wf-approval-limit>span,#process .wf-sheet .wf-approval>header strong{font-weight:500}
-#process .wf-sheet .wf-approval .wf-properties dd,#process .request-rail dd,#process .wf-sheet .wf-rule-diff strong,#process .wf-sheet .wf-recent strong{font-weight:500}
-#process .wf-sheet .wf-inline-meta>span:last-child{padding:0;background:none;border:0;color:#555}
-#process .wf-sheet .wf-inline-meta>span:first-child{font-weight:500}
-#process .wf-sheet .wf-review-note{background:#fcfcfc;border-color:#00000014;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet .wf-approval-limit{background:#fcfcfc;border:1px solid #00000014;box-shadow:var(--wf-card-shadow)}
-#process .wf-sheet .wf-approval-limit>span{color:#a45005}
-#process .wf-sheet .wf-rule-diff>div:nth-child(2){background:#fcfcfc}
-#process .wf-sheet .wf-rule-diff>div:last-child{border-left:1px solid #00000014}
-#process .wf-sheet .wf-recent{box-shadow:var(--wf-card-shadow)}
+#process .wf-sheet .wf-document-title h3{font-weight:500;color:#333;text-shadow:none}
+#process .wf-sheet .wf-message-head strong{font-weight:500}
+#process .request-rail dd{font-weight:500}
 #process .wf-rf-agent .rf-agent-message{color:#333;background:#f1f1f1;border:1px solid #0000000e}
-#process .wf-sheet-conversation .live-composer .queue-tab.active{background:rgba(0,0,0,.05);color:#333}
 #process .app-queue .tags.billing svg.wf-glyph{color:#d97706}
 #process .app-queue .tags.bug svg.wf-glyph{color:#dc2626}
 #process .app-queue .tags.feature svg.wf-glyph{color:#16a34a}
-#process .wf-sheet .wf-inline-meta .wf-mention{color:#513bf5}
 
 /* Responsive homepage: retain the hero's original desktop workspace construction,
    and contain the horizontal preview viewport instead of stretching the page. */
@@ -6381,11 +4280,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  #process .wf-panel{zoom:1;min-width:0;max-width:100%}
  #process .wf-panel>div:first-child{overflow-y:auto!important;overflow-x:hidden!important}
  #process .wf-sheet .wf-sheet-body{height:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;padding:.8rem}
- #process .wf-sheet .wf-doc,#process .wf-rf-agent,#process .request-rail,#process .wf-sheet .ln-rail,#process .wf-sheet-review .wf-approval-wrap{margin:0;min-width:0}
+ #process .wf-sheet .wf-doc,#process .wf-rf-agent,#process .request-rail,#process .wf-sheet .ln-rail{margin:0;min-width:0}
  #process .wf-sheet .wf-doc{padding:1.8rem 1.5rem;overflow:visible}
  #process .wf-sheet .wf-stream{overflow:visible}
- #process .wf-sheet .wf-approval-wrap,#process .wf-sheet .wf-approval-content{overflow:visible}
- #process .wf-sheet .wf-approval{height:auto}
  #process .wf-rf-agent{min-height:36rem}
  #process .request-rail{grid-template-rows:auto auto auto auto}
  #process .app-queue .ticket-queue{min-width:74rem}
@@ -6417,11 +4314,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  #process .wf-sheet .wf-document-title h3{font-size:2.2rem;line-height:1.2}
  #process .wf-sheet .wf-document-title p{font-size:1.3rem}
  #process .wf-sheet .wf-event{font-size:1.3rem;grid-template-columns:1.8rem minmax(0,1fr) auto;gap:.65rem}
- #process .wf-sheet .wf-note,#process .wf-sheet .wf-message p,#process .wf-sheet .wf-review-note p{font-size:1.4rem;line-height:1.5}
- #process .wf-sheet .wf-inline-meta{gap:.7rem;font-size:1.3rem}
- #process .wf-sheet .wf-rule-diff{grid-template-columns:minmax(0,1fr) 2.6rem minmax(0,1fr)}
- #process .wf-sheet .wf-rule-diff>div:first-child,#process .wf-sheet .wf-rule-diff>div:last-child{padding:.8rem}
- #process .wf-sheet .wf-rule-diff>div strong{font-size:2rem}
+ #process .wf-sheet .wf-message p{font-size:1.4rem;line-height:1.5}
  #process .wf-payment-line{grid-template-columns:1.7rem minmax(0,1fr) auto 5.4rem;gap:.6rem;padding:.8rem;font-size:1.25rem}
  #process .wf-payment-line>span:last-child{font-size:1.15rem}
 }
@@ -6432,8 +4325,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing .hero-connect,.agentis-marketing .hero-sales{font-size:1.4rem;padding-inline:1rem}
  #process .wf-sheet .wf-message{grid-template-columns:2.5rem minmax(0,1fr);gap:.65rem}
  #process .wf-sheet-conversation .wf-event,#process .wf-sheet-conversation .wf-running{margin-left:0}
- #process .wf-sheet-learning .wf-recent{grid-template-columns:1.8rem minmax(0,1fr);gap:.6rem}
- #process .wf-sheet-learning .wf-recent time{grid-column:2}
  .agentis-marketing .agentis-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
@@ -6471,9 +4362,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-step-number{font-size:1.25rem}
 #process .wf-sheet .wf-document-title h3{font-size:2.1rem;font-weight:500;letter-spacing:-.025em}
 #process .wf-sheet .wf-document-title p{font-size:1.35rem}
-#process .wf-sheet .wf-note,#process .wf-sheet .wf-message p,#process .wf-sheet .wf-review-note p{font-size:1.4rem;line-height:1.45}
-#process .wf-sheet-review .wf-amount{font-size:2.4rem;font-weight:500;letter-spacing:-.02em}
-#process .wf-sheet-learning .wf-rule-diff>div strong{font-size:1.65rem;font-weight:500}
+#process .wf-sheet .wf-message p{font-size:1.4rem;line-height:1.45}
 @media(max-width:68em){
  .agentis-marketing main>.product>.container,.agentis-marketing .agentis-container,.agentis-marketing .benefits>.container,.agentis-marketing .trust-logos>.container{width:100%;max-width:100%;min-width:0}
  .agentis-marketing .product .shadows{width:100%;max-width:100%;overflow:auto;scrollbar-width:thin;overscroll-behavior-inline:contain;border-radius:.8rem}
@@ -6491,17 +4380,14 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  #process .wf-sheet-learning .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(25rem,31%)}
  #process .wf-sheet .wf-doc{margin:.8rem;padding:1.8rem 2rem 1.2rem;overflow:auto}
  #process .wf-sheet .wf-stream{overflow:auto}
- #process .wf-sheet .wf-approval-wrap,#process .request-rail,#process .wf-sheet .ln-rail{margin:.8rem 0 .8rem 0;overflow:auto;border-radius:.8rem 0 0 .8rem}
+ #process .request-rail,#process .wf-sheet .ln-rail{margin:.8rem 0 .8rem 0;overflow:auto;border-radius:.8rem 0 0 .8rem}
  #process .wf-rf-agent{margin:.8rem .8rem .8rem 0;min-height:0}
- #process .wf-sheet-review .wf-approval{height:100%}
  #process .request-rail{grid-template-rows:auto auto 1fr 1fr}
  #process .wf-sheet .app-header{padding-inline:2rem;overflow:visible}
  #process .wf-sheet .app-header_right{display:flex}
  #process .wf-sheet .queue-tab{font-size:1.4rem;padding-inline:.8rem}
  #process .wf-sheet .wf-event{grid-template-columns:1.8rem minmax(0,1fr) auto;font-size:1.4rem}
  #process .wf-sheet-conversation .wf-event,#process .wf-sheet-conversation .wf-running{margin-left:3.9rem}
- #process .wf-sheet-learning .wf-recent{grid-template-columns:1.8rem minmax(0,1fr) auto}
- #process .wf-sheet-learning .wf-recent time{grid-column:3}
  #process .wf-sheet .wf-message{grid-template-columns:2.8rem minmax(0,1fr);gap:1rem}
  .agentis-marketing #process .wf-tabs{padding-inline:0;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:2.4rem;scroll-snap-type:x proximity}
  .agentis-marketing #process .wf-tab{flex:0 0 auto;scroll-snap-align:start}
@@ -6537,7 +4423,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #pricing .plan-summary,.agentis-marketing #pricing .plan-description{min-height:0}
  .agentis-marketing #pricing .plans .plan-overview .price{margin-top:1.8rem;min-height:0}
  .agentis-marketing #pricing .plans .plan-overview .plan-bullets{padding-block:1.8rem;gap:1rem}
- .agentis-marketing #pricing .plan-numb{font-size:3rem}
  .agentis-marketing #projects .testimonials-container,.agentis-marketing #projects .tabs{min-width:0;width:100%}
  .agentis-marketing #projects .tabs-list{display:flex;flex-wrap:nowrap;gap:1.75rem;overflow-x:auto;scrollbar-width:none;justify-content:flex-start;padding-inline:0}
  .agentis-marketing #projects .trigger-container{flex:0 0 auto;min-width:0}
@@ -6578,8 +4463,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .request-rail dd{justify-self:stretch;justify-content:flex-start;text-align:left;gap:.65rem;min-width:0}
 #process .request-rail dd>img,#process .request-rail dd>svg,#process .request-rail dd>.ticket-priority{flex:0 0 2rem;width:2rem;max-width:2rem;box-sizing:border-box}
 #process .request-rail dd>.ticket-priority{justify-content:center}
-#process .request-rail dd>.request-new{gap:.65rem}
-#process .request-rail dd>.request-new:before{flex:0 0 2rem;width:2rem;height:2rem;border:0;border-radius:0;background:radial-gradient(circle,transparent 0 5px,currentColor 5px 6.5px,transparent 6.5px)}
 #process .request-rail dd:not(:has(img,svg,.ticket-priority,.request-new)){padding-left:2.65rem;overflow-wrap:anywhere}
 
 /* Hero workspace architecture — shared across the product walkthrough. */
@@ -6598,9 +4481,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet :is(.request-rail,.ln-rail){overflow:auto}
 .agentis-marketing #process .wf-sheet :is(.request-rail,.wf-rf-agent)>header{background:#fcfcfc;border-bottom:1px solid #00000014}
 .agentis-marketing #process .wf-sheet .request-contact{background:#fcfcfc}
-.agentis-marketing #process .wf-sheet-review .wf-approval-wrap{margin:.8rem 0 .8rem 0;padding:0;overflow:visible;min-height:0}
-.agentis-marketing #process .wf-sheet-review .wf-approval{background:#fcfcfc;border:var(--preview-panel-border);border-right:0;border-radius:.8rem 0 0 .8rem;box-shadow:var(--preview-panel-shadow);height:100%;min-height:0}
-.agentis-marketing #process .wf-sheet-review .wf-approval-content{background:#fcfcfc;flex:1;min-height:0;overflow:auto}
 .agentis-marketing #process .wf-panel>.app-queue{display:flex!important;flex-direction:column}
 .agentis-marketing #process .wf-panel>.app-queue>.workspace-spaceer{display:none}
 .agentis-marketing #process .wf-panel>.app-queue>.ticket-queue{background:#fff;margin:.8rem;border:var(--preview-panel-border);border-radius:.8rem;box-shadow:var(--preview-panel-shadow);flex:1;min-height:0;overflow:auto}
@@ -6663,7 +4543,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* Detailed resolution scatter, with muted percentile guides and channel outcomes. */
 #process .learning-scatter{padding:.95rem .75rem .3rem;min-height:18rem;background:#fff}
 #process .learning-scatter .learning-chart-head{align-items:flex-start;padding:0 .65rem .25rem}
-#process .learning-chart-sub{display:block;font-size:1.05rem;color:#686870;margin-top:.25rem}
 #process .learning-scatter .learning-legend{margin-top:.2rem;gap:1rem}
 #process .learning-scatter .learning-legend span+span i{background:#c78239}
 #process .learning-scatter .learning-chart-plot{max-height:unset;min-height:0;flex:1;object-fit:contain}
@@ -6707,38 +4586,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* Step 04 only. Review visual. Later and more specific than the older approval rules. */
 .agentis-marketing #process .wf-sheet-review .wf-sheet-body{grid-template-columns:minmax(0,1fr) minmax(26rem,32%);background:#ededee;align-items:stretch}
 .agentis-marketing #process .wf-sheet-review .wf-doc{margin:.8rem 0 .8rem .8rem;padding:1.5rem 1.7rem 1.3rem;border:1px solid #00000014;border-radius:.8rem;background:#fff;box-shadow:none;display:flex;flex-direction:column;min-height:0;overflow:auto}
-.agentis-marketing #process .wf-sheet-review .rv-kicker{margin:0 0 .55rem;font-size:1.2rem;font-weight:500;color:#a45005}
-.agentis-marketing #process .wf-sheet-review .rv-title{margin:0;font-size:2rem;font-weight:500;letter-spacing:-.03em;line-height:1.2;color:#222}
-.agentis-marketing #process .wf-sheet-review .rv-sub{margin:.35rem 0 0;font-size:1.25rem;font-weight:500;color:#686870}
-.agentis-marketing #process .wf-sheet-review .rv-meta{display:flex;align-items:center;gap:.9rem;margin:1.1rem 0 0;font-size:1.25rem;font-weight:500;color:#3a3a42}
-.agentis-marketing #process .wf-sheet-review .rv-who{display:inline-flex;align-items:center;gap:.45rem}
-.agentis-marketing #process .wf-sheet-review .rv-who .agentis-assigned{width:1.8rem;height:1.8rem}
-.agentis-marketing #process .wf-sheet-review .rv-tag{color:#686870}
-.agentis-marketing #process .wf-sheet-review .rv-note{margin:1.15rem 0 0;max-width:none;font-size:1.4rem;line-height:1.45;font-weight:500;color:#3a3a42}
-.agentis-marketing #process .wf-sheet-review .rv-activity{margin-top:1.3rem;padding-top:1rem;border-top:1px solid #00000010}
-.agentis-marketing #process .wf-sheet-review .rv-activity h4{margin:0 0 .2rem;font-size:1.2rem;font-weight:500;color:#8a8a92}
-.agentis-marketing #process .wf-sheet-review .rv-activity .wf-event{min-height:2.5rem;margin:0;font-size:1.3rem;font-weight:500;color:#333}
-.agentis-marketing #process .wf-sheet-review .rv-activity .wf-event svg{width:1.5rem;height:1.5rem}
-.agentis-marketing #process .wf-sheet-review .rv-ask{display:flex;gap:.8rem;align-items:flex-start;margin-top:1.1rem;padding-top:1rem;border-top:1px solid #00000010}
-.agentis-marketing #process .wf-sheet-review .rv-ask .agentis-assigned{width:2rem;height:2rem;flex:none}
-.agentis-marketing #process .wf-sheet-review .rv-ask-top{display:flex;align-items:baseline;gap:.7rem}
-.agentis-marketing #process .wf-sheet-review .rv-ask-top strong{font-size:1.3rem;font-weight:500;color:#222}
-.agentis-marketing #process .wf-sheet-review .rv-ask p{margin:.25rem 0 0;max-width:none;font-size:1.3rem;line-height:1.4;font-weight:500;color:#3a3a42}
-.agentis-marketing #process .wf-sheet-review .wf-approval-wrap{margin:.8rem 0;padding:0;background:#fff;border:1px solid #00000014;border-right:0;border-radius:.8rem 0 0 .8rem;box-shadow:none;display:flex;flex-direction:column;min-height:0;overflow:hidden}
-.agentis-marketing #process .wf-sheet-review .rv-side{padding:1.4rem 1.5rem 1.2rem}
-.agentis-marketing #process .wf-sheet-review .rv-side-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;font-size:1.25rem;font-weight:500;color:#5c5c64}
-.agentis-marketing #process .wf-sheet-review .rv-wait{color:#a45005}
-.agentis-marketing #process .wf-sheet-review .rv-amount{margin:1.3rem 0 1.1rem}
-.agentis-marketing #process .wf-sheet-review .rv-amount span{display:block;font-size:1.15rem;font-weight:500;color:#6e6e76}
-.agentis-marketing #process .wf-sheet-review .rv-amount strong{display:block;margin-top:.15rem;font-size:3.6rem;font-weight:500;letter-spacing:-.045em;line-height:1;color:#222}
-.agentis-marketing #process .wf-sheet-review .rv-amount small{display:block;margin-top:.55rem;font-size:1.25rem;font-weight:500;color:#a45005}
-.agentis-marketing #process .wf-sheet-review .rv-props{margin:0;display:grid}
-.agentis-marketing #process .wf-sheet-review .rv-props>div{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid #0000000e}
-.agentis-marketing #process .wf-sheet-review .rv-props dt{font-size:1.25rem;font-weight:500;color:#6e6e76}
-.agentis-marketing #process .wf-sheet-review .rv-props dd{margin:0;display:flex;align-items:center;gap:.5rem;font-size:1.3rem;font-weight:500;color:#222}
-.agentis-marketing #process .wf-sheet-review .rv-actions{margin-top:auto;display:flex;justify-content:flex-end;gap:.6rem;padding-top:1.2rem;background:transparent;border:0}
-.agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_correctBtn{height:3.2rem;padding:0 1.2rem;border:1px solid #00000014;border-radius:.6rem;background:#fff;color:#333;font-size:1.3rem;font-weight:500}
-.agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_approveBtn{height:3.2rem;padding:0 1.4rem;border:0;border-radius:.6rem;background:#513bf5;color:#fff;font-size:1.3rem;font-weight:500;box-shadow:none}
 
 /* Step 05 composition. Whole panel, not only the chart. Wins over earlier learning rules. */
 .agentis-marketing #process .wf-sheet-learning .wf-sheet-body{height:calc(56rem - 4.4rem);min-height:0;overflow:hidden;align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(24rem,28%)}
@@ -6756,9 +4603,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-legend i{width:.7rem;height:.7rem;border-radius:50%}
 .agentis-marketing #process .wf-sheet-learning .ln-dot-ai{background:#6b53e9}
 .agentis-marketing #process .wf-sheet-learning .ln-dot-hand{background:#c78239}
-.agentis-marketing #process .wf-sheet-learning .ln-line-med,
-.agentis-marketing #process .wf-sheet-learning .ln-line-p90{width:1.4rem;height:0;border-radius:0;border-top:1.5px solid #513bf5;background:transparent}
-.agentis-marketing #process .wf-sheet-learning .ln-line-p90{border-top-style:dashed;border-top-color:#b7b1d2}
 .agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot{flex:1;width:100%;height:100%;max-height:none;min-height:0}
 .agentis-marketing #process .wf-sheet-learning .learning-last{padding:.55rem .2rem .4rem}
 .agentis-marketing #process .wf-sheet-learning .learning-detail{height:100%;min-height:0;overflow:hidden;margin:.8rem 0;padding:0;background:#fff;display:flex;flex-direction:column}
@@ -6775,29 +4619,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r{padding:.32rem 0;border-bottom:0}
 
 /* Step 04 and 05, matched to the hero: solid ink, no clipped row, no pale legend marks. */
-.agentis-marketing #process .wf-sheet-review .rv-title,
-.agentis-marketing #process .wf-sheet-review .rv-amount strong,
 .agentis-marketing #process .wf-sheet-learning .learning-heading h3,
 .agentis-marketing #process .wf-sheet-learning .learning-kpis strong,
 .agentis-marketing #process .wf-sheet-learning .learning-rule h4,
 .agentis-marketing #process .wf-sheet-learning .learning-last strong{
   color:#111;text-shadow:#000 0 0 .4px
 }
-.agentis-marketing #process .wf-sheet-review .rv-kicker,
-.agentis-marketing #process .wf-sheet-review .rv-wait,
-.agentis-marketing #process .wf-sheet-review .rv-amount small{color:#9a3412}
-.agentis-marketing #process .wf-sheet-review .rv-note,
-.agentis-marketing #process .wf-sheet-review .rv-activity .wf-event,
-.agentis-marketing #process .wf-sheet-review .rv-ask p,
-.agentis-marketing #process .wf-sheet-review .rv-props dd{color:#1c1c1c}
-.agentis-marketing #process .wf-sheet-review .rv-sub,
-.agentis-marketing #process .wf-sheet-review .rv-props dt,
-.agentis-marketing #process .wf-sheet-review .rv-tag{color:#3f3f46}
-.agentis-marketing #process .wf-sheet-review .rv-amount strong{font-size:4rem;color:#111}
-.agentis-marketing #process .wf-sheet-review .wf-doc,
-.agentis-marketing #process .wf-sheet-review .wf-approval-wrap{border-color:#0000001f;background:#fff}
-.agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_approveBtn{background:#513bf5;color:#fff;box-shadow:inset 0 1px 0 #ffffff55,0 1px 2px #0003}
-.agentis-marketing #process .wf-sheet-review .rv-actions .chat-panel_correctBtn{color:#111;border-color:#00000024;background:#fff}
+.agentis-marketing #process .wf-sheet-review .wf-doc{border-color:#0000001f;background:#fff}
 .agentis-marketing #process .wf-sheet-learning .wf-sheet-body{height:auto;min-height:0;overflow:hidden}
 .agentis-marketing #process .wf-sheet-learning .learning-dashboard{
   display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;height:100%;min-height:0;overflow:hidden;
@@ -6819,8 +4647,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-learning .learning-period{color:#3f3f46}
 .agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-ai{display:block;width:.8rem;height:.8rem;border-radius:50%;background:#513bf5}
 .agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-hand{display:block;width:.8rem;height:.8rem;border-radius:50%;background:#c78239}
-.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-line-med{display:block;width:1.8rem;height:2px;border:0;border-radius:1px;background:#513bf5}
-.agentis-marketing #process .wf-sheet-learning .learning-legend .ln-line-p90{display:block;width:1.8rem;height:0;border:0;border-top:2px dashed #5c568f;border-radius:0;background:transparent}
 .agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-plot text{fill:#2a2a2e}
 .agentis-marketing #process .wf-sheet-learning .learning-last{display:flex;align-items:center;min-height:3.2rem;padding:.6rem .2rem 0;border-top:1px solid #00000014;color:#111}
 .agentis-marketing #process .wf-sheet-learning .learning-last>div>span,
@@ -6877,7 +4703,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .workflow .wf-panel>.wf-sheet-review{min-height:0!important;height:auto!important;background:#e4e4e6!important;display:flex;flex-direction:column}
 .agentis-marketing #process .wf-sheet-review .rv-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(32rem,38rem);gap:.8rem;padding:.8rem;margin:0;min-height:0;flex:1;background:transparent;align-items:stretch}
 .agentis-marketing #process .wf-sheet-review .review-list{margin:0;padding:1.6rem 2rem 1.4rem;background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:.9rem;display:flex;flex-direction:column;gap:1.2rem;min-height:0}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat{position:relative!important;inset:auto!important;right:auto!important;bottom:auto!important;width:auto!important;height:auto!important;min-height:100%;margin:0!important;z-index:1;border-radius:.9rem;border:1px solid rgba(0,0,0,.14);background:#fff;box-shadow:none}
 
 /* Step tabs stay outside the panels. Hierarchy and keyline icon color. */
 .agentis-marketing .workflow .wf-tabs{display:flex;position:relative;z-index:2}
@@ -6892,19 +4717,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .review-description{color:#3f3f46}
 .agentis-marketing #process .app-header_actions{color:#222}
 .agentis-marketing #process .app-header_actions .keyline-icon{width:1.6rem;height:1.6rem;color:#222}
-.agentis-marketing #process .wf-caption-title,
 .agentis-marketing #process .ai-review_activity{color:#111;font-weight:600}
 
 /* Workflow agent panel uses the hero chat, already resolved, and fills the column. */
-.agentis-marketing #process .wf-sheet-review .wf-step-chat{display:flex;flex-direction:column;height:100%;min-height:100%}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_content{flex:1;min-height:0}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_inputWrap{margin-top:auto}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat.is-resolved :is(.chat-panel_line,.stagger-4,.chat-panel_summary,.chat-panel_handoff){opacity:1;transform:none;animation:none}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_summary{height:auto;background:#f6f3f7;border:1px solid #dedddb}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_summary-refund{color:#dc2626}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_reviewActions{display:flex;justify-content:flex-end;gap:.8rem}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_approveBtn{background:#513bf5;color:#fff;border:0;border-radius:.6rem;height:3.2rem;padding:0 1.4rem;font-weight:500}
-.agentis-marketing #process .wf-sheet-review .wf-step-chat .chat-panel_correctBtn{background:#fff;color:#111;border:1px solid rgba(0,0,0,.16);border-radius:.6rem;height:3.2rem;padding:0 1.2rem;font-weight:500}
 
 /* Review is the single hero card from the screenshot. It fills the frame. No second panel. */
 .agentis-marketing .workflow .wf-panel>.wf-sheet-review{
@@ -7049,7 +4864,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .review-agent .ra-evidence-line strong{font-size:1.35rem;font-weight:500;color:#29292e;font-variant-numeric:tabular-nums}
 #process .review-agent .ra-evidence-line:first-child strong{color:#513bf5}
 #process .review-agent .ra-wait{display:flex;align-items:center;gap:.75rem;padding-top:.9rem;border-top:1px solid #00000014}
-#process .review-agent .ra-state-dot{width:.8rem;height:.8rem;border-radius:50%;background:#c78239;box-shadow:0 0 0 .3rem #c782391a;flex:none}
 #process .review-agent .ra-wait>div{display:grid;gap:.1rem;flex:1}
 #process .review-agent .ra-wait strong{font-size:1.3rem;font-weight:500;color:#333}
 #process .review-agent .ra-wait div span{font-size:1.15rem;color:#62626b}
@@ -7061,7 +4875,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 #process .review-agent .ra-correct{background:#fff;color:#333;border:1px solid #00000024}
 #process .review-agent .ra-approve{background:#513bf5;color:#fff;border:1px solid #513bf5;box-shadow:inset 0 1px 0 #ffffff44}
 #process .review-agent .ra-footer button:disabled{opacity:.5;cursor:default}
-#process .review-agent[data-review-state="approve"] .ra-state-dot{background:#087d48;box-shadow:0 0 0 .3rem #087d4818}
 .agentis-marketing #process .wf-sheet-review.ra-closed .rv-wrap{grid-template-columns:minmax(0,1fr)!important}
 #process .wf-sheet-review.ra-closed .review-agent{display:none}
 .agentis-marketing #process .wf-sheet-review.ra-expanded .rv-wrap{grid-template-columns:minmax(0,1fr)!important}
@@ -7081,14 +4894,12 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-conversation .wf-message{margin-bottom:1.65rem}
 .agentis-marketing #process .wf-sheet-conversation .wf-event{margin-bottom:1.5rem}
 .agentis-marketing #process .wf-sheet-conversation .wf-running{margin-top:.3rem}
-.agentis-marketing #process .wf-sheet-conversation .live-composer{margin-top:1.2rem;flex:none}
 .agentis-marketing #process .request-rail :is(header,section){padding-inline:1.9rem}
 .agentis-marketing #process .request-rail section{padding-block:1.35rem}
 .agentis-marketing #process .request-rail h5{margin-bottom:.8rem;gap:.75rem}
 .agentis-marketing #process .request-rail dl>div{min-height:3rem;column-gap:.8rem}
 .agentis-marketing #process .wf-sheet-investigation .wf-invoice-card header{padding:1.3rem 1.4rem}
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line{padding:1.15rem 1.4rem}
-.agentis-marketing #process .wf-sheet-investigation .wf-history{gap:.7rem}
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-thread{padding:1.5rem 1.65rem;gap:1.3rem}
 .agentis-marketing #process .wf-sheet-review .review-list{padding:2rem 2.25rem!important;gap:1.35rem}
 .agentis-marketing #process .review-agent .ra-thread{padding:1.45rem 1.55rem;gap:1.1rem}
@@ -7174,7 +4985,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-panel svg[data-keyline-icon]{width:1.7rem;height:1.7rem;min-width:1.7rem;flex-shrink:0;stroke-width:1.85;opacity:1;vertical-align:middle;color:var(--pv-icon)}
 .agentis-marketing #process .wf-panel svg.wf-icon-accent{color:var(--pv-accent)}
 .agentis-marketing #process .wf-panel svg.wf-icon-success{color:var(--pv-good)}
-.agentis-marketing #process .wf-panel svg.wf-icon-warning{color:var(--pv-warn)}
 .agentis-marketing #process .wf-panel .wf-action{width:2.85rem;height:2.85rem;border-color:#dedee2;background:#fafafa;color:var(--pv-icon)}
 .agentis-marketing #process .wf-panel .wf-action svg{width:1.45rem;height:1.45rem;min-width:1.45rem;color:inherit}
 .agentis-marketing #process .wf-panel .wf-action-labeled{width:auto;padding:0 1rem;font-size:1.3rem;gap:.5rem}
@@ -7203,7 +5013,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div{padding:1.2rem 1.35rem;border:1px solid var(--pv-line);box-shadow:var(--pv-shadow)}
 .agentis-marketing #process .wf-sheet-conversation :is(.wf-event,.wf-running){margin-left:3.5rem}
 .agentis-marketing #process .wf-sheet-conversation .wf-running{font-size:1.4rem;color:var(--pv-accent);margin-top:0}
-.agentis-marketing #process .wf-sheet-conversation .live-composer{padding:1.05rem;border-radius:.85rem}
 .agentis-marketing #process .request-rail{display:flex;flex-direction:column}
 .agentis-marketing #process .request-rail :is(header,section){padding-inline:1.65rem}
 .agentis-marketing #process .request-rail header{min-height:4.8rem;flex:none;border-bottom:0;background:var(--pv-soft)}
@@ -7221,8 +5030,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .request-rail dd>img,.agentis-marketing #process .request-rail dd>svg,.agentis-marketing #process .request-rail dd>.ticket-priority{width:1.75rem;height:1.75rem;min-width:1.75rem;max-width:1.75rem;flex:0 0 1.75rem}
 .agentis-marketing #process .request-rail dd>img{border-radius:50%;padding:.2rem}
 .agentis-marketing #process .request-rail dd>.ticket-priority{height:1.2rem}
-.agentis-marketing #process .request-rail dd>.request-new{gap:.7rem}
-.agentis-marketing #process .request-rail dd>.request-new:before{width:1.75rem;height:1.75rem;flex:0 0 1.75rem;background:radial-gradient(circle,transparent 0 4.8px,currentColor 5px 6.2px,transparent 6.4px)}
 .agentis-marketing #process .request-rail dd:not(:has(img,svg,.ticket-priority,.request-new)){padding-left:2.45rem}
 .agentis-marketing #process .request-rail .ticket-priority.high span{background:var(--pv-warn)}
 
@@ -7237,8 +5044,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate{background:#fff}
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate :is(svg,.wf-warning){color:var(--pv-error)}
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line small{font-size:1.3rem}
-.agentis-marketing #process .wf-sheet-investigation .wf-caption-title{margin:1.8rem 0 .6rem;font-size:1.5rem;font-weight:500;color:var(--pv-ink)}
-.agentis-marketing #process .wf-sheet-investigation .wf-history{gap:.65rem}
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent{overflow:hidden!important}
 .agentis-marketing #process .wf-panel :is(.rf-agent-head,.ra-head,.learning-detail-head){min-height:4.8rem;padding:.95rem 1.55rem;box-sizing:border-box;background:var(--pv-soft);border-color:var(--pv-line)}
 .agentis-marketing #process .wf-panel :is(.rf-agent-title,.ra-head strong){font-size:1.55rem;font-weight:500;color:var(--pv-ink)}
@@ -7254,7 +5059,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div{display:grid;grid-template-columns:1.7rem minmax(0,1fr) auto;gap:.75rem;padding:.85rem .15rem;font-size:1.35rem}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div:first-child svg{color:var(--pv-icon)}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div:last-child svg{color:var(--pv-warn)}
-.agentis-marketing #process .wf-sheet-investigation .rf-agent-composer{margin:1rem;padding:1.1rem;gap:.9rem}
 
 /* 03 — Queue; retain the original workspace rows in an explicit column grid. */
 .agentis-marketing #process .app-queue .ticket-queue{padding:0;display:flex;flex-direction:column}
@@ -7374,11 +5178,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 /* Fit observed content on the fixed canvas without reducing body type. */
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line{padding-block:1rem}
-.agentis-marketing #process .wf-sheet-investigation .wf-history{gap:.55rem}
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-thread{gap:1.25rem}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-reply{gap:.85rem}
 .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div{padding-block:.75rem}
-.agentis-marketing #process .wf-sheet-investigation .rf-agent-composer{margin:.9rem;padding:1rem;gap:.65rem}
 .agentis-marketing #process .review-agent .ra-thread{gap:1.05rem}
 .agentis-marketing #process .review-agent .ra-trace{gap:.65rem}
 .agentis-marketing #process .review-agent .ra-evidence-line{padding-block:.72rem}
@@ -7422,16 +5224,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate>svg{color:var(--pv-error)}
 .agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate .wf-warning{color:var(--ink)}
 .agentis-marketing #process .wf-sheet-investigation .ai-review_activity{margin:1.8rem 0 .65rem;font-weight:500;font-size:1.5rem;color:var(--black);line-height:1.35}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity{display:flex;flex-direction:column;gap:0;position:relative;margin:0;padding:0}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.connector{display:none}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.ai-activity{
- display:grid;position:relative;grid-template-columns:1.85rem minmax(0,1fr) 3.8rem;
- align-items:start;column-gap:1rem;height:auto;min-height:3.65rem;padding:.7rem 0 .8rem;box-sizing:border-box;
-}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.ai-activity:not(:last-child)::before{content:"";position:absolute;left:.925rem;top:1.65rem;bottom:-1.65rem;width:1px;background:#d2d2d6}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.ai-activity>.agentis-assigned{position:relative;z-index:1;width:1.85rem;height:1.85rem;flex:none;margin-top:.1rem;background:#fff;transform:none}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .activity-txt{font-size:1.45rem;line-height:1.45;color:var(--ink);font-weight:500;margin:0;min-width:0}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity time{font-size:1.3rem;color:var(--darkgrey);text-align:right;line-height:1.6}
 .agentis-marketing #process .wf-sheet-learning .learning-legend .ln-dot-hand{background:var(--pv-warn)}
 .agentis-marketing #process .wf-sheet-learning .learning-kpi-lead small{color:var(--sage)}
 .agentis-marketing #process .wf-sheet-learning .learning-detail-head .learning-positive{color:var(--sage)}
@@ -7440,11 +5232,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .request-rail .ticket-priority.high span{background:var(--black)}
 
 /* Investigation composer retains the original gray input surface. */
-.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-composer{background:#f1f1f1!important}
 
 /* Conversation composer: user-specified surface and subtle depth. */
-.agentis-marketing #process .wf-sheet-conversation .live-composer{background:rgb(240 240 240 / .6)!important;border:#e7e7e7 solid 1px!important;box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025)!important}
-.agentis-marketing #process .wf-sheet-conversation .live-composer .live-input{background:transparent!important}
 
 /* Match the incoming customer message to the conversation composer. */
 .agentis-marketing #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div{background:rgb(240 240 240 / .6)!important;border:#e7e7e7 solid 1px!important;box-shadow:0 1px 2px rgb(0 0 0 / .045),0 3px 7px rgb(0 0 0 / .025)!important}
@@ -7452,11 +5241,9 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* User-approved soft gray inset surfaces, scoped to product visuals only.
    Preserve white workspace and side panels, status colors and action controls. */
 .agentis-marketing #process .wf-sheet-conversation .wf-message:has(.customer-avatar)>div,
-.agentis-marketing #process .wf-sheet-conversation .live-composer,
 .agentis-marketing #process .wf-sheet-investigation .wf-invoice-card,
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-message,
 .agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-result,
-.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-composer,
 .agentis-marketing #process .wf-sheet-review .review-list .ai-thinking,
 .agentis-marketing #process .wf-sheet-review .review-agent .ra-evidence,
 .agentis-marketing #process .wf-sheet-learning .learning-kpis,
@@ -7474,13 +5261,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .review-agent .ra-evidence-line+.ra-evidence-line{border-color:#e7e7e7}
 
 /* Varied investigation events: customer, agent, billing event and policy result. */
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.ai-activity{grid-template-columns:1.85rem minmax(0,1fr) 6.5rem}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-marker{position:relative;z-index:1;display:grid;place-items:center;width:1.85rem;height:1.85rem;background-color:#fff;flex:none;margin-top:.1rem}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-customer-photo.wf-activity-marker{border-radius:50%;background-size:cover!important;background-position:center!important}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-marker svg{width:1.7rem;height:1.7rem;min-width:1.7rem;color:var(--pv-icon)}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .wf-activity-success svg{color:var(--pv-good)}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity .activity-txt strong{font-weight:500;color:var(--black)}
-.agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity time{white-space:nowrap}
 
 /* Hero composer only: matching Keyline stroke and 18px optical grid. */
 .agentis-app .chat-panel_inputActions{gap:.5rem;align-items:center}
@@ -7588,8 +5368,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-panel .app-header_right{gap:.55rem;align-items:center}
 .agentis-marketing #process .wf-panel .app-header_right .app-header_actions{width:2.8rem;height:2.8rem;flex:0 0 2.8rem;padding:0;display:grid;place-items:center;color:#333}
 .agentis-marketing #process .wf-panel .app-header_right .app-header_actions svg{width:2rem;height:2rem;min-width:2rem;stroke-width:2;color:#333;opacity:1}
-.agentis-marketing #process .wf-panel .app-header_right .priority-filter{height:1.7rem;gap:.22rem;align-items:flex-end}
-.agentis-marketing #process .wf-panel .app-header_right .priority-filter span{width:.42rem;border:1px solid #333}
 
 /* Mixed activity feed: clear event hierarchy, connected markers, conversation
    and an actionable refund artifact. Keep the existing workspace dimensions. */
@@ -7700,11 +5478,11 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 :is(.agentis-app,#process) .ag-send svg,:is(.agentis-app,#process) .ag-icon-button svg{width:1.8rem!important;height:1.8rem!important;min-width:1.8rem;stroke-width:2}
 :is(.agentis-app,#process) .ag-composer:focus-within{border-color:#b8b0f3;box-shadow:0 0 0 1px #513bf518}
 .agentis-app [hidden]{display:none!important}
-.agentis-app .ag-drawer,.agentis-app .ag-inbox{position:absolute;z-index:8;inset:1rem 1rem 1rem auto;width:40rem;display:flex;flex-direction:column;gap:1.5rem;background:#fff;border:1px solid #d9d9dd;border-radius:.85rem;box-shadow:0 8px 30px #00000014;padding:1.6rem;box-sizing:border-box}
+.agentis-app .ag-drawer{position:absolute;z-index:8;inset:1rem 1rem 1rem auto;width:40rem;display:flex;flex-direction:column;gap:1.5rem;background:#fff;border:1px solid #d9d9dd;border-radius:.85rem;box-shadow:0 8px 30px #00000014;padding:1.6rem;box-sizing:border-box}
 .agentis-app :is(.ag-drawer,.ag-inbox)>header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-bottom:1.4rem;border-bottom:1px solid #e7e7e7}
 .agentis-app .ag-drawer header>div{display:grid;gap:.35rem}
 .agentis-app .ag-drawer-title{font-size:1.75rem;line-height:1.25;font-weight:600;letter-spacing:-.02em}
-.agentis-app .ag-drawer-id,.agentis-app .ag-inbox header span{font-size:1.3rem;color:#666}
+.agentis-app .ag-drawer-id{font-size:1.3rem;color:#666}
 .agentis-app .ag-drawer-thread{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:1.5rem;scrollbar-width:thin}
 .agentis-app .ag-thread-message{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:1rem;font-size:1.45rem;line-height:1.55}
 .agentis-app .ag-thread-message>div{background:#f5f5f5;border:1px solid #e7e7e7;border-radius:.65rem;padding:1.1rem}
@@ -7713,13 +5491,10 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-app .ag-thread-message p{margin:.6rem 0 0;color:#333}
 .agentis-app .ag-thread-avatar{width:2.6rem;height:2.6rem;border-radius:50%;background:url("assets/reframe-portrait-grid.png") 0 100%/200% 200%}
 .agentis-app .ag-thread-agent{width:2.6rem;height:2.6rem;object-fit:contain}
-.agentis-app .ag-inbox article{display:flex;gap:1.1rem;font-size:1.4rem;line-height:1.5;border-bottom:1px solid #eee;padding:1rem 0 1.5rem}
-.agentis-app .ag-inbox article p{margin:.45rem 0;color:#555}
-.agentis-app .ag-inbox article small{font-size:1.25rem;color:#777}
 .agentis-app .ag-command-pop{position:absolute;z-index:20;top:7rem;left:50%;transform:translateX(-50%);width:45rem;padding:.8rem;background:white;border:1px solid #dcdce0;border-radius:1rem;box-shadow:0 15px 45px #0002}
 .agentis-app .ag-command-search{display:flex;align-items:center;gap:.8rem;padding:1.3rem;border-bottom:1px solid #e7e7e7}
 .agentis-app .ag-command-search input{border:0;outline:0;background:transparent;flex:1;font:inherit;font-size:1.45rem;min-width:0}
-.agentis-app .ag-command-search button,.agentis-app .ag-inbox header button{border:0;background:transparent;color:#555;cursor:pointer}
+.agentis-app .ag-command-search button{border:0;background:transparent;color:#555;cursor:pointer}
 .agentis-app .ag-command-results{display:grid;gap:.25rem;max-height:30rem;overflow:auto;padding:.6rem}
 .agentis-app .ag-command-results button{background:transparent;border:0;border-radius:.5rem;text-align:left;padding:1.1rem;cursor:pointer;font:inherit;font-size:1.45rem;color:#333}
 .agentis-app .ag-command-results button:hover,.agentis-app .ag-command-results button:focus-visible{background:#f0eefb;color:#513bf5}
@@ -8102,7 +5877,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 }
 
 
-/* Mobile: uniformly scaled framed UI, without horizontal crop. */
+/* Mobile: a tall framed UI with both panes visible and no horizontal crop. */
 .agentis-marketing #process .wf-canvas-track{display:contents}
 @media(max-width:68em){
  .agentis-marketing #process .wf-stage{display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:auto!important;box-sizing:border-box;width:100%;min-width:0;max-width:100%;height:auto!important;aspect-ratio:auto!important;max-height:none!important;margin-inline:0;padding:var(--ag-preview-padding)!important;overflow:hidden!important}
@@ -8130,7 +5905,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #process .request-rail header{padding-inline:1.2rem;flex-wrap:wrap;gap:.4rem}
  .agentis-marketing #process .request-rail .wf-simple-properties li{min-height:2.7rem;gap:.65rem}
  .agentis-marketing #process .wf-sheet-investigation .wf-payment-line{grid-template-columns:1.8rem minmax(0,1fr) 5.5rem 5.5rem;gap:.5rem;padding-inline:.7rem}
- .agentis-marketing #process .wf-sheet-investigation .wf-investigation-activity>.ai-activity{grid-template-columns:1.85rem minmax(0,1fr) 5.7rem;gap:.6rem}
  .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div{grid-template-columns:1.7rem minmax(0,1fr);gap:.6rem}
  .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div>strong{grid-column:2}
  .agentis-marketing #process .app-queue .ticket{grid-template-columns:minmax(0,1fr) 21rem;gap:.8rem;padding-inline:1rem;min-height:5rem;height:auto;flex:0 0 auto}
@@ -8154,8 +5928,13 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 
 }
 
-/* Compact phone UI spacing. The unified workflow canvas geometry is defined at the end. */
+/* Mobile app preview layouts: use a portrait composition rather than forcing
+   two desktop panes into half-width columns on a phone. */
 @media(max-width:600px){
+ .agentis-marketing #process .wf-stage{--ag-preview-width:60rem;--ag-preview-height:86rem}
+ .agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning):not(.wf-pane-closed) .wf-sheet-body,
+ .agentis-marketing #process .wf-sheet-review:not(.ra-closed):not(.ra-expanded) .rv-wrap{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1.15fr) minmax(0,1fr)!important;gap:1rem!important;padding:1rem!important}
+ .agentis-marketing #process .wf-sheet-conversation:not(.wf-pane-closed) .wf-sheet-body{grid-template-rows:minmax(0,1.4fr) minmax(0,1fr)!important}
  .agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation) .wf-doc,.agentis-marketing #process .wf-sheet-review .review-list{padding:1.8rem!important}
  .agentis-marketing #process .wf-sheet .wf-title-actions{flex-wrap:wrap;align-items:center}
  .agentis-marketing #process .wf-sheet .wf-title-actions>div:first-child{flex:1 1 24rem}
@@ -8173,7 +5952,6 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #process .wf-sheet-learning .learning-detail-head{grid-column:1/-1}
  .agentis-marketing #process .wf-sheet-learning .learning-rule-list{border-left:1px solid var(--ag-border)}
  .agentis-marketing #process .wf-sheet-review .review-agent{overflow:auto!important}
- .agentis-marketing #process .wf-sheet-review .review-agent .ra-body{min-height:0;overflow:auto}
 }
 @media(max-width:900px){
  .agentis-marketing main>.product{padding-top:var(--page-top-spacing)!important}
@@ -8191,7 +5969,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 @media(max-width:50em){.st-page{--section-gutter:10px}}
 
 /* Contact uses the same page rhythm; retain its existing form and route cards. */
-@media(max-width:900px){.ct-page main>.ct-contact{padding:var(--page-top-spacing) var(--ag-content-gutter) var(--section-gap)!important}.ct-page .ct-layout,.ct-page .ct-resources{gap:var(--card-gap)}.ct-page .ct-card-head,.ct-page .ct-route,.ct-page .ct-form,.ct-page .ct-resource{padding-inline:var(--card-padding)}}
+@media(max-width:900px){.ct-page main>.ct-contact{padding:var(--page-top-spacing) var(--ag-content-gutter) var(--section-gap)!important}.ct-page .ct-form{padding-inline:var(--card-padding)}}
 
 /* Intermediate screens show the full desktop composition, not an enlarged portrait canvas. */
 @media(min-width:601px) and (max-width:68em){
@@ -8214,47 +5992,47 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #process .wf-sheet-conversation .wf-document-title{margin-bottom:.6rem}
  .agentis-marketing #process .wf-sheet-conversation .ag-composer{padding:.65rem 1rem;gap:.45rem}
  .agentis-marketing #process .wf-sheet-conversation .ag-composer textarea{min-height:2.6rem;height:2.6rem}
+ .agentis-marketing #process .wf-sheet-conversation:not(.wf-pane-closed) .wf-sheet-body{grid-template-rows:minmax(0,1.6fr) minmax(0,1fr)!important}
 }
 
-/* Mobile workflow: preserve the original app panes and scale the complete UI as one unit. */
-@media(max-width:600px){
- .agentis-marketing #process .wf-stage{--ag-preview-width:76rem;--ag-preview-height:65rem;--ag-preview-padding:clamp(16px,4.6vw,22px)}
- .agentis-marketing #process .wf-panel,.agentis-marketing #process .wf-panel *{-webkit-text-size-adjust:none!important;text-size-adjust:none!important}
- .agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning):not(.wf-pane-closed) .wf-sheet-body,.agentis-marketing #process .wf-sheet-review:not(.ra-closed):not(.ra-expanded) .rv-wrap{grid-template-columns:minmax(0,1fr) 27rem!important;grid-template-rows:minmax(0,1fr)!important;gap:.8rem!important;padding:.8rem!important}
- .agentis-marketing #process .wf-sheet-conversation:not(.wf-pane-closed) .wf-sheet-body{grid-template-columns:minmax(0,1fr) 23rem!important}
- .agentis-marketing #process .wf-sheet-learning:not(.wf-pane-closed) .wf-sheet-body{grid-template-columns:minmax(0,1fr) 24rem!important}
- .agentis-marketing #process .wf-sheet .wf-title-actions{flex-wrap:wrap;align-items:flex-start;gap:.6rem}
- .agentis-marketing #process .wf-sheet .wf-title-actions>div:first-child{flex:1 1 100%;min-width:0}
- .agentis-marketing #process .wf-sheet .wf-title-actions .wf-actions{flex:none;gap:.5rem}
- .agentis-marketing #process .request-rail{display:flex!important;flex-direction:column;align-items:stretch;justify-content:flex-start;overflow:auto!important}
- .agentis-marketing #process .request-rail section.wf-simple-properties{padding:1.2rem 1.5rem!important;border-left:0!important}
- .agentis-marketing #process .request-rail .wf-simple-properties li{min-height:2.8rem;white-space:normal;line-height:1.35}
- .agentis-marketing #process .request-rail .wf-simple-properties li>*{min-width:0}
- .agentis-marketing #process .wf-sheet-learning .learning-detail{display:flex!important;flex-direction:column;align-items:stretch;overflow:auto!important}
- .agentis-marketing #process .wf-sheet-learning .learning-rule-list{border-left:0!important}
- .agentis-marketing #process .wf-sheet-learning .learning-heading{grid-template-columns:minmax(0,1fr)!important}
- .agentis-marketing #process .wf-sheet-learning .learning-kpis>div{padding:.9rem .55rem;min-width:0}
- .agentis-marketing #process .wf-sheet-learning .learning-kpis>div>span,.agentis-marketing #process .wf-sheet-learning .learning-kpis small{white-space:normal;overflow-wrap:anywhere}
- .agentis-marketing #process .wf-sheet-learning .learning-scatter .learning-chart-head{grid-template-columns:minmax(0,1fr)!important}
- .agentis-marketing #process .wf-sheet-learning .learning-chart-head h4{flex-wrap:wrap;gap:.3rem}
- .agentis-marketing #process .wf-sheet-learning .learning-dashboard{grid-template-rows:auto auto minmax(18rem,1fr) auto;overflow:auto!important}
- .agentis-marketing #process .wf-sheet-learning .learning-chart-plot{overflow:hidden!important}
- .agentis-marketing #process .wf-sheet-review :is(.ra-wait,.ra-wait-copy){min-width:0;flex-wrap:wrap}
- .agentis-marketing #process .wf-sheet-review .ra-footer{flex-wrap:wrap}
- .agentis-marketing #process .wf-sheet-review .ra-footer .ra-actions{margin-left:auto}
- .agentis-marketing #process .wf-sheet-review .review-list{overflow:auto!important}
- .agentis-marketing #process .wf-sheet-investigation .wf-payment-line{grid-template-columns:1.8rem minmax(0,1fr) 5.5rem 5.5rem;gap:.5rem}
- .agentis-marketing #process .wf-sheet-investigation .wf-payment-line>*{min-width:0;white-space:normal}
- .agentis-marketing #process .wf-sheet-investigation .rf-agent-result>div>*{min-width:0;overflow-wrap:anywhere}
- .agentis-marketing #process .wf-sheet .wf-event>*,.agentis-marketing #process .wf-sheet .wf-message-head>*{min-width:0}
- .agentis-marketing #process .wf-sheet .wf-message-head{flex-wrap:wrap;gap:.4rem .8rem}
- .agentis-marketing #process .app-queue .ticket{grid-template-columns:minmax(0,1fr) 23rem}
- .agentis-marketing #process .app-queue .ticket-col:last-child{grid-template-columns:7.2rem minmax(0,1fr) 5.5rem;gap:.5rem}
- .agentis-marketing #process .app-queue .ticket-col:last-child>*{min-width:0;max-width:100%}
- .agentis-marketing #process .app-queue .ticket .tags{max-width:100%;white-space:normal}
- .agentis-marketing #process .wf-tab .wf-step-number{flex-basis:1.55em!important}
+/* Contact page */
+.ct-contact{background:var(--paper)}
+@media(max-width:50em){.ct-page main>.ct-contact{border-radius:var(--section-radius) var(--section-radius) 0 0}}
+.ct-links{margin-top:3.2rem;border-top:1px solid #e6e4df}
+.ct-links a{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;padding:1.7rem 0;border-bottom:1px solid #e6e4df;text-decoration:none;text-align:left}
+.ct-links strong{display:block;color:#141414;font-size:1.55rem;font-weight:500}
+.ct-links .ct-link-copy{min-width:0}
+.ct-links .ct-link-copy span{display:block;margin-top:.35rem;color:#555;font-size:1.4rem;font-weight:500;line-height:1.45}
+.ct-links svg{flex:none;width:1.8rem;height:1.8rem;color:#8a878f}
+.ct-links a:hover strong,.ct-links a:hover svg{color:#513bf5}
+.ct-panel{background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;padding:2.8rem;min-width:0}
+.ct-panel h2{margin:0;color:#141414;font-size:2.2rem;font-weight:500;letter-spacing:-.03em}
+.ct-panel .ct-intro{margin:1rem 0 0;max-width:36ch;color:#555;font-size:1.5rem;font-weight:500;line-height:1.5}
+.ct-form{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 1.4rem;margin-top:2.6rem;min-width:0}
+.ct-form .wide{grid-column:1/-1}
+.ct-form label{display:grid;gap:.7rem;min-width:0;color:#141414;font-size:1.35rem;font-weight:500}
+.ct-form input,.ct-form select,.ct-form textarea{width:100%;min-width:0;border:1px solid #e4e2de;border-radius:5px;background:#faf9f7;color:#141414;font:500 1.5rem/1.4 Satoshi,sans-serif;padding:1.15rem 1.2rem}
+.ct-form textarea{min-height:13rem;resize:vertical}
+.ct-form input::placeholder,.ct-form textarea::placeholder{color:#8d8a90}
+.ct-form input:focus,.ct-form select:focus,.ct-form textarea:focus{outline:2px solid #513bf5;outline-offset:1px;border-color:#513bf5;background:#fff}
+.ct-bottom{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1.8rem}
+.ct-bottom p{margin:0;max-width:32ch;color:#555;font-size:1.3rem;font-weight:500;line-height:1.45}
+.ct-send{flex:none;white-space:nowrap;border:0;border-radius:5px;cursor:pointer;color:#fff;background:linear-gradient(174deg,#8168ff 0%,#6249f9 18%,#513bf5 51%,#3e27d6 100%);box-shadow:inset 0 1px 0 #c9beff,inset 0 -2px 0 #2e19ad;font:500 1.5rem/1.2 Satoshi,sans-serif;min-height:4.6rem;padding:0 1.8rem}
+.ct-send:hover{filter:brightness(1.08)}
+@media(max-width:50em){
+  .ct-panel{padding:1.8rem 1.6rem}
+  .ct-form,.ct-bottom{display:grid;grid-template-columns:minmax(0,1fr)}
+  .ct-bottom{gap:1.2rem}
+  .ct-send{width:100%}
 }
-
-// Shared: Log in popup and header menu
-(()=>{const d=document.getElementById('agentis-card-dialog'),body=d.querySelector('.card-dialog-content'),close=d.querySelector('.card-dialog-close');document.addEventListener('click',e=>{const b=e.target.closest('[data-card-open]');if(!b)return;const t=document.getElementById(b.dataset.cardOpen);if(!t)return;body.replaceChildren(t.content.cloneNode(true));if(!d.open)d.showModal();close.focus();});close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>body.replaceChildren());})();
-(()=>{const header=document.querySelector('.agentis-site-header'),toggle=header.querySelector('.site-menu-toggle'),label=toggle.firstElementChild,nav=header.querySelector('.site-navigation');const setOpen=open=>{toggle.setAttribute('aria-expanded',String(open));label.textContent=open?'Close':'Menu';header.classList.toggle('is-open',open)};toggle.addEventListener('click',()=>setOpen(toggle.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a,button'))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('is-open')){setOpen(false);toggle.focus()}});document.addEventListener('click',e=>{if(!header.contains(e.target)&&header.classList.contains('is-open'))setOpen(false)});})();
+.ct-col{max-width:72rem;margin:0 auto;text-align:left}
+.agentis-marketing.ct-page .ct-col .section-head{margin:0 0 3.2rem;width:100%;max-width:none;text-align:left}
+.ct-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:2.4rem;margin-bottom:4.8rem}
+.ct-routes a{display:block;padding:1.8rem 0;border-top:1px solid #e2e0db;text-decoration:none}
+.ct-routes strong{display:block;font-size:1.55rem;font-weight:500;color:#141414}
+.ct-routes span{display:block;margin-top:.4rem;font-size:1.4rem;line-height:1.45;color:#55585f}
+.ct-routes a:hover strong{color:#513bf5}
+.ct-col .ct-links{margin-top:4.8rem}
+.ct-page .ct-col .ct-form{padding-inline:0}
+@media(min-width:50.01em){.ct-col .ct-bottom{justify-content:flex-start}}
+@media(max-width:50em){.ct-routes{grid-template-columns:1fr 1fr;column-gap:1.6rem}}
