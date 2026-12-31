@@ -384,17 +384,32 @@ show(0); // default: visual 1 + tab 1
  if(location.hash==='#review')app.querySelector('.app-nav_link[data-view=review]').click();
 })();
 
-// Mobile benefits: a single visual canvas, with direct access to every benefit.
+
+// Mobile benefits: native scroll snapping plus a synchronized, scrollable tab rail.
 (() => {
  const grid=document.querySelector('.benefits .grid-layout');if(!grid)return;
  const cards=[...grid.querySelectorAll('.quadrant')];if(cards.length!==4)return;
  const labels=['Resolve fast','Get started','Fewer tools','Learn over time'];
  const nav=document.createElement('div');nav.className='benefit-index';nav.setAttribute('role','group');nav.setAttribute('aria-label','Explore benefits');
- let active=0;
+ const mobile=matchMedia('(max-width:38em)'),reduced=matchMedia('(prefers-reduced-motion:reduce)');
+ let active=0,frame=0;
  const buttons=labels.map((label,i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-controls','benefit-'+(i+1));b.addEventListener('click',()=>select(i));nav.append(b);cards[i].id='benefit-'+(i+1);return b});
- function select(i){active=(i+cards.length)%cards.length;cards.forEach((c,j)=>c.classList.toggle('is-benefit-active',j===active));buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===active)))}
- grid.before(nav);grid.classList.add('has-benefit-index');select(0);
- let startX=0,startY=0;grid.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX;startY=e.changedTouches[0].clientY},{passive:true});
- grid.addEventListener('touchend',e=>{if(!matchMedia('(max-width:38em)').matches)return;const dx=e.changedTouches[0].clientX-startX,dy=e.changedTouches[0].clientY-startY;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)select(active+(dx<0?1:-1))},{passive:true});
+ function revealTab(i){const b=buttons[i],r=b.getBoundingClientRect(),n=nav.getBoundingClientRect();if(r.left<n.left||r.right>n.right){nav.scrollTo({left:nav.scrollLeft+r.left-n.left-(n.width-r.width)/2,behavior:reduced.matches?'instant':'smooth'})}}
+ function mark(i){active=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));if(mobile.matches)revealTab(i)}
+ function select(i){i=(i+cards.length)%cards.length;mark(i);if(mobile.matches){const x=grid.scrollLeft+cards[i].getBoundingClientRect().left-grid.getBoundingClientRect().left-grid.clientLeft;grid.scrollTo({left:x,behavior:reduced.matches?'instant':'smooth'})}}
+ grid.before(nav);grid.classList.add('has-benefit-index');mark(0);
+ grid.addEventListener('scroll',()=>{if(!mobile.matches||frame)return;frame=requestAnimationFrame(()=>{frame=0;const left=grid.getBoundingClientRect().left+grid.clientLeft;let index=0,best=Infinity;cards.forEach((card,i)=>{const d=Math.abs(card.getBoundingClientRect().left-left);if(d<best){best=d;index=i}});if(index!==active)mark(index)})},{passive:true});
+ mobile.addEventListener('change',()=>{if(mobile.matches){grid.scrollLeft=0;mark(0)}});
  nav.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(active+(e.key==='ArrowRight'?1:-1));buttons[active].focus()}});
+})();
+
+// Hero preview: an understated scroll action and native touch/trackpad panning.
+(() => {
+ const viewport=document.querySelector('#hero-product-viewport'),hint=document.querySelector('.hero-swipe-link');
+ if(!viewport||!hint)return;
+ const narrow=matchMedia('(max-width:68em)'),reduced=matchMedia('(prefers-reduced-motion:reduce)');
+ const touch=matchMedia('(pointer:coarse)');
+ function update(){const extra=viewport.scrollWidth-viewport.clientWidth;hint.hidden=!narrow.matches||extra<=3;const end=extra>3&&viewport.scrollLeft>=extra-4;hint.classList.toggle('is-at-end',end);hint.querySelector('span').textContent=end?'Back to start':touch.matches?'Swipe to explore':'Scroll right to explore';}
+ hint.addEventListener('click',()=>{const end=hint.classList.contains('is-at-end');viewport.scrollTo({left:end?0:Math.min(viewport.scrollWidth,viewport.scrollLeft+viewport.clientWidth*.8),behavior:reduced.matches?'instant':'smooth'})});
+ viewport.addEventListener('scroll',update,{passive:true});narrow.addEventListener('change',update);if('ResizeObserver'in window){const ro=new ResizeObserver(update);ro.observe(viewport);ro.observe(viewport.firstElementChild)};window.addEventListener('load',update);update();
 })();
