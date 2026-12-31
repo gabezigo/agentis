@@ -270,6 +270,33 @@ show(0); // default: visual 1 + tab 1
  const $=(s,r=app)=>r.querySelector(s);
  const queue=$('.ag-main-queue'),drawer=$('.ag-drawer'),inbox=$('.ag-inbox'),palette=$('.ag-command-pop'),search=$('input',palette),results=$('.ag-command-results');
  const agent=$('.chat-panel');let selected=null;
+ const conversationHistory=new Map();
+ const queueList=$('.ticket-queue',queue);
+ const initialRows=[...queueList.querySelectorAll('.ticket')];
+ const queues={Tickets:initialRows,Chats:[],Calls:[],Email:[]};
+ const samples={
+  Chats:[[2,'Annual plan charged twice','CHT-4821'],[5,'SSO login redirect loop on Okta integration','CHT-4822'],[8,'Failed refund not reflecting in customer account','CHT-4820'],[4,'Request to increase seat limit on Growth plan','CHT-4816'],[10,'Add Zapier integration for new lead notifications','CHT-4815']],
+  Calls:[[11,'Enterprise customer locked out after MFA reset','CAL-2301'],[2,'Question about duplicate annual payment','CAL-2302'],[4,'How to add seats to an existing plan','CAL-2303'],[5,'Help connecting an identity provider','CAL-2304']],
+  Email:[[2,'Duplicate renewal invoice - refund requested','EML-7101'],[3,'Webhook stopped delivering subscription events','EML-7102'],[1,'How can I export my monthly usage report?','EML-7103'],[7,'Feature request for dashboard dark mode','EML-7104'],[4,'Can we increase the number of seats?','EML-7105']]
+ };
+ Object.entries(samples).forEach(([channel,items])=>{queues[channel]=items.map(([index,title,id])=>{const row=initialRows[index].cloneNode(true);$('.ticket-title',row).textContent=title;$('.ticket-id',row).textContent=id;return row})});
+ let activeChannel='Tickets';
+ function groupQueue(channel){
+  activeChannel=channel;const items=queues[channel]||initialRows;queueList.replaceChildren();
+  queue.querySelectorAll('.queue-tab').forEach(t=>t.classList.toggle('active',t.textContent.trim()===channel));
+  const groups=[['escalated','Needs review'],['in-progress','In progress'],['open','New'],['resolved','Resolved']];
+  groups.forEach(([status,label])=>{
+   const members=items.filter(r=>r.querySelector('.status--'+status));if(!members.length)return;
+   const group=document.createElement('div');group.className='queue-group ag-queue-group';
+   const marker=members[0].querySelector('.ag-status');if(marker)group.append(marker.cloneNode(true));
+   const name=document.createElement('span');name.className='queue-group_name';name.textContent=label;group.append(name);
+   const count=document.createElement('span');count.className='queue-group_count';count.textContent=members.length;group.append(count);
+   queueList.append(group);
+   members.forEach((r,i)=>{const sla=r.querySelector('.ag-sla');if(sla){const v=status==='resolved'?'Met':status==='escalated'?(i===0?'12m':'26m'):status==='in-progress'?(i===0?'48m':'1h 10m'):'2h';sla.className='date ag-sla '+(status==='resolved'?'met':status==='escalated'?'near':'normal');sla.title='SLA: '+v;sla.querySelector('span').textContent=v}queueList.append(r)});
+  });
+  queueList.scrollTop=0;
+ }
+ groupQueue('Tickets');
  const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const message=(name,body,bot=false,stamp='Just now')=>'<article class="ag-thread-message">'+(bot?'<img class="ag-thread-agent" src="assets/agentis-favicon.webp" alt="">':'<span class="ag-thread-avatar"></span>')+'<div><strong>'+esc(name)+'</strong><time>'+esc(stamp)+'</time><p>'+esc(body)+'</p></div></article>';
  function closeOverlays(){drawer.hidden=true;inbox.hidden=true;palette.hidden=true}
@@ -280,6 +307,7 @@ show(0); // default: visual 1 + tab 1
   $('.ag-drawer-title',drawer).textContent=title;$('.ag-drawer-id',drawer).textContent=id+' · '+($('.queue-tab.active',queue)?.textContent||'Tickets');
   const billing=/duplicate|charge|refund|invoice|billed/i.test(title);
   $('.ag-drawer-thread',drawer).innerHTML=message(billing?'Daniel Reyes':'Customer',billing?(id==='TKT-1055'?'Hi, I was charged twice for my annual plan. I see two charges of $89.00. Could you help?':title+'. Could you take a look?'):title+'. Can you help me with this?',false,'2:08 PM')+message('Agentis',billing?'I’ll check the billing history and the applicable policy before taking action.':'Thanks for reaching out. I’ll review the request and check the relevant details.',true,'2:09 PM');
+  if(conversationHistory.has(id))$('.ag-drawer-thread',drawer).innerHTML=conversationHistory.get(id);
   drawer.hidden=false;
  }
  const rows=()=>[...queue.querySelectorAll('.ticket')];
@@ -292,8 +320,8 @@ show(0); // default: visual 1 + tab 1
  function renderCommands(){
   const q=search.value.toLowerCase().trim();
   const actions=[
-   ['Create a request',()=>{showQueue();const first=rows()[0];const row=first.cloneNode(true);$('.ticket-id',row).textContent='TKT-NEW';$('.ticket-title',row).textContent='New customer request';queue.querySelector('.ticket-queue').prepend(row);openRow(row)}],
-   ['Resolve selected request',()=>{if(selected){updateStatus(selected,'resolved');openRow(selected)}else{showQueue();openRow(rows()[0])}}],
+   ['Create a request',()=>{showQueue();const first=rows()[0];const row=first.cloneNode(true);$('.ticket-id',row).textContent='TKT-NEW';$('.ticket-title',row).textContent='New customer request';queues[activeChannel].unshift(row);groupQueue(activeChannel);openRow(row)}],
+   ['Resolve selected request',()=>{if(selected){updateStatus(selected,'resolved');groupQueue(activeChannel);openRow(selected)}else{showQueue();openRow(rows()[0])}}],
    ['Assign selected request to Agentis',()=>{if(selected){const assignee=$('.assignee',selected);if(assignee)assignee.innerHTML='<span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt=""></span><span class="assigned-name">Agentis</span>';openRow(selected)}else{showQueue();openRow(rows()[0])}}],
    ['Open review',()=>app.querySelector('[data-view="review"].app-nav_link').click()],
    ['Open AI Actions',()=>app.querySelector('[data-view="ai-actions"].app-nav_link').click()],
@@ -312,20 +340,20 @@ show(0); // default: visual 1 + tab 1
   if(e.target.closest('[data-ag-inbox]')){closeOverlays();agent.style.display='none';inbox.hidden=false;return}
   if(e.target.closest('[data-ag-close-inbox]')){inbox.hidden=true;return}
   const row=e.target.closest('.ag-main-queue .ticket');if(row){openRow(row);return}
-  const tab=e.target.closest('.ag-main-queue .queue-tab');if(tab){queue.querySelectorAll('.queue-tab').forEach(t=>t.classList.toggle('active',t===tab));return}
+  const tab=e.target.closest('.ag-main-queue .queue-tab');if(tab){groupQueue(tab.textContent.trim());drawer.hidden=true;return}
   const nav=e.target.closest('.app-nav_link[data-view]');if(nav){closeOverlays();if(nav.dataset.view==='queue')agent.style.display='none'}
  });
  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openPalette()}else if(e.key==='Escape')closeOverlays()});
  document.addEventListener('click',e=>{
   const c=e.target.closest('.ag-composer');if(!c)return;
   const t=c.querySelector('textarea'),mode=c.querySelector('.ag-mode span');
-  if(e.target.closest('[data-ag-mode]')&&c.dataset.composer!=='command'){mode.textContent=mode.textContent==='Internal note'?'Reply':'Internal note';t.placeholder=mode.textContent==='Reply'?'Reply to customer…':'Write an internal note…';return}
+  if(e.target.closest('[data-ag-mode]')&&c.dataset.composer==='reply'){mode.textContent=mode.textContent==='Internal note'?'Reply':'Internal note';t.placeholder=mode.textContent==='Reply'?'Reply to customer…':'Write an internal note…';return}
   if(e.target.closest('[data-attach]')){const input=document.createElement('input');input.type='file';input.onchange=()=>{if(input.files.length)t.value+=(t.value?' ':'')+'[Attachment: '+input.files[0].name+']'};input.click();return}
   if(!e.target.closest('.ag-send')||!t.value.trim())return;
   const value=t.value.trim();t.value='';
   if(c.dataset.composer==='command'){openPalette(value);return}
-  if(c.closest('.ag-drawer')){appendMessage($('.ag-drawer-thread',drawer),mode.textContent==='Internal note'?'Ava T. · Internal note':'Ava T.',value);return}
-  const thread=c.closest('.wf-conversation')?.querySelector('.wf-stream')||c.closest('.wf-rf-agent')?.querySelector('.rf-agent-thread');
+  if(c.closest('.ag-drawer')){appendMessage($('.ag-drawer-thread',drawer),mode.textContent==='Internal note'?'Ava T. · Internal note':'Ava T.',value);if(selected)conversationHistory.set($('.ticket-id',selected).textContent.trim(),$('.ag-drawer-thread',drawer).innerHTML);return}
+  const thread=c.closest('.wf-conversation')?.querySelector('.wf-stream')||c.closest('.wf-rf-agent')?.querySelector('.rf-agent-thread')||c.closest('.review-list')?.querySelector('.wf-review-feed');
   if(thread){const entry=document.createElement('div');entry.className='ag-preview-reply';entry.textContent=(mode.textContent==='Internal note'?'Internal note: ':'Ava T.: ')+value;thread.append(entry);thread.scrollTop=thread.scrollHeight}
  });
  // Keep the queue overview visible; the existing agent panel remains available under Review.

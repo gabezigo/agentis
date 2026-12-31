@@ -7774,3 +7774,36 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-app .ag-main-queue .ticket-queue{max-height:calc(100% - 17.2rem)}
 .agentis-app .chat-panel_reviewActions :is(.chat-panel_correctBtn,.chat-panel_approveBtn){background:transparent!important;border:0!important;box-shadow:none!important;font-weight:600;color:#444!important}
 .agentis-app .chat-panel_reviewActions .chat-panel_approveBtn{color:#087e4f!important}
+
+/* Live visual QA refinements — consistent breathing room and contrast. */
+.agentis-marketing #process .wf-stage{--workflow-panel-height:60rem}
+.agentis-marketing #process .wf-sheet .wf-customer-photo,
+.agentis-marketing #process .wf-sheet-conversation .request-contact .wf-customer-photo,
+.agentis-marketing #process .wf-sheet-conversation .wf-message .customer-avatar.wf-customer-photo,
+.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .wf-customer-photo.wf-feed-avatar{
+ background-image:url("assets/reframe-portrait-grid.png")!important;background-size:200% 200%!important;background-position:0 100%!important;background-repeat:no-repeat!important
+}
+.agentis-marketing #process .ag-review-avatar{display:block;width:2.3rem;height:2.3rem;flex:0 0 2.3rem;border-radius:50%;background:url("assets/reframe-portrait-grid.png") 100% 0/200% 200%}
+.agentis-marketing #process .ag-composer .ag-send svg{color:#fff!important;stroke:#fff!important;fill:none!important}
+.agentis-app .ag-composer .ag-send svg{color:#fff!important;stroke:#fff!important;fill:none!important}
+.agentis-app .ag-main-queue .ticket-queue{max-height:calc(100% - 19rem)}
+.agentis-app .ag-main-queue .ticket{height:4.55rem;grid-template-columns:minmax(0,1fr) 33rem;padding-inline:2rem}
+.agentis-app .ag-main-queue .ticket-col:last-child{grid-template-columns:13.9rem 10rem 7rem;gap:1.05rem}
+.agentis-app .ag-main-queue .queue-group_name{font-weight:600;text-shadow:none!important}
+.agentis-app .ag-main-queue .ticket-col:last-child .ag-category span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.agentis-app .ag-main-queue .ticket-col:last-child .ag-category{min-width:0}
+.agentis-marketing #process .app-queue .ticket{grid-template-columns:minmax(0,1fr) 32rem}
+.agentis-marketing #process .app-queue .ticket-col:last-child{grid-template-columns:13.5rem 9rem 7.3rem}
+.agentis-marketing #process .request-rail .wf-simple-properties li{font-size:1.5rem;min-height:3rem}
+.agentis-marketing #process .request-rail .ag-label-section{padding-bottom:1.35rem}
+.agentis-marketing #process .wf-message p,.agentis-marketing #process .wf-mixed-feed .wf-feed-comment p{font-size:1.5rem;line-height:1.5}
+.agentis-marketing #process .wf-message-head strong,.agentis-marketing #process .wf-feed-comment-head strong{font-size:1.5rem;font-weight:600}
+.agentis-marketing #process .wf-feed-event .wf-feed-line{font-size:1.45rem;line-height:1.5}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line .wf-success{color:#087e4f!important}
+.agentis-marketing #process .wf-sheet-investigation .wf-payment-line.duplicate .wf-warning{color:#c62b38!important}
+.agentis-marketing #process .wf-sheet-review .review-list .ag-composer{margin-top:auto;padding:1rem 1.1rem;gap:.55rem}
+.agentis-marketing #process .wf-sheet-review .review-list .ag-composer textarea{min-height:2.5rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r{padding:1.15rem .9rem}
+.agentis-marketing #process .wf-sheet-learning .learning-chart-head h4{font-weight:600}
+.agentis-marketing #process .wf-sheet-learning .learning-chart-plot{min-height:20rem}
+.agentis-marketing #process .wf-sheet-learning .learning-detail-head>span:first-child{font-weight:600}
