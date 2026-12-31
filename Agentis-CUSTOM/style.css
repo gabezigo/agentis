@@ -7627,3 +7627,150 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 /* Fit the feed by removing duplicate review history; do not shrink type. */
 .agentis-marketing #process .wf-sheet-investigation .wf-document-title{margin-bottom:1.35rem}
 .agentis-marketing #process .wf-sheet-investigation .ai-review_activity{margin-top:1.15rem}
+
+/* Agentis product system 54 — scoped to preview surfaces. */
+.agentis-app,#process{--ag-ink:#171719;--ag-muted:#606066;--ag-border:#e7e7e7;--ag-soft:rgb(240 240 240 / .6);--ag-accent:#513bf5;--ag-success:#087e4f;--ag-warning:#a95b08;--ag-danger:#c62b38}
+:is(.agentis-app,#process) .ag-icon{width:1.8rem;height:1.8rem;min-width:1.8rem;flex:none;vertical-align:middle}
+:is(.agentis-app,#process) :is(.status.ag-status,.ticket-priority.ag-priority){display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 1.9rem;width:1.9rem!important;height:1.9rem!important;min-width:1.9rem;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;transform:none;padding:0!important;margin-top:0!important;position:relative}
+:is(.agentis-app,#process) .ag-status::before,:is(.agentis-app,#process) .ag-status::after{display:none!important;content:none!important}
+:is(.agentis-app,#process) .ag-status svg{width:1.85rem!important;height:1.85rem!important;min-width:1.85rem;color:inherit!important}
+:is(.agentis-app,#process) .status--open.ag-status{color:#67676d!important}
+:is(.agentis-app,#process) .status--in-progress.ag-status{color:#513bf5!important}
+:is(.agentis-app,#process) .status--escalated.ag-status{color:#a95b08!important}
+:is(.agentis-app,#process) .status--resolved.ag-status{color:#087e4f!important}
+:is(.agentis-app,#process) .status--triage.ag-status{color:#c95a14!important}
+:is(.agentis-app,#process) .status--investigating.ag-status{color:#2563eb!important}
+:is(.agentis-app,#process) .ag-priority{color:#64646a}
+:is(.agentis-app,#process) .ag-priority.high{color:#a95b08}
+:is(.agentis-app,#process) .ag-priority.urgent{color:#c62b38}
+:is(.agentis-app,#process) .ag-category{display:inline-flex;align-items:center;gap:.65rem;color:#444!important;background:transparent!important;border:0!important;box-shadow:none!important;white-space:nowrap}
+:is(.agentis-app,#process) .ag-category svg{color:inherit!important}
+:is(.agentis-app,#process) .ag-category span{white-space:nowrap}
+:is(.agentis-app,#process) .ag-sla{display:flex;align-items:center;justify-content:flex-end;gap:.45rem;color:#555!important;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:5.9rem}
+:is(.agentis-app,#process) :is(.ag-sla.near,.ag-sla-near){color:#a95b08!important}
+:is(.agentis-app,#process) .ag-sla.met{color:#087e4f!important}
+:is(.agentis-app,#process) .ag-sla svg{width:1.6rem;height:1.6rem;min-width:1.6rem;color:inherit!important}
+:is(.agentis-app,#process) :is(.agentis-assigned.ag-portrait,.wf-customer-photo){background-image:url("assets/reframe-portrait-grid.png")!important;background-size:200% 200%!important;background-repeat:no-repeat!important;overflow:hidden;border-radius:50%!important}
+:is(.agentis-app,#process) .ag-portrait-priya{background-position:100% 0!important}
+:is(.agentis-app,#process) .ag-portrait-marcus,.agentis-marketing #process .wf-customer-photo{background-position:0 100%!important}
+:is(.agentis-app,#process) .ag-portrait-elena{background-position:100% 100%!important}
+:is(.agentis-app,#process) .ag-portrait-daniel{background-position:0 0!important}
+:is(.agentis-app,#process) .ag-portrait-inner{display:none}
+.agentis-marketing .agentis-app .app-nav{display:flex;flex-direction:column;min-height:0;padding:1.7rem 1.3rem 1.3rem;gap:1.8rem;background:#fafafa;border-right:1px solid #e7e7e7}
+.agentis-app .app-nav_links{margin:0;gap:2.4rem;flex:1;min-height:0}
+.agentis-app .app-nav_top,.agentis-app .app-nav_btm{display:grid;gap:.45rem}
+.agentis-app .app-nav_link{height:3.25rem;padding-inline:.85rem;gap:.85rem}
+.agentis-app .app-nav_link span{font-size:1.45rem;font-weight:500;text-shadow:none}
+.agentis-app .app-nav_link.active{background:#ededf0}
+.agentis-app .app-nav_link svg{color:#5d5d64}
+.agentis-app .app-nav_link.active svg{color:#513bf5}
+.agentis-app .workspace-btn{color:#777;text-shadow:none;font-size:1.25rem;font-weight:600;align-items:center;gap:.6rem}
+.agentis-app .app-nav_header{margin-top:auto;border-top:1px solid #e7e7e7;padding-top:1rem;gap:.6rem;flex:none;min-width:0}
+.agentis-app .app-nav_btn{gap:.35rem;padding:0;min-width:0}
+.agentis-app .app-comp_name{font-size:1.35rem;text-transform:none;letter-spacing:-.02em;text-shadow:none}
+.agentis-app .app-search{display:flex;align-items:center;gap:.35rem}
+.agentis-app :is(.app-search_btn,.ag-add){display:grid;place-items:center;border:0;background:transparent;color:#555;border-radius:.5rem;width:2.6rem;height:2.6rem;cursor:pointer;padding:0}
+.agentis-app .ag-command{display:flex;align-items:center;justify-content:flex-start;gap:.65rem;width:100%;padding:.8rem .75rem;background:#fff;border:1px solid #e1e1e4;border-radius:.7rem;box-shadow:0 1px 2px #00000006;color:#555;font:inherit;font-size:1.25rem;font-weight:500;line-height:1.3;cursor:pointer;min-height:3.7rem}
+.agentis-app .ag-command span{font-size:1.2rem;flex:1;text-align:left;white-space:nowrap}
+.agentis-app .ag-command kbd{font:inherit;font-size:1.04rem;font-weight:500;line-height:1.3;color:#777;white-space:nowrap}
+.agentis-app .app-workspace{min-width:0;min-height:0}
+.agentis-app .ag-main-queue{height:100%;position:relative}
+.agentis-app .ag-main-queue .ticket-queue{height:auto!important;max-height:calc(100% - 18.5rem);overflow:auto;scrollbar-width:thin;scrollbar-color:#d4d4d7 transparent}
+.agentis-app .ag-main-queue .workspace-spaceer{height:1rem!important}
+.agentis-app .ag-main-queue .ticket{cursor:pointer}
+.agentis-app .ag-main-queue .ticket:hover{background:#f3f3f5}
+.agentis-app .ag-queue-group{padding:1rem 1.8rem;gap:.65rem;background:#f3f3f5}
+.agentis-app .ag-queue-group svg{color:#513bf5}
+.agentis-app .ag-queue-compose{position:absolute;bottom:1.6rem;left:2.2rem;right:2.2rem;z-index:2;margin:auto;max-width:62rem}
+.agentis-app .ag-queue-compose .ag-composer{margin:0}
+.agentis-app .chat-panel{box-shadow:0 8px 26px #00000012}
+.agentis-app .chat-panel_inputWrap{background:var(--ag-soft)!important;border:1px solid #e7e7e7!important;border-radius:.8rem!important;padding:1.15rem!important;margin:1.15rem!important;box-shadow:0 1px 3px #00000008}
+.agentis-app .chat-panel_inputWrap textarea{background:transparent!important;font-size:1.45rem!important}
+:is(.agentis-app,#process) .ag-composer{display:flex;flex-direction:column;gap:.7rem;padding:1.2rem 1.3rem;background:var(--ag-soft);border:1px solid var(--ag-border);border-radius:.9rem;box-shadow:0 1px 3px #00000008;flex:none;min-width:0;box-sizing:border-box}
+:is(.agentis-app,#process) .ag-composer textarea{width:100%;resize:none;font:inherit;font-size:1.45rem;line-height:1.5;color:var(--ag-ink);border:0;background:transparent;outline:none;min-height:3.6rem;padding:0;box-sizing:border-box}
+:is(.agentis-app,#process) .ag-composer textarea::placeholder{color:#666}
+:is(.agentis-app,#process) .ag-composer-tools{display:flex;align-items:center;gap:.55rem}
+:is(.agentis-app,#process) .ag-tools-spacer{flex:1}
+:is(.agentis-app,#process) :is(.ag-icon-button,.ag-send,.ag-mode){display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:#4b4b51;cursor:pointer;font:inherit;gap:.55rem;padding:0;min-height:2.8rem}
+:is(.agentis-app,#process) .ag-mode{font-size:1.35rem;padding:.25rem .6rem;border-radius:.4rem}
+:is(.agentis-app,#process) .ag-icon-button{width:2.8rem;border-radius:.5rem}
+:is(.agentis-app,#process) .ag-icon-button:hover,:is(.agentis-app,#process) .ag-mode:hover{background:#e7e7ea}
+:is(.agentis-app,#process) .ag-send{height:2.8rem;width:2.8rem;min-width:2.8rem;border-radius:50%;background:#171719;color:#fff}
+:is(.agentis-app,#process) .ag-send svg,:is(.agentis-app,#process) .ag-icon-button svg{width:1.8rem!important;height:1.8rem!important;min-width:1.8rem;stroke-width:2}
+:is(.agentis-app,#process) .ag-composer:focus-within{border-color:#b8b0f3;box-shadow:0 0 0 1px #513bf518}
+.agentis-app [hidden]{display:none!important}
+.agentis-app .ag-drawer,.agentis-app .ag-inbox{position:absolute;z-index:8;inset:1rem 1rem 1rem auto;width:40rem;display:flex;flex-direction:column;gap:1.5rem;background:#fff;border:1px solid #d9d9dd;border-radius:.85rem;box-shadow:0 8px 30px #00000014;padding:1.6rem;box-sizing:border-box}
+.agentis-app :is(.ag-drawer,.ag-inbox)>header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-bottom:1.4rem;border-bottom:1px solid #e7e7e7}
+.agentis-app .ag-drawer header>div{display:grid;gap:.35rem}
+.agentis-app .ag-drawer-title{font-size:1.75rem;line-height:1.25;font-weight:600;letter-spacing:-.02em}
+.agentis-app .ag-drawer-id,.agentis-app .ag-inbox header span{font-size:1.3rem;color:#666}
+.agentis-app .ag-drawer-thread{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:1.5rem;scrollbar-width:thin}
+.agentis-app .ag-thread-message{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:1rem;font-size:1.45rem;line-height:1.55}
+.agentis-app .ag-thread-message>div{background:#f5f5f5;border:1px solid #e7e7e7;border-radius:.65rem;padding:1.1rem}
+.agentis-app .ag-thread-message strong{font-size:1.4rem;font-weight:600}
+.agentis-app .ag-thread-message time{display:inline-block;color:#666;font-size:1.2rem;margin-left:.7rem}
+.agentis-app .ag-thread-message p{margin:.6rem 0 0;color:#333}
+.agentis-app .ag-thread-avatar{width:2.6rem;height:2.6rem;border-radius:50%;background:url("assets/reframe-portrait-grid.png") 0 100%/200% 200%}
+.agentis-app .ag-thread-agent{width:2.6rem;height:2.6rem;object-fit:contain}
+.agentis-app .ag-inbox article{display:flex;gap:1.1rem;font-size:1.4rem;line-height:1.5;border-bottom:1px solid #eee;padding:1rem 0 1.5rem}
+.agentis-app .ag-inbox article p{margin:.45rem 0;color:#555}
+.agentis-app .ag-inbox article small{font-size:1.25rem;color:#777}
+.agentis-app .ag-command-pop{position:absolute;z-index:20;top:7rem;left:50%;transform:translateX(-50%);width:45rem;padding:.8rem;background:white;border:1px solid #dcdce0;border-radius:1rem;box-shadow:0 15px 45px #0002}
+.agentis-app .ag-command-search{display:flex;align-items:center;gap:.8rem;padding:1.3rem;border-bottom:1px solid #e7e7e7}
+.agentis-app .ag-command-search input{border:0;outline:0;background:transparent;flex:1;font:inherit;font-size:1.45rem;min-width:0}
+.agentis-app .ag-command-search button,.agentis-app .ag-inbox header button{border:0;background:transparent;color:#555;cursor:pointer}
+.agentis-app .ag-command-results{display:grid;gap:.25rem;max-height:30rem;overflow:auto;padding:.6rem}
+.agentis-app .ag-command-results button{background:transparent;border:0;border-radius:.5rem;text-align:left;padding:1.1rem;cursor:pointer;font:inherit;font-size:1.45rem;color:#333}
+.agentis-app .ag-command-results button:hover,.agentis-app .ag-command-results button:focus-visible{background:#f0eefb;color:#513bf5}
+.agentis-marketing #process .wf-sheet .wf-doc,.agentis-marketing #process .wf-sheet-review .review-list{scrollbar-width:thin;scrollbar-color:#d6d6da transparent}
+.agentis-marketing #process .request-rail{overflow:auto;scrollbar-width:thin;scrollbar-color:#d6d6da transparent}
+.agentis-marketing #process .request-rail .wf-simple-properties{padding:1.15rem 1.7rem .3rem}
+.agentis-marketing #process .request-rail .wf-simple-properties h5{font-size:1.4rem;font-weight:600;margin:0 0 .6rem}
+.agentis-marketing #process .request-rail .wf-simple-properties li{min-height:2.8rem;gap:.85rem;line-height:1.35;font-size:1.45rem;padding:.35rem 0}
+.agentis-marketing #process .request-rail .wf-simple-properties li[aria-label="Status"]>span:last-child{color:#555}
+.agentis-marketing #process .request-rail .wf-simple-properties li.ag-sla-near svg{color:#a95b08!important}
+.agentis-marketing #process .request-rail .ag-labels{display:flex;gap:.55rem;flex-wrap:wrap}
+.agentis-marketing #process .ag-label{display:inline-flex;align-items:center;gap:.6rem;font-size:1.3rem;font-weight:500;line-height:1.4;color:#303036;border:1px solid #e2e2e5;background:#fafafa;border-radius:.4rem;padding:.5rem .75rem}
+.agentis-marketing #process .ag-label::before{content:"";width:.72rem;height:.72rem;background:var(--label-color);border-radius:50%;flex:none}
+.agentis-marketing #process .wf-sheet-conversation .wf-conversation{display:flex;flex-direction:column;gap:1.3rem}
+.agentis-marketing #process .wf-sheet-conversation .wf-stream{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#d6d6da transparent}
+.agentis-marketing #process .wf-sheet-conversation .ag-composer{margin-top:auto}
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .ag-composer{margin:1.15rem}
+.agentis-marketing #process .wf-sheet-investigation .wf-rf-agent .rf-agent-thread{overflow:auto;min-height:0;scrollbar-width:thin;scrollbar-color:#d6d6da transparent}
+.agentis-marketing #process .wf-sheet-review .review-agent .ra-footer>div:last-child{display:flex;gap:1.25rem}
+.agentis-marketing #process .review-agent .ra-footer :is(.ra-correct,.ra-approve){display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 0!important;height:auto!important;min-height:2.7rem;background:transparent!important;border:0!important;box-shadow:none!important;font-size:1.4rem;font-weight:600;color:#555!important;border-radius:0}
+.agentis-marketing #process .review-agent .ra-footer .ra-approve{color:#087e4f!important}
+.agentis-marketing #process .review-agent .ra-footer :is(.ra-correct,.ra-approve) svg{width:1.8rem;height:1.8rem;color:inherit}
+.agentis-marketing #process .review-agent .ra-footer :is(.ra-correct,.ra-approve):hover{color:#171719!important}
+.agentis-marketing #process .wf-action{width:2.9rem;height:2.9rem;background:#fafafa;border-color:#e4e4e7}
+.agentis-marketing #process .wf-action svg{width:1.65rem;height:1.65rem;min-width:1.65rem}
+.agentis-marketing #process .wf-action-labeled{width:auto;font-size:1.3rem;padding-inline:1rem}
+.agentis-marketing #process .wf-sheet-learning .ln-r.is-current{border-left:0!important;box-shadow:none!important;background:#f1effc!important}
+.agentis-marketing #process .wf-sheet-learning .ln-r.is-current .ln-r_t{color:#513bf5!important}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list h4{font-weight:600;color:#171719}
+.agentis-marketing #process .wf-sheet-learning .learning-chart>svg{width:100%!important;max-width:none!important}
+.agentis-marketing #process .wf-sheet-learning .learning-dashboard{padding:2rem!important}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list{padding:1.7rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r{padding:1rem .9rem;gap:.9rem}
+.agentis-marketing #process .wf-sheet-learning .learning-rule-list .ln-r>svg{width:1.85rem;height:1.85rem;min-width:1.85rem}
+@media(max-width:68em){.agentis-marketing .product .app-nav{display:flex}}
+#process .ag-preview-reply{padding:1rem 1.25rem;background:#f5f5f5;border:1px solid #e7e7e7;border-radius:.6rem;color:#333;font-size:1.4rem;line-height:1.5}
+/* Consistent table geometry: full icon cells, aligned metadata and readable text. */
+.agentis-marketing #process .app-queue .ticket{grid-template-columns:minmax(0,1fr) 30rem;column-gap:1.4rem}
+.agentis-marketing #process .app-queue .ticket-col:first-child{grid-template-columns:1.9rem 7.2rem 1.9rem minmax(0,1fr);gap:1rem}
+.agentis-marketing #process .app-queue .ticket-col:last-child{grid-template-columns:12rem 9rem 6.8rem;gap:1.1rem}
+.agentis-marketing #process .app-queue .ag-category{font-size:1.35rem;padding:0;margin:0}
+.agentis-marketing #process .app-queue .queue-group .ag-status{width:1.9rem!important;height:1.9rem!important}
+.agentis-app .ag-main-queue .ticket{display:grid;grid-template-columns:minmax(0,1fr) 28rem;column-gap:1.3rem;padding-inline:1.8rem;height:4.3rem}
+.agentis-app .ag-main-queue .ticket-col:first-child{display:grid;grid-template-columns:1.9rem 7.2rem 1.9rem minmax(0,1fr);gap:.85rem;min-width:0}
+.agentis-app .ag-main-queue .ticket-col:last-child{display:grid;grid-template-columns:11rem 8.5rem 6.5rem;gap:1rem;min-width:0}
+.agentis-app .ag-main-queue .ticket-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:none}
+.agentis-app .ag-main-queue .ticket-id,.agentis-app .ag-main-queue .date{font-size:1.3rem;color:#606066}
+.agentis-app .ag-main-queue .ag-category{font-size:1.3rem;margin:0;padding:0}
+.agentis-app .ag-main-queue .assigned-name{font-size:1.3rem;white-space:nowrap}
+.agentis-app .ag-main-queue .queue-group{display:flex;align-items:center;min-height:3.2rem;padding:1rem 1.8rem;gap:.75rem;background:#f5f5f6;color:#555}
+.agentis-app .ag-main-queue .queue-group_name{font-weight:600;font-size:1.4rem}
+.agentis-app .ag-main-queue .queue-group_count{font-size:1.25rem;color:#777}
+.agentis-app .ag-main-queue .ticket-queue{max-height:calc(100% - 17.2rem)}
+.agentis-app .chat-panel_reviewActions :is(.chat-panel_correctBtn,.chat-panel_approveBtn){background:transparent!important;border:0!important;box-shadow:none!important;font-weight:600;color:#444!important}
+.agentis-app .chat-panel_reviewActions .chat-panel_approveBtn{color:#087e4f!important}

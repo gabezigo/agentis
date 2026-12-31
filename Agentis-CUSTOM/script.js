@@ -264,3 +264,70 @@ tabs.forEach((tab, i) => {
 });
 
 show(0); // default: visual 1 + tab 1
+// Agentis preview interactions: local demo only (no customer data or external writes).
+(() => {
+ const app=document.querySelector('.agentis-app');if(!app)return;
+ const $=(s,r=app)=>r.querySelector(s);
+ const queue=$('.ag-main-queue'),drawer=$('.ag-drawer'),inbox=$('.ag-inbox'),palette=$('.ag-command-pop'),search=$('input',palette),results=$('.ag-command-results');
+ const agent=$('.chat-panel');let selected=null;
+ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const message=(name,body,bot=false,stamp='Just now')=>'<article class="ag-thread-message">'+(bot?'<img class="ag-thread-agent" src="assets/agentis-favicon.webp" alt="">':'<span class="ag-thread-avatar"></span>')+'<div><strong>'+esc(name)+'</strong><time>'+esc(stamp)+'</time><p>'+esc(body)+'</p></div></article>';
+ function closeOverlays(){drawer.hidden=true;inbox.hidden=true;palette.hidden=true}
+ function showQueue(){app.querySelector('.app-nav_link[data-view="queue"]').click();agent.style.display='none'}
+ function openRow(row){
+  closeOverlays();agent.style.display='none';selected=row;
+  const title=$('.ticket-title',row)?.textContent.trim()||'Customer request',id=$('.ticket-id',row)?.textContent.trim()||'New request';
+  $('.ag-drawer-title',drawer).textContent=title;$('.ag-drawer-id',drawer).textContent=id+' · '+($('.queue-tab.active',queue)?.textContent||'Tickets');
+  const billing=/duplicate|charge|refund|invoice|billed/i.test(title);
+  $('.ag-drawer-thread',drawer).innerHTML=message(billing?'Daniel Reyes':'Customer',billing?(id==='TKT-1055'?'Hi, I was charged twice for my annual plan. I see two charges of $89.00. Could you help?':title+'. Could you take a look?'):title+'. Can you help me with this?',false,'2:08 PM')+message('Agentis',billing?'I’ll check the billing history and the applicable policy before taking action.':'Thanks for reaching out. I’ll review the request and check the relevant details.',true,'2:09 PM');
+  drawer.hidden=false;
+ }
+ const rows=()=>[...queue.querySelectorAll('.ticket')];
+ function appendMessage(target,name,value,bot=false){target.insertAdjacentHTML('beforeend',message(name,value,bot));target.scrollTop=target.scrollHeight}
+ function openPalette(seed=''){closeOverlays();palette.hidden=false;search.value=seed;renderCommands();search.focus()}
+ function updateStatus(row,kind){
+  if(!row)return;const icon=document.querySelector('#process .status--'+kind+'.ag-status')||app.querySelector('.status--'+kind+'.ag-status');
+  const old=$('.ag-status',row);if(old&&icon)old.replaceWith(icon.cloneNode(true))
+ }
+ function renderCommands(){
+  const q=search.value.toLowerCase().trim();
+  const actions=[
+   ['Create a request',()=>{showQueue();const first=rows()[0];const row=first.cloneNode(true);$('.ticket-id',row).textContent='TKT-NEW';$('.ticket-title',row).textContent='New customer request';queue.querySelector('.ticket-queue').prepend(row);openRow(row)}],
+   ['Resolve selected request',()=>{if(selected){updateStatus(selected,'resolved');openRow(selected)}else{showQueue();openRow(rows()[0])}}],
+   ['Assign selected request to Agentis',()=>{if(selected){const assignee=$('.assignee',selected);if(assignee)assignee.innerHTML='<span class="agentis-assigned"><img src="assets/agentis-favicon.webp" alt=""></span><span class="assigned-name">Agentis</span>';openRow(selected)}else{showQueue();openRow(rows()[0])}}],
+   ['Open review',()=>app.querySelector('[data-view="review"].app-nav_link').click()],
+   ['Open AI Actions',()=>app.querySelector('[data-view="ai-actions"].app-nav_link').click()],
+   ['Open team inbox',()=>{agent.style.display='none';inbox.hidden=false}],
+   ...rows().map(r=>[$('.ticket-id',r).textContent+' · '+$('.ticket-title',r).textContent,()=>{showQueue();openRow(r)}])
+  ].filter(x=>!q||x[0].toLowerCase().includes(q));
+  results.replaceChildren();actions.forEach(([label,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>{palette.hidden=true;fn()};results.append(b)});
+  if(!actions.length)results.textContent='No matching requests or commands.';
+ }
+ search.addEventListener('input',renderCommands);search.addEventListener('keydown',e=>{if(e.key==='Enter')results.querySelector('button')?.click()});
+ app.addEventListener('click',e=>{
+  if(e.target.closest('.ag-command,.app-search_btn')){openPalette();return}
+  if(e.target.closest('.ag-add')){openPalette('Create a request');return}
+  if(e.target.closest('[data-ag-close-command]')){palette.hidden=true;return}
+  if(e.target.closest('[data-ag-close]')){drawer.hidden=true;return}
+  if(e.target.closest('[data-ag-inbox]')){closeOverlays();agent.style.display='none';inbox.hidden=false;return}
+  if(e.target.closest('[data-ag-close-inbox]')){inbox.hidden=true;return}
+  const row=e.target.closest('.ag-main-queue .ticket');if(row){openRow(row);return}
+  const tab=e.target.closest('.ag-main-queue .queue-tab');if(tab){queue.querySelectorAll('.queue-tab').forEach(t=>t.classList.toggle('active',t===tab));return}
+  const nav=e.target.closest('.app-nav_link[data-view]');if(nav){closeOverlays();if(nav.dataset.view==='queue')agent.style.display='none'}
+ });
+ document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openPalette()}else if(e.key==='Escape')closeOverlays()});
+ document.addEventListener('click',e=>{
+  const c=e.target.closest('.ag-composer');if(!c)return;
+  const t=c.querySelector('textarea'),mode=c.querySelector('.ag-mode span');
+  if(e.target.closest('[data-ag-mode]')&&c.dataset.composer!=='command'){mode.textContent=mode.textContent==='Internal note'?'Reply':'Internal note';t.placeholder=mode.textContent==='Reply'?'Reply to customer…':'Write an internal note…';return}
+  if(e.target.closest('[data-attach]')){const input=document.createElement('input');input.type='file';input.onchange=()=>{if(input.files.length)t.value+=(t.value?' ':'')+'[Attachment: '+input.files[0].name+']'};input.click();return}
+  if(!e.target.closest('.ag-send')||!t.value.trim())return;
+  const value=t.value.trim();t.value='';
+  if(c.dataset.composer==='command'){openPalette(value);return}
+  if(c.closest('.ag-drawer')){appendMessage($('.ag-drawer-thread',drawer),mode.textContent==='Internal note'?'Ava T. · Internal note':'Ava T.',value);return}
+  const thread=c.closest('.wf-conversation')?.querySelector('.wf-stream')||c.closest('.wf-rf-agent')?.querySelector('.rf-agent-thread');
+  if(thread){const entry=document.createElement('div');entry.className='ag-preview-reply';entry.textContent=(mode.textContent==='Internal note'?'Internal note: ':'Ava T.: ')+value;thread.append(entry);thread.scrollTop=thread.scrollHeight}
+ });
+ // Keep the queue overview visible; the existing agent panel remains available under Review.
+ agent.style.display='none';
+})();
