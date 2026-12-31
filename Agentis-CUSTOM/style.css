@@ -7985,3 +7985,84 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing #process .wf-sheet-review .review-agent .ra-footer>.ra-footer-actions{display:flex;align-items:center;justify-content:flex-end;gap:1.8rem;width:100%;padding-top:.8rem;border-top:1px solid #0000000d}
 .agentis-marketing #process .review-agent[data-review-state] .ra-assignee .ag-review-avatar{display:none}
 .agentis-marketing #process .review-agent[data-review-state] .ra-wait-copy .ra-assignee{flex:0 1 auto}
+
+/* 64 — Internal team inbox, a first-class workspace view. */
+.agentis-app .app-nav_link .ag-inbox-count{margin-left:auto;color:#64646b;font-size:1.2rem;font-weight:500;min-width:1.8rem;text-align:right}
+.agentis-app .app-nav_link .ag-inbox-count[hidden]{display:none}
+.agentis-app .ag-inbox-view{height:100%;min-height:0;overflow:hidden;border-radius:.8rem;background:#fff}
+.agentis-app .ag-inbox-heading{height:4.4rem;min-height:4.4rem;padding:0 2rem;gap:1rem;box-sizing:border-box}
+.agentis-app .ag-inbox-heading-left{display:flex;align-items:center;gap:1.1rem}
+.agentis-app .ag-inbox-heading-left strong{font-size:1.55rem;font-weight:600;color:#17171a}
+.agentis-app .ag-inbox-unread{font-size:1.25rem;color:#74747b}
+.agentis-app .ag-inbox-mark-all{display:inline-flex;align-items:center;gap:.65rem;font:500 1.3rem Satoshi,sans-serif;border:1px solid #e6e6e8;background:#fafafa;color:#444;border-radius:.5rem;padding:.55rem .9rem;cursor:pointer;white-space:nowrap}
+.agentis-app .ag-inbox-mark-all svg{width:1.55rem;height:1.55rem;flex:none}
+.agentis-app .ag-inbox-mark-all:hover:not(:disabled){background:#ededf0;color:#17171a}
+.agentis-app .ag-inbox-mark-all:disabled{opacity:.5;cursor:default}
+.agentis-app .ag-inbox-workbench{display:grid;grid-template-columns:minmax(30rem,36%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding:.8rem;gap:.8rem;height:calc(100% - 4.4rem);box-sizing:border-box;background:#e4e4e6}
+.agentis-app :is(.ag-inbox-list-pane,.ag-inbox-detail){min-width:0;min-height:0;border:1px solid #d8d8db;border-radius:.8rem;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.agentis-app .ag-inbox-filters{display:flex;align-items:center;gap:.3rem;padding:1rem;border-bottom:1px solid #ebebed;flex:none}
+.agentis-app .ag-inbox-filters button{display:inline-flex;align-items:center;gap:.45rem;white-space:nowrap;padding:.65rem .85rem;min-height:3.1rem;border:0;background:transparent;border-radius:.45rem;color:#606066;font:500 1.3rem Satoshi,sans-serif;text-align:left;cursor:pointer}
+.agentis-app .ag-inbox-filters button[aria-pressed=true]{background:#ededf0;color:#17171a}
+.agentis-app .ag-inbox-filters button[aria-pressed=true]>span{color:#513bf5}
+.agentis-app .ag-inbox-filters button:hover{background:#f1f1f2}
+.agentis-app .ag-inbox-filters button span{font-size:1.15rem;color:#777}
+.agentis-app .ag-inbox-list{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#c9c9ce transparent;padding:1rem .65rem}
+.agentis-app .ag-inbox-group + .ag-inbox-group{margin-top:1.4rem}
+.agentis-app .ag-inbox-group h3{font-size:1.25rem;font-weight:600;line-height:1.35;color:#626269;margin:0;padding:.6rem .95rem .85rem}
+.agentis-app .ag-inbox-row{appearance:none;display:grid;grid-template-columns:1.8rem minmax(0,1fr) auto;gap:.85rem;width:100%;min-height:6.7rem;align-items:start;box-sizing:border-box;text-align:left;background:transparent;border:0;border-radius:.55rem;padding:1.15rem .95rem;font-family:Satoshi,sans-serif;color:#242429;cursor:pointer}
+.agentis-app .ag-inbox-row:hover{background:#f5f5f6}
+.agentis-app .ag-inbox-row.is-selected{background:#ededf0}
+.agentis-app .ag-inbox-row-icon{display:grid;place-items:center;padding-top:.15rem;color:#66666d}
+.agentis-app .ag-inbox-row-icon svg{width:1.8rem;height:1.8rem;flex:none}
+.agentis-app .ag-inbox-row-icon.warn{color:#b56810}
+.agentis-app .ag-inbox-row-icon.good{color:#087e4f}
+.agentis-app .ag-inbox-row-copy{min-width:0;display:flex;flex-direction:column;gap:.5rem}
+.agentis-app .ag-inbox-row-copy strong{font-size:1.4rem;line-height:1.35;font-weight:500;color:#34343a;white-space:normal}
+.agentis-app .ag-inbox-row.is-unread .ag-inbox-row-copy strong{font-weight:650;color:#17171a}
+.agentis-app .ag-inbox-row-copy>span{font-size:1.22rem;color:#707077;line-height:1.4;white-space:normal}
+.agentis-app .ag-inbox-row time{font-size:1.2rem;color:#74747b;padding-top:.15rem;white-space:nowrap}
+.agentis-app .ag-inbox-midpoint{color:#929298;margin-inline:.15rem}
+.agentis-app .ag-inbox-detail-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex:none;min-height:4.7rem;padding:.8rem 1.5rem;border-bottom:1px solid #ebebed;box-sizing:border-box}
+.agentis-app .ag-inbox-reference{display:inline-flex;align-items:center;gap:.6rem;color:#53535b;font-size:1.25rem;min-width:0;white-space:nowrap}
+.agentis-app .ag-inbox-reference svg{width:1.5rem;height:1.5rem;flex:none;color:#66666d}
+.agentis-app .ag-inbox-detail-controls{display:flex;align-items:center;gap:.8rem;flex:none}
+.agentis-app .ag-inbox-detail-controls button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;font:500 1.2rem Satoshi,sans-serif;color:#606066;border:0;background:none;padding:.5rem .4rem;cursor:pointer;white-space:nowrap;border-radius:.4rem}
+.agentis-app .ag-inbox-detail-controls button:hover{background:#f1f1f2;color:#17171a}
+.agentis-app .ag-inbox-detail-controls svg{width:1.6rem;height:1.6rem;flex:none}
+.agentis-app .ag-inbox-detail-body{flex:1;min-height:0;overflow:auto;padding:2.2rem 2.4rem 2.4rem;scrollbar-width:thin;scrollbar-color:#c9c9ce transparent}
+.agentis-app .ag-inbox-source{display:flex;align-items:center;gap:.75rem;margin-bottom:1.6rem;color:#29292e;font-size:1.35rem}
+.agentis-app .ag-inbox-source>img,.agentis-app .ag-inbox-source>.agentis-assigned{width:2.3rem;height:2.3rem;flex:0 0 2.3rem;object-fit:contain}
+.agentis-app .ag-inbox-source strong{font-weight:600}
+.agentis-app .ag-inbox-source time{margin-left:auto;color:#73737b;font-size:1.25rem}
+.agentis-app .ag-inbox-detail-body h3{color:#141417;font-size:2rem;line-height:1.28;letter-spacing:-.025em;font-weight:600;margin:0 0 1.1rem}
+.agentis-app .ag-inbox-description{font-size:1.45rem;line-height:1.55;color:#45454b;margin:0 0 2rem;max-width:45ch;text-wrap:pretty}
+.agentis-app .ag-inbox-context{background:rgb(240 240 240 / .6);border:1px solid #e7e7e7;border-radius:.7rem;padding:0 1.25rem;margin-bottom:1.4rem;box-shadow:0 1px 2px #00000008}
+.agentis-app .ag-inbox-context-title{display:flex;align-items:center;gap:.75rem;padding:1.2rem 0;border-bottom:1px solid #e5e5e7;color:#29292e;font-size:1.4rem;line-height:1.4}
+.agentis-app .ag-inbox-context-title strong{font-weight:600}
+.agentis-app .ag-inbox-context-title svg{width:1.7rem;height:1.7rem;flex:none;color:#5d5d64}
+.agentis-app .ag-inbox-context-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:1rem;padding:.85rem 0;font-size:1.35rem;color:#64646b;line-height:1.35}
+.agentis-app .ag-inbox-context-row+.ag-inbox-context-row{border-top:1px solid #e7e7e9}
+.agentis-app .ag-inbox-context-row strong{font-size:1.4rem;font-weight:500;color:#222;text-align:right;white-space:normal}
+.agentis-app .ag-inbox-note{font-size:1.3rem;line-height:1.5;color:#6a6a72;max-width:46ch;margin:0 0 1.6rem}
+.agentis-app .ag-inbox-open{display:inline-flex;align-items:center;gap:.75rem;padding:.85rem 1.25rem;border:1px solid #513bf5;background:#513bf5;color:#fff;border-radius:.5rem;font:500 1.35rem Satoshi,sans-serif;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff35}
+.agentis-app .ag-inbox-open:hover{background:#422edb}
+.agentis-app .ag-inbox-open svg{width:1.6rem;height:1.6rem;flex:none}
+.agentis-app :is(.ag-inbox-empty-list,.ag-inbox-empty-detail){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;padding:3rem 1.5rem;text-align:center;color:#63636a;font-size:1.3rem;line-height:1.5}
+.agentis-app .ag-inbox-empty-detail{height:100%;box-sizing:border-box}
+.agentis-app :is(.ag-inbox-empty-list,.ag-inbox-empty-detail) svg{width:2.5rem;height:2.5rem;margin-bottom:.5rem;color:#777}
+.agentis-app :is(.ag-inbox-empty-list,.ag-inbox-empty-detail) strong{font-size:1.45rem;color:#222;font-weight:600}
+.agentis-app .ag-inbox-view button:focus-visible{outline:2px solid #513bf5;outline-offset:1px}
+/* Compact, visually distinct review decisions on the existing soft footer. */
+.agentis-app .chat-panel_reviewActions{display:flex;align-items:center;justify-content:flex-end;padding:.15rem;gap:.8rem}
+.agentis-app .chat-panel_reviewActions :is(.chat-panel_correctBtn,.chat-panel_approveBtn){display:inline-flex;justify-content:center;align-items:center;gap:.6rem;min-height:3.35rem;padding:.65rem 1.1rem;font:600 1.3rem Satoshi,sans-serif;border-radius:.55rem;white-space:nowrap;cursor:pointer}
+.agentis-app .chat-panel_reviewActions .chat-panel_correctBtn{background:#fff!important;color:#3e3e43!important;border:1px solid #d9d9dd!important;box-shadow:0 1px 2px #00000008!important}
+.agentis-app .chat-panel_reviewActions .chat-panel_approveBtn{background:#087e4f!important;color:#fff!important;border:1px solid #087e4f!important;box-shadow:inset 0 1px 0 #ffffff25!important}
+.agentis-app .chat-panel_reviewActions :is(.chat-panel_correctBtn,.chat-panel_approveBtn) svg{width:1.55rem;height:1.55rem;flex:none;color:inherit}
+.agentis-app .chat-panel_reviewActions .chat-panel_correctBtn:hover{background:#f6f6f7!important}
+.agentis-app .chat-panel_reviewActions .chat-panel_approveBtn:hover{background:#06623d!important}
+/* Neutral command/sidebar palette for the mobile benefit selector. */
+@media(max-width:38em){
+ .agentis-marketing .benefit-index{background:#fafafa;border-color:#e4e4e7;box-shadow:0 1px 2px #00000006}
+ .agentis-marketing .benefit-index button{color:#424247}
+ .agentis-marketing .benefit-index button[aria-pressed="true"]{background:#ededf0;border-color:transparent;color:#513bf5;box-shadow:none;font-weight:600}
+}
