@@ -77,6 +77,17 @@
  .agentis-marketing .trust-logos .logo-mark>.svg-container_logomark>svg{display:block!important;width:100%!important;height:100%!important;min-width:100%;min-height:100%;max-width:none!important;max-height:none!important;flex:none;overflow:visible!important;visibility:visible!important;opacity:1!important;color:inherit}
 }
 </style>
+<style id="workflow-fit-canvas">
+/* Fit the complete fixed-width workflow canvas to the actual inner frame. */
+@media(max-width:68em){
+ .agentis-marketing #process .wf-stage{height:auto!important;aspect-ratio:auto!important;max-height:none!important;grid-template-rows:auto!important;padding:clamp(18px,5vw,32px)!important}
+ .agentis-marketing #process .wf-canvas-viewport{position:relative!important;height:var(--wf-fit-height,240px)!important;max-height:none!important;overflow:hidden!important}
+ .agentis-marketing #process .wf-panel{position:absolute!important;inset:0 auto auto 0!important;zoom:1!important;width:100rem!important;min-width:100rem!important;max-width:100rem!important;height:82rem!important;min-height:82rem!important;max-height:82rem!important;transform:scale(var(--wf-fit-scale,.28))!important;transform-origin:top left!important}
+ .agentis-marketing #process .wf-tabs{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px 16px!important;width:100%!important;overflow:visible!important;justify-items:stretch!important}
+ .agentis-marketing #process .wf-tab{display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;align-items:start!important;gap:6px!important;width:100%!important;min-width:0!important;max-width:100%!important;white-space:normal!important;min-height:44px!important;font-size:14px!important;line-height:1.4!important;text-align:left!important}
+ .agentis-marketing #process .wf-step-label{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0!important}
+}
+</style>
 </head>
 <body class="agentis-marketing" id="top">
 
@@ -1918,6 +1929,9 @@ document.addEventListener('DOMContentLoaded',()=>{
 (()=>{const root=document.querySelector('#process'),stage=root?.querySelector('.wf-canvas-viewport'),mq=matchMedia('(max-width:68em)');if(stage){let selected=root.querySelector('.wf-tab.is-active');root.querySelectorAll('.wf-tab').forEach(tab=>{const reset=()=>{if(tab!==selected){selected=tab;if(mq.matches){stage.scrollLeft=0;stage.scrollTop=0}}};['click','focus','mouseenter'].forEach(event=>tab.addEventListener(event,reset))})}
 const benefits=document.querySelector('.benefits');if(benefits){if('IntersectionObserver'in window){new IntersectionObserver(entries=>{entries.forEach(e=>e.target.classList.toggle('is-near-viewport',e.isIntersecting))},{rootMargin:'200px'}).observe(benefits)}else benefits.classList.add('is-near-viewport')}
 })();
+</script>
+<script>
+(()=>{const v=document.querySelector('#process .wf-canvas-viewport');if(!v)return;const mq=matchMedia('(max-width:68em)');function fit(){if(!mq.matches)return;const rem=parseFloat(getComputedStyle(document.documentElement).fontSize);const scale=v.clientWidth/(100*rem);if(scale>0){v.style.setProperty('--wf-fit-scale',String(scale));v.style.setProperty('--wf-fit-height',Math.ceil(82*rem*scale)+'px')}}fit();if('ResizeObserver'in window)new ResizeObserver(fit).observe(v);window.addEventListener('resize',fit);mq.addEventListener('change',fit)})();
 </script>
 </body>
 </html>
