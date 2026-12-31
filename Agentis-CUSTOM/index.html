@@ -78,14 +78,17 @@
 }
 </style>
 <style id="workflow-fit-canvas">
-/* Fit the complete fixed-width workflow canvas to the actual inner frame. */
+/* Mobile: a tall, framed view of the original UI, with room to pan inside it. */
+.agentis-marketing #process .wf-canvas-track{display:contents}
 @media(max-width:68em){
- .agentis-marketing #process .wf-stage{height:auto!important;aspect-ratio:auto!important;max-height:none!important;grid-template-rows:auto!important;padding:clamp(18px,5vw,32px)!important}
- .agentis-marketing #process .wf-canvas-viewport{position:relative!important;height:var(--wf-fit-height,240px)!important;max-height:none!important;overflow:hidden!important}
- .agentis-marketing #process .wf-panel{position:absolute!important;inset:0 auto auto 0!important;zoom:1!important;width:100rem!important;min-width:100rem!important;max-width:100rem!important;height:82rem!important;min-height:82rem!important;max-height:82rem!important;transform:scale(var(--wf-fit-scale,.28))!important;transform-origin:top left!important}
- .agentis-marketing #process .wf-tabs{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px 16px!important;width:100%!important;overflow:visible!important;justify-items:stretch!important}
- .agentis-marketing #process .wf-tab{display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;align-items:start!important;gap:6px!important;width:100%!important;min-width:0!important;max-width:100%!important;white-space:normal!important;min-height:44px!important;font-size:14px!important;line-height:1.4!important;text-align:left!important}
- .agentis-marketing #process .wf-step-label{white-space:normal!important;overflow-wrap:anywhere!important;min-width:0!important}
+ .agentis-marketing #process .wf-stage{height:auto!important;aspect-ratio:auto!important;max-height:none!important;grid-template-rows:auto!important;padding:clamp(20px,5.5vw,32px)!important}
+ .agentis-marketing #process .wf-canvas-viewport{position:relative!important;height:var(--wf-fit-height,380px)!important;max-height:none!important;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-inline:contain!important}
+ .agentis-marketing #process .wf-canvas-track{display:block;position:relative;width:var(--wf-fit-width,460px);height:100%;overflow:hidden;min-width:100%}
+ .agentis-marketing #process .wf-panel{position:absolute!important;inset:0 auto auto 0!important;zoom:1!important;width:86rem!important;min-width:86rem!important;max-width:86rem!important;height:74rem!important;min-height:74rem!important;max-height:74rem!important;transform:scale(var(--wf-fit-scale,.53))!important;transform-origin:top left!important}
+ .agentis-marketing #process .wf-tabs{display:grid!important;grid-auto-flow:row!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-columns:auto!important;grid-auto-rows:auto!important;gap:4px 16px!important;width:100%!important;min-width:0!important;box-sizing:border-box;overflow:visible!important;justify-items:stretch!important;align-items:stretch!important;margin:20px 0 0!important;padding:0!important;scroll-snap-type:none!important}
+ .agentis-marketing #process .wf-tabs>.wf-tab{display:flex!important;flex:none!important;align-items:flex-start!important;justify-content:flex-start!important;gap:6px!important;width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important;white-space:normal!important;min-height:44px!important;font-size:14px!important;line-height:1.4!important;text-align:left!important;padding:10px 0!important;margin:0!important}
+ .agentis-marketing #process .wf-tab .wf-step-number{flex:0 0 auto!important;white-space:nowrap!important}
+ .agentis-marketing #process .wf-tab .wf-step-label{flex:1 1 auto!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important;min-width:0!important}
 }
 </style>
 </head>
@@ -1190,6 +1193,7 @@
 
     <div class="wf-stage" id="workflow-product-viewport" role="region" aria-label="Workflow product preview">
       <div class="wf-canvas-viewport">
+      <div class="wf-canvas-track">
 
       <!-- ===== PANEL 1: INCOMING REQUEST ===== -->
       <div class="wf-panel is-active" aria-hidden="false">
@@ -1638,6 +1642,7 @@
         </div>
       </div>
 
+      </div><!-- /wf-canvas-track -->
       </div><!-- /wf-canvas-viewport -->
           </div><!-- /wf-stage -->
     
@@ -1931,7 +1936,7 @@ const benefits=document.querySelector('.benefits');if(benefits){if('Intersection
 })();
 </script>
 <script>
-(()=>{const v=document.querySelector('#process .wf-canvas-viewport');if(!v)return;const mq=matchMedia('(max-width:68em)');function fit(){if(!mq.matches)return;const rem=parseFloat(getComputedStyle(document.documentElement).fontSize);const scale=v.clientWidth/(100*rem);if(scale>0){v.style.setProperty('--wf-fit-scale',String(scale));v.style.setProperty('--wf-fit-height',Math.ceil(82*rem*scale)+'px')}}fit();if('ResizeObserver'in window)new ResizeObserver(fit).observe(v);window.addEventListener('resize',fit);mq.addEventListener('change',fit)})();
+(()=>{const v=document.querySelector('#process .wf-canvas-viewport');if(!v)return;const mq=matchMedia('(max-width:68em)');function fit(){if(!mq.matches)return;const rem=parseFloat(getComputedStyle(document.documentElement).fontSize);const scale=Math.min(.84,v.clientWidth/(60*rem));if(scale>0){v.style.setProperty('--wf-fit-scale',String(scale));v.style.setProperty('--wf-fit-height',Math.ceil(74*rem*scale)+'px');v.style.setProperty('--wf-fit-width',Math.ceil(86*rem*scale)+'px')}}fit();if('ResizeObserver'in window)new ResizeObserver(fit).observe(v);window.addEventListener('resize',fit);mq.addEventListener('change',fit)})();
 </script>
 </body>
 </html>
