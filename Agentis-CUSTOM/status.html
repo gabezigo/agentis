@@ -15,64 +15,56 @@
 
 .st-status{background:#f7f6f3;padding:clamp(6rem,7vw,9rem) 0 clamp(6rem,8vw,10rem)}
 .st-banner-top{display:flex;align-items:flex-end;justify-content:space-between;gap:3.2rem}
-.st-banner h1{margin:0;max-width:16ch;color:#171719;font-size:clamp(3.7rem,4.1vw,5.2rem);font-weight:500;letter-spacing:-.045em;line-height:1.11;text-wrap:balance}
-.st-banner h1[data-result="ok"]{color:#513bf5}
+
+.st-banner h1{margin:0;max-width:34ch;color:#513bf5;font-size:clamp(3.7rem,4.1vw,5.2rem);font-weight:500;letter-spacing:-.045em;line-height:1.15;text-wrap:pretty}
+.st-banner h1[data-result="pending"]{color:#171719}
 .st-banner h1[data-result="partial"]{color:#8a6a12}
 .st-banner h1[data-result="error"]{color:#b42318}
-.st-banner-top p{margin:1.4rem 0 0;max-width:48ch;color:#625e58;font-size:1.6rem;font-weight:500;line-height:1.5}
-.st-refresh{flex:none;border:1px solid #dedcd8;border-radius:5px;background:#fff;color:#171719;cursor:pointer;font:500 1.4rem/1 Satoshi,sans-serif;padding:1.2rem 1.6rem;box-shadow:0 2px 8px #25231f0a}
-.st-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:3.6rem 0 0;padding-top:2.4rem;border-top:1px solid #e2e0db}
-.st-facts div{min-width:0;padding-right:2.4rem}
-.st-facts div+div{padding-left:2.4rem;border-left:1px solid #e2e0db}
-.st-facts dt{color:#625e58;font-size:1.3rem;font-weight:500}
-.st-facts dd{margin:.8rem 0 0;color:#141414;font-size:clamp(2.6rem,2.4vw,3.2rem);font-weight:500;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.st-banner h1 .st-lead{color:inherit}
+.st-banner h1 #st-time{color:#56534f;font-weight:500}
+.st-refresh{flex:none;align-self:flex-start;border:1px solid #dedcd8;border-radius:5px;background:#fff;color:#171719;cursor:pointer;font:500 1.4rem/1 Satoshi,sans-serif;padding:1.2rem 1.6rem;box-shadow:0 2px 8px #25231f0a}
 .st-board,.st-log{margin-top:4.8rem;background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden}
 .st-log{margin-top:2.4rem}
-.st-board-head{display:flex;align-items:baseline;justify-content:space-between;gap:2.4rem;padding:2.4rem 2.8rem 1.8rem}
-.st-board-head h2{margin:0;color:#141414;font-size:2rem;font-weight:500;letter-spacing:-.03em}
-.st-board-head p{margin:0;max-width:42ch;color:#625e58;font-size:1.4rem;font-weight:500;text-align:right}
-.st-head,.st-row,.st-log-head,.st-log-row{display:grid;align-items:center;padding-inline:2.8rem}
-.st-head,.st-row{grid-template-columns:minmax(14rem,1.15fr) 8.4rem 7.2rem minmax(16rem,1.45fr) 8.4rem 12rem;gap:1.6rem}
-.st-head,.st-log-head{padding-block:1.2rem;border-top:1px solid #eceae6;border-bottom:1px solid #eceae6;color:#625e58;font-size:1.25rem;font-weight:500}
-.st-row,.st-log-row{padding-block:1.8rem}
-.st-row+.st-row,.st-log-row+.st-log-row{border-top:1px solid #f1f0ed}
-.st-service{display:grid;gap:.4rem;min-width:0}
-.st-service strong,.st-log-row strong{font-size:1.55rem;font-weight:500;color:#141414}
-.st-service span{color:#625e58;font-size:1.25rem;font-weight:500}
-.st-ms,.st-code,.st-metric b,.st-log-row b{color:#141414;font-size:1.5rem;font-weight:500;font-variant-numeric:tabular-nums}
-.st-metric{display:grid;gap:.2rem}
-.st-metric small{color:#625e58;font-size:1.2rem}
-.st-history{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:2px;min-width:0}
-.st-history i{display:block;height:2.2rem;border-radius:2px;background:#eceae6}
+.st-board-head{display:flex;align-items:baseline;justify-content:space-between;gap:2.4rem;padding:2.2rem 2.8rem;border-bottom:1px solid #eceae6}
+.st-board-head h2{margin:0;color:#141414;font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
+.st-board-head p{margin:0;color:#56534f;font-size:1.4rem;font-weight:500}
+.st-row{display:grid;gap:1.1rem;padding:2.2rem 2.8rem 2rem}
+.st-row+.st-row{border-top:1px solid #f1f0ed}
+.st-row-top{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.st-service{display:flex;align-items:center;gap:.8rem;min-width:0}
+.st-mark{display:block;width:1.8rem;height:1.8rem;flex:none;color:#b7b5b0}
+.st-mark svg{display:block;width:100%;height:100%}
+.st-mark[data-result="ok"]{color:#513bf5}
+.st-mark[data-result="partial"]{color:#c4922a}
+.st-mark[data-result="error"]{color:#b42318}
+.st-service strong{color:#141414;font-size:1.6rem;font-weight:500}
+.st-uptime{display:flex;align-items:baseline;gap:.45rem;margin:0;color:#56534f;font-size:1.45rem;font-weight:500}
+.st-uptime b{color:#141414;font-size:1.5rem;font-weight:500;font-variant-numeric:tabular-nums}
+.st-history{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;min-width:0}
+.st-history i{display:block;height:2.6rem;border-radius:2px;background:#e7e5e1}
 .st-history i[data-day="ok"]{background:#513bf5}
 .st-history i[data-day="partial"]{background:#e2b657}
 .st-history i[data-day="error"]{background:#d4534e}
-.st-state{justify-self:end;color:#625e58;font-size:1.4rem;font-weight:500;white-space:nowrap}
-.st-state[data-result="ok"]{color:#513bf5}
-.st-state[data-result="partial"]{color:#8a6a12}
-.st-state[data-result="error"]{color:#b42318}
+.st-meta{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:0;color:#56534f;font-size:1.35rem;font-weight:500}
 .st-row[data-result="error"]{background:#fff6f5}
-.st-foot{display:flex;justify-content:space-between;gap:1.6rem;padding:1.2rem 2.8rem 2rem;color:#8a8884;font-size:1.2rem;font-weight:500}
-.st-log-head,.st-log-row{grid-template-columns:14rem minmax(12rem,1.2fr) minmax(11rem,.9fr) 7rem 9rem;gap:1.6rem}
-.st-log-row span{color:#625e58;font-size:1.4rem;font-weight:500}
-.st-empty{padding:2rem 2.8rem 2.4rem;color:#625e58;font-size:1.45rem;font-weight:500}
+.st-foot{display:flex;justify-content:space-between;gap:1.6rem;padding:0 2.8rem 1.8rem;color:#8a8884;font-size:1.2rem;font-weight:500}
+.st-log-head,.st-log-row{display:grid;grid-template-columns:14rem minmax(12rem,1.2fr) minmax(11rem,.9fr) 7rem 9rem;gap:1.6rem;align-items:center;padding:1.4rem 2.8rem}
+.st-log-head{border-bottom:1px solid #eceae6;color:#56534f;font-size:1.25rem;font-weight:500}
+.st-log-row+.st-log-row{border-top:1px solid #f1f0ed}
+.st-log-row strong{color:#141414;font-size:1.5rem;font-weight:500}
+.st-log-row span,.st-log-row b{color:#56534f;font-size:1.4rem;font-weight:500;font-variant-numeric:tabular-nums}
+.st-log-row .st-state[data-result="ok"]{color:#513bf5}
+.st-log-row .st-state[data-result="partial"]{color:#8a6a12}
+.st-log-row .st-state[data-result="error"]{color:#b42318}
+.st-empty{padding:2rem 2.8rem 2.4rem;color:#56534f;font-size:1.45rem;font-weight:500}
 .st-page .agentis-close .st-close-actions{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
 .st-page .agentis-close .st-subscribe{border:1px solid #ffffff33;border-radius:.7rem;background:transparent;color:#f1f1f3;cursor:pointer;font:500 1.5rem/1.25 Satoshi,sans-serif;min-height:5.4rem;padding:1.3rem 1.8rem}
 .st-sub-msg{flex-basis:100%;margin:0;color:#f1f1f3;font-size:1.45rem;line-height:1.45}
 .st-sub-msg[hidden]{display:none}
-@media(max-width:900px){
+@media(max-width:700px){
   .st-banner-top,.st-board-head{align-items:flex-start;flex-direction:column}
-  .st-board-head p{text-align:left}
-  .st-facts{grid-template-columns:1fr 1fr;gap:2rem 0}
-  .st-facts div,.st-facts div+div{padding:0 1.6rem 0 0;border-left:0}
-  .st-facts div:nth-child(even){padding-left:1.6rem;border-left:1px solid #e2e0db}
-  .st-facts div:nth-child(n+3){padding-top:1.6rem;border-top:1px solid #e2e0db}
-  .st-head,.st-log-head{display:none}
-  .st-row{grid-template-columns:minmax(0,1fr) auto;gap:1.2rem 1.6rem;padding-inline:2rem}
-  .st-service{grid-column:1}
-  .st-state{grid-column:2}
-  .st-history{grid-column:1 / -1}
-  .st-foot,.st-log-row,.st-empty{padding-inline:2rem}
+  .st-row,.st-foot,.st-log-head,.st-log-row,.st-empty{padding-inline:2rem}
+  .st-log-head{display:none}
   .st-log-row{grid-template-columns:1fr auto}
 }
 </style>
@@ -101,25 +93,15 @@
     <div class="agentis-container">
       <header class="st-banner">
         <div class="st-banner-top">
-          <div>
-            <h1 id="st-summary" data-result="pending">Checking pages…</h1>
-            <p id="st-time">Running checks against the public pages.</p>
-          </div>
+          <h1 id="st-summary" data-result="pending"><span class="st-lead">Checking pages…</span> <span id="st-time">Running checks against the public pages.</span></h1>
           <button type="button" class="st-refresh" id="st-refresh">Refresh</button>
         </div>
-        <dl class="st-facts">
-          <div><dt>Uptime</dt><dd id="st-overall">—</dd></div>
-          <div><dt>Median response</dt><dd id="st-median">—</dd></div>
-          <div><dt>Pages up</dt><dd id="st-up">—</dd></div>
-          <div><dt>Failed now</dt><dd id="st-failed">—</dd></div>
-        </dl>
       </header>
       <section class="st-board" aria-labelledby="st-services">
         <div class="st-board-head">
-          <h2 id="st-services">Public pages</h2>
-          <p>Response time, HTTP status, and the last 30 days recorded in this browser.</p>
+          <h2 id="st-services">System status</h2>
+          <p id="st-range"></p>
         </div>
-        <div class="st-head"><span>Service</span><span>Response</span><span>HTTP</span><span>30-day history</span><span>Uptime</span><span>State</span></div>
         <div id="st-rows"></div>
         <div class="st-foot"><span>30 days ago</span><span>Today</span></div>
       </section>
@@ -169,12 +151,10 @@
   const rows = document.getElementById("st-rows");
   const logBox = document.getElementById("st-log");
   const summary = document.getElementById("st-summary");
+  const lead = summary.querySelector(".st-lead");
   const time = document.getElementById("st-time");
-  const overall = document.getElementById("st-overall");
-  const medianEl = document.getElementById("st-median");
-  const upEl = document.getElementById("st-up");
-  const failedEl = document.getElementById("st-failed");
   const logNote = document.getElementById("st-log-note");
+  const mark = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM8 12L10.6667 15L16 9"/></svg>`;
   const dayList = Array.from({ length: 30 }, (_, index) => {
     const date = new Date();
     date.setDate(date.getDate() - (29 - index));
@@ -184,7 +164,10 @@
   const today = dayList[dayList.length - 1];
   const bars = "<i></i>".repeat(30);
   const labelFor = { ok: "Operational", partial: "Slow", error: "Not responding", pending: "Checking…" };
-  rows.innerHTML = services.map(service => `<div class="st-row" data-path="${service.path}" data-result="pending"><div class="st-service"><strong>${service.name}</strong><span>${service.path}</span></div><b class="st-ms">—</b><b class="st-code">—</b><div class="st-history" role="img" aria-label="No recorded checks yet">${bars}</div><div class="st-metric"><b>—</b><small>No checks</small></div><span class="st-state" data-result="pending">Checking…</span></div>`).join("");
+  rows.innerHTML = services.map(service => `<div class="st-row" data-path="${service.path}" data-result="pending"><div class="st-row-top"><div class="st-service"><span class="st-mark" data-result="pending">${mark}</span><strong>${service.name}</strong></div><p class="st-uptime"><b>—</b><span>uptime</span></p></div><div class="st-history" role="img" aria-label="No recorded checks yet">${bars}</div><p class="st-meta"><span class="st-ms">Checking…</span><span class="st-code"></span><span class="st-days">No checks yet</span></p></div>`).join("");
+  const range = document.getElementById("st-range");
+  const rangeDate = iso => new Date(iso + "T12:00:00").toLocaleDateString([], { month: "short", day: "numeric" });
+  range.textContent = `${rangeDate(dayList[0])} – ${rangeDate(dayList[dayList.length - 1])}`;
   const read = () => { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; } };
   const write = data => localStorage.setItem(key, JSON.stringify(data));
   const readLog = () => { try { return JSON.parse(localStorage.getItem(logKey)) || []; } catch { return []; } };
@@ -207,12 +190,10 @@
         recorded += 1;
         if (value !== "error") { good += 1; okDays += 1; }
       });
-      const metric = row.querySelector(".st-metric");
-      metric.querySelector("b").textContent = samples ? `${Math.round((good / samples) * 100)}%` : "—";
-      metric.querySelector("small").textContent = samples ? `${samples} day${samples === 1 ? "" : "s"}` : "No checks";
+      row.querySelector(".st-uptime b").textContent = samples ? `${Math.round((good / samples) * 100)}%` : "—";
+      row.querySelector(".st-days").textContent = samples ? `${samples} recorded day${samples === 1 ? "" : "s"}` : "No checks yet";
       row.querySelector(".st-history").setAttribute("aria-label", samples ? `${good} of ${samples} recorded days responding` : "No recorded checks yet");
     });
-    overall.textContent = recorded ? `${Math.round((okDays / recorded) * 100)}%` : "—";
   };
   const paintLog = () => {
     const entries = readLog();
@@ -241,7 +222,7 @@
   async function run() {
     document.getElementById("st-refresh").disabled = true;
     summary.dataset.result = "pending";
-    summary.textContent = "Checking pages…";
+    lead.textContent = "Checking pages…";
     time.textContent = "Running checks against the public pages.";
     const results = [];
     for (const row of document.querySelectorAll(".st-row")) {
@@ -257,11 +238,9 @@
       log.unshift({ at: Date.now(), name: row.querySelector("strong").textContent, path: row.dataset.path, result: outcome.result, code: outcome.code, ms: outcome.ms });
       localStorage.setItem(logKey, JSON.stringify(log.slice(0, 24)));
       row.dataset.result = outcome.result;
-      row.querySelector(".st-ms").textContent = outcome.ms == null ? "—" : `${outcome.ms} ms`;
-      row.querySelector(".st-code").textContent = outcome.code || "—";
-      const state = row.querySelector(".st-state");
-      state.dataset.result = outcome.result;
-      state.textContent = labelFor[outcome.result];
+      row.querySelector(".st-mark").dataset.result = outcome.result;
+      row.querySelector(".st-ms").textContent = outcome.ms == null ? "No response" : `${outcome.ms} ms`;
+      row.querySelector(".st-code").textContent = outcome.code ? `HTTP ${outcome.code}` : "";
       if (outcome.result === "error" && localStorage.getItem("agentis-status-sub") === "1" && "Notification" in window && Notification.permission === "granted") {
         const noteKey = `agentis-status-note-${row.dataset.path}-${today}`;
         if (!sessionStorage.getItem(noteKey)) {
@@ -275,11 +254,8 @@
     const up = results.length - failed;
     const responseMs = median(results.map(item => item.ms).filter(item => item != null));
     summary.dataset.result = failed ? "error" : slow ? "partial" : "ok";
-    summary.textContent = failed ? (failed === results.length ? "Pages are not responding." : "Some pages are not responding.") : slow ? "Pages are responding slowly." : "All pages responding.";
+    lead.textContent = failed ? (failed === results.length ? "Pages are not responding." : "Some pages are not responding.") : slow ? "Pages are responding slowly." : "All pages responding.";
     time.textContent = `${up} of ${results.length} returned a response${responseMs == null ? "" : `. Median ${responseMs} ms`}. Checked ${clock(Date.now())}.`;
-    medianEl.textContent = responseMs == null ? "—" : `${responseMs} ms`;
-    upEl.textContent = `${up}/${results.length}`;
-    failedEl.textContent = String(failed);
     paint();
     paintLog();
     document.getElementById("st-refresh").disabled = false;
