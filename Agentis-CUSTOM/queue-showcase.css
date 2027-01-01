@@ -9,16 +9,15 @@
 /* Actual Queue UI, darkened and masked into the solid charcoal banner. */
 .q-static .q-banner-art {
   position:absolute;z-index:-1;pointer-events:none;overflow:hidden;
-  inset:0 max(var(--ag-content-gutter),calc((100% - 1100px)/2)) 0 auto;
-  width:min(53%,620px);
-  mask-image:linear-gradient(90deg,transparent 0%,#000 19%,#000 78%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 18%,#000 56%,transparent 100%);
+  top:clamp(20px,2.4vw,32px);bottom:0;left:max(36%,calc((100% - 1100px)/2 + 330px));
+  width:min(64%,760px);
+  mask-image:linear-gradient(90deg,#000 0%,#000 60%,transparent 100%),linear-gradient(180deg,#000 0%,#000 62%,transparent 100%);
   mask-composite:intersect;
 }
 .q-static .q-banner-art img {
-  position:absolute;right:0;top:50%;width:100%;height:auto;max-width:none;
-  transform:translateY(-50%) rotate(-5deg);transform-origin:50% 50%;
+  display:block;position:absolute;left:0;top:0;width:100%;height:auto;max-width:none;
   filter:invert(.87) hue-rotate(180deg) saturate(.85) contrast(1.08);
-  border:1px solid #aaa;border-radius:8px;
+  border:1px solid #999;border-radius:8px 0 0 0;
 }
 .q-static .q-banner-inner { text-align:left; }
 .q-static .q-banner-kicker {
@@ -95,7 +94,7 @@
 }
 @media(max-width:56.25rem) {
  .agentis-marketing.feature-page .q-static>section.q-feature-banner { height:clamp(14rem,34vw,20rem);padding-bottom:var(--space-md)!important; }
- .q-static .q-banner-art { width:56%;right:var(--ag-content-gutter); }
+ .q-static .q-banner-art { left:41%;width:59%;top:var(--space-md); }
 }
 @media(max-width:640px) {
  .q-static .q-showcase { height:335px;border-radius:8px; }
@@ -103,8 +102,8 @@
  .q-static .q-showcase-list { width:580px;left:12px;top:23px;mask-image:linear-gradient(to right,#000 0%,#000 40%,transparent 61%); }
  .q-static .q-showcase-details { width:190px;left:44%;top:150px; }
  .q-static .q-capabilities .grid-layout { grid-template-columns:minmax(0,1fr); }
- .q-static .q-banner-art { width:55%;right:var(--ag-content-gutter); }
- .q-static .q-banner-art img { top:39%; }
+ .q-static .q-banner-art { left:52%;width:65%;top:var(--space-sm); }
+ .q-static .q-banner-art img { width:110%; }
  .q-static .q-card-art { height:235px;margin:var(--space-md) 0 var(--space-md); }
  .q-static .q-art-layered .q-layer-back { width:82%; }
  .q-static .q-art-layered .q-layer-front { width:51%;top:43%; }
