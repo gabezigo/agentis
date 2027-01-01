@@ -47,8 +47,8 @@
         <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="site-menu-lines" aria-hidden="true"></span></button>
         <div class="site-navigation" id="site-navigation">
           <nav class="site-nav-links" aria-label="Main navigation">
-            <a href="#features">Product</a>
-            <a href="#process">AI agents</a>
+            <a href="features.html">Product</a>
+            <a href="ai-agents.html">AI agents</a>
             <button type="button" class="site-connect site-middle-cta" data-card-open="agentis-login-preview">Log in</button>
             <a href="customers.html">Customers</a>
             <a href="pricing.html">Pricing</a>
@@ -1805,7 +1805,7 @@
  <div class="ag-site-footer-inner">
   <div class="ag-site-footer-main">
    <div class="ag-site-footer-brand-area"><a class="ag-site-footer-brand" href="index.html" aria-label="Agentis home"><svg viewBox="150 205 372 355" aria-hidden="true"><path d="M305 228H370L490 540H435L350 305H323L290 430H226Z"/><path class="ag-site-footer-accent" d="M208 466H270L245 540H182Z"/></svg>AGENTIS</a><p>AI customer support with your team in control.</p></div>
-   <nav class="ag-site-footer-nav" aria-label="Product footer"><h2>Product</h2><div class="ag-site-footer-links"><a href="index.html#features">Features</a><a href="index.html#process">AI agents</a><a href="integrations.html">Integrations</a><a href="pricing.html">Pricing</a></div></nav>
+   <nav class="ag-site-footer-nav" aria-label="Product footer"><h2>Product</h2><div class="ag-site-footer-links"><a href="features.html">Features</a><a href="ai-agents.html">AI agents</a><a href="integrations.html">Integrations</a><a href="pricing.html">Pricing</a></div></nav>
    <nav class="ag-site-footer-nav" aria-label="Company footer"><h2>Company</h2><div class="ag-site-footer-links"><a href="about.html">About</a><a href="careers.html">Careers</a><a href="customers.html">Customers</a></div></nav>
    <nav class="ag-site-footer-nav" aria-label="Resources footer"><h2>Resources</h2><div class="ag-site-footer-links"><a href="docs.html">Documentation</a><a href="changelog.html">Changelog</a><a href="community.html">Community</a></div></nav>
    <nav class="ag-site-footer-nav" aria-label="Support footer"><h2>Support</h2><div class="ag-site-footer-links"><a href="support.html">Help center</a><a href="security.html">Security</a><a href="contact.html">Contact</a></div></nav>
@@ -1875,7 +1875,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 });
 </script>
 <script>document.addEventListener('click',e=>{const b=e.target.closest('[data-review-agent]');if(!b)return;const sheet=b.closest('.wf-sheet-review'),panel=b.closest('.review-agent');if(!sheet||!panel)return;const action=b.dataset.reviewAgent;if(action==='close'){sheet.classList.remove('ra-expanded','ra-minimized');sheet.classList.add('ra-closed')}else if(action==='expand'){sheet.classList.remove('ra-minimized');sheet.classList.toggle('ra-expanded')}else if(action==='minimize'){sheet.classList.remove('ra-expanded');sheet.classList.toggle('ra-minimized')}else if(action==='approve'||action==='correct'){const ok=action==='approve';panel.querySelector('.ra-wait strong').textContent=ok?'Approved for refund':'Needs correction';panel.querySelector('.ra-footer-status').textContent=ok?'Approved (demo)':'Correction requested';panel.dataset.reviewState=action;panel.querySelectorAll('.ra-footer button').forEach(btn=>btn.disabled=true)}});</script>
-<script src="mobile-nav.js?v=65" defer></script>
+<script src="mobile-nav.js?v=66" defer></script>
 <script>
 (()=>{const root=document.querySelector('#process'),stage=root?.querySelector('.wf-canvas-viewport'),mq=matchMedia('(max-width:68em)');if(stage){let selected=root.querySelector('.wf-tab.is-active');root.querySelectorAll('.wf-tab').forEach(tab=>{const reset=()=>{if(tab!==selected){selected=tab;if(mq.matches){stage.scrollLeft=0;stage.scrollTop=0}}};['click','focus','mouseenter'].forEach(event=>tab.addEventListener(event,reset))})}
 const benefits=document.querySelector('.benefits');if(benefits){if('IntersectionObserver'in window){new IntersectionObserver(entries=>{entries.forEach(e=>e.target.classList.toggle('is-near-viewport',e.isIntersecting))},{rootMargin:'200px'}).observe(benefits)}else benefits.classList.add('is-near-viewport')}

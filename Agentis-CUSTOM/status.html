@@ -60,8 +60,8 @@
     <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="site-menu-lines" aria-hidden="true"></span></button>
     <div class="site-navigation" id="site-navigation">
       <nav class="site-nav-links" aria-label="Main navigation">
-        <a href="index.html#features">Product</a>
-        <a href="index.html#process">AI agents</a>
+        <a href="features.html">Product</a>
+        <a href="ai-agents.html">AI agents</a>
         <button type="button" class="site-connect site-middle-cta" data-card-open="agentis-login-preview">Log in</button>
         <a href="customers.html">Customers</a>
         <a href="pricing.html">Pricing</a>
@@ -110,7 +110,7 @@
  <div class="ag-site-footer-inner">
   <div class="ag-site-footer-main">
    <div class="ag-site-footer-brand-area"><a class="ag-site-footer-brand" href="index.html" aria-label="Agentis home"><svg viewBox="150 205 372 355" aria-hidden="true"><path d="M305 228H370L490 540H435L350 305H323L290 430H226Z"/><path class="ag-site-footer-accent" d="M208 466H270L245 540H182Z"/></svg>AGENTIS</a><p>AI customer support with your team in control.</p></div>
-   <nav class="ag-site-footer-nav" aria-label="Product footer"><h2>Product</h2><div class="ag-site-footer-links"><a href="index.html#features">Features</a><a href="index.html#process">AI agents</a><a href="integrations.html">Integrations</a><a href="pricing.html">Pricing</a></div></nav>
+   <nav class="ag-site-footer-nav" aria-label="Product footer"><h2>Product</h2><div class="ag-site-footer-links"><a href="features.html">Features</a><a href="ai-agents.html">AI agents</a><a href="integrations.html">Integrations</a><a href="pricing.html">Pricing</a></div></nav>
    <nav class="ag-site-footer-nav" aria-label="Company footer"><h2>Company</h2><div class="ag-site-footer-links"><a href="about.html">About</a><a href="careers.html">Careers</a><a href="customers.html">Customers</a></div></nav>
    <nav class="ag-site-footer-nav" aria-label="Resources footer"><h2>Resources</h2><div class="ag-site-footer-links"><a href="docs.html">Documentation</a><a href="changelog.html">Changelog</a><a href="community.html">Community</a></div></nav>
    <nav class="ag-site-footer-nav" aria-label="Support footer"><h2>Support</h2><div class="ag-site-footer-links"><a href="support.html">Help center</a><a href="security.html">Security</a><a href="contact.html">Contact</a></div></nav>
@@ -142,6 +142,6 @@ document.getElementById("st-subscribe").addEventListener("click", async () => {
 </script>
 <script>(()=>{const d=document.getElementById('agentis-card-dialog'),body=d.querySelector('.card-dialog-content'),close=d.querySelector('.card-dialog-close');document.addEventListener('click',e=>{const b=e.target.closest('[data-card-open]');if(!b)return;const t=document.getElementById(b.dataset.cardOpen);if(!t)return;body.replaceChildren(t.content.cloneNode(true));if(!d.open)d.showModal();close.focus();});close.addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});d.addEventListener('close',()=>body.replaceChildren());})();</script>
 <script>(()=>{const header=document.querySelector('.agentis-site-header'),toggle=header.querySelector('.site-menu-toggle'),label=toggle.firstElementChild,nav=header.querySelector('.site-navigation');const setOpen=open=>{toggle.setAttribute('aria-expanded',String(open));label.textContent=open?'Close':'Menu';header.classList.toggle('is-open',open)};toggle.addEventListener('click',()=>setOpen(toggle.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a,button'))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('is-open')){setOpen(false);toggle.focus()}});document.addEventListener('click',e=>{if(!header.contains(e.target)&&header.classList.contains('is-open'))setOpen(false)});})();</script>
-<script src="mobile-nav.js"></script>
+<script src="mobile-nav.js?v=66"></script>
 </body>
 </html>
