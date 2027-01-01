@@ -39,11 +39,22 @@
 .agentis-marketing.feature-page .q-static h2.section-head { text-align:left!important; }
 .q-static :is(.q-intro,.q-capabilities) h2.section-head span { color:var(--ag-accent);font-weight:500; }
 /* Original product crops, layered without altering the interface artwork. */
-.q-static .q-showcase { position:relative;isolation:isolate;height:clamp(340px,37vw,465px);border:1px solid #fff;border-radius:10px;background:linear-gradient(155deg,#eae9e7 0%,#f2f1ee 58%,var(--ag-paper) 100%);box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden; }
-.q-static .q-showcase-composition { position:absolute;inset:0;mask-image:linear-gradient(to bottom,#000 0%,#000 76%,transparent 100%); }
-.q-static .q-showcase-list,.q-static .q-showcase-details { display:block;position:absolute;max-width:none;height:auto;border-radius:8px;border:1px solid #fff;box-shadow:0 6px 26px #25231f12,0 0 0 1px #3333330d; }
-.q-static .q-showcase-list { width:82%;left:4.5%;top:10%; }
-.q-static .q-showcase-details { width:25%;left:72%;top:34%; }
+/* Main feature visual: original charcoal frame, even insets and no fade. */
+.q-static .q-showcase {
+  --q-frame-pad:clamp(24px,3.5vw,48px);
+  position:relative;isolation:isolate;padding:var(--q-frame-pad);
+  border-radius:var(--ag-card-radius);background:var(--ag-charcoal);
+  box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;
+}
+.q-static .q-showcase-composition { position:relative;padding-bottom:var(--space-xs); }
+.q-static .q-showcase-list,.q-static .q-showcase-details {
+  display:block;height:auto;border:1px solid #fff;border-radius:8px;
+}
+.q-static .q-showcase-list { position:relative;width:86%; }
+.q-static .q-showcase-details {
+  position:absolute;right:0;bottom:0;width:26%;
+  box-shadow:0 6px 20px #0002,0 0 0 1px #25231f18;
+}
 /* Keep Benefits surfaces, border, typography and spacing scale unchanged. */
 .q-static .q-capabilities .grid-layout { max-width:none;grid-template-columns:repeat(2,minmax(0,1fr)); }
 .q-static .q-capabilities .quadrant { cursor:default;min-width:0; }
@@ -87,9 +98,8 @@
   .q-static .q-intro h2.section-head span { display:block; }
 }
 @media(max-width:64em) {
- .q-static .q-showcase { height:clamp(310px,45vw,430px); }
- .q-static .q-showcase-list { width:88%;left:4%;top:9%; }
- .q-static .q-showcase-details { width:29%;left:68%;top:34%; }
+ .q-static .q-showcase-list { width:88%; }
+ .q-static .q-showcase-details { width:28%; }
  .q-static .q-card-art { height:clamp(220px,27vw,275px);margin:var(--space-lg) 0 var(--space-md); }
 }
 @media(max-width:56.25rem) {
@@ -97,10 +107,9 @@
  .q-static .q-banner-art { left:41%;width:59%;top:var(--space-md); }
 }
 @media(max-width:640px) {
- .q-static .q-showcase { height:335px;border-radius:8px; }
- .q-static .q-showcase-composition { mask-image:linear-gradient(to bottom,#000 0%,#000 80%,transparent 100%); }
- .q-static .q-showcase-list { width:580px;left:12px;top:23px;mask-image:linear-gradient(to right,#000 0%,#000 40%,transparent 61%); }
- .q-static .q-showcase-details { width:190px;left:44%;top:150px; }
+ .q-static .q-showcase { --q-frame-pad:var(--space-sm); }
+ .q-static .q-showcase-list { width:90%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:left top; }
+ .q-static .q-showcase-details { width:56%; }
  .q-static .q-capabilities .grid-layout { grid-template-columns:minmax(0,1fr); }
  .q-static .q-banner-art { left:52%;width:65%;top:var(--space-sm); }
  .q-static .q-banner-art img { width:110%; }
