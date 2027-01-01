@@ -2447,7 +2447,6 @@ font-size: 1.4rem;
 .agentis-marketing .testiomonials .tabs{gap:2.4rem}
 .agentis-marketing .testiomonials .tab-label{font-size:1.3rem;letter-spacing:.015em;font-weight:500}
 .agentis-marketing .agentis-close{isolation:isolate;background:#f0effa;border-block:1px solid #dcd8ed;padding:clamp(6rem,7vw,9rem) 4rem;position:relative}
-.agentis-marketing .agentis-close::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#513BF50a 1px,transparent 1px),linear-gradient(90deg,#513BF50a 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000)}
 .agentis-marketing .agentis-close .agentis-container{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:3rem}
 .agentis-marketing .agentis-close h2{font-size:clamp(2.7rem,3.3vw,3.8rem);letter-spacing:-.035em;line-height:1.19;font-weight:500;color:var(--indigo--accent);max-width:19ch;text-wrap:pretty}
 .agentis-marketing .agentis-close h2 span{color:#504e57;font-weight:500}
@@ -2746,10 +2745,6 @@ font-size: 1.4rem;
 .agentis-marketing .agentis-close{
   background:#fdfcfb;border-color:#d1cfc9;overflow:hidden
 }
-.agentis-marketing .agentis-close::before{
-  background-image:radial-gradient(#5148b85c .9px,transparent 1.05px);
-  background-size:8px 8px;mask-image:radial-gradient(ellipse 65% 120% at 100% 100%,#000 0%,transparent 85%)
-}
 .agentis-marketing .agentis-close .agentis-container{position:relative}
 .agentis-marketing .agentis-close h2{max-width:23ch;font-weight:500;color:var(--draft-indigo)}
 .agentis-marketing .agentis-close h2 span{color:#181818}
@@ -2828,10 +2823,6 @@ font-size: 1.4rem;
 .agentis-marketing .agentis-close{
   background:#202124;
   border:0;
-}
-.agentis-marketing .agentis-close::before{
-  background:url("agentis-text-texture.svg") center / 108% 119% no-repeat;
-  opacity:.19;mask-image:none
 }
 .agentis-marketing .agentis-close h2{color:#aaa2ff}
 .agentis-marketing .agentis-close h2 span{color:#f1f1f3}
@@ -5869,7 +5860,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #process .wf-sheet.wf-pane-closed .wf-sheet-body,.agentis-marketing #process .wf-sheet-review:is(.ra-closed,.ra-expanded) .rv-wrap{grid-template-columns:minmax(0,1fr)!important}
  /* Rasterize the existing artwork and use the same photos at phone resolution. */
  .agentis-marketing .benefits .section-heading::before,.agentis-marketing .ab-about .section-heading::before,.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head::before,.agentis-marketing .workflow .wf-stage{background-image:linear-gradient(#202124cf,#202124cf),url("agentis-text-texture-mobile.webp")}
- .agentis-marketing .agentis-close::before,.agentis-marketing .testiomonials .tab-content-container::before,.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales)::before{background-image:url("agentis-text-texture-mobile.webp")}
+ .agentis-marketing .testiomonials .tab-content-container::before,.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales)::before{background-image:url("agentis-text-texture-mobile.webp")}
  .agentis-marketing .plans .plan:nth-child(2){background-image:linear-gradient(155deg,#29292be0 0%,#202124ce 50%,#151517eb 100%),url("agentis-text-texture-mobile.webp")}
  .agentis-marketing .agentis-close .close-cta-btn::before{background-image:url("agentis-text-texture-mobile.webp"),url("agentis-text-texture-mobile.webp")}
  .agentis-marketing :is(.agentis-app,#process) :is(.ag-portrait,.wf-customer-photo),.agentis-marketing .agentis-app .ag-thread-avatar,.agentis-marketing #process .ag-review-avatar,.agentis-marketing #process .wf-sheet-conversation .request-contact .wf-customer-photo,.agentis-marketing #process .wf-sheet-conversation .wf-message .customer-avatar.wf-customer-photo,.agentis-marketing #process .wf-mixed-feed .wf-feed-comment-head .wf-customer-photo.wf-feed-avatar{background-image:url("assets/reframe-portrait-grid-mobile.webp")!important}
