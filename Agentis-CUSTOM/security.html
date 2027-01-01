@@ -23,14 +23,23 @@
 .security-group h2{margin:0 0 1.6rem;color:#555;font-size:clamp(2.2rem,2.4vw,2.8rem);font-weight:500;letter-spacing:-.03em;line-height:1.2}
 .security-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
 .security-grid article{display:flex;min-width:0;background:none;border:0;box-shadow:none}
-.security-art{position:relative;isolation:isolate;display:flex;flex:1;flex-direction:column;align-items:stretch;gap:2.8rem;width:100%;margin:0;padding:2.2rem 2.2rem 2.6rem;border-radius:1rem;background:#202124;overflow:hidden}
+.security-art{position:relative;isolation:isolate;display:grid;flex:1;grid-template-rows:12rem 1fr;gap:2.8rem;box-sizing:border-box;width:100%;margin:0;padding:2.6rem 2.6rem 3rem;border-radius:1rem;background:#202124;overflow:hidden}
 .security-art::before{content:"";position:absolute;inset:0;background:url("assets/story-pixel-field.svg") center / cover no-repeat;opacity:.85;mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 15%,#000c 51%,transparent 100%);pointer-events:none}
-.security-art svg{position:relative;z-index:1;align-self:center;width:2.8rem;height:2.8rem;margin:6rem 0 0;color:#aaa2ff}
-.security-copy{position:relative;z-index:1;display:grid;gap:1rem}
+.security-visual{position:relative;z-index:1;display:grid;place-items:center;min-width:0}.security-visual svg{display:block;width:4rem;height:4rem;color:#aaa2ff}
+.security-copy{position:relative;z-index:1;display:flex;flex-direction:column;gap:1.2rem;align-items:flex-start;text-align:left}
 .security-copy h3{margin:0;font-size:var(--font-base);color:#aaa2ff;font-weight:var(--weight-500)}
 .security-copy p{margin:0;font-size:1.55rem;line-height:1.4;letter-spacing:-.023em;font-weight:var(--weight-500);max-width:none;color:#f2f2f4;text-wrap:balance}
-@media(max-width:56.25rem){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}.security-grid{display:flex;gap:1.2rem;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none}.security-grid::-webkit-scrollbar{display:none}.security-grid article{flex:0 0 calc(100% - 4.8rem);scroll-snap-align:start;scroll-snap-stop:always}}
-@media(max-width:640px){.security-art::before{background-image:url("assets/story-pixel-field-mobile.webp")}}
+@media(max-width:64em){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}.security-grid{display:flex;gap:1.2rem;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none}.security-grid::-webkit-scrollbar{display:none}.security-grid article{flex:0 0 calc((100% - 4.8rem)/2);scroll-snap-align:start;scroll-snap-stop:always}}
+@media(max-width:640px){.security-grid article{flex-basis:calc(100% - 4.8rem)}.security-art{padding:2.4rem;grid-template-rows:11rem 1fr;gap:2.5rem}.security-art::before{background-image:url("assets/story-pixel-field-mobile.webp")}}
+
+/* Security banner: supplied Agentis blueprint mark, full-width charcoal surface. */
+.sc-page .security-intro{padding:0!important;background:#202124;overflow:hidden;min-height:clamp(18rem,22vw,28rem);display:grid;align-items:center}
+.sc-page .security-intro::before{display:none}
+.sc-page .security-intro-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(2rem,4vw,6rem)}
+.sc-page .security-intro h1{font-size:var(--ag-heading);line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking)}
+.sc-page .security-intro h1 span{display:block}
+.security-banner-art{display:block;width:100%;max-height:22rem;mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent)}
+@media(max-width:640px){.sc-page .security-intro-inner{grid-template-columns:1fr;gap:1rem;padding:1.6rem 0 2.6rem;text-align:center}.security-banner-art{grid-row:1;max-height:12.5rem}.sc-page .security-intro h1{text-align:center;font-size:var(--ag-heading)}.sc-page .security-intro{min-height:18rem}}
 </style>
 </head>
 <body class="agentis-marketing sc-page" id="top">
@@ -53,51 +62,31 @@
   </div>
 </header>
 <main>
-<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1></div></div>
+<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1><svg class="security-banner-art" viewBox="0 0 466 257" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="466" height="257" fill="#202124"/><g fill="none" stroke="#f7f8f8" stroke-opacity=".1" stroke-width="1" stroke-dasharray="3 4"><path d="M0 34.4H466M0 80.6H466M0 155.6H466M0 177.2H466M0 221.6H466"/></g><path d="M122.6 268.4 250.4-59.2M343.4 268.4 217.4-59.2" fill="none" stroke="#f7f8f8" stroke-opacity=".14"/><circle cx="233" cy="128" r="93.6" fill="none" stroke="#f7f8f8" stroke-opacity=".1"/><path transform="translate(233 128) scale(.6) translate(-336 -384)" d="M305 228H370L490 540H435L350 305H323L290 430H226Z M208 466H270L245 540H182Z" fill="#f7f8f8" fill-opacity=".04" stroke="#f7f8f8" stroke-opacity=".8" stroke-width="1.6"/><g fill="#202124" stroke="#513BF5"><rect x="211.9" y="31.9" width="5" height="5"/><rect x="250.9" y="31.9" width="5" height="5"/><rect x="322.9" y="219.1" width="5" height="5"/><rect x="289.9" y="219.1" width="5" height="5"/><rect x="164.5" y="153.1" width="5" height="5"/><rect x="138.1" y="219.1" width="5" height="5"/><rect x="175.9" y="219.1" width="5" height="5"/></g></svg></div></div>
 <section class="security-content" aria-labelledby="security-points">
 <div class="security-inner">
 <section class="security-group" aria-labelledby="sec-access">
 <h2 id="sec-access">Workspace access</h2>
 <div class="security-grid">
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M8 13H10C13.3137 13 16 15.6863 16 19V20C16 20.5523 15.5523 21 15 21H3C2.44772 21 2 20.5523 2 20V19C2 15.6863 4.68629 13 8 13ZM9 3C10.6569 3 12 4.34315 12 6C12 7.65685 10.6569 9 9 9C7.34315 9 6 7.65685 6 6C6 4.34315 7.34315 3 9 3ZM16 3C17.6569 3 19 4.34315 19 6C19 7.65685 17.6569 9 16 9M18.3333 13.4713C20.554 14.409 22 16.589 22 19V20C22 20.5523 21.5523 21 21 21"/>
-</svg><div class="security-copy"><h3>Roles</h3><p>Member, admin, and reviewer stay with the plan you use.</p></div></div></article>
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M7.5 10V6.5C7.5 4.01472 9.51472 2 12 2C14.4853 2 16.5 4.01472 16.5 6.5V10M4 13V19C4 20.6569 5.34315 22 7 22H17C18.6569 22 20 20.6569 20 19V13C20 11.3431 18.6569 10 17 10H7C5.34315 10 4 11.3431 4 13Z"/>
-  <path d="M13.5 16C13.5 16.8284 12.8284 17.5 12 17.5C11.1716 17.5 10.5 16.8284 10.5 16C10.5 15.1716 11.1716 14.5 12 14.5C12.8284 14.5 13.5 15.1716 13.5 16Z" fill="currentColor" stroke="none"/>
-</svg><div class="security-copy"><h3>Limited access</h3><p>Each teammate gets only the access their work needs.</p></div></div></article>
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M16 6H22M8 13H10C13.3137 13 16 15.6863 16 19V20C16 20.5523 15.5523 21 15 21H3C2.44772 21 2 20.5523 2 20V19C2 15.6863 4.68629 13 8 13ZM9 3C10.6569 3 12 4.34315 12 6C12 7.65685 10.6569 9 9 9C7.34315 9 6 7.65685 6 6C6 4.34315 7.34315 3 9 3Z"/>
-</svg><div class="security-copy"><h3>Account changes</h3><p>Remove access and reassign open requests when someone leaves.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19v-1a5 5 0 0 1 5-5h2"/><circle cx="8" cy="7.5" r="3"/><path d="m16 10 5 2v3.5c0 3.2-2.2 5.4-5 6.5-2.8-1.1-5-3.3-5-6.5V12l5-2Z"/><path d="m14 16 1.5 1.5 3-3"/></svg></div><div class="security-copy"><h3>Roles</h3><p>Member, admin, and reviewer stay with the plan you use.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 6v5.6c0 4.5-3.1 7.5-8 9.6-4.9-2.1-8-5.1-8-9.6V6l8-3.2Z"/><rect x="8.5" y="10.5" width="7" height="5.5" rx="1.5"/><path d="M10 10.5V9a2 2 0 0 1 4 0v1.5M12 13v1"/></svg></div><div class="security-copy"><h3>Limited access</h3><p>Each teammate gets only the access their work needs.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3"/><path d="M3 20v-2.5a5 5 0 0 1 5-5h1.5M16 11v2m0 6v2m-5-5h2m6 0h2m-8.5-3.5 1.5 1.5m4 4 1.5 1.5m0-7-1.5 1.5m-4 4-1.5 1.5"/><circle cx="16" cy="16" r="3"/></svg></div><div class="security-copy"><h3>Account changes</h3><p>Remove access and reassign open requests when someone leaves.</p></div></div></article>
 </div>
 </section>
 <section class="security-group" aria-labelledby="sec-data">
 <h2 id="sec-data">Customer information</h2>
 <div class="security-grid">
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M5 4H19C20.6569 4 22 5.34315 22 7V17C22 18.6569 20.6569 20 19 20H5C3.34315 20 2 18.6569 2 17V7C2 5.34315 3.34315 4 5 4ZM2 7L11.2929 11C11.7154 11.2817 12.2846 11.2817 12.7071 11L22 7"/>
-</svg><div class="security-copy"><h3>Relevant records</h3><p>Check only the records that belong to that customer.</p></div></div></article>
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4.5686 16.353 C2.915 14.8839 2 12.9769 2 11 C2 6.5817 6.4772 3 12 3 C17.5228 3 22 6.5817 22 11 C22 15.4183 17.5228 19 12 19 C11.1845 19 10.3721 18.9202 9.5808 18.7624 L5 21 L4.5686 16.353 Z"/>
-</svg><div class="security-copy"><h3>Replies</h3><p>Keep internal decisions out of the customer message.</p></div></div></article>
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 7V13M5.183 5.168C7.83 4.854 9.83 3.532 11.024 2.373C11.537 1.876 12.463 1.876 12.976 2.373C14.17 3.532 16.17 4.854 18.817 5.168C19.467 5.246 20 5.751 20 6.383V12.571C20 14.345 19.711 16.151 18.612 17.573C17.41 19.128 15.503 20.87 12.83 21.852C12.294 22.049 11.706 22.049 11.17 21.852C8.497 20.87 6.59 19.128 5.388 17.573C4.289 16.151 4 14.345 4 12.571V6.383C4 5.751 4.533 5.246 5.183 5.168Z"/>
-  <path d="M13 17C13 17.552 12.552 18 12 18C11.448 18 11 17.552 11 17C11 16.448 11.448 16 12 16C12.552 16 13 16.448 13 17Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" stroke="none"/>
-</svg><div class="security-copy"><h3>Unverified accounts</h3><p>Send it to a teammate when the account can’t be confirmed.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="2.5"/><path d="M8 15a4 4 0 0 1 8 0M8 18h8"/></svg></div><div class="security-copy"><h3>Relevant records</h3><p>Check only the records that belong to that customer.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14a3 3 0 0 0 2-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h2v4l5-4"/><rect x="13" y="15" width="8" height="6" rx="1.5"/><path d="M15 15v-1.5a2 2 0 0 1 4 0V15"/></svg></div><div class="security-copy"><h3>Replies</h3><p>Keep internal decisions out of the customer message.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 3v5.5c0 4.6-3.1 7.6-8 9.7-4.9-2.1-8-5.1-8-9.7V6l8-3Z"/><path d="M10 9a2 2 0 1 1 3.8.8c-.6 1-1.8 1.1-1.8 2.7"/><circle cx="12" cy="16" r=".65" fill="currentColor" stroke="none"/></svg></div><div class="security-copy"><h3>Unverified accounts</h3><p>Send it to a teammate when the account can’t be confirmed.</p></div></div></article>
 </div>
 </section>
 <section class="security-group" aria-labelledby="sec-review">
 <h2 id="sec-review">Review</h2>
 <div class="security-grid">
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 6L12 12L17 12M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2Z"/>
-</svg><div class="security-copy"><h3>Activity</h3><p>See the messages, the work Agentis did, and the outcome.</p></div></div></article>
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M7 4C5.3431 4 4 5.3431 4 7L4 19C4 20.6569 5.3431 22 7 22L17 22C18.6569 22 20 20.6569 20 19L20 7C20 5.3431 18.6569 4 17 4M7 4C7 2.8954 7.8954 2 9 2L15 2C16.1046 2 17 2.8954 17 4L17 5C17 6.1046 16.1046 7 15 7L9 7C7.8954 7 7 6.1046 7 5L7 4ZM9 15L11 17L15 13"/>
-</svg><div class="security-copy"><h3>Approval</h3><p>Set who decides before a sensitive action goes out.</p></div></div></article>
-<article><div class="security-art"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M10 12C10 14.2091 8.2091 16 6 16C3.7909 16 2 14.2091 2 12C2 9.7909 3.7909 8 6 8C8.2091 8 10 9.7909 10 12ZM10 12L22 12M17 12L17 16M21 12L21 16"/>
-</svg><div class="security-copy"><h3>Credentials</h3><p>Keep passwords, keys, and tokens out of the conversation.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h3m-3 4h2"/><circle cx="15.5" cy="15.5" r="3"/><path d="M15.5 14v1.5l1 1"/></svg></div><div class="security-copy"><h3>Activity</h3><p>See the messages, the work Agentis did, and the outcome.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><rect x="8" y="3" width="8" height="4" rx="1.5" fill="#202124"/><path d="m8.5 14 2.5 2.5 4.5-5"/></svg></div><div class="security-copy"><h3>Approval</h3><p>Set who decides before a sensitive action goes out.</p></div></div></article>
+<article><div class="security-art"><div class="security-visual" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 6v5.5c0 4.6-3.1 7.6-8 9.7-4.9-2.1-8-5.1-8-9.7V6l8-3.2Z"/><circle cx="10.3" cy="11" r="2"/><path d="M12.3 11H16v2m-2-2v1.5"/></svg></div><div class="security-copy"><h3>Credentials</h3><p>Keep passwords, keys, and tokens out of the conversation.</p></div></div></article>
 </div>
 </section>
 </div>
