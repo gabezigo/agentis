@@ -55,6 +55,10 @@
 .sc-page .security-banner::before{content:"";position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);width:min(100%,calc(var(--security-banner-height) * 3));background:url("assets/security-banner.svg?v=2") center/auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent)}
 @media(min-width:901px){.sc-page .security-intro h1{grid-template-columns:1fr 20rem 1fr;gap:2.4rem}.sc-page .security-intro h1 .security-title{justify-self:end}.sc-page .security-intro h1 .security-subtitle{justify-self:start}}
 @media(max-width:640px){.sc-page .security-banner{--security-banner-height:clamp(14rem,34vw,20rem)}}
+
+/* Full-bleed touch rails: keep only a small edge inset and show the next card. */
+@media(max-width:64em){.sc-page .security-grid{box-sizing:border-box;width:calc(100% + 2 * var(--ag-content-gutter));margin-inline:calc(-1 * var(--ag-content-gutter));padding-inline:1rem;scroll-padding-inline:1rem;gap:1.2rem}.sc-page .security-grid article{flex:0 0 43%}}
+@media(max-width:640px){.sc-page .security-grid article{flex-basis:82%}}
 </style>
 </head>
 <body class="agentis-marketing sc-page" id="top">
