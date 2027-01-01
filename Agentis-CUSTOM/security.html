@@ -32,14 +32,14 @@
 @media(max-width:64em){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}.security-grid{display:flex;gap:1.2rem;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none}.security-grid::-webkit-scrollbar{display:none}.security-grid article{flex:0 0 calc((100% - 4.8rem)/2);scroll-snap-align:start;scroll-snap-stop:always}}
 @media(max-width:640px){.security-grid article{flex-basis:calc(100% - 4.8rem)}.security-art{padding:2.4rem;grid-template-rows:11rem 1fr;gap:2.5rem}.security-art::before{background-image:url("assets/story-pixel-field-mobile.webp")}}
 
-/* Security banner: supplied Agentis blueprint mark, full-width charcoal surface. */
-.sc-page .security-intro{padding:0!important;background:#202124;overflow:hidden;min-height:clamp(18rem,22vw,28rem);display:grid;align-items:center}
+/* Match the About banner's established dimensions. */
+.sc-page .security-banner{height:clamp(18rem,22vw,28rem);background:#202124 url("assets/security-banner.svg") center/auto 100% no-repeat}
+.sc-page .security-intro{padding:var(--section-gap) 0 0!important;background:var(--ag-paper);display:block;isolation:isolate}
 .sc-page .security-intro::before{display:none}
-.sc-page .security-intro-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(2rem,4vw,6rem)}
-.sc-page .security-intro h1{font-size:var(--ag-heading);line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking)}
-.sc-page .security-intro h1 span{display:block}
-.security-banner-art{display:block;width:100%;max-height:22rem;mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent)}
-@media(max-width:640px){.sc-page .security-intro-inner{grid-template-columns:1fr;gap:1rem;padding:1.6rem 0 2.6rem;text-align:center}.security-banner-art{grid-row:1;max-height:12.5rem}.sc-page .security-intro h1{text-align:center;font-size:var(--ag-heading)}.sc-page .security-intro{min-height:18rem}}
+.sc-page .security-intro-inner{width:min(68rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:68rem;margin-inline:auto}
+.sc-page .security-intro h1{margin:0;color:var(--ag-accent);font-size:var(--ag-heading);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);text-align:left;text-wrap:balance}
+.sc-page .security-intro h1 span{color:var(--ag-muted);display:inline}
+@media(max-width:640px){.sc-page .security-banner{height:clamp(14rem,34vw,20rem)}}
 
 /* Keep the icon at the exact geometric center of the entire textured card. */
 .sc-page .security-art{grid-template-rows:1fr auto 1fr;gap:2.2rem;padding:2.6rem;min-height:27rem}
@@ -68,7 +68,8 @@
   </div>
 </header>
 <main>
-<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1><svg class="security-banner-art" viewBox="0 0 466 257" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="466" height="257" fill="#202124"/><g fill="none" stroke="#f7f8f8" stroke-opacity=".1" stroke-width="1" stroke-dasharray="3 4"><path d="M0 34.4H466M0 80.6H466M0 155.6H466M0 177.2H466M0 221.6H466"/></g><path d="M122.6 268.4 250.4-59.2M343.4 268.4 217.4-59.2" fill="none" stroke="#f7f8f8" stroke-opacity=".14"/><circle cx="233" cy="128" r="93.6" fill="none" stroke="#f7f8f8" stroke-opacity=".1"/><path transform="translate(233 128) scale(.6) translate(-336 -384)" d="M305 228H370L490 540H435L350 305H323L290 430H226Z M208 466H270L245 540H182Z" fill="#f7f8f8" fill-opacity=".04" stroke="#f7f8f8" stroke-opacity=".8" stroke-width="1.6"/><g fill="#202124" stroke="#513BF5"><rect x="211.9" y="31.9" width="5" height="5"/><rect x="250.9" y="31.9" width="5" height="5"/><rect x="322.9" y="219.1" width="5" height="5"/><rect x="289.9" y="219.1" width="5" height="5"/><rect x="164.5" y="153.1" width="5" height="5"/><rect x="138.1" y="219.1" width="5" height="5"/><rect x="175.9" y="219.1" width="5" height="5"/></g></svg></div></div>
+<div class="security-banner" aria-hidden="true"></div>
+<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1></div></div>
 <section class="security-content" aria-labelledby="security-points">
 <div class="security-inner">
 <section class="security-group" aria-labelledby="sec-access">
