@@ -19,14 +19,19 @@
 .sc-page .security-content{background:var(--ag-paper);padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)}
 .security-intro-inner{width:min(68rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:68rem;margin-inline:auto}
 .sc-page .security-intro h1{width:100%;margin:0;font-size:clamp(2.75rem,3.1vw,3.55rem);font-weight:500;line-height:1.22;letter-spacing:-.032em;text-align:left;text-wrap:balance;color:var(--accent-on-dark)}
-.security-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;margin-inline:auto}
+.security-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;margin-inline:auto;display:grid;gap:clamp(4.8rem,6vw,7.2rem)}
+.security-group h2{margin:0 0 1.6rem;color:var(--ag-ink);font-size:clamp(2.2rem,2.4vw,2.8rem);font-weight:500;letter-spacing:-.03em;line-height:1.2}
 .security-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
-.security-grid article{display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;padding:2.4rem}
-.security-grid svg{width:2rem;height:2rem;flex:none;color:var(--ag-accent)}
-.security-grid h2{margin:.8rem 0 0;color:var(--ag-ink);font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
-.security-grid p{margin:.6rem 0 0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading)}
+.security-grid article{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #fff;border-radius:1.6rem;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;overflow:hidden}
+.security-art{position:relative;isolation:isolate;display:grid;place-items:center;height:18.4rem;margin:.6rem .6rem 0;border-radius:1rem;background:#202124;color:#aaa2ff;overflow:hidden}
+.security-art::before{content:"";position:absolute;inset:0;background:url("assets/story-pixel-field.svg") center / cover no-repeat;opacity:.85;mask-image:radial-gradient(ellipse 75% 85% at 50% 50%,#000 15%,#000c 51%,transparent 100%)}
+.security-art svg{position:relative;z-index:1;width:2.8rem;height:2.8rem}
+.security-copy{padding:2.4rem 2.4rem 2.6rem}
+.security-copy h3{margin:0;color:#171719;font-size:2.2rem;font-weight:500;letter-spacing:-.033em;line-height:1.25}
+.security-copy p{margin:.8rem 0 0;color:#45484e;font-size:1.5rem;line-height:1.58}
 @media(max-width:56.25rem){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}}
-@media(max-width:40rem){.security-grid{grid-template-columns:minmax(0,1fr)}.security-grid article{padding:2rem}}
+@media(max-width:40rem){.security-grid{grid-template-columns:minmax(0,1fr)}.security-art{height:16rem}}
+@media(max-width:640px){.security-art::before{background-image:url("assets/story-pixel-field-mobile.webp")}}
 </style>
 </head>
 <body class="agentis-marketing sc-page" id="top">
@@ -52,14 +57,30 @@
 <div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1></div></div>
 <section class="security-content" aria-labelledby="security-points">
 <div class="security-inner">
+<section class="security-group" aria-labelledby="sec-access">
+<h2 id="sec-access">Workspace access</h2>
 <div class="security-grid">
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><h2>Access</h2><p>Give each teammate only the access their work needs. Member, admin, and reviewer stay with the plan you use.</p></article>
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><h2>Customer information</h2><p>Use the customer and account records the request needs. Keep internal decisions out of the reply.</p></article>
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 4-3 7-8 9-5-2-8-5-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg><h2>Human review</h2><p>Sensitive actions stay with a person. If an account can’t be verified, the request goes to a teammate.</p></article>
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg><h2>Activity</h2><p>See the messages, the work Agentis did, and the review outcome on the request.</p></article>
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h2>Credentials</h2><p>Passwords, keys, and tokens stay out of conversations and notes. Integrations use the approved connection.</p></article>
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11h6M9 15h4"/><path d="M6 3h12v18H6z"/></svg><h2>Approval</h2><p>Set who can decide, and what they have to check, before a sensitive action goes out.</p></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="security-copy"><h3>Roles</h3><p>Member, admin, and reviewer stay with the plan you use. Custom roles stay on Custom.</p></div></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="security-copy"><h3>Limited access</h3><p>Give each teammate only the access their work needs. Review and admin stay with the people who decide.</p></div></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="m17 11 2 2 4-4"/></svg></div><div class="security-copy"><h3>Account changes</h3><p>When someone leaves, remove their access and reassign the requests still open.</p></div></article>
 </div>
+</section>
+<section class="security-group" aria-labelledby="sec-data">
+<h2 id="sec-data">Customer information</h2>
+<div class="security-grid">
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></div><div class="security-copy"><h3>Relevant records</h3><p>Check only the customer and account records the request needs, and confirm they belong to that customer.</p></div></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="security-copy"><h3>Replies</h3><p>Share only what belongs in the reply. Keep internal decisions and records out of the message.</p></div></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 4-3 7-8 9-5-2-8-5-8-9V6l8-3Z"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg></div><div class="security-copy"><h3>Unverified accounts</h3><p>If an account can’t be confirmed, send the request to a teammate instead of acting on a guess.</p></div></article>
+</div>
+</section>
+<section class="security-group" aria-labelledby="sec-review">
+<h2 id="sec-review">Review</h2>
+<div class="security-grid">
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div><div class="security-copy"><h3>Activity</h3><p>See the messages, the work Agentis did, the records it used, and the review outcome.</p></div></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11h6M9 15h4"/><path d="M6 3h12v18H6z"/></svg></div><div class="security-copy"><h3>Approval</h3><p>Set who can decide, and what they have to check, before a sensitive action goes out.</p></div></article>
+<article><div class="security-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M8 5l-2 2M16 5l2 2"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg></div><div class="security-copy"><h3>Credentials</h3><p>Passwords, keys, and tokens stay out of conversations and notes. Integrations use the approved connection.</p></div></article>
+</div>
+</section>
 </div>
 </section>
 <section class="agentis-close" aria-labelledby="sc-close">
