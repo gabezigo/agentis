@@ -99,3 +99,27 @@
     background-image: url("agentis-text-texture-mobile.webp");
   }
 }
+
+/* ==========================================================================
+   SHARED MOBILE / TABLET SECTION HEADLINES.
+   Main section headlines are centered through tablet width; desktop retains
+   its editorial alignment. Card, category, FAQ-item and article titles are
+   intentionally excluded. Keep spacing on the existing section tokens.
+   ========================================================================== */
+@media (max-width: 64em) {
+  body.agentis-marketing main h2.section-head,
+  body.agentis-marketing main .ca-headline-strip h2,
+  body.agentis-marketing main .contact-intro h2,
+  body.agentis-marketing main .support-head h2,
+  body.agentis-marketing main .community-head h2,
+  body.agentis-marketing main .integration-head h2,
+  body.agentis-marketing main .integration-intro h2,
+  body.agentis-marketing .agentis-close h2,
+  .ag-page .ag-compare .compare-lead h2,
+  .ag-page .ag-faq .faq-intro h2,
+  .ag-page .ag-close .ag-close-inner h2 {
+    text-align: center !important;
+    margin-inline: auto !important;
+    text-wrap: balance;
+  }
+}
