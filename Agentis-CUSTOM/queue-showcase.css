@@ -9,11 +9,10 @@
 /* Actual light Queue UI on the solid charcoal banner. */
 .q-static .q-banner-art {
   position:absolute;z-index:-1;pointer-events:none;overflow:hidden;
-  top:clamp(20px,2.4vw,32px);bottom:0;left:max(36%,calc((100% - 1100px)/2 + 330px));
-  width:min(64%,760px);
+  top:clamp(40px,4.2vw,60px);bottom:0;left:max(36%,calc((100% - 1100px)/2 + 330px));right:0;
 }
 .q-static .q-banner-art img {
-  display:block;position:absolute;left:0;top:0;width:100%;height:auto;max-width:none;
+  display:block;position:absolute;left:0;top:0;width:calc(100% + 48px);height:auto;max-width:none;
   border:1px solid #fff;border-radius:8px 8px 0 0;
 }
 .q-static .q-banner-inner { text-align:left; }
@@ -101,15 +100,15 @@
 }
 @media(max-width:56.25rem) {
  .agentis-marketing.feature-page .q-static>section.q-feature-banner { height:clamp(14rem,34vw,20rem);padding-bottom:var(--space-md)!important; }
- .q-static .q-banner-art { left:41%;width:59%;top:var(--space-md); }
+ .q-static .q-banner-art { left:41%;right:0;top:calc(var(--space-md) + var(--space-xs)); }
 }
 @media(max-width:640px) {
  .q-static .q-showcase { --q-frame-pad:var(--space-sm); }
  .q-static .q-showcase-list { width:90%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:left top; }
  .q-static .q-showcase-details { width:56%; }
  .q-static .q-capabilities .grid-layout { grid-template-columns:minmax(0,1fr); }
- .q-static .q-banner-art { left:52%;width:65%;top:var(--space-sm); }
- .q-static .q-banner-art img { width:110%; }
+ .q-static .q-banner-art { left:52%;right:0;top:var(--space-md); }
+ .q-static .q-banner-art img { width:max(145%,260px); }
  .q-static .q-card-art { height:235px;margin:var(--space-md) 0 var(--space-md); }
  .q-static .q-art-layered .q-layer-back { width:82%; }
  .q-static .q-art-layered .q-layer-front { width:51%;top:43%; }
