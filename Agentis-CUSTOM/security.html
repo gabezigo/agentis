@@ -40,6 +40,12 @@
 .sc-page .security-intro h1 span{display:block}
 .security-banner-art{display:block;width:100%;max-height:22rem;mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent)}
 @media(max-width:640px){.sc-page .security-intro-inner{grid-template-columns:1fr;gap:1rem;padding:1.6rem 0 2.6rem;text-align:center}.security-banner-art{grid-row:1;max-height:12.5rem}.sc-page .security-intro h1{text-align:center;font-size:var(--ag-heading)}.sc-page .security-intro{min-height:18rem}}
+
+/* Keep the icon at the exact geometric center of the entire textured card. */
+.sc-page .security-art{grid-template-rows:1fr auto 1fr;gap:2.2rem;padding:2.6rem;min-height:27rem}
+.sc-page .security-visual{grid-row:2;align-self:center;justify-self:center;display:grid;place-items:center}
+.sc-page .security-copy{grid-row:3;align-self:end;justify-self:stretch}
+@media(max-width:640px){.sc-page .security-art{padding:2.4rem;gap:2rem;min-height:26rem}}
 </style>
 </head>
 <body class="agentis-marketing sc-page" id="top">
