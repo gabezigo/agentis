@@ -6,18 +6,15 @@
   padding:0 var(--ag-content-gutter) var(--space-lg)!important;
   background:var(--ag-charcoal);
 }
-/* Actual Queue UI, darkened and masked into the solid charcoal banner. */
+/* Actual light Queue UI on the solid charcoal banner. */
 .q-static .q-banner-art {
   position:absolute;z-index:-1;pointer-events:none;overflow:hidden;
   top:clamp(20px,2.4vw,32px);bottom:0;left:max(36%,calc((100% - 1100px)/2 + 330px));
   width:min(64%,760px);
-  mask-image:linear-gradient(90deg,#000 0%,#000 60%,transparent 100%),linear-gradient(180deg,#000 0%,#000 62%,transparent 100%);
-  mask-composite:intersect;
 }
 .q-static .q-banner-art img {
   display:block;position:absolute;left:0;top:0;width:100%;height:auto;max-width:none;
-  filter:invert(.87) hue-rotate(180deg) saturate(.85) contrast(1.08);
-  border:1px solid #999;border-radius:8px 0 0 0;
+  border:1px solid #fff;border-radius:8px 8px 0 0;
 }
 .q-static .q-banner-inner { text-align:left; }
 .q-static .q-banner-kicker {
