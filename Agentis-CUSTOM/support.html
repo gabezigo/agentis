@@ -184,6 +184,14 @@
 @media(max-width:1024px){.support-page .support-wide,.support-page .support-head,.support-page .support-hero-inner,.support-page .support-request .contact-content>.contact-inner{max-width:none}.support-page .support-topic-layout{grid-template-columns:1fr}.support-page .support-tab-list{flex-direction:row;overflow:auto;scrollbar-width:none;padding:.6rem;scroll-snap-type:x mandatory}.support-page .support-tab-list button{flex:none;scroll-snap-align:start}.support-page .support-tab-list button svg:last-child{display:none}.support-page .support-trouble-grid{grid-template-columns:1fr}.support-page .support-trouble-side{max-width:none}.agentis-marketing.ct-page.support-page main>section.support-hero{padding-block:2rem 3rem!important}.support-hero-inner{grid-template-columns:1fr;gap:1rem}.support-orbit{grid-row:1;max-height:12rem;margin-inline:auto}.support-hero-copy{width:100%;max-width:45rem;margin:auto;text-align:center}.support-search-wrap{max-width:none}.support-page .support-hero h1{text-align:center}}
 @media(max-width:640px){.agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:1rem!important}.support-page .support-tab-list{display:none}.support-page .support-request .contact-content>.contact-inner{width:100%;padding:var(--card-padding)}.support-page .support-issue-trigger{padding:1.4rem;font-size:1.6rem}.support-page .support-issue-answer>div{padding:0 1.4rem 1.6rem}}
 @media(prefers-reduced-motion:reduce){.support-page .support-issue,.support-page .support-issue::before,.support-page .support-issue-trigger,.support-page .support-plus,.support-page .support-plus svg,.support-page .support-issue>.support-issue-reveal{transition:none!important}}
+
+/* Balance the resource links between the hero and the topics heading. */
+.agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:calc(var(--section-gap) / 2 + 2.8rem) 0!important;border-bottom:0}
+.agentis-marketing.ct-page.support-page main>section.support-topics{padding-top:calc(var(--section-gap) / 2 + 2.8rem)!important}
+@media(max-width:640px){
+  .agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:calc(var(--section-gap) / 2 + 1rem) 0!important}
+  .agentis-marketing.ct-page.support-page main>section.support-topics{padding-top:calc(var(--section-gap) / 2 + 1rem)!important}
+}
 </style></head>
 <body class="agentis-marketing ct-page support-page" id="top">
 <header class="agentis-site-header" aria-label="Site header">
