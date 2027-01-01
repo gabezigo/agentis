@@ -32,13 +32,16 @@
 @media(max-width:64em){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}.security-grid{display:flex;gap:1.2rem;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none}.security-grid::-webkit-scrollbar{display:none}.security-grid article{flex:0 0 calc((100% - 4.8rem)/2);scroll-snap-align:start;scroll-snap-stop:always}}
 @media(max-width:640px){.security-grid article{flex-basis:calc(100% - 4.8rem)}.security-art{padding:2.4rem;grid-template-rows:11rem 1fr;gap:2.5rem}.security-art::before{background-image:url("assets/story-pixel-field-mobile.webp")}}
 
-/* Match the About banner's established dimensions. */
-.sc-page .security-banner{height:clamp(18rem,22vw,28rem);background:#202124 url("assets/security-banner.svg") center/auto 100% no-repeat}
-.sc-page .security-intro{padding:var(--section-gap) 0 0!important;background:var(--ag-paper);display:block;isolation:isolate}
+/* Exact supplied shield art; headline sits on either side without covering it. */
+.security-hero{position:relative}
+.sc-page .security-banner{height:clamp(18rem,22vw,28rem);background:#202124 url("assets/security-banner.svg?v=2") center/auto 100% no-repeat}
+.sc-page .security-intro{position:absolute;inset:0;padding:0!important;display:grid;align-items:center;background:transparent;isolation:isolate}
 .sc-page .security-intro::before{display:none}
-.sc-page .security-intro-inner{width:min(68rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:68rem;margin-inline:auto}
-.sc-page .security-intro h1{margin:0;color:var(--ag-accent);font-size:var(--ag-heading);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);text-align:left;text-wrap:balance}
-.sc-page .security-intro h1 span{color:var(--ag-muted);display:inline}
+.sc-page .security-intro-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;margin-inline:auto}
+.sc-page .security-intro h1{display:grid;grid-template-columns:1fr minmax(20rem,34%) 1fr;align-items:center;gap:1.5rem;margin:0;font-size:clamp(2.5rem,2.9vw,3.4rem);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);text-wrap:balance;text-align:center}
+.sc-page .security-intro h1 .security-title{grid-column:1;justify-self:center;color:var(--accent-on-dark)}
+.sc-page .security-intro h1 .security-subtitle{grid-column:3;justify-self:center;color:#f1f1f3;max-width:23rem}
+@media(max-width:900px){.sc-page .security-intro{position:relative;inset:auto;padding:var(--page-top-spacing) 0 0!important;background:var(--ag-paper);display:block}.sc-page .security-intro-inner{width:min(68rem,calc(100% - 2 * var(--ag-content-gutter)))}.sc-page .security-intro h1{display:block;font-size:var(--ag-heading);text-align:left}.sc-page .security-intro h1 .security-title{color:var(--ag-accent)}.sc-page .security-intro h1 .security-subtitle{color:var(--ag-muted)}}
 @media(max-width:640px){.sc-page .security-banner{height:clamp(14rem,34vw,20rem)}}
 
 /* Keep the icon at the exact geometric center of the entire textured card. */
@@ -68,8 +71,8 @@
   </div>
 </header>
 <main>
-<div class="security-banner" aria-hidden="true"></div>
-<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1></div></div>
+<div class="security-hero"><div class="security-banner" aria-hidden="true"></div>
+<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points"><span class="security-title">Security.</span> <span class="security-subtitle">Your team stays in control.</span></h1></div></div></div>
 <section class="security-content" aria-labelledby="security-points">
 <div class="security-inner">
 <section class="security-group" aria-labelledby="sec-access">
