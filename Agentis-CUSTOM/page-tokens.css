@@ -76,3 +76,26 @@
   --page-top-spacing: 72px;
  }
 }
+
+/* ==========================================================================
+   REQUIRED FOR EVERY CTA SECTION: EXACT HOMEPAGE TEXTURE.
+   Use .agentis-close (or the existing pricing .ag-close). Do not override
+   the background artwork, opacity, size, mask, or mobile texture locally.
+   ========================================================================== */
+.agentis-marketing .agentis-close::before,
+.ag-page .ag-close::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("agentis-text-texture.svg") center / 108% 119% no-repeat;
+  opacity: .19;
+  mask-image: none;
+}
+@media(max-width:68em){
+  .agentis-marketing .agentis-close::before,
+  .ag-page .ag-close::before {
+    background-image: url("agentis-text-texture-mobile.webp");
+  }
+}
