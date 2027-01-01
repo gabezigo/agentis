@@ -15,7 +15,54 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="page-tokens.css">
 <link rel="stylesheet" href="mobile-nav.css">
-</head>
+<style>
+.ct-page .contact-banner{background:var(--ag-charcoal);color:var(--ag-paper);min-height:clamp(18rem,22vw,28rem);display:grid;align-items:center;position:relative;isolation:isolate;padding:3rem var(--ag-content-gutter);overflow:hidden}
+.ct-page .contact-banner:before{content:"";position:absolute;inset:0;z-index:-1;background:url("agentis-text-texture.svg") center/108% 119% no-repeat;opacity:.19}
+.contact-banner-inner{width:68rem;max-width:100%;margin:auto;text-align:left}
+.ct-page .contact-banner h1,.ct-page .contact-intro h2{font-size:var(--ag-heading);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);margin:0;text-wrap:balance;color:var(--ag-paper)}
+.ct-page .contact-banner h1 span{color:var(--ag-accent-dark)}
+.ct-page .contact-banner p{font-size:var(--ag-body);line-height:var(--ag-body-leading);color:var(--ag-paper);margin:1.4rem 0 0;max-width:54rem;text-wrap:balance}
+.ct-page .contact-content{background:var(--ag-paper);padding:var(--section-gap) var(--ag-content-gutter)}
+.contact-inner{max-width:88rem;margin:auto;text-align:left}
+.contact-intro{max-width:68rem;margin:0 0 3.6rem}
+.ct-page .contact-intro h2{font-size:var(--ag-section-heading);color:var(--ag-muted)}
+.ct-page .contact-intro h2 span{color:var(--ag-accent)}
+.ct-page .contact-intro p{margin:1.2rem 0 0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading);text-wrap:balance}
+.contact-form{margin:0;width:100%;min-width:0}
+.contact-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-bottom:2.4rem}
+.contact-fields label,.contact-message-label{display:block;color:var(--ag-muted);font-size:var(--ag-label);font-weight:500}
+.contact-optional{font-weight:400;color:#777}
+.ct-page .contact-fields input{display:block;box-sizing:border-box;min-width:0;width:100%;margin-top:.65rem;padding:1.2rem 1.3rem;background:#f9f9fa;border:1px solid #e1e2e5;border-radius:8px;color:var(--ag-ink);font:400 var(--ag-body)/1.4 var(--ag-font);box-shadow:0 1px 2px #20212407}
+.contact-fields input::placeholder,.contact-composer textarea::placeholder{color:#85868b}
+.contact-composer{margin-top:.65rem;background:#fff;border:1px solid #dedfe3;border-radius:10px;padding:1.4rem;box-shadow:0 2px 5px #20212408}
+.ct-page .contact-composer textarea{display:block;width:100%;box-sizing:border-box;min-height:15rem;resize:vertical;padding:.5rem .3rem;border:0;background:transparent;color:var(--ag-ink);font:400 var(--ag-body)/1.6 var(--ag-font);outline:none}
+.contact-composer:focus-within,.contact-fields input:focus-visible{border-color:var(--ag-accent);outline:1px solid var(--ag-accent);outline-offset:0}
+.contact-composer-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1rem}
+.contact-topic{position:relative;min-width:0}
+.contact-topic-trigger,.contact-topic-menu button,.contact-submit{font:500 var(--ag-label)/1.35 var(--ag-font);cursor:pointer;display:flex;align-items:center;gap:.7rem;color:var(--ag-muted);border:0;background:none}
+.contact-topic-trigger{padding:.65rem .8rem;background:#f3f3f5;border:1px solid #e6e6e9;border-radius:6px;white-space:nowrap}
+.contact-topic-trigger svg:last-child{width:14px;height:14px}
+.contact-topic-menu{position:absolute;z-index:5;bottom:calc(100% + 8px);left:0;min-width:21rem;padding:5px;background:#fff;border:1px solid #dedfe3;border-radius:9px;box-shadow:0 8px 28px #20212416}
+.contact-topic-menu[hidden]{display:none}
+.contact-topic-menu button{width:100%;text-align:left;padding:.9rem;border-radius:5px;white-space:nowrap}
+.contact-topic-menu button:hover,.contact-topic-menu button[aria-checked=true]{background:#eeedf0;color:var(--ag-ink)}
+.contact-check{margin-left:auto;visibility:hidden;color:var(--ag-accent)}
+.contact-topic-menu button[aria-checked=true] .contact-check{visibility:visible}
+.contact-submit{padding:0;white-space:nowrap;color:var(--ag-ink)}
+.contact-send-icon{display:grid;place-items:center;width:3.6rem;height:3.6rem;border-radius:50%;background:var(--ag-charcoal);color:white}
+.contact-submit:hover .contact-send-icon{background:var(--ag-accent)}
+.contact-response{margin-top:1rem;color:var(--ag-muted);font-size:var(--ag-body)}
+.contact-resources{margin-top:var(--section-gap);border-top:1px solid var(--ag-border);padding-top:3.6rem}
+.contact-resources h2{font-weight:500;font-size:clamp(2rem,2.2vw,2.6rem);letter-spacing:-.025em;color:var(--ag-muted);margin:0 0 2.6rem}
+.contact-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem}
+.contact-resource-grid a{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;text-decoration:none;color:var(--ag-muted);border-top:1px solid var(--ag-border);padding-top:1.6rem}
+.contact-resource-grid strong{font-size:1.7rem;color:var(--ag-ink);font-weight:500}
+.contact-resource-grid p{font-size:var(--ag-body);line-height:var(--ag-body-leading);margin:.7rem 0 0;text-wrap:balance}
+.contact-resource-grid svg{flex:none;margin-top:.3rem}
+.contact-resource-grid a:hover strong,.contact-resource-grid a:hover svg{color:var(--ag-accent)}
+@media(max-width:68em){.ct-page .contact-banner:before{background-image:url("agentis-text-texture-mobile.webp")}}
+@media(max-width:640px){.ct-page .contact-banner{min-height:18rem}.contact-fields{grid-template-columns:1fr;gap:1.3rem}.contact-intro{margin-bottom:2.8rem}.contact-resource-grid{grid-template-columns:1fr;gap:1.6rem}.contact-resource-grid a{padding-top:1.4rem}.contact-resources{padding-top:2.8rem}.contact-submit>span:first-child{display:none}.contact-composer textarea{min-height:13rem}.contact-topic-menu{min-width:19rem;max-width:calc(100vw - 64px)}}
+</style></head>
 <body class="agentis-marketing ct-page" id="top">
 <header class="agentis-site-header" aria-label="Site header">
   <div class="site-header-inner">
@@ -36,45 +83,17 @@
   </div>
 </header>
 <main>
-  <section class="agentis-section ct-contact" id="contact">
-    <div class="agentis-container">
-      <div class="ct-col">
-<h1 class="section-head">Talk with the team.</h1>
-<form class="ct-window">
-<fieldset class="ct-side"><legend>Route to</legend>
-<label id="sales"><input type="radio" name="topic" value="Sales" checked><span>Sales</span></label>
-<label id="support"><input type="radio" name="topic" value="Product support"><span>Product support</span></label>
-<label id="agent"><input type="radio" name="topic" value="AI agent"><span>AI agent</span></label>
-<label id="integrations"><input type="radio" name="topic" value="Integrations"><span>Integrations</span></label>
-<label id="security"><input type="radio" name="topic" value="Security"><span>Security</span></label>
-<label id="partnerships"><input type="radio" name="topic" value="Partnerships"><span>Partnerships</span></label>
-</fieldset>
-<div class="ct-ticket">
-<div class="ct-bar"><img src="assets/agentis-favicon.webp" alt="" width="16" height="16"><strong>Agentis</strong><span>New ticket</span></div>
-<div class="ct-fields">
-<label>From<input name="name" autocomplete="name" placeholder="Your name"></label>
-<label>Email<input name="email" type="email" autocomplete="email" placeholder="you@company.com"></label>
-<label>Company<input name="company" autocomplete="organization" placeholder="Company"></label>
-</div>
-<div class="ct-composer"><textarea name="message" aria-label="Message" placeholder="The queue, the customer, or the question."></textarea>
-<button class="ct-send" type="button" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
-</div>
+<section class="contact-banner"><div class="contact-banner-inner"><h1><span>Contact Agentis.</span> Let's talk.</h1><p>Questions about Agentis, your setup or how we can work together? Get in touch with the team.</p></div></section>
+<section class="contact-content" id="contact"><div class="contact-inner">
+<div class="contact-intro"><h2><span>Get in touch.</span> Tell us what you need.</h2><p>From getting started to tackling a technical issue, we'll help you find the right answers.</p></div>
+<form class="contact-form">
+<div class="contact-fields"><label>Your name<input name="name" autocomplete="name" placeholder="Full name" required></label><label>Work email<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label><label>Company <span class="contact-optional">(optional)</span><input name="company" autocomplete="organization" placeholder="Company name"></label></div>
+<label class="contact-message-label" for="contact-message">Message</label>
+<div class="contact-composer"><textarea id="contact-message" name="message" required placeholder="Tell us about your team and what you want to improve."></textarea><div class="contact-composer-bar"><div class="contact-topic"><input type="hidden" name="topic" value="Sales"><button type="button" class="contact-topic-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="contact-topic-menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v11H9l-5 4V6Z"/><path d="M8 10h8m-8 3h5"/></svg><span>Sales</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="contact-topic-menu" id="contact-topic-menu" role="menu" hidden><button type="button" role="menuitemradio" aria-checked="true" data-topic="Sales" data-prompt="Tell us about your team and what you want to improve."><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v11H9l-5 4V6Z"/><path d="M8 10h8m-8 3h5"/></svg><span>Sales</span><span class="contact-check"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></button><button type="button" role="menuitemradio" aria-checked="false" data-topic="Product support" data-prompt="Tell us what happened and where you need help."><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 12v5h4v-5H4Zm12 0v5h4v-5h-4Zm4 5c0 3-3 4-6 4"/></svg><span>Product support</span><span class="contact-check"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></button><button type="button" role="menuitemradio" aria-checked="false" data-topic="AI agent" data-prompt="Tell us what you want your AI agent to handle."><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 19 7-14 7 14M8 13h8"/></svg><span>AI agent</span><span class="contact-check"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></button><button type="button" role="menuitemradio" aria-checked="false" data-topic="Integrations" data-prompt="Which tools would you like to connect?"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M10 6h4a4 4 0 0 1 4 4v4M6 10v4a4 4 0 0 0 4 4h4"/></svg><span>Integrations</span><span class="contact-check"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></button><button type="button" role="menuitemradio" aria-checked="false" data-topic="Security" data-prompt="Tell us about your security requirements."><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 4-3 7-8 9-5-2-8-5-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Security</span><span class="contact-check"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></button><button type="button" role="menuitemradio" aria-checked="false" data-topic="Partnerships" data-prompt="Tell us what you have in mind."><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15l6-6m-8 4-2 2a4 4 0 0 0 6 6l3-3m3-7 2-2a4 4 0 0 0-6-6l-3 3"/></svg><span>Partnerships</span><span class="contact-check"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span></button></div></div><button type="submit" class="contact-submit" aria-label="Send message"><span>Send message</span><span class="contact-send-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></span></button></div></div>
+<p class="contact-response" role="status" hidden></p>
 </form>
-<nav class="ct-links" aria-label="Also on this site">
-            <a href="status.html"><span class="ct-link-copy"><strong>System status</strong><span>Queue, inbox, chat, email, calls, and the agent.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-            <a href="customers.html"><span class="ct-link-copy"><strong>Customers</strong><span>Nodal, ReFrame, and Looper.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-            <a href="pricing.html"><span class="ct-link-copy"><strong>Pricing</strong><span>Plans for the team you have.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-          </nav>
-</div>
-    </div>
-  </section>
-  <section class="agentis-close" aria-labelledby="ct-close">
-    <div class="agentis-container">
-      <h2 id="ct-close">Start resolving requests<span> faster with Agentis.</span></h2>
-      <a class="close-cta-btn" href="pricing.html"><span class="close-cta-label">Choose a plan</span><svg class="close-cta-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6L15 12L9 18"/></svg></a>
-    </div>
-  </section>
-</main>
+<nav class="contact-resources" aria-label="Resources"><h2>Find answers on your own.</h2><div class="contact-resource-grid"><a href="docs.html"><div><strong>Documentation</strong><p>Find guides for every part of Agentis.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="status.html"><div><strong>System status</strong><p>Check the availability of our services.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="pricing.html"><div><strong>Plans and pricing</strong><p>Compare plans and what's included.</p></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></nav>
+</div></section></main>
 <footer class="footer agentis-footer">
   <div class="container">
     <div class="agentis-footer-grid">
@@ -89,5 +108,5 @@
 <template id="agentis-login-preview"><h2 id="card-dialog-title">Log in</h2><p class="dialog-intro">Account login is not connected in this preview.</p></template>
 <script src="site.js"></script>
 <script src="mobile-nav.js"></script>
-</body>
+<script>(()=>{const form=document.querySelector('.contact-form'),trigger=form.querySelector('.contact-topic-trigger'),menu=form.querySelector('.contact-topic-menu'),field=form.querySelector('#contact-message');function toggle(open){menu.hidden=!open;trigger.setAttribute('aria-expanded',String(open));}trigger.addEventListener('click',()=>toggle(menu.hidden));menu.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;form.elements.topic.value=b.dataset.topic;field.placeholder=b.dataset.prompt;trigger.querySelector('span').textContent=b.dataset.topic;trigger.querySelector('svg').replaceWith(b.querySelector('svg').cloneNode(true));menu.querySelectorAll('button').forEach(x=>x.setAttribute('aria-checked',String(x===b)));toggle(false);trigger.focus()});document.addEventListener('click',e=>{if(!e.target.closest('.contact-topic'))toggle(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){toggle(false);trigger.focus()}});form.addEventListener('submit',e=>{e.preventDefault();const status=form.querySelector('.contact-response');status.hidden=false;status.textContent='Your message has not been sent. Message delivery is not connected.';});})();</script></body>
 </html>
