@@ -49,6 +49,12 @@
 .sc-page .security-visual{grid-row:2;align-self:center;justify-self:center;display:grid;place-items:center}
 .sc-page .security-copy{grid-row:3;align-self:end;justify-self:stretch}
 @media(max-width:640px){.sc-page .security-art{padding:2.4rem;gap:2rem;min-height:26rem}}
+
+/* Continue the shield's original eight-unit dot pattern to both edges. */
+.sc-page .security-banner{--security-banner-height:clamp(18rem,22vw,28rem);height:var(--security-banner-height);position:relative;overflow:hidden;background:#202124 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect x='3.1' y='3.1' width='1.8' height='1.8' fill='%23fff' fill-opacity='.11'/%3E%3C/svg%3E") center / calc(var(--security-banner-height) * .016) calc(var(--security-banner-height) * .016) repeat}
+.sc-page .security-banner::before{content:"";position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);width:min(100%,calc(var(--security-banner-height) * 3));background:url("assets/security-banner.svg?v=2") center/auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent)}
+@media(min-width:901px){.sc-page .security-intro h1{grid-template-columns:1fr 20rem 1fr;gap:2.4rem}.sc-page .security-intro h1 .security-title{justify-self:end}.sc-page .security-intro h1 .security-subtitle{justify-self:start}}
+@media(max-width:640px){.sc-page .security-banner{--security-banner-height:clamp(14rem,34vw,20rem)}}
 </style>
 </head>
 <body class="agentis-marketing sc-page" id="top">
