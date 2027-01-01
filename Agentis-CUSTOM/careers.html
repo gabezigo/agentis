@@ -348,6 +348,28 @@
  .ca-page .ca-step>div{grid-column:2}
  .ca-page .ca-step h3{font-size:2rem}
 }
+
+/* Balanced marketing copy and clean interview connectors. */
+.ca-page main p,.ca-page main .ca-benefit-list dd{text-wrap:balance!important}
+.ca-page .ca-steps{border-top:0}
+.ca-page .ca-step,.ca-page .ca-step+.ca-step{border-left:0;position:relative}
+.ca-page .ca-step:not(:last-child)::before{content:"";display:block;position:absolute;top:3.45rem;left:5rem;right:0;height:0;border:0;border-top:1px solid var(--ag-border);background:none;z-index:0}
+.ca-page .ca-step:first-child::before{left:3rem}
+@media(max-width:900px){
+ .ca-page .ca-step:nth-child(2)::before{display:none}
+ .ca-page .ca-step:nth-child(3)::before{left:3rem}
+}
+@media(max-width:640px){
+ /* Keep the original artwork visible in a dedicated row, never behind the copy. */
+ .ca-page .ab-banner.ca-intro{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:.8rem;padding:0 var(--ag-content-gutter) 2.4rem;min-height:0;height:auto}
+ .ca-page .ab-banner.ca-intro::before{position:relative;inset:auto;grid-row:1;grid-column:1;transform:none;width:calc(100% + var(--ag-content-gutter)*2);height:clamp(10rem,32vw,14rem);aspect-ratio:auto;background-size:auto 145%;opacity:1;z-index:0;mask-image:linear-gradient(to bottom,black 0%,black 65%,transparent 100%),linear-gradient(to right,transparent,black 16%,black 84%,transparent);mask-composite:intersect}
+ .ca-page .ab-banner .ca-intro-heading{grid-row:2;grid-column:1;text-align:center;max-width:100%}
+ .ca-page .ab-banner .ca-intro-heading h1{text-wrap:balance}
+ .ca-page .ab-banner .ca-copy{display:none}
+ .ca-page .ab-banner .hero-connect{margin-top:1.6rem}
+ .ca-page .ca-step,.ca-page .ca-step+.ca-step{border:0}
+ .ca-page .ca-step:not(:last-child)::before,.ca-page .ca-step:nth-child(2)::before{display:block;left:.75rem;right:auto;top:4.3rem;bottom:-1.1rem;width:0;height:auto;border:0;border-left:1px solid var(--ag-border)}
+}
 </style>
 </head>
 <body class="agentis-marketing ab-page ca-page" id="top">
