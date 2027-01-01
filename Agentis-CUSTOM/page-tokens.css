@@ -122,4 +122,31 @@
     margin-inline: auto !important;
     text-wrap: balance;
   }
+
+  /* Use the existing stacked layouts at tablet width, so headings are
+     centered in the page rather than inside a narrow split column. */
+  body.agentis-marketing.ab-page .ab-why-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--section-inner-gap);
+  }
+  body.agentis-marketing.ca-page .ca-culture {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "artwork" "copy" "values";
+    row-gap: var(--section-inner-gap);
+  }
+  body.agentis-marketing .agentis-close > .agentis-container {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center;
+    text-align: center;
+  }
+  .ag-page .ag-faq {
+    grid-template-columns: minmax(0, calc(var(--spacing) * 108));
+    justify-content: center;
+  }
+  .ag-page .ag-close .ag-close-inner {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+  }
 }
