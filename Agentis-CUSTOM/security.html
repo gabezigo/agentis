@@ -20,15 +20,11 @@
 .security-intro-inner{width:min(68rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:68rem;margin-inline:auto}
 .sc-page .security-intro h1{width:100%;margin:0;font-size:clamp(2.75rem,3.1vw,3.55rem);font-weight:500;line-height:1.22;letter-spacing:-.032em;text-align:left;text-wrap:balance;color:var(--accent-on-dark)}
 .security-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;margin-inline:auto}
-.security-flow{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem;margin:0 0 3.2rem;color:var(--ag-muted);font-size:var(--ag-label);font-weight:500}
-.security-flow b{color:var(--ag-ink);font-weight:500}
 .security-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
-.security-grid article{background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;padding:2.4rem}
-.security-grid svg{width:2rem;height:2rem;color:var(--ag-accent)}
-.security-grid h2{margin:1.4rem 0 .7rem;color:var(--ag-ink);font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
-.security-grid p{margin:0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading)}
-.security-flow b{margin-left:1.6rem}
-.security-flow b+b::before{content:"·";margin-right:1.6rem;color:var(--ag-muted);font-weight:400}
+.security-grid article{display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;padding:2.4rem}
+.security-grid svg{width:2rem;height:2rem;flex:none;color:var(--ag-accent)}
+.security-grid h2{margin:.8rem 0 0;color:var(--ag-ink);font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
+.security-grid p{margin:.6rem 0 0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading)}
 @media(max-width:56.25rem){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}}
 @media(max-width:40rem){.security-grid{grid-template-columns:minmax(0,1fr)}.security-grid article{padding:2rem}}
 </style>
@@ -53,10 +49,9 @@
   </div>
 </header>
 <main>
-<div class="security-intro"><div class="security-intro-inner"><h1>Security.<span> Your team stays in control.</span></h1></div></div>
+<div class="security-intro"><div class="security-intro-inner"><h1 id="security-points">Security.<span> Your team stays in control.</span></h1></div></div>
 <section class="security-content" aria-labelledby="security-points">
 <div class="security-inner">
-<p class="security-flow" id="security-points">Review before a reply <b>Request</b> <b>Context</b> <b>Review</b> <b>Reply</b></p>
 <div class="security-grid">
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><h2>Access</h2><p>Give each teammate only the access their work needs. Member, admin, and reviewer stay with the plan you use.</p></article>
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><h2>Customer information</h2><p>Use the customer and account records the request needs. Keep internal decisions out of the reply.</p></article>
