@@ -151,7 +151,7 @@
 .agentis-marketing.ct-page.support-page main>section.support-request{padding-block:var(--section-gap)!important}
 .agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:2.8rem!important}
 .agentis-marketing.ct-page.support-page main>section.support-band{padding-block:var(--cta-section-padding)!important}
-.support-page .support-topic-layout{margin-top:clamp(40px,5vw,64px);gap:var(--section-inner-gap)}
+.support-page .support-topic-layout{margin-top:max(var(--ag-heading-gap),var(--section-inner-gap));gap:var(--section-inner-gap)}
 .support-page .support-trouble-grid{gap:var(--section-inner-gap)}
 /* Match the site's centered 68rem heading container, left aligned in both bands. */
 .support-page .support-band .support-head{width:100%;max-width:44rem;margin-inline:auto;text-align:left}
@@ -186,11 +186,11 @@
 @media(prefers-reduced-motion:reduce){.support-page .support-issue,.support-page .support-issue::before,.support-page .support-issue-trigger,.support-page .support-plus,.support-page .support-plus svg,.support-page .support-issue>.support-issue-reveal{transition:none!important}}
 
 /* Balance the resource links between the hero and the topics heading. */
-.agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:calc(var(--section-gap) / 2 + 2.8rem) 0!important;border-bottom:0}
-.agentis-marketing.ct-page.support-page main>section.support-topics{padding-top:calc(var(--section-gap) / 2 + 2.8rem)!important}
+.agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:calc(var(--section-gap) / 2 + var(--space-md)) 0!important;border-bottom:0}
+.agentis-marketing.ct-page.support-page main>section.support-topics{padding-top:calc(var(--section-gap) / 2 + var(--space-md))!important}
 @media(max-width:640px){
-  .agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:calc(var(--section-gap) / 2 + 1rem) 0!important}
-  .agentis-marketing.ct-page.support-page main>section.support-topics{padding-top:calc(var(--section-gap) / 2 + 1rem)!important}
+  .agentis-marketing.ct-page.support-page main>section.support-shortcuts{padding-block:calc(var(--section-gap) / 2 + var(--space-xs)) 0!important}
+  .agentis-marketing.ct-page.support-page main>section.support-topics{padding-top:calc(var(--section-gap) / 2 + var(--space-xs))!important}
 }
 
 /* Resource bar uses the same surface and radius as the topic selector. */
