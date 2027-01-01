@@ -16,16 +16,10 @@
 <link rel="stylesheet" href="page-tokens.css">
 <link rel="stylesheet" href="mobile-nav.css">
 <style>
-.ct-page .contact-banner{background:var(--ag-charcoal);color:var(--ag-paper);min-height:clamp(18rem,22vw,28rem);display:grid;align-items:center;position:relative;isolation:isolate;padding:3rem var(--ag-content-gutter);overflow:hidden}
-.ct-page .contact-banner:before{content:"";position:absolute;inset:0;z-index:-1;background:url("agentis-text-texture.svg") center/108% 119% no-repeat;opacity:.19}
-.contact-banner-inner{width:68rem;max-width:100%;margin:auto;text-align:left}
-.ct-page .contact-banner h1,.ct-page .contact-intro h2{font-size:var(--ag-heading);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);margin:0;text-wrap:balance;color:var(--ag-paper)}
-.ct-page .contact-banner h1 span{color:var(--ag-accent-dark)}
-.ct-page .contact-banner p{font-size:var(--ag-body);line-height:var(--ag-body-leading);color:var(--ag-paper);margin:1.4rem 0 0;max-width:54rem;text-wrap:balance}
 .ct-page .contact-content{background:var(--ag-paper);padding:var(--section-gap) var(--ag-content-gutter)}
 .contact-inner{max-width:88rem;margin:auto;text-align:left}
 .contact-intro{max-width:68rem;margin:0 0 3.6rem}
-.ct-page .contact-intro h2{font-size:var(--ag-section-heading);color:var(--ag-muted)}
+.ct-page .contact-intro h2{font-size:var(--ag-section-heading);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);margin:0;text-wrap:balance;color:var(--ag-muted)}
 .ct-page .contact-intro h2 span{color:var(--ag-accent)}
 .ct-page .contact-intro p{margin:1.2rem 0 0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading);text-wrap:balance}
 .contact-form{margin:0;width:100%;min-width:0}
@@ -61,8 +55,7 @@
 .contact-resource-grid p{font-size:var(--ag-body);line-height:var(--ag-body-leading);margin:.7rem 0 0;text-wrap:balance}
 .contact-resource-grid svg{flex:none;margin-top:.3rem}
 .contact-resource-grid a:hover strong,.contact-resource-grid a:hover svg{color:var(--ag-accent-dark)}
-@media(max-width:68em){.ct-page .contact-banner:before{background-image:url("agentis-text-texture-mobile.webp")}}
-@media(max-width:640px){.ct-page .contact-banner{min-height:18rem}.contact-fields{grid-template-columns:1fr;gap:1.3rem}.contact-intro{margin-bottom:2.8rem}.contact-resource-grid{grid-template-columns:1fr;gap:1.6rem}.contact-resource-grid a{padding-top:1.4rem}.contact-submit>span:first-child{display:none}.contact-topic-menu{min-width:19rem;max-width:calc(100vw - 64px)}}
+@media(max-width:640px){.contact-fields{grid-template-columns:1fr;gap:1.3rem}.contact-intro{margin-bottom:2.8rem}.contact-resource-grid{grid-template-columns:1fr;gap:1.6rem}.contact-resource-grid a{padding-top:1.4rem}.contact-submit>span:first-child{display:none}.contact-topic-menu{min-width:19rem;max-width:calc(100vw - 64px)}}
 </style></head>
 <body class="agentis-marketing ct-page" id="top">
 <header class="agentis-site-header" aria-label="Site header">
@@ -84,7 +77,6 @@
   </div>
 </header>
 <main>
-<section class="contact-banner"><div class="contact-banner-inner"><h1><span>Contact Agentis.</span> Let's talk.</h1><p>Questions about Agentis, your setup or how we can work together? Get in touch with the team.</p></div></section>
 <section class="contact-content" id="contact"><div class="contact-inner">
 <div class="contact-intro"><h2><span>Get in touch.</span> Tell us what you need.</h2></div>
 <form class="contact-form">
