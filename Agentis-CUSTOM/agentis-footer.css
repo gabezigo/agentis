@@ -1,40 +1,39 @@
-/* ======================================================================
-   AGENTIS SHARED FOOTER — use on every public page.
-   Navigation index, shared frame and header-style brand rail.
-   ====================================================================== */
+/* Shared Agentis footer. One layout for every public page. */
 body .ag-site-footer{
-  display:block;position:relative;box-sizing:border-box;
+  display:block;box-sizing:border-box;overflow:hidden;margin:0;
+  padding:var(--section-inner-gap) var(--ag-content-gutter) var(--space-md);
   background:var(--ag-paper);background-image:none;color:var(--ag-muted);
-  margin:0;padding:0;border:0;border-top:1px solid #e7e7e7;
-  font-family:var(--ag-font);text-align:left;overflow:hidden;
+  border:0;border-top:1px solid #e7e7e7;
+  font-family:var(--ag-font);text-align:left;
 }
 body.agentis-marketing .ag-site-footer{margin-inline:var(--ag-frame-inset);border-radius:0 0 var(--ag-frame-radius) var(--ag-frame-radius)}
 .ag-site-footer *{box-sizing:border-box}
-.ag-site-footer-index{padding:var(--section-inner-gap) var(--ag-content-gutter)}
-.ag-site-footer-index-inner,.ag-site-footer-bar-inner{width:100%;max-width:880px;margin-inline:auto}
-.ag-site-footer-nav{display:grid;grid-template-columns:minmax(100px,.8fr) minmax(0,3.2fr);align-items:center;gap:var(--space-md);padding:var(--space-md) 0;border-bottom:1px solid #e7e7e7}
-.ag-site-footer-nav:first-child{border-top:1px solid #e7e7e7}
-.ag-site-footer .ag-site-footer-nav h2{padding:0;margin:0;color:var(--ag-accent);font:500 var(--ag-body)/var(--ag-body-leading) var(--ag-font);letter-spacing:0;text-align:left}
-.ag-site-footer-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-sm);align-items:center}
-.ag-site-footer .ag-site-footer-links a{color:var(--ag-muted);text-decoration:none;font:400 var(--ag-label)/var(--ag-body-leading) var(--ag-font);transition:color .18s}
-.ag-site-footer .ag-site-footer-links a:hover,.ag-site-footer .ag-site-footer-links a[aria-current=page]{color:var(--ag-accent)}
+.ag-site-footer-inner{width:100%;max-width:880px;margin-inline:auto}
+.ag-site-footer-main{display:grid;grid-template-columns:minmax(150px,1.25fr) repeat(4,minmax(0,1fr));gap:var(--space-lg);align-items:start}
+.ag-site-footer-brand{display:inline-flex;align-items:center;gap:var(--space-xs);width:fit-content;font:500 20px/1.2 var(--ag-font);letter-spacing:-.035em;color:var(--ag-ink);text-decoration:none}
+.ag-site-footer-brand svg{width:25px;height:25px;display:block;flex:none;fill:currentColor}
+.ag-site-footer-brand .ag-site-footer-accent{fill:currentColor}
+.ag-site-footer-brand-area p{margin:var(--space-sm) 0 0;max-width:22ch;color:var(--ag-muted);font-size:var(--ag-label);line-height:var(--ag-body-leading);text-wrap:balance}
+.ag-site-footer-nav{display:grid;align-content:start;gap:var(--space-xs);min-width:0}
+.ag-site-footer .ag-site-footer-nav h2{margin:0 0 var(--space-xs);padding:0;color:var(--ag-ink);font:500 var(--ag-body)/1.4 var(--ag-font);letter-spacing:-.01em;text-align:left}
+.ag-site-footer-links{display:grid;align-content:start;gap:var(--space-xs)}
+.ag-site-footer .ag-site-footer-links a,.ag-site-footer-status{width:fit-content;color:var(--ag-muted);text-decoration:none;font:400 var(--ag-label)/var(--ag-body-leading) var(--ag-font);transition:color .18s}
+.ag-site-footer .ag-site-footer-links a:hover,.ag-site-footer .ag-site-footer-links a[aria-current=page],.ag-site-footer-status:hover,.ag-site-footer-status[aria-current=page]{color:var(--ag-accent)}
 .ag-site-footer a:focus-visible{outline:2px solid var(--ag-accent);outline-offset:4px;border-radius:2px}
-.ag-site-footer-bar{background:var(--ag-charcoal);color:#f1f1f3;padding:var(--space-md) var(--ag-content-gutter)}
-.ag-site-footer-bar-inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:var(--space-sm)}
-.ag-site-footer-brand{grid-column:2;display:inline-flex;align-items:center;gap:var(--space-xs);color:#f1f1f3;text-decoration:none;font:500 21px/1.2 var(--ag-font);letter-spacing:-.035em;justify-self:center}
-.ag-site-footer-brand svg{display:block;width:26px;height:26px;flex:none;fill:currentColor}
-.ag-site-footer-brand .ag-site-footer-accent{fill:var(--ag-accent-dark)}
-.ag-site-footer-copyright{grid-column:1;grid-row:1;color:#c1c1c5;font:400 12px/1.45 var(--ag-font)}
-@media(max-width:1024px){.ag-site-footer-index-inner,.ag-site-footer-bar-inner{max-width:none}}
+.ag-site-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:var(--space-sm);margin-top:var(--section-inner-gap);padding-top:var(--space-sm);border-top:1px solid #e7e7e7}
+.ag-site-footer-copyright{font:400 13px/1.45 var(--ag-font);color:var(--ag-muted)}
+.ag-site-footer-status{display:inline-flex;align-items:center;gap:var(--space-xs)}
+.ag-site-footer-status svg{width:15px;height:15px;flex:none}
+@media(max-width:1024px){
+ .ag-site-footer-inner{max-width:none}
+ .ag-site-footer-main{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--section-inner-gap)}
+ .ag-site-footer-brand-area{grid-column:1/-1}
+ .ag-site-footer-brand-area p{max-width:none;margin-top:var(--space-xs)}
+}
 @media(max-width:640px){
- .ag-site-footer-index{padding:var(--section-inner-gap) var(--ag-content-gutter)}
- .ag-site-footer-nav{grid-template-columns:minmax(64px,.8fr) minmax(0,2.2fr);gap:var(--space-xs);align-items:start;padding:var(--space-sm) 0}
- .ag-site-footer-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-xs)}
- .ag-site-footer .ag-site-footer-links a{font-size:13px;overflow-wrap:anywhere}
- .ag-site-footer-bar-inner{display:flex;flex-direction:column;align-items:center;gap:var(--space-xs)}
+ .ag-site-footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--section-inner-gap)}
+ .ag-site-footer-nav{gap:var(--space-xxs)}
+ .ag-site-footer-links{gap:var(--space-xs)}
 }
-@media(max-width:62em){
- body.ag-mobile-ready .ag-site-footer{padding-bottom:0!important}
- body.ag-mobile-ready .ag-site-footer-bar{padding-bottom:calc(var(--mobile-nav-height) + var(--mobile-nav-inset)*2 + var(--mobile-nav-safe) + var(--space-md,24px))}
-}
+@media(max-width:62em){body.ag-mobile-ready .ag-site-footer{padding-bottom:calc(var(--mobile-nav-height) + var(--mobile-nav-inset)*2 + var(--mobile-nav-safe) + var(--space-md,24px))!important}}
 @media(prefers-reduced-motion:reduce){.ag-site-footer a{transition:none!important}}
