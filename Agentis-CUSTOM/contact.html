@@ -16,11 +16,10 @@
 <link rel="stylesheet" href="page-tokens.css">
 <link rel="stylesheet" href="mobile-nav.css">
 <style>
-.ct-page .contact-content{background:var(--ag-paper);padding:var(--section-gap) var(--ag-content-gutter)}
-.contact-inner{max-width:88rem;margin:auto;text-align:left}
-.contact-intro{max-width:68rem;margin:0 0 3.6rem}
-.ct-page .contact-intro h2{font-size:var(--ag-section-heading);font-weight:500;line-height:var(--ag-heading-leading);letter-spacing:var(--ag-heading-tracking);margin:0;text-wrap:balance;color:var(--ag-muted)}
-.ct-page .contact-intro h2 span{color:var(--ag-accent)}
+.ct-page .contact-content{background:var(--ag-paper);padding:0 0 var(--section-gap);overflow:hidden}
+.contact-inner{max-width:88rem;margin:auto;padding-inline:var(--ag-content-gutter);text-align:left}
+.contact-intro{margin:0 0 clamp(3.8rem,5.2vw,6.2rem)}
+.ct-page .contact-intro h2{max-width:88rem;margin:0 auto;font-size:clamp(2.75rem,3.1vw,3.55rem);font-weight:500;line-height:1.22;letter-spacing:-.032em;text-align:left;text-wrap:balance;color:var(--accent-on-dark)}
 .ct-page .contact-intro p{margin:1.2rem 0 0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading);text-wrap:balance}
 .contact-form{margin:0;width:100%;min-width:0}
 .contact-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-bottom:2.4rem}
@@ -77,8 +76,9 @@
   </div>
 </header>
 <main>
-<section class="contact-content" id="contact"><div class="contact-inner">
-<div class="contact-intro"><h2><span>Get in touch.</span> Tell us what you need.</h2></div>
+<section class="contact-content" id="contact">
+<div class="contact-intro"><div class="contact-inner"><h2>Get in touch.<span> Tell us what you need.</span></h2></div></div>
+<div class="contact-inner">
 <form class="contact-form">
 <div class="contact-fields"><label>Your name<input name="name" autocomplete="name" placeholder="Full name" required></label><label>Work email<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label><label>Company <span class="contact-optional">(optional)</span><input name="company" autocomplete="organization" placeholder="Company name"></label></div>
 <label class="contact-message-label" for="contact-message">Message</label>
