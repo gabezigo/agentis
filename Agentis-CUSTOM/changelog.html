@@ -51,8 +51,9 @@
  .cl-page #process .cl-visual.is-queue{--cl-canvas:60rem;--cl-height:62rem}
 
  .cl-page #process .cl-preview .ticket-id,.cl-page #process .cl-preview .ticket-col:last-child :is(.tags,.date){display:none!important}
- .cl-page #process .cl-preview .ticket-col:first-child{flex:1;min-width:0}
- .cl-page #process .cl-preview .ticket-col:last-child{flex:none;min-width:0}
+ .cl-page #process .cl-preview .app-queue .ticket{grid-template-columns:minmax(0,1fr) 9rem;min-height:5rem;gap:1rem}
+ .cl-page #process .cl-preview .app-queue .ticket-col:first-child{grid-template-columns:1.7rem 1.7rem minmax(0,1fr);gap:.7rem;min-width:0}
+ .cl-page #process .cl-preview .app-queue .ticket-col:last-child{grid-template-columns:minmax(0,1fr);min-width:0;justify-content:end}
  .cl-page #process .cl-preview .ticket-title{white-space:normal!important;overflow-wrap:normal}
  .cl-page #process .cl-visual:has(.wf-sheet-learning){--cl-height:90rem}
  .cl-page #process .cl-visual:has(.wf-sheet-conversation){--cl-height:89rem}
