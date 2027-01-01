@@ -180,6 +180,19 @@
  .cl-page #process .cl-visual:has(.wf-sheet-learning){--cl-height:80rem}
  .cl-page #process .cl-visual:has(.wf-sheet-conversation){--cl-height:80rem}
 }
+
+/* Release posts use the same left-aligned editorial columns as the other categories. */
+.cl-page .cl-release.has-visual{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.45fr);grid-template-rows:min-content 1fr;gap:2.4rem clamp(3rem,5vw,6rem);align-items:start}
+.cl-page .cl-release.has-visual .cl-post-heading,.cl-page .cl-release.has-visual .cl-post-details{width:auto;max-width:none;margin:0}
+.cl-page .cl-release.has-visual .cl-post-heading{grid-column:1;grid-row:1}
+.cl-page .cl-release.has-visual .cl-post-details{grid-column:1;grid-row:2;padding:0}
+.cl-page #process .cl-release.has-visual .cl-visual{grid-column:2;grid-row:1/span 2;width:100%;max-width:none;margin:0}
+@media(max-width:900px){
+ .cl-page .cl-release.has-visual{display:block}
+ .cl-page .cl-release.has-visual .cl-post-heading,.cl-page .cl-release.has-visual .cl-post-details{width:100%;max-width:none;margin:0}
+ .cl-page #process .cl-release.has-visual .cl-visual{max-width:78rem;margin:2rem 0 0}
+ .cl-page .cl-release.has-visual .cl-post-details{padding-top:2.4rem}
+}
 </style></head>
 <body class="agentis-marketing ab-page cl-page" id="top"><header class="agentis-site-header" aria-label="Site header">
   <div class="site-header-inner">
