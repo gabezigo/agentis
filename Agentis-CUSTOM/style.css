@@ -2909,7 +2909,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .benefits .section-heading,
 .agentis-marketing .ab-about .section-heading,
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head,
-.ct-page .contact-intro{
+.ct-page .contact-intro,
+.sc-page .security-intro{
   position:relative;isolation:isolate;
   padding-block:clamp(3.8rem,5vw,6rem);
   color:var(--accent-on-dark);
@@ -2917,7 +2918,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .benefits .section-heading::before,
 .agentis-marketing .ab-about .section-heading::before,
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head::before,
-.ct-page .contact-intro::before{
+.ct-page .contact-intro::before,
+.sc-page .security-intro::before{
   content:"";position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);
   width:calc(100vw - var(--section-gutter) - var(--section-gutter));
   z-index:-1;pointer-events:none;
@@ -2930,12 +2932,14 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
 .agentis-marketing .benefits .section-heading .subheading,
 .agentis-marketing .ab-about .section-heading .section-head span,
 .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head span,
-.ct-page .contact-intro h2 span{color:#f1f1f3}
+.ct-page .contact-intro h2 span,
+.sc-page .security-intro h1 span{color:#f1f1f3}
 @media(max-width:38em){
   .agentis-marketing .benefits .section-heading,
   .agentis-marketing .ab-about .section-heading,
   .agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head,
-  .ct-page .contact-intro{padding-block:3.2rem}
+  .ct-page .contact-intro,
+  .sc-page .security-intro{padding-block:3.2rem}
 }
 
 /* Original card surfaces, with crisp white edge highlights. */
@@ -5863,7 +5867,7 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing #process .wf-sheet:is(.wf-sheet-conversation,.wf-sheet-investigation,.wf-sheet-learning) .wf-sheet-body,.agentis-marketing #process .wf-sheet-review .rv-wrap{display:grid!important;flex:1 1 0;min-height:0!important;height:auto!important;max-height:none!important;gap:.8rem!important;padding:.8rem!important;grid-template-rows:minmax(0,1fr);align-items:stretch!important;overflow:hidden!important}
  .agentis-marketing #process .wf-sheet.wf-pane-closed .wf-sheet-body,.agentis-marketing #process .wf-sheet-review:is(.ra-closed,.ra-expanded) .rv-wrap{grid-template-columns:minmax(0,1fr)!important}
  /* Rasterize the existing artwork and use the same photos at phone resolution. */
- .agentis-marketing .benefits .section-heading::before,.agentis-marketing .ab-about .section-heading::before,.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head::before,.ct-page .contact-intro::before,.agentis-marketing .workflow .wf-stage{background-image:linear-gradient(#202124cf,#202124cf),url("agentis-text-texture-mobile.webp")}
+ .agentis-marketing .benefits .section-heading::before,.agentis-marketing .ab-about .section-heading::before,.agentis-marketing :is(.workflow,.plans-section,.testiomonials) .section-head::before,.ct-page .contact-intro::before,.sc-page .security-intro::before,.agentis-marketing .workflow .wf-stage{background-image:linear-gradient(#202124cf,#202124cf),url("agentis-text-texture-mobile.webp")}
  .agentis-marketing .testiomonials .tab-content-container::before,.agentis-marketing :is(.site-connect,.hero-connect,.hero-sales)::before{background-image:url("agentis-text-texture-mobile.webp")}
  .agentis-marketing .plans .plan:nth-child(2){background-image:linear-gradient(155deg,#29292be0 0%,#202124ce 50%,#151517eb 100%),url("agentis-text-texture-mobile.webp")}
  .agentis-marketing .agentis-close .close-cta-btn::before{background-image:url("agentis-text-texture-mobile.webp"),url("agentis-text-texture-mobile.webp")}

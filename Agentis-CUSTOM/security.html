@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How Agentis keeps customer support in your team’s control.">
+<title>Security — Agentis</title>
+<link rel="icon" href="assets/agentis-favicon.webp" type="image/webp">
+<link rel="preload" href="fonts/subset-Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/subset-Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Satoshi;src:url('fonts/subset-Satoshi-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+</style>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page-tokens.css">
+<link rel="stylesheet" href="mobile-nav.css">
+<style>
+.sc-page .security-content{background:var(--ag-paper);padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)}
+.security-intro-inner{width:min(68rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:68rem;margin-inline:auto}
+.sc-page .security-intro h1{width:100%;margin:0;font-size:clamp(2.75rem,3.1vw,3.55rem);font-weight:500;line-height:1.22;letter-spacing:-.032em;text-align:left;text-wrap:balance;color:var(--accent-on-dark)}
+.security-inner{width:min(88rem,calc(100% - 2 * var(--ag-content-gutter)));max-width:88rem;margin-inline:auto}
+.security-flow{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem;margin:0 0 3.2rem;color:var(--ag-muted);font-size:var(--ag-label);font-weight:500}
+.security-flow b{color:var(--ag-ink);font-weight:500}
+.security-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
+.security-grid article{background:#fff;border:1px solid #fff;border-radius:5px;box-shadow:0 2px 8px #25231f0a,0 16px 36px -22px #25231f30;padding:2.4rem}
+.security-grid svg{width:2rem;height:2rem;color:var(--ag-accent)}
+.security-grid h2{margin:1.4rem 0 .7rem;color:var(--ag-ink);font-size:1.7rem;font-weight:500;letter-spacing:-.02em}
+.security-grid p{margin:0;color:var(--ag-muted);font-size:var(--ag-body);line-height:var(--ag-body-leading)}
+.security-flow b{margin-left:1.6rem}
+.security-flow b+b::before{content:"·";margin-right:1.6rem;color:var(--ag-muted);font-weight:400}
+@media(max-width:56.25rem){.sc-page.agentis-marketing main>section.security-content{padding:clamp(4.8rem,6vw,7.2rem) 0 var(--section-gap)!important}.security-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.security-inner{width:calc(100% - 2 * var(--ag-content-gutter));max-width:none}}
+@media(max-width:40rem){.security-grid{grid-template-columns:minmax(0,1fr)}.security-grid article{padding:2rem}}
+</style>
+</head>
+<body class="agentis-marketing sc-page" id="top">
+<header class="agentis-site-header" aria-label="Site header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html" aria-label="Agentis home">
+      <img src="assets/agentis-favicon.webp" alt="" width="26" height="26">
+      <span>AGENTIS</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="site-menu-lines" aria-hidden="true"></span></button>
+    <div class="site-navigation" id="site-navigation">
+      <nav class="site-nav-links" aria-label="Main navigation">
+        <a href="index.html#features">Product</a>
+        <a href="index.html#process">AI agents</a>
+        <button type="button" class="site-connect site-middle-cta" data-card-open="agentis-login-preview">Log in</button>
+        <a href="customers.html">Customers</a>
+        <a href="pricing.html">Pricing</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+<div class="security-intro"><div class="security-intro-inner"><h1>Security.<span> Your team stays in control.</span></h1></div></div>
+<section class="security-content" aria-labelledby="security-points">
+<div class="security-inner">
+<p class="security-flow" id="security-points">Review before a reply <b>Request</b> <b>Context</b> <b>Review</b> <b>Reply</b></p>
+<div class="security-grid">
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><h2>Access</h2><p>Give each teammate only the access their work needs. Member, admin, and reviewer stay with the plan you use.</p></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><h2>Customer information</h2><p>Use the customer and account records the request needs. Keep internal decisions out of the reply.</p></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 4-3 7-8 9-5-2-8-5-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg><h2>Human review</h2><p>Sensitive actions stay with a person. If an account can’t be verified, the request goes to a teammate.</p></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg><h2>Activity</h2><p>See the messages, the work Agentis did, and the review outcome on the request.</p></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h2>Credentials</h2><p>Passwords, keys, and tokens stay out of conversations and notes. Integrations use the approved connection.</p></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11h6M9 15h4"/><path d="M6 3h12v18H6z"/></svg><h2>Approval</h2><p>Set who can decide, and what they have to check, before a sensitive action goes out.</p></article>
+</div>
+</div>
+</section>
+<section class="agentis-close" aria-labelledby="sc-close">
+  <div class="agentis-container">
+    <h2 id="sc-close">Found a security issue?<span> Tell us what happened.</span></h2>
+    <a class="close-cta-btn" href="contact.html"><span class="close-cta-label">Report an issue</span><svg class="close-cta-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6L15 12L9 18"/></svg></a>
+  </div>
+</section>
+</main>
+<footer class="footer agentis-footer">
+  <div class="container">
+    <div class="agentis-footer-grid">
+      <div class="agentis-footer-brand"><a class="agentis-footer-logo" href="index.html"><img src="assets/agentis-favicon.webp" alt="" width="28" height="28"> AGENTIS</a><p>AI customer support with your team in control.</p></div>
+      <nav aria-label="Product footer"><h2>Product</h2><a href="index.html#features">Features</a><a href="index.html#process">Workflow</a><a href="pricing.html">Pricing</a><a href="status.html">Status</a><a href="security.html" aria-current="page">Security</a><a href="contact.html">Contact</a><a href="about.html">About</a><a href="docs.html">Documentation</a></nav>
+      <nav aria-label="Customers footer"><h2>Customers</h2><a href="customers.html">All stories</a><a href="customers.html#nodal">Nodal</a><a href="customers.html#reframe">ReFrame</a><a href="customers.html#looper">Looper</a></nav>
+    </div>
+    <div class="agentis-footer-bottom"><span>© 2026 Agentis</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+<dialog id="agentis-card-dialog" class="card-detail-dialog" aria-labelledby="card-dialog-title"><button class="card-dialog-close" type="button" aria-label="Close details"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="card-dialog-content"></div></dialog>
+<template id="agentis-login-preview"><h2 id="card-dialog-title">Log in</h2><p class="dialog-intro">Account login is not connected in this preview.</p></template>
+<script src="site.js"></script>
+<script src="mobile-nav.js"></script>
+</body>
+</html>
