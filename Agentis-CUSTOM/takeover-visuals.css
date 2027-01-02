@@ -3,7 +3,7 @@
 .ht-conversation{width:86%;min-height:359px;overflow:hidden}
 .ht-detail{position:absolute;right:0;bottom:0;width:28%;box-shadow:0 7px 24px #0003}
 .ht-conversation-bar{gap:10px;padding:0 13px}
-.ht-tabs,.ht-controls,.ht-working,.ht-take,.ht-message-name,.ht-timeline,.ht-media,.ht-assigned,.ht-human-status,.ht-handoff-owner,.ht-banner-request,.ht-banner-note{display:flex;align-items:center;gap:7px;min-width:0}
+.ht-tabs,.ht-controls,.ht-working,.ht-take,.ht-message-name,.ht-timeline,.ht-media,.ht-assigned,.ht-human-status,.ht-handoff-owner{display:flex;align-items:center;gap:7px;min-width:0}
 .ht-tabs{gap:18px;height:100%;font-size:12px;color:var(--ap-muted);white-space:nowrap}
 .ht-tabs>span{height:100%;display:flex;align-items:center}
 .ht-tabs .ht-tab-selected{color:var(--ap-ink);font-weight:500;border-bottom:2px solid var(--ap-accent)}
@@ -39,8 +39,6 @@
 .ht-human-status{font-size:12px;color:var(--ap-success);white-space:nowrap}.ht-human-status .ap-icon{width:14px;height:14px}
 .ht-handoff .ht-card-title{margin-bottom:5px}.ht-handoff-events .ht-event{padding:7px 0}.ht-handoff .ht-attachment{margin-top:10px}
 .ht-handoff-owner{justify-content:space-between;margin-top:10px;font-size:12px;color:var(--ap-muted)}.ht-handoff-owner>span{display:flex;align-items:center;gap:5px}.ht-handoff-owner>span:last-child{color:var(--ap-ink)}
-.ht-banner-request{padding:11px 10px;background:#f5f5f5;border:1px solid var(--ap-border);border-radius:5px;font-size:13px}
-.ht-banner-note{margin-top:10px;color:var(--ap-muted);font-size:12px}
 @media(min-width:901px){.ht-conversation{height:359px}.ht-conversation .ht-thread{padding-bottom:17px}}
 @media(min-width:641px) and (max-width:900px){
  .ht-composition{min-height:247px}.ht-conversation{width:86%;min-height:225px;height:auto}
@@ -59,5 +57,47 @@
  .ht-message{grid-template-columns:22px minmax(0,1fr);gap:6px}.ht-agent-mark{width:22px;height:22px}.ht-bubble{padding:8px 9px}
  .ap-sheet .ht-message p{font-size:12px;line-height:1.4}.ht-message-name{margin-bottom:4px}.ht-timeline{margin:9px 0 9px 28px;font-size:11px}
  .ht-live{margin-bottom:0}.ht-card-body{padding:12px}.ht-card-title{font-size:13px}.ht-watch-state{padding:9px 8px}.ht-human-status{font-size:11px}.ht-assigned small{font-size:10px}
- .ht-banner-request{font-size:10px;padding:7px;line-height:1.3}.ht-banner-note{font-size:10px}
+}
+
+/* Wide, edge-cropped Activity preview, following the Queue feature banner. */
+.q-static .ht-banner-art{left:max(49%,calc(100% - 960px));right:0}
+.ht-banner{width:calc(100% + 20px);min-width:640px;min-height:330px;border-radius:8px 8px 0 0}
+.ht-banner-toolbar{padding-inline:16px}
+.ht-banner-investigation{padding:17px 22px 24px;max-width:650px}
+.ht-banner-investigation .ht-title-line{margin-bottom:14px}
+.ht-banner-invoice{border:1px solid var(--ap-border);border-radius:6px;overflow:hidden;background:#fff}
+.ht-banner-invoice-head{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#f8f8f8}
+.ht-banner-invoice-head>div{flex:1;display:grid;gap:2px}
+.ht-banner-invoice-head strong,.ht-banner-payment strong,.ht-banner-activity>strong{font-weight:500}
+.ht-banner-invoice-head small{color:var(--ap-muted);font-size:12px}
+.ht-banner-payment{display:grid;grid-template-columns:1.3fr .7fr .7fr .65fr;gap:8px;padding:10px 14px;border-top:1px solid var(--ap-border);align-items:center;font-size:12px}
+.ht-banner-payment>span:nth-child(2){color:var(--ap-muted)}
+.ht-banner-activity{margin-top:16px;font-size:13px}
+.ht-banner-activity .ht-event .ap-icon{color:var(--ap-success)}
+@media(min-width:901px) and (max-width:1240px){.q-static .q-banner-long:has(.ht-banner-art) h1{font-size:clamp(3.8rem,5vw,6.4rem);max-width:48%}}
+@media(max-width:900px){
+ .q-static .ht-banner-art{left:50%}
+ .ht-banner{min-width:440px}
+ .ht-banner-toolbar{justify-content:flex-start;gap:15px;padding-inline:12px}
+ .ht-banner-toolbar .ht-hide-small{display:none}
+ .ht-banner-investigation{padding:13px}
+}
+@media(max-width:640px){
+ .q-static .ht-banner-art{left:53%}
+ .ht-banner{min-width:340px}
+ .ht-banner-toolbar{gap:9px}
+ .ht-banner-toolbar .ht-tabs{gap:7px}
+ .ht-banner-toolbar .ht-tab-selected{display:flex!important}
+ .ht-banner-toolbar .ht-working{display:none}
+ .ht-banner-toolbar .ht-take{white-space:nowrap}
+ .ht-banner-payment{padding:8px 10px;gap:5px;font-size:11px}
+ .ht-banner-investigation .ht-title-line{max-width:220px}
+ .ht-banner-invoice-head{padding:8px 10px}
+}
+@media(min-width:901px){
+ .ht-banner-toolbar{padding-right:44px}
+ .ht-banner-investigation{padding-top:14px}
+ .ht-banner-investigation .ht-title-line{margin-bottom:10px}
+ .ht-banner-invoice-head{padding-block:10px}
+ .ht-banner-payment{padding-block:8px}
 }
