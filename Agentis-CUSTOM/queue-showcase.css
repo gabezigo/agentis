@@ -126,3 +126,100 @@
  .q-static .q-capabilities .grid-layout.has-benefit-index .quadrant { min-height:42rem; }
  .q-static .q-capabilities .q-card-art { flex:none;margin:var(--space-lg) 0 var(--space-md); }
 }
+
+/* Channels: distinct static product fragments; shared feature frame and card spacing. */
+.channels-feature .ch-main-ui,
+.channels-feature .ch-fragment {
+  color:#222;background:#fcfcfc;border:1px solid #dedede;border-radius:8px;
+  font-family:var(--ag-font);font-size:13px;line-height:1.45;
+}
+.channels-feature .ch-main-ui { overflow:hidden;display:flex;flex-direction:column; }
+.channels-feature .ch-ui-top { display:flex;align-items:center;gap:16px;justify-content:space-between;padding:11px 16px;border-bottom:1px solid #e7e7e7;white-space:nowrap; }
+.channels-feature .ch-ui-tabs { display:flex;align-items:center;gap:16px;color:#666; }
+.channels-feature .ch-ui-tabs b { color:#222;font-weight:600; }
+.channels-feature .ch-ui-state { display:inline-block;font-size:11px;color:#513bf5;background:#efedff;border-radius:4px;padding:3px 7px;white-space:nowrap; }
+.channels-feature .ch-state-wait { color:#946317;background:#fbf2dd; }
+.channels-feature .ch-ui-main { display:grid;grid-template-columns:minmax(0,1fr) 27%;flex:1;min-height:0; }
+.channels-feature .ch-ui-thread { display:flex;flex-direction:column;gap:var(--space-sm);padding:var(--space-md);min-width:0;overflow:hidden; }
+.channels-feature .ch-ui-title { font-size:18px;font-weight:600;line-height:1.2; }
+.channels-feature .ch-ui-muted,.channels-feature .ch-mini-tag { color:#777;font-size:11px; }
+.channels-feature .ch-ui-message { background:#f1f1f1;border:1px solid #e7e7e7;border-radius:6px;padding:12px; }
+.channels-feature .ch-ui-agent { display:flex;align-items:flex-start;gap:8px; }
+.channels-feature .ch-ui-agent img,.channels-feature .ch-person img { width:23px;height:23px;object-fit:contain; }
+.channels-feature .ch-ui-message p,.channels-feature .ch-ui-agent p { margin:5px 0 0; }
+.channels-feature .ch-ui-message small,.channels-feature .ch-ui-agent small { margin-left:8px;color:#777;font-size:11px; }
+.channels-feature .ch-ui-reply { margin-top:auto;border:1px solid #e7e7e7;background:#f5f5f5;color:#777;padding:12px;border-radius:6px;display:flex;justify-content:space-between; }
+.channels-feature .ch-ui-properties { border-left:1px solid #e7e7e7;padding:var(--space-md);background:#fafafa;min-width:0; }
+.channels-feature .ch-ui-properties .ch-field { display:grid;gap:3px;margin-top:15px; }
+.channels-feature .ch-field { display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:12px; }
+.channels-feature .ch-field span { color:#777; }
+.channels-feature .ch-field strong { font-weight:500;text-align:right; }
+.channels-feature .ch-ui-properties .ch-field strong { text-align:left; }
+.channels-feature .ch-art { padding:8px;overflow:hidden;isolation:isolate;align-items:center;justify-content:center; }
+.channels-feature .ch-fragment { box-shadow:0 2px 7px #25231f08;overflow:hidden;min-width:0; }
+.channels-feature .ch-fragment p { margin:0;line-height:1.45;text-wrap:pretty; }
+.channels-feature .ch-fragment h4 { margin:10px 0 14px;font-weight:600;font-size:15px;line-height:1.3;letter-spacing:-.015em; }
+.channels-feature .ch-person { display:flex;align-items:center;gap:8px;margin-bottom:8px; }
+.channels-feature .ch-person small { margin-left:auto;color:#777;font-size:10px;white-space:nowrap; }
+.channels-feature .ch-avatar { width:25px;height:25px;border-radius:50%;background:#eae9ed;color:#5b556c;display:grid;place-items:center;font-size:10px;font-weight:600;flex:none; }
+.channels-feature .ch-art-chat { display:flex;flex-direction:column;align-items:flex-start;gap:12px; }
+.channels-feature .ch-chat-in,.channels-feature .ch-chat-out { padding:13px 15px;width:83%; }
+.channels-feature .ch-chat-in { background:#ededee; }
+.channels-feature .ch-chat-out { align-self:flex-end;background:#fcfcfc; }
+.channels-feature .ch-call-info { width:94%;max-width:400px;padding:16px; }
+.channels-feature .ch-call-info header,.channels-feature .ch-email-composer header { display:flex;justify-content:space-between;align-items:center;gap:8px; }
+.channels-feature .ch-call-customer { display:flex;align-items:center;gap:9px; }
+.channels-feature .ch-call-customer small { display:block;color:#777;font-size:11px; }
+.channels-feature .ch-line { height:1px;background:#e7e7e7;margin:13px 0; }
+.channels-feature .ch-call-info .ch-field + .ch-field { margin-top:6px; }
+.channels-feature .ch-art-ticket { display:flex;flex-direction:column;align-items:flex-start;gap:10px; }
+.channels-feature .ch-ticket-context { width:90%;padding:13px 15px; }
+.channels-feature .ch-ticket-context h4 { margin:6px 0 9px; }
+.channels-feature .ch-ticket-meta { display:flex;gap:10px;align-items:center;color:#777;font-size:11px; }
+.channels-feature .ch-ticket-note { align-self:flex-end;width:76%;padding:13px 15px;background:#f5f2ff;border-color:#e1dcf7; }
+.channels-feature .ch-note-label { display:flex;align-items:center;gap:6px;color:#513bf5;font-weight:600;font-size:12px;margin-bottom:7px; }
+.channels-feature .ch-note-dot { width:7px;height:7px;background:#8d79fa;border-radius:50%; }
+.channels-feature .ch-ticket-note .ch-ui-muted { margin-top:8px; }
+.channels-feature .ch-email-composer { width:94%;max-width:400px; }
+.channels-feature .ch-email-composer header,.channels-feature .ch-email-to,.channels-feature .ch-email-footer { padding:10px 13px;border-bottom:1px solid #e7e7e7; }
+.channels-feature .ch-email-to { display:flex;gap:12px;color:#777;font-size:11px; }
+.channels-feature .ch-email-to strong { color:#333;font-weight:500; }
+.channels-feature .ch-email-body { padding:12px 13px;display:grid;gap:8px; }
+.channels-feature .ch-email-footer { border:0;border-top:1px solid #e7e7e7;display:flex;align-items:center;justify-content:space-between;color:#777;font-size:11px; }
+.channels-feature .ch-send { background:#222;color:#fff;border-radius:4px;padding:4px 8px;font-size:11px; }
+@media(max-width:640px) {
+ .channels-feature .ch-ui-main { grid-template-columns:minmax(0,1fr); }
+ .channels-feature .ch-ui-properties,.channels-feature .ch-ui-tabs,.channels-feature .ch-ui-top>.ch-ui-state { display:none; }
+ .channels-feature .ch-ui-thread { padding:12px;gap:8px;font-size:11px; }
+ .channels-feature .ch-ui-title { font-size:14px; }
+ .channels-feature .ch-ui-top { padding:8px 12px; }
+ .channels-feature .ch-ui-message { padding:8px; }
+ .channels-feature .ch-ui-reply { padding:8px;font-size:10px; }
+ .channels-feature .ch-art { padding:6px; }
+ .channels-feature .ch-fragment { font-size:11.5px; }
+ .channels-feature .ch-fragment h4 { font-size:13px; }
+ .channels-feature .ch-chat-in,.channels-feature .ch-chat-out,.channels-feature .ch-ticket-context,.channels-feature .ch-ticket-note { width:91%;padding:10px 12px; }
+ .channels-feature .ch-call-info { width:100%;padding:12px; }
+ .channels-feature .ch-email-composer { width:100%; }
+ .channels-feature .ch-email-body { padding:9px 11px;gap:5px; }
+ .channels-feature .ch-email-composer header,.channels-feature .ch-email-to,.channels-feature .ch-email-footer { padding:7px 11px; }
+ .channels-feature .ch-field { font-size:11px; }
+}
+/* Keep the compact product fragments fully inside the approved tablet-height art slot. */
+@media(min-width:641px) and (max-width:900px) {
+ .channels-feature .ch-ui-thread { padding:12px;gap:8px;font-size:11px; }
+ .channels-feature .ch-ui-title { font-size:15px; }
+ .channels-feature .ch-ui-top { padding:8px 12px; }
+ .channels-feature .ch-ui-message,.channels-feature .ch-ui-reply { padding:8px; }
+ .channels-feature .ch-ui-properties { padding:12px; }
+ .channels-feature .ch-ui-properties .ch-field { margin-top:9px; }
+ .channels-feature .ch-art { padding:6px; }
+ .channels-feature .ch-fragment { font-size:11.5px; }
+ .channels-feature .ch-fragment h4 { font-size:13px; }
+ .channels-feature .ch-chat-in,.channels-feature .ch-chat-out,.channels-feature .ch-ticket-context,.channels-feature .ch-ticket-note { width:91%;padding:10px 12px; }
+ .channels-feature .ch-call-info { width:100%;padding:12px; }
+ .channels-feature .ch-email-composer { width:100%; }
+ .channels-feature .ch-email-body { padding:6px 11px;gap:4px; }
+ .channels-feature .ch-email-composer header,.channels-feature .ch-email-to,.channels-feature .ch-email-footer { padding:7px 11px; }
+ .channels-feature .ch-field { font-size:11px; }
+}
