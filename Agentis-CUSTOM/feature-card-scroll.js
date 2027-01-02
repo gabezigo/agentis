@@ -3,20 +3,21 @@
   const grid = document.querySelector('.q-capabilities .grid-layout');
   if (!grid) return;
   const cards = [...grid.querySelectorAll('.quadrant')];
-  const labels = ['Status', 'Assignment', 'Response times', 'Request history'];
+  const labels = cards.every(c => c.dataset.featureTab) ? cards.map(c => c.dataset.featureTab) : ['Status', 'Assignment', 'Response times', 'Request history'];
+  const feature = grid.dataset.featureName || 'Queue';
   if (cards.length !== labels.length) return;
   const mobile = matchMedia('(max-width:38em)');
   const reduced = matchMedia('(prefers-reduced-motion:reduce)');
   const nav = document.createElement('div');
   nav.className = 'benefit-index';
   nav.setAttribute('role', 'group');
-  nav.setAttribute('aria-label', 'Explore Queue features');
+  nav.setAttribute('aria-label', 'Explore ' + feature + ' features');
   let active = 0, frame = 0;
   const behavior = () => reduced.matches ? 'instant' : 'smooth';
   const buttons = labels.map((label, i) => {
     const b = document.createElement('button');
     b.type = 'button'; b.textContent = label;
-    cards[i].id = 'queue-card-' + (i + 1);
+    cards[i].id = feature.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-card-' + (i + 1);
     b.setAttribute('aria-controls', cards[i].id);
     b.addEventListener('click', () => select(i)); nav.append(b);
     return b;
