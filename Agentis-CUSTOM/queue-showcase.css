@@ -18,7 +18,7 @@
 .q-static .q-banner-inner { text-align:left; }
 .q-static .q-banner-kicker {
   margin:var(--space-xs) 0 0;color:#b4a7ff;
-  font:600 clamp(1.5rem,1.6vw,1.8rem)/1.4 var(--ag-font);text-wrap:balance;
+  font:400 clamp(1.5rem,1.6vw,1.8rem)/1.4 var(--ag-font);text-wrap:balance;
 }
 .q-static .q-feature-banner h1 {
   color:#fff;font:400 clamp(3.8rem,5.6vw,6.4rem)/1.13 var(--ag-font);
