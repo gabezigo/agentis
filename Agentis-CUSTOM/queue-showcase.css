@@ -25,15 +25,15 @@
   letter-spacing:-.025em;margin:0;text-wrap:balance;
 }
 .agentis-marketing.feature-page .q-static>section.q-opening { padding:var(--section-gap) var(--ag-content-gutter)!important; }
-.agentis-marketing.feature-page .q-static>section.q-capabilities { padding:var(--section-gap) var(--ag-content-gutter)!important;border-top:1px solid #e7e7e7;background:none; }
+.agentis-marketing.feature-page .q-static>section.q-capabilities { padding:0 var(--ag-content-gutter) var(--section-gap)!important;background:none; }
 .q-static .q-intro { width:min(680px,100%);margin:0 auto var(--section-inner-gap); }
-.q-static :is(.q-intro,.q-capabilities) h2.section-head {
+.q-static .q-intro h2.section-head {
   width:min(680px,100%)!important;max-width:100%;font:500 var(--ag-heading)/var(--ag-heading-leading) var(--ag-font);
   letter-spacing:var(--ag-heading-tracking);color:var(--ag-muted);margin:0 auto var(--section-inner-gap);text-align:left!important;text-wrap:balance;
 }
 .q-static .q-intro h2.section-head { margin:0; }
 .agentis-marketing.feature-page .q-static h2.section-head { text-align:left!important; }
-.q-static :is(.q-intro,.q-capabilities) h2.section-head span { color:var(--ag-accent);font-weight:500; }
+.q-static .q-intro h2.section-head span { color:var(--ag-accent);font-weight:500; }
 /* Original product crops, layered without altering the interface artwork. */
 /* Main feature visual: original charcoal frame, even insets and no fade. */
 .q-static .q-showcase {
@@ -51,7 +51,12 @@
   position:absolute;right:0;bottom:0;width:26%;
   box-shadow:0 6px 20px #0002,0 0 0 1px #25231f18;
 }
-/* Keep Benefits surfaces, border, typography and spacing scale unchanged. */
+/* Reuse the actual Benefits heading band and its dark palette. */
+.q-static .q-capabilities .section-heading { width:min(680px,100%);margin-inline:auto; }
+.q-static .q-capabilities .section-heading::before { width:100vw; }
+.agentis-marketing .q-static .q-capabilities .section-heading .section-head { margin:0; }
+.q-static .q-capabilities .grid-layout { margin-top:var(--section-inner-gap); }
+/* Keep Benefits surfaces, border and typography. */
 .q-static .q-capabilities .grid-layout { max-width:none;grid-template-columns:repeat(2,minmax(0,1fr)); }
 .q-static .q-capabilities .quadrant { cursor:default;min-width:0; }
 .q-static .q-capabilities .quadrant-title,.q-static .q-capabilities .quadrant-desc { text-wrap:balance; }
@@ -109,8 +114,15 @@
  .q-static .q-capabilities .grid-layout { grid-template-columns:minmax(0,1fr); }
  .q-static .q-banner-art { left:52%;right:0;top:var(--space-md); }
  .q-static .q-banner-art img { width:max(145%,260px); }
- .q-static .q-card-art { height:235px;margin:var(--space-md) 0 var(--space-md); }
+ .q-static .q-card-art { height:235px;margin:var(--space-lg) 0 var(--space-md); }
  .q-static .q-art-layered .q-layer-back { width:74%; }
  .q-static .q-art-layered .q-layer-front { width:49%;top:28%;right:4%; }
- .q-static :is(.q-art-status,.q-art-review) { height:auto;max-height:235px; }
+ .q-static :is(.q-art-status,.q-art-review) { height:235px;max-height:235px; }
+}
+
+@media(max-width:38em) {
+ .q-static .q-capabilities .benefit-index { margin-top:var(--section-inner-gap); }
+ .q-static .q-capabilities .grid-layout.has-benefit-index { margin-top:0; }
+ .q-static .q-capabilities .grid-layout.has-benefit-index .quadrant { min-height:42rem; }
+ .q-static .q-capabilities .q-card-art { flex:none;margin:var(--space-lg) 0 var(--space-md); }
 }

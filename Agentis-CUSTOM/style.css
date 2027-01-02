@@ -5724,8 +5724,8 @@ html:has(>body.agentis-marketing)::-webkit-scrollbar{display:none}
  .agentis-marketing .benefit-index button[aria-pressed="true"]{background:#fff;border-color:#dedcd8;color:#513bf5;box-shadow:0 1px 3px #00000008}
  .agentis-marketing .benefits .grid-layout.has-benefit-index{display:flex;flex:0 0 auto;align-items:stretch;gap:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;touch-action:pan-x pan-y;box-sizing:border-box;max-width:100%;width:100%}
  .agentis-marketing .benefits .grid-layout.has-benefit-index::-webkit-scrollbar{display:none}
- .agentis-marketing .benefits .grid-layout.has-benefit-index .quadrant{display:flex;flex:0 0 100%;width:100%;max-width:100%;box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:always;border:0;min-height:33rem;padding:2.25rem 2.3rem 2.8rem}
- .agentis-marketing .benefits .grid-layout.has-benefit-index .svg-container{max-height:16rem}
+ .agentis-marketing .benefits .grid-layout.has-benefit-index .quadrant{display:flex;flex:0 0 100%;width:100%;max-width:100%;box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:always;border:0;min-height:40rem;padding:2.8rem 2.3rem 3.2rem}
+ .agentis-marketing .benefits .grid-layout.has-benefit-index .svg-container{max-height:18rem;margin:3.6rem 0 2.4rem}
 }
 @media(prefers-reduced-motion:reduce){.agentis-marketing .hero-swipe-link svg{transition:none}}
 
