@@ -85,3 +85,17 @@
  .ap-review-detail{box-shadow:0 6px 16px #0002}
  .ap-review-detail .ap-detail-body{padding:15px 13px}
 }
+/* Match the approved Queue composition: wider primary panel and a smaller
+   detail panel emerging from its lower-right edge without obscuring any text. */
+@media(min-width:901px){
+ .ap-composition{display:block;min-height:385px}
+ .ap-review-queue{width:86%;min-height:359px;margin:0}
+ .ap-queue-group,.ap-queue-row{margin-right:16%}
+ .ap-queue-note{margin-right:16%}
+ .ap-review-detail{position:absolute;right:0;bottom:0;width:28%;margin:0}
+ .ap-review-detail .ap-agent-message{display:none}
+ .ap-review-detail .ap-detail-body{padding:17px 15px 14px}
+ .ap-review-detail .ap-evidence{margin-top:13px}
+ .ap-review-detail .ap-evidence-row{padding:7px 0}
+ .ap-review-detail .ap-review-state{padding:0 15px 12px}
+}
