@@ -46,7 +46,7 @@
 .q-static .q-showcase-list,.q-static .q-showcase-details {
   display:block;height:auto;border:1px solid #fff;border-radius:8px;
 }
-.q-static .q-showcase-list { position:relative;width:86%; }
+.q-static .q-showcase-list { position:relative;width:86%;aspect-ratio:1004/438;object-fit:cover;object-position:left top; }
 .q-static .q-showcase-details {
   position:absolute;right:0;bottom:0;width:26%;
   box-shadow:0 6px 20px #0002,0 0 0 1px #25231f18;
