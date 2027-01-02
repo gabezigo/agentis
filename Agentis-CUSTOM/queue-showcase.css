@@ -108,7 +108,7 @@
  .q-static .q-banner-art { left:46%;right:0;top:calc(var(--space-md) + var(--space-xs)); }
 }
 @media(max-width:640px) {
- .q-static .q-showcase { --q-frame-pad:var(--space-sm); }
+ .q-static .q-showcase { --q-frame-pad:calc(var(--space-md) + var(--space-xs)); }
  .q-static .q-showcase-list { width:90%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:left top; }
  .q-static .q-showcase-details { width:56%; }
  .q-static .q-capabilities .grid-layout { grid-template-columns:minmax(0,1fr); }
