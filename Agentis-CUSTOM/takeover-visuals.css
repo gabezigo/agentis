@@ -1,0 +1,63 @@
+/* Human takeover: same Agentis product surfaces as Approval limits, separate native components. */
+.ht-composition{position:relative;min-height:385px}
+.ht-conversation{width:86%;min-height:359px;overflow:hidden}
+.ht-detail{position:absolute;right:0;bottom:0;width:28%;box-shadow:0 7px 24px #0003}
+.ht-conversation-bar{gap:10px;padding:0 13px}
+.ht-tabs,.ht-controls,.ht-working,.ht-take,.ht-message-name,.ht-timeline,.ht-media,.ht-assigned,.ht-human-status,.ht-handoff-owner,.ht-banner-request,.ht-banner-note{display:flex;align-items:center;gap:7px;min-width:0}
+.ht-tabs{gap:18px;height:100%;font-size:12px;color:var(--ap-muted);white-space:nowrap}
+.ht-tabs>span{height:100%;display:flex;align-items:center}
+.ht-tabs .ht-tab-selected{color:var(--ap-ink);font-weight:500;border-bottom:2px solid var(--ap-accent)}
+.ht-controls{justify-content:flex-end;gap:10px;white-space:nowrap}
+.ht-working{color:var(--ap-muted);font-size:12px;white-space:nowrap}
+.ht-working .ap-icon{color:var(--ap-accent);width:15px;height:15px}
+.ht-take{padding:5px 8px;border:1px solid #dedee1;border-radius:5px;background:#fff;font-size:12px;font-weight:500;white-space:nowrap;color:var(--ap-ink)}
+.ht-take .ap-icon{width:13px;height:13px}
+.ht-thread{padding:17px 17% 18px 22px}
+.ht-title-line{display:grid;gap:3px;margin-bottom:19px}
+.ap-sheet .ht-title-line h3{font-size:17px;font-weight:500;line-height:1.35;text-wrap:balance}
+.ht-message{display:grid;grid-template-columns:26px minmax(0,1fr);gap:9px;align-items:start;font-size:13px}
+.ht-message>div{min-width:0}.ht-message-name{font-weight:500;font-size:12px;line-height:1.3;margin-top:2px;margin-bottom:7px}.ht-message-name time{color:var(--ap-muted);font-weight:400;font-size:11px}
+.ht-bubble{padding:10px 12px;border:1px solid var(--ap-border);border-radius:6px;background:#f4f4f4}
+.ap-sheet .ht-bubble p,.ap-sheet .ht-message p{font-size:13px;line-height:1.45;color:var(--ap-ink);text-wrap:pretty}
+.ht-media{color:var(--ap-muted);border-top:1px solid var(--ap-border);margin-top:8px;padding-top:8px;font-size:12px}
+.ht-timeline{margin:12px 0 12px 35px;color:var(--ap-muted);font-size:12px}.ht-timeline time{font-size:11px;margin-left:auto}
+.ht-timeline .ap-icon{width:15px;height:15px;color:var(--ap-accent)}
+.ht-live{color:var(--ap-accent);margin-bottom:0}.ht-agent-mark{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;flex:none;border-radius:50%;border:1px solid #d8d2ff;color:var(--ap-accent);background:#fff}
+.ht-avatar-customer{background-position:0 100%}.ht-avatar-nathan{background-position:50% 0}
+.ht-detail-body{padding:14px 13px 12px}
+.ht-detail-heading{font-size:13px;font-weight:500;margin-bottom:10px}
+.ht-event{display:flex;align-items:flex-start;gap:6px;padding:8px 0;font-size:12px;line-height:1.35;border-bottom:1px solid var(--ap-border)}
+.ht-event .ap-icon{width:15px;height:15px}.ht-event>span:nth-child(2){flex:1;min-width:0}.ht-event time{font-size:11px;white-space:nowrap;color:var(--ap-muted)}
+.ht-purple{color:var(--ap-accent)}
+.ht-attachment{display:flex;align-items:center;gap:8px;padding:9px;border:1px solid var(--ap-border);border-radius:5px;background:#f5f5f5;margin-top:12px;font-size:12px}
+.ht-attachment>div{flex:1;min-width:0;display:grid;gap:2px}.ht-attachment strong{font-weight:500}.ht-attachment small{color:var(--ap-muted);font-size:11px}.ht-attachment>.ap-icon{width:15px;height:15px;color:var(--ap-muted)}
+.ht-detail-state{margin-top:12px;padding-top:9px;border-top:1px solid var(--ap-border)}
+.ht-card-body{padding:15px 16px 14px}.ht-card-title{font-size:14px;font-weight:500;line-height:1.4;text-wrap:balance;margin-bottom:14px}
+.ht-watch-state{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:10px 11px;border:1px solid var(--ap-border);background:#f8f8f8;border-radius:6px}
+.ht-assigned{gap:8px}.ht-assigned>span:last-child{display:grid;gap:3px;min-width:0}.ht-assigned strong{font-weight:500;font-size:13px}.ht-assigned small{color:var(--ap-muted);font-size:11px}
+.ht-transition{display:flex;align-items:center;justify-content:center;color:var(--ap-muted);height:24px}.ht-transition .ap-icon{width:16px;height:16px}
+.ht-human-status{font-size:12px;color:var(--ap-success);white-space:nowrap}.ht-human-status .ap-icon{width:14px;height:14px}
+.ht-handoff .ht-card-title{margin-bottom:5px}.ht-handoff-events .ht-event{padding:7px 0}.ht-handoff .ht-attachment{margin-top:10px}
+.ht-handoff-owner{justify-content:space-between;margin-top:10px;font-size:12px;color:var(--ap-muted)}.ht-handoff-owner>span{display:flex;align-items:center;gap:5px}.ht-handoff-owner>span:last-child{color:var(--ap-ink)}
+.ht-banner-request{padding:11px 10px;background:#f5f5f5;border:1px solid var(--ap-border);border-radius:5px;font-size:13px}
+.ht-banner-note{margin-top:10px;color:var(--ap-muted);font-size:12px}
+@media(min-width:901px){.ht-conversation{height:359px}.ht-conversation .ht-thread{padding-bottom:17px}}
+@media(min-width:641px) and (max-width:900px){
+ .ht-composition{min-height:247px}.ht-conversation{width:86%;min-height:225px;height:auto}
+ .ht-detail{width:31%;bottom:0}.ht-detail-body{padding:10px}.ht-detail-heading{font-size:12px;margin-bottom:4px}
+ .ht-detail .ht-event{font-size:11px;padding:6px 0}.ht-detail .ht-event time{display:none}.ht-detail .ht-attachment{padding:6px;margin-top:8px}.ht-detail-state{margin-top:7px;padding-top:5px}
+ .ht-thread{padding:12px 23% 12px 13px}.ht-title-line{margin-bottom:9px}.ap-sheet .ht-title-line h3{font-size:15px}
+ .ht-message-name{margin-bottom:4px}.ht-bubble{padding:7px 9px}.ht-media{display:none}.ht-timeline{margin-top:7px;margin-bottom:7px}.ht-conversation .ht-live{margin-bottom:0}.ht-hide-small{display:none!important}.ht-tabs{gap:10px}
+}
+@media(max-width:640px){
+ .ht-composition{min-height:263px;display:grid;align-content:center}
+ .ht-conversation{width:100%;min-height:0}.ht-detail{display:none}
+ .ht-thread{padding:12px 12px 15px}.ht-conversation-bar{padding:0 9px;gap:6px;height:39px}
+ .ht-hide-small,.ht-tabs .ht-tab-selected,.ht-controls .ht-working span:not(.ap-icon),.ht-conversation .ht-media,.ht-timeline time{display:none!important}
+ .ht-tabs{font-size:11px;gap:0}.ht-controls{gap:5px}.ht-take{padding:4px 6px;font-size:11px}
+ .ht-title-line{margin-bottom:13px}.ap-sheet .ht-title-line h3{font-size:15px}
+ .ht-message{grid-template-columns:22px minmax(0,1fr);gap:6px}.ht-agent-mark{width:22px;height:22px}.ht-bubble{padding:8px 9px}
+ .ap-sheet .ht-message p{font-size:12px;line-height:1.4}.ht-message-name{margin-bottom:4px}.ht-timeline{margin:9px 0 9px 28px;font-size:11px}
+ .ht-live{margin-bottom:0}.ht-card-body{padding:12px}.ht-card-title{font-size:13px}.ht-watch-state{padding:9px 8px}.ht-human-status{font-size:11px}.ht-assigned small{font-size:10px}
+ .ht-banner-request{font-size:10px;padding:7px;line-height:1.3}.ht-banner-note{font-size:10px}
+}
