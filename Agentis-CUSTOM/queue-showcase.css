@@ -126,3 +126,10 @@
  .q-static .q-capabilities .grid-layout.has-benefit-index .quadrant { min-height:42rem; }
  .q-static .q-capabilities .q-card-art { flex:none;margin:var(--space-lg) 0 var(--space-md); }
 }
+
+/* Existing banner spacing, with long feature names kept clear of the product crop. */
+@media(max-width:64em) {
+ .q-static .q-banner-long .q-banner-inner > :is(h1,.q-banner-kicker) { max-width:46%; }
+}
+/* Short native UI fragments share the Benefits visual area's center and padding. */
+.q-static .q-card-art.q-art-centered { align-items:center; }

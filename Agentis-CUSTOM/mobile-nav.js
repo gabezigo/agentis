@@ -18,7 +18,7 @@
   const links = [...dock.querySelectorAll('a')];
   const route = location.pathname.replace(/\/$/,'').split('/').pop() || 'index';
   const page = route.endsWith('.html') ? route : route + '.html';
-  const featurePages = new Set(['features.html','queue.html','channels.html','ai-agents.html','human-review.html','automations.html','knowledge.html','team.html','analytics.html']);
+  const featurePages = new Set(['features.html','queue.html','channels.html','ai-agents.html','human-review.html','automations.html','approval-limits.html','human-takeover.html','learned-rules.html','knowledge.html','team.html','analytics.html']);
   function sync() {
     const hash = location.hash;
     let active = page === 'contact.html' ? 'contact' : page === 'customers.html' ? 'customers' :
